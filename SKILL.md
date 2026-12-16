@@ -12,7 +12,7 @@ Use this skill whenever building, redesigning, or reviewing a landing page, SaaS
 Endpoint (Streamable HTTP JSON-RPC 2.0): `https://www.browsermoon.com/api/mcp`
 
 - Claude Code: `claude mcp add --transport http browsermoon https://www.browsermoon.com/api/mcp`
-- Free tools (no key): `search_templates`, `get_template_overview`, `list_categories`, `get_academy_lesson`, `get_ux_audit_checklist`
+- Free tools (no key): `search_templates`, `get_template_overview`, `list_categories`, `get_academy_lesson`, `get_ux_audit_checklist`, `get_ux_benchmarks`, `extract_design_md`
 - Licensed tools (Bearer token, $349 one-time at https://www.browsermoon.com/pricing): `get_template_code`, `get_agent_instructions`
 
 ## 2. Core UI design rules (stop generic AI slop)

@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.sparow-svg/browsermoon-mcp",
   "title": "BrowserMoon AI Design Library",
-  "description": "Search 900+ Apple- and Stripe-style website templates, mobile UI screens, DESIGN.md tokens, 31-rule UX audit checklists, and 2026 AI & SaaS UX benchmarks via remote Streamable HTTP MCP.",
+  "description": "Search 900+ Apple- and Stripe-style website templates, mobile UI screens, extract live DESIGN.md tokens from any URL, run 31-rule UX audits, and query 2026 AI & SaaS UX benchmarks via Streamable HTTP MCP.",
   "websiteUrl": "https://www.browsermoon.com/mcp",
   "repository": {
     "url": "https://github.com/sparow-svg/browsermoon-mcp",
     "source": "github"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",
