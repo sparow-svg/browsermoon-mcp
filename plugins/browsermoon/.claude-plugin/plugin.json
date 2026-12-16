@@ -1,0 +1,13 @@
+{
+  "name": "browsermoon",
+  "version": "1.3.0",
+  "description": "Apple- & Stripe-style UI design system, 900+ templates, live URL-to-DESIGN.md extraction, and MonAI's 31-rule UX audit for Claude Code.",
+  "author": {
+    "name": "BrowserMoon",
+    "url": "https://www.browsermoon.com"
+  },
+  "homepage": "https://www.browsermoon.com/mcp",
+  "repository": "https://github.com/sparow-svg/browsermoon-mcp",
+  "license": "MIT",
+  "keywords": ["ui-design", "design-md", "ux-audit", "templates", "mcp", "claude-code", "frontend"]
+}

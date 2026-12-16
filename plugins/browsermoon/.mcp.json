@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "browsermoon": {
+      "type": "http",
+      "url": "https://www.browsermoon.com/api/mcp"
+    }
+  }
+}

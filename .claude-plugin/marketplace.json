@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "browsermoon",
+  "version": "1.3.0",
+  "description": "Official BrowserMoon plugin marketplace for Claude Code: Apple- & Stripe-style UI templates, live MCP Apps visual gallery, DESIGN.md extraction, and MonAI's 31-rule UX audit.",
+  "owner": {
+    "name": "BrowserMoon",
+    "url": "https://www.browsermoon.com"
+  },
+  "plugins": [
+    {
+      "name": "browsermoon",
+      "source": "./plugins/browsermoon",
+      "description": "Connects Claude Code to BrowserMoon's live remote MCP server (9 tools + visual MCP App gallery) and Apple-grade UI / UX audit skills."
+    }
+  ]
+}

@@ -14,9 +14,20 @@ Connect **Claude Code, Cursor, ChatGPT Codex, Google Antigravity, Windsurf, Clin
 
 ---
 
-## 1-Command Setup
+## 1-Command Setup (Choose Your Surface)
 
-### Claude Code
+### Claude Code — Native Plugin Marketplace (MCP + 3 Skills)
+```text
+/plugin marketplace add sparow-svg/browsermoon-mcp
+/plugin install browsermoon@browsermoon
+```
+
+### Vercel `skills.sh` — Install All 3 Skills (Claude Code, Cursor, Codex, Copilot, Antigravity)
+```bash
+npx skills add sparow-svg/browsermoon-mcp
+```
+
+### Claude Code CLI (Remote MCP Only)
 ```bash
 claude mcp add --transport http browsermoon https://www.browsermoon.com/api/mcp
 ```
@@ -32,12 +43,8 @@ claude mcp add --transport http browsermoon https://www.browsermoon.com/api/mcp
 }
 ```
 
-### Free Agent Design Skill (`SKILL.md`)
-Drop [`SKILL.md`](./SKILL.md) into `.claude/skills/browsermoon/SKILL.md` (or `.cursor/rules/`) to give your coding agent Apple-grade layout discipline and a 31-rule UX checklist:
-
-```bash
-mkdir -p .claude/skills/browsermoon && curl -fsSL https://www.browsermoon.com/skill.md -o .claude/skills/browsermoon/SKILL.md
-```
+### Interactive Visual Gallery (MCP Apps `ui://`)
+When connected inside **Claude.ai, ChatGPT, VS Code, Cursor, or Google Antigravity**, `search_templates` automatically renders an interactive **MCP App visual gallery** (`ui://browsermoon/gallery.html`, SEP-1865) with real thumbnails, live search/filter tabs, `DESIGN.md` token previews, and direct preview links — while gracefully falling back to structured JSON in terminal CLIs.
 
 ---
 
@@ -58,7 +65,7 @@ Drop any of these 6 handcrafted starter files at your repo root as `DESIGN.md` a
 
 ---
 
-## Tools Exposed by `https://www.browsermoon.com/api/mcp` (v1.2.0)
+## Tools Exposed by `https://www.browsermoon.com/api/mcp` (v1.3.0)
 
 All 9 tools are **read-only** (`readOnlyHint: true`). **Seven free tools** work immediately with **no login and no API key**.
 
