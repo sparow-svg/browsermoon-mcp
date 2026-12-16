@@ -3,7 +3,7 @@
 Connect **Claude Code, Cursor, ChatGPT Codex, Google Antigravity, Windsurf, Cline, or Claude Desktop** directly to [BrowserMoon](https://www.browsermoon.com/mcp) — 900+ Apple- and Stripe-style website templates, mobile app UI screens, live URL-to-`DESIGN.md` extraction, a 31-rule UX audit checklist, and 2026 AI & SaaS UX benchmarks.
 
 [![Add to Cursor](https://img.shields.io/badge/Add%20to%20Cursor-1--Click%20MCP-2B33F0?style=for-the-badge)](cursor://anysphere.cursor-deeplink/mcp/install?name=browsermoon&config=eyJ1cmwiOiJodHRwczovL3d3dy5icm93c2VybW9vbi5jb20vYXBpL21jcCJ9)
-[![Live MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-000000?style=for-the-badge)](https://www.browsermoon.com/mcp)
+[![BrowserMoon MCP connector](https://glama.ai/mcp/connectors/com.browsermoon/browser-moon/badges/score.svg)](https://glama.ai/mcp/connectors/com.browsermoon/browser-moon)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://www.browsermoon.com/api/mcp`
