@@ -10,9 +10,23 @@ function collect() {
   const vis = el => {
     const r = el.getBoundingClientRect();
     const s = getComputedStyle(el);
-    return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05;
+    // skip visually hidden text (screen-reader only headings) as well as invisible boxes
+    if (r.width <= 2 || r.height <= 2 || s.clip === 'rect(0px, 0px, 0px, 0px)' || s.clipPath === 'inset(50%)') return false;
+    return s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05;
   };
-  const norm = c => {
+  // Any CSS color (oklch, lab, color(), hsl...) -> rgba via a 1px canvas, so modern color formats are read too
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1;
+  const cx = cv.getContext('2d', { willReadFrequently: true });
+  const cache = {};
+  const toRgba = c => {
+    if (!c || /^rgba?\(/.test(c)) return c;
+    if (cache[c]) return cache[c];
+    cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1);
+    const d = cx.getImageData(0, 0, 1, 1).data;
+    return (cache[c] = `rgba(${d[0]}, ${d[1]}, ${d[2]}, ${(d[3] / 255).toFixed(3)})`);
+  };
+  const norm = c0 => {
+    const c = toRgba(c0);
     const m = c && c.match(/rgba?\(([^)]+)\)/);
     if (!m) return null;
     const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number);
@@ -119,10 +133,9 @@ function collect() {
       await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await p.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
       // dismiss cookie banners so they do not skew colors
-      for (const t of ['Accept all', 'Accept All', 'Accept', 'Allow all', 'I agree', 'Got it', 'OK']) {
-        const btn = p.getByRole('button', { name: t, exact: true });
-        if (await btn.count().catch(() => 0)) { await btn.first().click({ timeout: 1500 }).catch(() => {}); break; }
-      }
+      const btn = p.getByRole('button', { name: /^(accept( all)?( cookies)?|allow( all)?( cookies)?|i agree|agree|got it|ok)$/i });
+      if (await btn.count().catch(() => 0)) await btn.first().click({ timeout: 2000 }).catch(() => {});
+      await p.waitForTimeout(500);
       // scroll through once so lazy sections render
       const H = await p.evaluate(() => document.documentElement.scrollHeight);
       for (let y = 0; y < Math.min(H, 14000); y += 700) { await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(120); }
