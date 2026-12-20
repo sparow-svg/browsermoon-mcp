@@ -1,12 +1,12 @@
 {
  "url": "https://supabase.com",
  "slug": "supabase",
- "measuredAt": "2026-12-20T17:19:36.542Z",
+ "measuredAt": "2026-12-20T17:26:36.869Z",
  "desktop": {
   "title": "Supabase | The Postgres Development Platform",
   "lang": "en",
   "pageHeight": 7682,
-  "bodyBg": null,
+  "bodyBg": "#fdfdfd",
   "tokenVars": [
    [
     "--colors-gray-dark-alpha-100",
@@ -891,6 +891,14 @@
   ],
   "text": [
    [
+    "#696969",
+    4516
+   ],
+   [
+    "#030303",
+    1032
+   ],
+   [
     "#ffffff",
     862
    ],
@@ -907,6 +915,10 @@
     117
    ],
    [
+    "#464646",
+    107
+   ],
+   [
     "#ffffff@0.70",
     80
    ],
@@ -915,8 +927,16 @@
     78
    ],
    [
+    "#fafcfb",
+    63
+   ],
+   [
     "#6b35dc",
     51
+   ],
+   [
+    "#0e7e4e",
+    48
    ],
    [
     "#b45309",
@@ -928,6 +948,18 @@
    ]
   ],
   "bg": [
+   [
+    "#ffffff",
+    304
+   ],
+   [
+    "#fdfdfd",
+    257
+   ],
+   [
+    "#6c6c6c@0.10",
+    6
+   ],
    [
     "#0c0f24",
     3
@@ -941,6 +973,14 @@
     3
    ],
    [
+    "#0e7e4e",
+    2
+   ],
+   [
+    "#6262ff@0.05",
+    1
+   ],
+   [
     "#a9f1ca",
     0
    ],
@@ -951,22 +991,42 @@
   ],
   "border": [
    [
+    "1px #000000@0.08",
+    91
+   ],
+   [
+    "1px #000000@0.14",
+    17
+   ],
+   [
+    "1px #000000@0.09",
+    2
+   ],
+   [
     "1px null",
-    113
+    1
+   ],
+   [
+    "1px #686868@0.70",
+    1
    ],
    [
     "1px #3fcf8e",
+    1
+   ],
+   [
+    "1px #030303",
     1
    ]
   ],
   "fonts": [
    [
     "Inter, \"Inter Fallback\", system-ui",
-    5911
+    5857
    ],
    [
     "Manrope, \"Manrope Fallback\", system-ui",
-    1383
+    1377
    ],
    [
     "\"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\"",
@@ -1004,11 +1064,11 @@
    ],
    [
     "16px/450",
-    263
+    209
    ],
    [
     "16px/600",
-    81
+    75
    ],
    [
     "12px/500",
@@ -1080,7 +1140,7 @@
    ],
    [
     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
-    2
+    1
    ]
   ],
   "widths": [
@@ -1105,7 +1165,7 @@
    "pos": "relative",
    "bg": null,
    "blur": "none",
-   "border": "0px null"
+   "border": "0px #000000@0.08"
   },
   "heads": [
    {
@@ -1116,7 +1176,7 @@
     "lh": "46px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 216
    },
@@ -1128,7 +1188,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 475
    },
@@ -1140,7 +1200,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 467
    },
@@ -1152,7 +1212,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 467
    },
@@ -1164,7 +1224,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 879
    },
@@ -1176,7 +1236,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 879
    },
@@ -1188,7 +1248,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 879
    },
@@ -1200,7 +1260,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 879
    },
@@ -1212,7 +1272,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 1749
    },
@@ -1224,7 +1284,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 2620
    },
@@ -1236,7 +1296,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 3316
    },
@@ -1248,7 +1308,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3506
    },
@@ -1260,7 +1320,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3506
    },
@@ -1272,7 +1332,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3915
    },
@@ -1284,7 +1344,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3915
    },
@@ -1296,7 +1356,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3915
    },
@@ -1308,7 +1368,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3915
    },
@@ -1320,7 +1380,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 4213
    },
@@ -1332,7 +1392,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 5009
    },
@@ -1344,7 +1404,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 5934
    },
@@ -1356,21 +1416,9 @@
     "lh": "40.8px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 6339
-   },
-   {
-    "tag": "h2",
-    "text": "Footer",
-    "size": "16px",
-    "weight": "600",
-    "lh": "24px",
-    "ls": "normal",
-    "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
-    "transform": "none",
-    "y": 6585
    }
   ],
   "bodyP": [
@@ -1382,7 +1430,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 260
    },
@@ -1394,7 +1442,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 515
    },
@@ -1406,7 +1454,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 507
    },
@@ -1418,7 +1466,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 507
    },
@@ -1430,7 +1478,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 919
    },
@@ -1442,7 +1490,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 919
    },
@@ -1454,7 +1502,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 919
    },
@@ -1466,16 +1514,29 @@
     "lh": "29.3333px",
     "ls": "-0.16px",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 1266
    }
   ],
   "btns": [
    {
+    "text": "Skip to content",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": -34
+   },
+   {
     "text": "116.2K",
     "bg": null,
-    "color": null,
+    "color": "#464646",
     "border": "1px null",
     "radius": "8px",
     "pad": "4px 10px",
@@ -1486,10 +1547,62 @@
     "y": 15
    },
    {
+    "text": "Sign in",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 15
+   },
+   {
+    "text": "Start your project",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 15
+   },
+   {
+    "text": "Start your project",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 340
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 340
+   },
+   {
     "text": "Table Editor",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #030303",
     "radius": "3.35544e+07px",
     "pad": "8px 32px",
     "h": 38,
@@ -1500,9 +1613,9 @@
    },
    {
     "text": "SQL Editor",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "8px 32px",
     "h": 38,
@@ -1513,9 +1626,9 @@
    },
    {
     "text": "RLS Policies",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "8px 32px",
     "h": 38,
@@ -1526,9 +1639,9 @@
    },
    {
     "text": "Read docs for React",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#ffffff",
+    "color": "#464646",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "6px 12px",
     "h": 30,
@@ -1536,6 +1649,71 @@
     "weight": "450",
     "shadow": null,
     "y": 3076
+   },
+   {
+    "text": "Join us on Discord",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8.86154px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5103
+   },
+   {
+    "text": "View on GitHub",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8.86154px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6080
+   },
+   {
+    "text": "Start your project",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6420
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6420
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6988
    }
   ]
  },
@@ -1544,7 +1722,7 @@
   "title": "Supabase | The Postgres Development Platform",
   "lang": "en",
   "pageHeight": 9883,
-  "bodyBg": null,
+  "bodyBg": "#fdfdfd",
   "tokenVars": [
    [
     "--colors-gray-dark-alpha-100",
@@ -2429,6 +2607,14 @@
   ],
   "text": [
    [
+    "#696969",
+    4481
+   ],
+   [
+    "#030303",
+    958
+   ],
+   [
     "#ffffff",
     154
    ],
@@ -2445,12 +2631,24 @@
     72
    ],
    [
+    "#464646",
+    57
+   ],
+   [
     "#6b35dc",
     51
    ],
    [
+    "#fafcfb",
+    45
+   ],
+   [
     "#ffffff@0.65",
     37
+   ],
+   [
+    "#0e7e4e",
+    33
    ],
    [
     "#b45309",
@@ -2467,6 +2665,18 @@
   ],
   "bg": [
    [
+    "#ffffff",
+    508
+   ],
+   [
+    "#fdfdfd",
+    272
+   ],
+   [
+    "#6c6c6c@0.10",
+    11
+   ],
+   [
     "#0c0f24",
     6
    ],
@@ -2479,24 +2689,52 @@
     6
    ],
    [
+    "#1a2dcc",
+    6
+   ],
+   [
+    "#6262ff@0.05",
+    4
+   ],
+   [
+    "#0e7e4e",
+    4
+   ],
+   [
+    "#ffffff@0.75",
+    0
+   ],
+   [
     "#8e4ec6",
     0
    ]
   ],
   "border": [
    [
-    "1px null",
-    50
+    "1px #000000@0.08",
+    31
+   ],
+   [
+    "1px #000000@0.14",
+    16
+   ],
+   [
+    "1px #000000@0.09",
+    2
+   ],
+   [
+    "1px #030303",
+    1
    ]
   ],
   "fonts": [
    [
     "Inter, \"Inter Fallback\", system-ui",
-    5210
+    5147
    ],
    [
     "Manrope, \"Manrope Fallback\", system-ui",
-    712
+    706
    ],
    [
     "\"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\"",
@@ -2521,10 +2759,6 @@
     284
    ],
    [
-    "16px/450",
-    263
-   ],
-   [
     "18px/450",
     211
    ],
@@ -2533,12 +2767,16 @@
     210
    ],
    [
+    "16px/450",
+    209
+   ],
+   [
     "12px/450",
     202
    ],
    [
     "16px/600",
-    81
+    75
    ],
    [
     "15px/600",
@@ -2554,7 +2792,7 @@
    ],
    [
     "12px/500",
-    33
+    24
    ],
    [
     "34px/600",
@@ -2635,7 +2873,7 @@
    "pos": "relative",
    "bg": null,
    "blur": "none",
-   "border": "1px null"
+   "border": "1px #000000@0.08"
   },
   "heads": [
    {
@@ -2646,7 +2884,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 105
    },
@@ -2658,7 +2896,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 404
    },
@@ -2670,7 +2908,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 526
    },
@@ -2682,7 +2920,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 648
    },
@@ -2694,7 +2932,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 770
    },
@@ -2706,7 +2944,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 892
    },
@@ -2718,7 +2956,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 1014
    },
@@ -2730,7 +2968,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 1136
    },
@@ -2742,7 +2980,7 @@
     "lh": "29.3333px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 1878
    },
@@ -2754,7 +2992,7 @@
     "lh": "29.3333px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 2305
    },
@@ -2766,7 +3004,7 @@
     "lh": "29.3333px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 3023
    },
@@ -2778,7 +3016,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3262
    },
@@ -2790,7 +3028,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 3668
    },
@@ -2802,7 +3040,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 4097
    },
@@ -2814,7 +3052,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 4287
    },
@@ -2826,7 +3064,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 4477
    },
@@ -2838,7 +3076,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 4667
    },
@@ -2850,7 +3088,7 @@
     "lh": "29.3333px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 4965
    },
@@ -2862,7 +3100,7 @@
     "lh": "29.3333px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 5938
    },
@@ -2874,7 +3112,7 @@
     "lh": "37.7778px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 6878
    },
@@ -2886,21 +3124,9 @@
     "lh": "30.72px",
     "ls": "normal",
     "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
+    "color": "#030303",
     "transform": "none",
     "y": 7569
-   },
-   {
-    "tag": "h2",
-    "text": "Footer",
-    "size": "16px",
-    "weight": "600",
-    "lh": "24px",
-    "ls": "normal",
-    "family": "Manrope, \"Manrope Fallback\"",
-    "color": null,
-    "transform": "none",
-    "y": 7836
    }
   ],
   "bodyP": [
@@ -2912,7 +3138,7 @@
     "lh": "24px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 197
    },
@@ -2924,7 +3150,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 436
    },
@@ -2936,7 +3162,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 558
    },
@@ -2948,7 +3174,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 680
    },
@@ -2960,7 +3186,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 802
    },
@@ -2972,7 +3198,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 924
    },
@@ -2984,7 +3210,7 @@
     "lh": "20px",
     "ls": "normal",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 1046
    },
@@ -2996,17 +3222,69 @@
     "lh": "25.2px",
     "ls": "-0.16px",
     "family": "Inter, \"Inter Fallback\"",
-    "color": null,
+    "color": "#696969",
     "transform": "none",
     "y": 1221
    }
   ],
   "btns": [
    {
+    "text": "Skip to content",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": -34
+   },
+   {
+    "text": "Main menu",
+    "bg": "#ffffff@0.75",
+    "color": "#464646",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 0px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 13
+   },
+   {
+    "text": "Start your project",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 317
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 317
+   },
+   {
     "text": "Table Editor",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #030303",
     "radius": "3.35544e+07px",
     "pad": "6px 12px",
     "h": 34,
@@ -3017,9 +3295,9 @@
    },
    {
     "text": "SQL Editor",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "6px 12px",
     "h": 34,
@@ -3030,9 +3308,9 @@
    },
    {
     "text": "RLS Policies",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#fdfdfd",
+    "color": "#030303",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "6px 12px",
     "h": 34,
@@ -3043,9 +3321,9 @@
    },
    {
     "text": "Read docs for React",
-    "bg": null,
-    "color": null,
-    "border": "1px null",
+    "bg": "#ffffff",
+    "color": "#464646",
+    "border": "1px #000000@0.08",
     "radius": "3.35544e+07px",
     "pad": "6px 12px",
     "h": 30,
@@ -3053,6 +3331,71 @@
     "weight": "450",
     "shadow": null,
     "y": 2815
+   },
+   {
+    "text": "Join us on Discord",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8.86154px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6047
+   },
+   {
+    "text": "View on GitHub",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "8.86154px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7107
+   },
+   {
+    "text": "Start your project",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7671
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#030303",
+    "border": null,
+    "radius": "9.29231px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7671
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#0e7e4e",
+    "color": "#fafcfb",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 8211
    }
   ]
  }

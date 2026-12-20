@@ -1,0 +1,3790 @@
+{
+ "url": "https://www.uber.com",
+ "slug": "uber",
+ "measuredAt": "2026-12-20T17:42:37.162Z",
+ "desktop": {
+  "title": "Explore the Uber Platform | Uber United States",
+  "lang": "en",
+  "pageHeight": 8353,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--base-font-family-mono",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-font-weight-bold",
+    "700"
+   ],
+   [
+    "--base-font-weight-light",
+    "300"
+   ],
+   [
+    "--base-font-weight-medium",
+    "500"
+   ],
+   [
+    "--base-font-weight-regular",
+    "400"
+   ],
+   [
+    "--base-font-size-10",
+    "calc(10/16*1rem)"
+   ],
+   [
+    "--base-font-size-12",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-font-size-14",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-font-size-16",
+    "1rem"
+   ],
+   [
+    "--base-font-size-18",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-font-size-20",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-font-size-22",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-font-size-24",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-font-size-28",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-font-size-32",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-font-size-36",
+    "calc(36/16*1rem)"
+   ],
+   [
+    "--base-font-size-42",
+    "calc(42/16*1rem)"
+   ],
+   [
+    "--base-line-height-10",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-line-height-12",
+    "1rem"
+   ],
+   [
+    "--base-line-height-14",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-line-height-16",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-line-height-18",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-line-height-20",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-line-height-24",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-line-height-28",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-line-height-32",
+    "calc(36/16*1rem)"
+   ],
+   [
+    "--base-line-height-36",
+    "calc(40/16*1rem)"
+   ],
+   [
+    "--base-line-height-42",
+    "calc(48/16*1rem)"
+   ],
+   [
+    "--base-letter-spacing-ls-25",
+    "0.25px"
+   ],
+   [
+    "--base-letter-spacing-ls-28",
+    "0.28px"
+   ],
+   [
+    "--base-letter-spacing-ls-30",
+    "0.3px"
+   ],
+   [
+    "--base-letter-spacing-ls-33",
+    "0.33px"
+   ],
+   [
+    "--base-letter-spacing-ls-35",
+    "0.35px"
+   ],
+   [
+    "--base-letter-spacing-ls-38",
+    "0.38px"
+   ],
+   [
+    "--base-letter-spacing-ls-neg-5",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-l-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-l-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-body-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-l-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-l-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-l-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-body-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-l-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-m-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-m-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-m-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-m-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-s-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-body-s-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-s-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-s-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-body-s-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-s-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-headline-l-bold-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-bold-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-l-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-l-medium-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-medium-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-l-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-l-regular-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-regular-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-l-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-m-bold-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-bold-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-m-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-m-medium-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-medium-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-m-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-m-regular-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-regular-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-m-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-s-bold-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-bold-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-s-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-s-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-s-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-s-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-s-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xl-bold-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-bold-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xl-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-xl-medium-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-medium-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xl-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-xl-regular-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-regular-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xl-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xs-bold-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-bold-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xs-bold-letter-spacing",
+    "0.38px"
+   ],
+   [
+    "--base-typography-headline-xs-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xs-medium-letter-spacing",
+    "0.33px"
+   ],
+   [
+    "--base-typography-headline-xs-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xs-regular-letter-spacing",
+    "0.28px"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-letter-spacing",
+    "0.38px"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-letter-spacing",
+    "0.33px"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-letter-spacing",
+    "0.28px"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-xs-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2196
+   ],
+   [
+    "#fcfcfc",
+    503
+   ],
+   [
+    "#000000",
+    403
+   ],
+   [
+    "#111111",
+    106
+   ],
+   [
+    "#afafaf",
+    54
+   ],
+   [
+    "#4a4a4a",
+    31
+   ],
+   [
+    "#525252",
+    19
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1201
+   ],
+   [
+    "#000000",
+    1143
+   ],
+   [
+    "#272727",
+    30
+   ],
+   [
+    "#000000@0.40",
+    27
+   ],
+   [
+    "#f6f6f6",
+    6
+   ],
+   [
+    "#111111",
+    6
+   ],
+   [
+    "#ffffff@0.20",
+    3
+   ],
+   [
+    "#e0e0e0@0.60",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "UberMoveText, system-ui, \"Helvetica Neue\"",
+    2966
+   ],
+   [
+    "UberMove, UberMoveText, system-ui",
+    346
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1620
+   ],
+   [
+    "12px/400",
+    400
+   ],
+   [
+    "18px/500",
+    319
+   ],
+   [
+    "14px/400",
+    260
+   ],
+   [
+    "36px/700",
+    257
+   ],
+   [
+    "16px/500",
+    179
+   ],
+   [
+    "14px/500",
+    151
+   ],
+   [
+    "24px/700",
+    44
+   ],
+   [
+    "18px/400",
+    37
+   ],
+   [
+    "32px/700",
+    26
+   ],
+   [
+    "52px/700",
+    11
+   ],
+   [
+    "24px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    27
+   ],
+   [
+    "8px",
+    21
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 4px 16px 0px, rgba(196, 196, 196, 0.45) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    14
+   ],
+   [
+    "1440px",
+    3
+   ],
+   [
+    "1408px",
+    1
+   ],
+   [
+    "820px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #c4c4c4@0.45"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Introducing Hotels on Uber",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 172
+   },
+   {
+    "tag": "h1",
+    "text": "Go anywhere",
+    "size": "52px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 480
+   },
+   {
+    "tag": "h2",
+    "text": "Explore what you can do with Uber",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1003
+   },
+   {
+    "tag": "h2",
+    "text": "Over 700,000 hotels worldwide",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1961
+   },
+   {
+    "tag": "h2",
+    "text": "How to request a ride",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2395
+   },
+   {
+    "tag": "h3",
+    "text": "Get started",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2694
+   },
+   {
+    "tag": "h3",
+    "text": "Get matched with a driver",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2694
+   },
+   {
+    "tag": "h3",
+    "text": "Meet your driver",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2694
+   },
+   {
+    "tag": "h3",
+    "text": "Enjoy the ride",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2694
+   },
+   {
+    "tag": "h3",
+    "text": "Rate and tip",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2694
+   },
+   {
+    "tag": "h2",
+    "text": "Planning your next getaway?",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3016
+   },
+   {
+    "tag": "h2",
+    "text": "More ways to use Uber",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3417
+   },
+   {
+    "tag": "h3",
+    "text": "Plan your trip in advance",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3757
+   },
+   {
+    "tag": "h3",
+    "text": "Ride in style",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3757
+   },
+   {
+    "tag": "h3",
+    "text": "Send items within the day",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3757
+   },
+   {
+    "tag": "h3",
+    "text": "Order from your favorite spots",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4776
+   },
+   {
+    "tag": "h3",
+    "text": "Get essentials delivered",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4776
+   },
+   {
+    "tag": "h2",
+    "text": "Get member savings on rides and delivery",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5046
+   },
+   {
+    "tag": "h2",
+    "text": "Earn with Uber",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5846
+   },
+   {
+    "tag": "h3",
+    "text": "Drive and earn on your schedule",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6149
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver when you want",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6149
+   },
+   {
+    "tag": "h3",
+    "text": "Earn with your specialized skills",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6149
+   },
+   {
+    "tag": "h2",
+    "text": "All the benefits of Uber, reimagined for business",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6484
+   },
+   {
+    "tag": "h2",
+    "text": "It’s easier in the apps",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6971
+   },
+   {
+    "tag": "h3",
+    "text": "Download the Uber app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7122
+   },
+   {
+    "tag": "h3",
+    "text": "Download the Driver app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7122
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7606
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7606
+   },
+   {
+    "tag": "h2",
+    "text": "Global citizenship",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7606
+   },
+   {
+    "tag": "h2",
+    "text": "Travel",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7606
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Reserve your ride in advance so you can relax on the day of your trip.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#fcfcfc",
+    "transform": "none",
+    "y": 1121
+   },
+   {
+    "tag": "p",
+    "text": "Request a ride to or from the airport with room for your luggage.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#fcfcfc",
+    "transform": "none",
+    "y": 1299
+   },
+   {
+    "tag": "p",
+    "text": "Request a premium ride in a high-end vehicle with a top-rated driver.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#fcfcfc",
+    "transform": "none",
+    "y": 1299
+   },
+   {
+    "tag": "p",
+    "text": "Uber One members save up to 20% on select stays and earn 10% back in c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2073
+   },
+   {
+    "tag": "p",
+    "text": "Enter your destination on Uber.com or in the Uber app. Choose a ride a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2730
+   },
+   {
+    "tag": "p",
+    "text": "A nearby driver accepts your request. You'll be notified when they're ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2730
+   },
+   {
+    "tag": "p",
+    "text": "Verify your driver's name, vehicle details and your destination, then ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2730
+   },
+   {
+    "tag": "p",
+    "text": "Your driver has turn-by-turn directions for the fastest route.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2730
+   }
+  ],
+  "btns": [
+   {
+    "text": "Ride",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Earn",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Travel",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Business",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Uber Eats",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "About",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 13
+   },
+   {
+    "text": "EN",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Help",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Log in",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Search",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 264
+   },
+   {
+    "text": "See prices",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 776
+   },
+   {
+    "text": "Schedule ahead",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "999px",
+    "pad": "14px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 825
+   },
+   {
+    "text": "Search hotels",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2153
+   },
+   {
+    "text": "Chevron left small",
+    "bg": "#e0e0e0@0.60",
+    "color": "#c4c4c4",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2826
+   },
+   {
+    "text": "Chevron right small",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2826
+   },
+   {
+    "text": "San Francisco Bay AreaDown",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "999px",
+    "pad": "8px 8px",
+    "h": 48,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3232
+   },
+   {
+    "text": "Search restaurants",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4868
+   },
+   {
+    "text": "Stock up now",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4868
+   },
+   {
+    "text": "Sign up now",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5238
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6724
+   },
+   {
+    "text": "linkedin",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8058
+   },
+   {
+    "text": "youtube",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8058
+   },
+   {
+    "text": "instagram",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8058
+   },
+   {
+    "text": "twitter",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8058
+   },
+   {
+    "text": "GlobeEnglish",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8064
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Explore the Uber Platform | Uber United States",
+  "lang": "en",
+  "pageHeight": 8514,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--base-font-family-mono",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-font-weight-bold",
+    "700"
+   ],
+   [
+    "--base-font-weight-light",
+    "300"
+   ],
+   [
+    "--base-font-weight-medium",
+    "500"
+   ],
+   [
+    "--base-font-weight-regular",
+    "400"
+   ],
+   [
+    "--base-font-size-10",
+    "calc(10/16*1rem)"
+   ],
+   [
+    "--base-font-size-12",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-font-size-14",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-font-size-16",
+    "1rem"
+   ],
+   [
+    "--base-font-size-18",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-font-size-20",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-font-size-22",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-font-size-24",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-font-size-28",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-font-size-32",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-font-size-36",
+    "calc(36/16*1rem)"
+   ],
+   [
+    "--base-font-size-42",
+    "calc(42/16*1rem)"
+   ],
+   [
+    "--base-line-height-10",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-line-height-12",
+    "1rem"
+   ],
+   [
+    "--base-line-height-14",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-line-height-16",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-line-height-18",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-line-height-20",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-line-height-24",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-line-height-28",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-line-height-32",
+    "calc(36/16*1rem)"
+   ],
+   [
+    "--base-line-height-36",
+    "calc(40/16*1rem)"
+   ],
+   [
+    "--base-line-height-42",
+    "calc(48/16*1rem)"
+   ],
+   [
+    "--base-letter-spacing-ls-25",
+    "0.25px"
+   ],
+   [
+    "--base-letter-spacing-ls-28",
+    "0.28px"
+   ],
+   [
+    "--base-letter-spacing-ls-30",
+    "0.3px"
+   ],
+   [
+    "--base-letter-spacing-ls-33",
+    "0.33px"
+   ],
+   [
+    "--base-letter-spacing-ls-35",
+    "0.35px"
+   ],
+   [
+    "--base-letter-spacing-ls-38",
+    "0.38px"
+   ],
+   [
+    "--base-letter-spacing-ls-neg-5",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-l-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-l-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-body-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-l-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-l-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-l-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-body-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-l-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-m-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-m-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-m-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-body-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-m-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-s-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-body-s-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-body-s-medium-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-body-s-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-body-s-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-body-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-body-s-regular-letter-spacing",
+    "-0.05px"
+   ],
+   [
+    "--base-typography-headline-l-bold-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-bold-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-l-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-l-medium-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-medium-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-l-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-l-regular-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-regular-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-l-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-m-bold-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-bold-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-m-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-m-medium-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-medium-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-m-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-m-regular-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-regular-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-m-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-s-bold-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-bold-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-s-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-s-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-s-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-s-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-s-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-s-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xl-bold-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-bold-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xl-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-xl-medium-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-medium-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xl-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-xl-regular-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-regular-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xl-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xs-bold-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-bold-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xs-bold-letter-spacing",
+    "0.38px"
+   ],
+   [
+    "--base-typography-headline-xs-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xs-medium-letter-spacing",
+    "0.33px"
+   ],
+   [
+    "--base-typography-headline-xs-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xs-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xs-regular-letter-spacing",
+    "0.28px"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xxl-bold-letter-spacing",
+    "0.35px"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xxl-medium-letter-spacing",
+    "0.3px"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-font-size",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-line-height",
+    "calc(32/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xxl-regular-letter-spacing",
+    "0.25px"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-headline-xxs-bold-letter-spacing",
+    "0.38px"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-headline-xxs-medium-letter-spacing",
+    "0.33px"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-headline-xxs-regular-letter-spacing",
+    "0.28px"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-size",
+    "calc(12/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-line-height",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-body-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-size",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-line-height",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-l-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-size",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-line-height",
+    "calc(22/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-m-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-size",
+    "1rem"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-line-height",
+    "calc(20/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-s-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-medium-font-weight",
+    "500"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-size",
+    "calc(24/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-line-height",
+    "calc(28/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xl-regular-font-weight",
+    "400"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-size",
+    "calc(14/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-line-height",
+    "calc(18/16*1rem)"
+   ],
+   [
+    "--base-typography-mono-headline-xs-bold-font-weight",
+    "700"
+   ],
+   [
+    "--base-typography-mono-headline-xs-medium-font-family",
+    "UberMoveMono, \"Lucida Console\", Monaco, monospace"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2180
+   ],
+   [
+    "#000000",
+    371
+   ],
+   [
+    "#fcfcfc",
+    109
+   ],
+   [
+    "#afafaf",
+    54
+   ],
+   [
+    "#4a4a4a",
+    31
+   ],
+   [
+    "#111111",
+    22
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1216
+   ],
+   [
+    "#000000",
+    1117
+   ],
+   [
+    "#272727",
+    18
+   ],
+   [
+    "#f6f6f6",
+    17
+   ],
+   [
+    "#111111",
+    14
+   ],
+   [
+    "#282828",
+    7
+   ],
+   [
+    "#e0e0e0@0.60",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.12",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "UberMoveText, system-ui, \"Helvetica Neue\"",
+    2447
+   ],
+   [
+    "UberMove, UberMoveText, system-ui",
+    320
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1588
+   ],
+   [
+    "18px/500",
+    319
+   ],
+   [
+    "14px/400",
+    260
+   ],
+   [
+    "28px/700",
+    257
+   ],
+   [
+    "14px/500",
+    99
+   ],
+   [
+    "16px/500",
+    94
+   ],
+   [
+    "12px/400",
+    54
+   ],
+   [
+    "24px/700",
+    44
+   ],
+   [
+    "12px/500",
+    33
+   ],
+   [
+    "36px/700",
+    11
+   ],
+   [
+    "20px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    19
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "999px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1328px",
+    1
+   ],
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #c4c4c4@0.45"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Go anywhere",
+    "size": "36px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 192
+   },
+   {
+    "tag": "h2",
+    "text": "Explore what you can do with Uber",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 572
+   },
+   {
+    "tag": "h2",
+    "text": "Over 700,000 hotels worldwide",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "How to request a ride",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1635
+   },
+   {
+    "tag": "h3",
+    "text": "Get started",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h3",
+    "text": "Get matched with a driver",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h3",
+    "text": "Meet your driver",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h3",
+    "text": "Enjoy the ride",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h3",
+    "text": "Rate and tip",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h2",
+    "text": "Planning your next getaway?",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2201
+   },
+   {
+    "tag": "h2",
+    "text": "More ways to use Uber",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2757
+   },
+   {
+    "tag": "h3",
+    "text": "Plan your trip in advance",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3069
+   },
+   {
+    "tag": "h3",
+    "text": "Ride in style",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3069
+   },
+   {
+    "tag": "h3",
+    "text": "Send items within the day",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3069
+   },
+   {
+    "tag": "h3",
+    "text": "Order from your favorite spots",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3657
+   },
+   {
+    "tag": "h3",
+    "text": "Get essentials delivered",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4105
+   },
+   {
+    "tag": "h2",
+    "text": "Get member savings on rides and delivery",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4309
+   },
+   {
+    "tag": "h2",
+    "text": "Earn with Uber",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4849
+   },
+   {
+    "tag": "h3",
+    "text": "Drive and earn on your schedule",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5128
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver when you want",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5128
+   },
+   {
+    "tag": "h3",
+    "text": "Earn with your specialized skills",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5128
+   },
+   {
+    "tag": "h2",
+    "text": "All the benefits of Uber, reimagined for business",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5782
+   },
+   {
+    "tag": "h2",
+    "text": "It’s easier in the apps",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6110
+   },
+   {
+    "tag": "h3",
+    "text": "Download the Uber app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6209
+   },
+   {
+    "tag": "h3",
+    "text": "Download the Driver app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "UberMove, UberMoveText",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6363
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6823
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7170
+   },
+   {
+    "tag": "h2",
+    "text": "Global citizenship",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7625
+   },
+   {
+    "tag": "h2",
+    "text": "Travel",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7792
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Uber One members save up to 20% on select stays and earn 10% back in c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1163
+   },
+   {
+    "tag": "p",
+    "text": "Enter your destination on Uber.com or in the Uber app. Choose a ride a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1949
+   },
+   {
+    "tag": "p",
+    "text": "A nearby driver accepts your request. You'll be notified when they're ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1949
+   },
+   {
+    "tag": "p",
+    "text": "Verify your driver's name, vehicle details and your destination, then ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1949
+   },
+   {
+    "tag": "p",
+    "text": "Your driver has turn-by-turn directions for the fastest route.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1949
+   },
+   {
+    "tag": "p",
+    "text": "Please leave feedback about your trip, and you’ll also be able to tip ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1949
+   },
+   {
+    "tag": "p",
+    "text": "From weekend road trip to international destination, we've got you cov",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2289
+   },
+   {
+    "tag": "p",
+    "text": "Book your ride up to 90 days ahead by choosing Reserve on Uber.com or ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "UberMoveText, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3105
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": ",",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "50%",
+    "pad": "10px 10px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Open the Uber app ->X small",
+    "bg": "#282828",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 12px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "See prices",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 412
+   },
+   {
+    "text": "Ride",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 667
+   },
+   {
+    "text": "Reserve",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 667
+   },
+   {
+    "text": "Hotels",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 667
+   },
+   {
+    "text": "Airport",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 779
+   },
+   {
+    "text": "Black",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 779
+   },
+   {
+    "text": "Taxi",
+    "bg": "#272727",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "12px",
+    "pad": "8px 8px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 779
+   },
+   {
+    "text": "Search hotels",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1243
+   },
+   {
+    "text": "Chevron left small",
+    "bg": "#e0e0e0@0.60",
+    "color": "#c4c4c4",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2069
+   },
+   {
+    "text": "Chevron right small",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2069
+   },
+   {
+    "text": "San Francisco Bay AreaDown",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "999px",
+    "pad": "8px 8px",
+    "h": 48,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2417
+   },
+   {
+    "text": "Chevron left small",
+    "bg": "#e0e0e0@0.60",
+    "color": "#c4c4c4",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3277
+   },
+   {
+    "text": "Chevron right small",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3277
+   },
+   {
+    "text": "Search restaurants",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3773
+   },
+   {
+    "text": "Stock up now",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4221
+   },
+   {
+    "text": "Sign up now",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4477
+   },
+   {
+    "text": "Chevron left small",
+    "bg": "#e0e0e0@0.60",
+    "color": "#c4c4c4",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5312
+   },
+   {
+    "text": "Chevron right small",
+    "bg": "#f6f6f6",
+    "color": "#111111",
+    "border": null,
+    "radius": "50%",
+    "pad": "14px 14px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5312
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 25px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6022
+   },
+   {
+    "text": "Download the Uber app",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000@0.12",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 118,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6182
+   },
+   {
+    "text": "Download the Driver app",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000@0.12",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 118,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6336
+   },
+   {
+    "text": "linkedin",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8028
+   },
+   {
+    "text": "youtube",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8028
+   },
+   {
+    "text": "instagram",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8028
+   },
+   {
+    "text": "twitter",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8028
+   },
+   {
+    "text": "GlobeEnglish",
+    "bg": "#111111",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8124
+   }
+  ]
+ }
+}

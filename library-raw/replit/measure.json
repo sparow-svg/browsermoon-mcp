@@ -1,0 +1,2620 @@
+{
+ "url": "https://replit.com",
+ "slug": "replit",
+ "measuredAt": "2026-12-20T17:29:06.128Z",
+ "desktop": {
+  "title": "Transform your business and become a Self-Driving Company | Replit",
+  "lang": "en",
+  "pageHeight": 6485,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--overlay-color-subtle",
+    "color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--overlay-color-regular",
+    "color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--overlay-color-strong",
+    "color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--overlay-color-default",
+    "color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-control",
+    "0px 1px 2px #00000005"
+   ],
+   [
+    "--shadow-flat",
+    "0px 1px 2px #00000008"
+   ],
+   [
+    "--shadow-subtle",
+    "0px 1px 2px #00000008, 0px 4px 8px -2px #0000000a"
+   ],
+   [
+    "--shadow-raised",
+    "0px 2px 4px #0000000a, 0px 8px 16px -4px #0000000f"
+   ],
+   [
+    "--shadow-floating",
+    "0px 4px 6px -2px #0000000d, 0px 12px 24px -6px #00000012"
+   ],
+   [
+    "--shadow-overlay",
+    "0px 8px 16px -4px #00000014, 0px 24px 48px -12px #0000001a"
+   ],
+   [
+    "--shadow-inset-overlay-subtle",
+    "inset 0 0 0 1px color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-regular",
+    "inset 0 0 0 1px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-strong",
+    "inset 0 0 0 2px color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-default",
+    "inset 0 0 0 1px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-subtle",
+    "0 0 0 1px color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-regular",
+    "0 0 0 1px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-strong",
+    "0 0 0 2px color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-default",
+    "0 0 0 1px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--font-family-default",
+    "\"Replit Diatype\", sans-serif"
+   ],
+   [
+    "--font-family-code",
+    "\"Replit Diatype Mono\", monospace"
+   ],
+   [
+    "--font-size-small",
+    "12px"
+   ],
+   [
+    "--font-size-default",
+    "14px"
+   ],
+   [
+    "--font-size-subhead-default",
+    "16px"
+   ],
+   [
+    "--font-size-subhead-big",
+    "20px"
+   ],
+   [
+    "--font-size-header-default",
+    "24px"
+   ],
+   [
+    "--font-size-header-big",
+    "32px"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "460"
+   ],
+   [
+    "--font-weight-bold",
+    "560"
+   ],
+   [
+    "--animation-fade-up-transform",
+    "translateY(10px)"
+   ],
+   [
+    "--border-width-default",
+    "1px"
+   ],
+   [
+    "--surface-background",
+    "#fff"
+   ],
+   [
+    "--interactive-background",
+    "#fafafa"
+   ],
+   [
+    "--interactive-background--active",
+    "#f0f0f0"
+   ],
+   [
+    "--interactive-border",
+    "#c3c3c3"
+   ],
+   [
+    "--interactive-border--hover",
+    "#afafaf"
+   ],
+   [
+    "--brand-text",
+    "#1b252b"
+   ],
+   [
+    "--brand-secondary-text",
+    "#5c6062"
+   ],
+   [
+    "--brand-text-light",
+    "#f5f9fc"
+   ],
+   [
+    "--brand-background",
+    "#f3f3f3"
+   ],
+   [
+    "--brand-background-darker",
+    "#e5e5e5"
+   ],
+   [
+    "--brand-border",
+    "#cfc9c3"
+   ],
+   [
+    "--brand-black",
+    "#000"
+   ],
+   [
+    "--font-family-brand",
+    "\"Replit Diatype\", sans-serif"
+   ],
+   [
+    "--breakpoint-mobile-min",
+    "320px"
+   ],
+   [
+    "--breakpoint-mobile-max",
+    "480px"
+   ],
+   [
+    "--breakpoint-tablet-min",
+    "768px"
+   ],
+   [
+    "--breakpoint-tablet-max",
+    "1024px"
+   ],
+   [
+    "--breakpoint-desktop-min",
+    "1280px"
+   ],
+   [
+    "--breakpoint-desktop-max",
+    "1536px"
+   ],
+   [
+    "--rui-layer-tier-system",
+    "1500000"
+   ],
+   [
+    "--spacing-25",
+    "1px"
+   ],
+   [
+    "--spacing-50",
+    "2px"
+   ],
+   [
+    "--spacing-100",
+    "4px"
+   ],
+   [
+    "--spacing-150",
+    "6px"
+   ],
+   [
+    "--spacing-200",
+    "8px"
+   ],
+   [
+    "--spacing-250",
+    "10px"
+   ],
+   [
+    "--spacing-300",
+    "12px"
+   ],
+   [
+    "--spacing-350",
+    "14px"
+   ],
+   [
+    "--spacing-400",
+    "16px"
+   ],
+   [
+    "--spacing-450",
+    "18px"
+   ],
+   [
+    "--spacing-500",
+    "20px"
+   ],
+   [
+    "--spacing-600",
+    "24px"
+   ],
+   [
+    "--spacing-700",
+    "28px"
+   ],
+   [
+    "--spacing-800",
+    "32px"
+   ],
+   [
+    "--spacing-900",
+    "36px"
+   ],
+   [
+    "--spacing-1000",
+    "40px"
+   ],
+   [
+    "--spacing-1100",
+    "44px"
+   ],
+   [
+    "--spacing-1200",
+    "48px"
+   ],
+   [
+    "--spacing-1600",
+    "64px"
+   ],
+   [
+    "--spacing-2000",
+    "80px"
+   ],
+   [
+    "--spacing-2400",
+    "96px"
+   ],
+   [
+    "--spacing-3200",
+    "128px"
+   ],
+   [
+    "--spacing-6400",
+    "256px"
+   ],
+   [
+    "--spacing-8000",
+    "320px"
+   ],
+   [
+    "--spacing-12800",
+    "512px"
+   ],
+   [
+    "--spacing-19200",
+    "768px"
+   ],
+   [
+    "--spacing-25600",
+    "1024px"
+   ],
+   [
+    "--spacing-32000",
+    "1280px"
+   ],
+   [
+    "--radius-0",
+    "0"
+   ],
+   [
+    "--radius-1",
+    "1px"
+   ],
+   [
+    "--radius-4",
+    "4px"
+   ],
+   [
+    "--radius-6",
+    "6px"
+   ],
+   [
+    "--radius-8",
+    "8px"
+   ],
+   [
+    "--radius-12",
+    "12px"
+   ],
+   [
+    "--radius-16",
+    "16px"
+   ],
+   [
+    "--radius-24",
+    "24px"
+   ],
+   [
+    "--radius-full",
+    "9999px"
+   ],
+   [
+    "--background-color-static-white",
+    "#fff"
+   ],
+   [
+    "--background-color-brand",
+    "#ff3c00"
+   ],
+   [
+    "--hairline",
+    "1px"
+   ],
+   [
+    "--StaggerView--distance",
+    "20px"
+   ],
+   [
+    "--marketing-surface-max-width",
+    "1390px"
+   ],
+   [
+    "--below-the-fold-max-size",
+    "900px"
+   ],
+   [
+    "--PerfStats--step",
+    "0px"
+   ],
+   [
+    "--PerfStats--rise",
+    "0px"
+   ],
+   [
+    "--background-root",
+    "#fff"
+   ],
+   [
+    "--background-default",
+    "#fafafa"
+   ],
+   [
+    "--background-higher",
+    "#f0f0f0"
+   ],
+   [
+    "--background-highest",
+    "#e6e6e6"
+   ],
+   [
+    "--background-overlay",
+    "#fafafaA1"
+   ],
+   [
+    "--foreground-default",
+    "#1b1b1b"
+   ],
+   [
+    "--outline-dimmest",
+    "#d7d7d7"
+   ],
+   [
+    "--outline-dimmer",
+    "#c3c3c3"
+   ],
+   [
+    "--outline-default",
+    "#afafaf"
+   ],
+   [
+    "--outline-stronger",
+    "#afafaf"
+   ],
+   [
+    "--outline-strongest",
+    "#afafaf"
+   ],
+   [
+    "--accent-primary-dimmest",
+    "#B2D9FF"
+   ],
+   [
+    "--accent-primary-dimmer",
+    "#6BB5FF"
+   ],
+   [
+    "--accent-primary-default",
+    "#0F87FF"
+   ],
+   [
+    "--accent-primary-stronger",
+    "#005CB8"
+   ],
+   [
+    "--accent-primary-strongest",
+    "#004182"
+   ],
+   [
+    "--accent-positive-dimmest",
+    "#7AEB8D"
+   ],
+   [
+    "--accent-positive-dimmer",
+    "#3CC954"
+   ],
+   [
+    "--accent-positive-default",
+    "#00A11B"
+   ],
+   [
+    "--accent-positive-stronger",
+    "#036E15"
+   ],
+   [
+    "--accent-positive-strongest",
+    "#004D0D"
+   ],
+   [
+    "--accent-negative-dimmest",
+    "#FFC7C7"
+   ],
+   [
+    "--accent-negative-dimmer",
+    "#FF9494"
+   ],
+   [
+    "--accent-negative-default",
+    "#FA4B4B"
+   ],
+   [
+    "--accent-negative-stronger",
+    "#C20A0A"
+   ],
+   [
+    "--accent-negative-strongest",
+    "#8A0000"
+   ]
+  ],
+  "text": [
+   [
+    "#312e2e",
+    2842
+   ],
+   [
+    "#4b5563",
+    562
+   ],
+   [
+    "#6f6c6a",
+    359
+   ],
+   [
+    "#3a3a3a",
+    266
+   ],
+   [
+    "#505050",
+    247
+   ],
+   [
+    "#ffffff",
+    236
+   ],
+   [
+    "#322f2f",
+    234
+   ],
+   [
+    "#1a1a1a",
+    184
+   ],
+   [
+    "#ff3c00",
+    90
+   ],
+   [
+    "#191818",
+    88
+   ],
+   [
+    "#242424",
+    78
+   ],
+   [
+    "#55524e",
+    53
+   ],
+   [
+    "#1b1b1b",
+    39
+   ],
+   [
+    "#1a1919",
+    36
+   ]
+  ],
+  "bg": [
+   [
+    "#faf6f1",
+    1012
+   ],
+   [
+    "#ffffff",
+    312
+   ],
+   [
+    "#f3f2ee",
+    148
+   ],
+   [
+    "#faf5f0",
+    105
+   ],
+   [
+    "#f6f5f4",
+    96
+   ],
+   [
+    "#ffb199",
+    35
+   ],
+   [
+    "#f9aa8b",
+    23
+   ],
+   [
+    "#2c3328",
+    23
+   ],
+   [
+    "#ededed",
+    23
+   ],
+   [
+    "#dbd4cf",
+    21
+   ],
+   [
+    "#ff764d",
+    21
+   ],
+   [
+    "#f6f6f6",
+    6
+   ],
+   [
+    "#ffffff@0.18",
+    3
+   ],
+   [
+    "#f5f5f5",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #c5c5c5@0.60",
+    12
+   ],
+   [
+    "1px #dcdcdc",
+    9
+   ],
+   [
+    "1px #ff3c00",
+    6
+   ],
+   [
+    "1px #d8d5cf",
+    6
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #ffffff@0.55",
+    2
+   ],
+   [
+    "1px #191818",
+    2
+   ],
+   [
+    "1px #e0e0e0",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Replit Diatype\", sans-serif",
+    5366
+   ],
+   [
+    "\"Replit Diatype Mono\", monospace",
+    78
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1812
+   ],
+   [
+    "26px/400",
+    1664
+   ],
+   [
+    "16px/400",
+    563
+   ],
+   [
+    "12px/400",
+    250
+   ],
+   [
+    "32px/400",
+    111
+   ],
+   [
+    "14px/460",
+    110
+   ],
+   [
+    "36px/400",
+    95
+   ],
+   [
+    "18px/400",
+    92
+   ],
+   [
+    "20px/460",
+    80
+   ],
+   [
+    "18px/600",
+    66
+   ],
+   [
+    "14px/450",
+    61
+   ],
+   [
+    "13px/500",
+    60
+   ],
+   [
+    "15px/400",
+    55
+   ],
+   [
+    "14px/500",
+    52
+   ],
+   [
+    "64px/400",
+    44
+   ],
+   [
+    "11.7px/400",
+    39
+   ],
+   [
+    "17px/400",
+    36
+   ],
+   [
+    "10.4px/400",
+    34
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    24
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "9999px",
+    10
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "56px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.893408 0.0000406206 0.000017941) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(216, 224, 228) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.8663 0.0000395179 0.0000172853) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1380px",
+    3
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "1390px",
+    2
+   ],
+   [
+    "650px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 80,
+   "pos": "sticky",
+   "bg": "#faf6f1",
+   "blur": "none",
+   "border": "0px #3a3a3a"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What will you build?",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-3.84px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#3a3a3a",
+    "transform": "none",
+    "y": 353
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Replit",
+    "size": "68.92px",
+    "weight": "400",
+    "lh": "68.92px",
+    "ls": "-4.1352px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 1025
+   },
+   {
+    "tag": "h3",
+    "text": "Create without token costs",
+    "size": "36px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-1.08px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "h3",
+    "text": "Chat that flows",
+    "size": "36px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-1.08px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "h3",
+    "text": "Design Freely",
+    "size": "36px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-1.08px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1565
+   },
+   {
+    "tag": "h3",
+    "text": "The best model for every task",
+    "size": "36px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-1.08px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1565
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with templates",
+    "size": "32px",
+    "weight": "460",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2065
+   },
+   {
+    "tag": "h2",
+    "text": "Powered by the Replit platform",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-2.88px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3060
+   },
+   {
+    "tag": "h2",
+    "text": "Start Small. Scale Fast.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-3.84px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#191818",
+    "transform": "none",
+    "y": 4506
+   },
+   {
+    "tag": "h2",
+    "text": "What are you waiting for?",
+    "size": "56px",
+    "weight": "400",
+    "lh": "56px",
+    "ls": "-2.24px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#191818",
+    "transform": "none",
+    "y": 5523
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 5980
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 5980
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 5980
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 5980
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Just ask what you need, and Replit will take care of the rest.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "-0.28px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1281
+   },
+   {
+    "tag": "p",
+    "text": "Introducing a new space that allows you to explore and tweak designs v",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "-0.28px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1617
+   },
+   {
+    "tag": "p",
+    "text": "Intelligent Model Routing lets you create the same quality output at 6",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "-0.28px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1653
+   },
+   {
+    "tag": "p",
+    "text": "Describe and publish your project. Replit writes production-ready code",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3683
+   },
+   {
+    "tag": "p",
+    "text": "Built-in services with zero setup- Authentication, Database, Hosting, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3648
+   },
+   {
+    "tag": "p",
+    "text": "Enhance your apps with AI and 100+ integrations. Connect to OpenAI, St",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3683
+   },
+   {
+    "tag": "p",
+    "text": "Security controls: SSO/SAML, SOC 2, and admin controls. Screening and ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3683
+   },
+   {
+    "tag": "p",
+    "text": "By integrating with Lakebase and Databricks Apps, we're combining Repl",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.78px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3988
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#ff3c00",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 21
+   },
+   {
+    "text": "Start",
+    "bg": "#ff3c00",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 533
+   },
+   {
+    "text": "3D puzzle platformer",
+    "bg": "#f2f2f2",
+    "color": "#242424",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.893408 0.0000406206 0.000017941) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0",
+    "y": 706
+   },
+   {
+    "text": "B2B project management app",
+    "bg": "#f2f2f2",
+    "color": "#242424",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.893408 0.0000406206 0.000017941) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0",
+    "y": 706
+   },
+   {
+    "text": "Fitness app onboarding wireframe",
+    "bg": "#f2f2f2",
+    "color": "#242424",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.893408 0.0000406206 0.000017941) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0",
+    "y": 706
+   },
+   {
+    "text": "Try Free Mode",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1865
+   },
+   {
+    "text": "Featured",
+    "bg": "#181818",
+    "color": "#ffffff",
+    "border": "1px #181818",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Landing Pages",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Mobile",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Prototypes",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Posters",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Social Posts",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Email",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2067
+   },
+   {
+    "text": "Browse all",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "10px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2674
+   },
+   {
+    "text": "Join Replit Core",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5089
+   },
+   {
+    "text": "Join Replit Pro",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5089
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5089
+   },
+   {
+    "text": "Get started",
+    "bg": "#ff3c00",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 24px",
+    "h": 52,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5679
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(250, 250, 250)",
+ "mobile": {
+  "title": "Transform your business and become a Self-Driving Company | Replit",
+  "lang": "en",
+  "pageHeight": 8172,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--overlay-color-subtle",
+    "color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--overlay-color-regular",
+    "color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--overlay-color-strong",
+    "color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--overlay-color-default",
+    "color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-control",
+    "0px 1px 2px #00000005"
+   ],
+   [
+    "--shadow-flat",
+    "0px 1px 2px #00000008"
+   ],
+   [
+    "--shadow-subtle",
+    "0px 1px 2px #00000008, 0px 4px 8px -2px #0000000a"
+   ],
+   [
+    "--shadow-raised",
+    "0px 2px 4px #0000000a, 0px 8px 16px -4px #0000000f"
+   ],
+   [
+    "--shadow-floating",
+    "0px 4px 6px -2px #0000000d, 0px 12px 24px -6px #00000012"
+   ],
+   [
+    "--shadow-overlay",
+    "0px 8px 16px -4px #00000014, 0px 24px 48px -12px #0000001a"
+   ],
+   [
+    "--shadow-inset-overlay-subtle",
+    "inset 0 0 0 .5px color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-regular",
+    "inset 0 0 0 .5px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-strong",
+    "inset 0 0 0 2px color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--shadow-inset-overlay-default",
+    "inset 0 0 0 .5px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-subtle",
+    "0 0 0 .5px color-mix(in srgb, currentColor 10%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-regular",
+    "0 0 0 .5px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-strong",
+    "0 0 0 2px color-mix(in srgb, currentColor 30%, transparent)"
+   ],
+   [
+    "--shadow-outset-overlay-default",
+    "0 0 0 .5px color-mix(in srgb, currentColor 20%, transparent)"
+   ],
+   [
+    "--font-family-default",
+    "\"Replit Diatype\", sans-serif"
+   ],
+   [
+    "--font-family-code",
+    "\"Replit Diatype Mono\", monospace"
+   ],
+   [
+    "--font-size-small",
+    "12px"
+   ],
+   [
+    "--font-size-default",
+    "14px"
+   ],
+   [
+    "--font-size-subhead-default",
+    "16px"
+   ],
+   [
+    "--font-size-subhead-big",
+    "20px"
+   ],
+   [
+    "--font-size-header-default",
+    "24px"
+   ],
+   [
+    "--font-size-header-big",
+    "32px"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "460"
+   ],
+   [
+    "--font-weight-bold",
+    "560"
+   ],
+   [
+    "--animation-fade-up-transform",
+    "translateY(10px)"
+   ],
+   [
+    "--border-width-default",
+    "1px"
+   ],
+   [
+    "--surface-background",
+    "#fff"
+   ],
+   [
+    "--interactive-background",
+    "#fafafa"
+   ],
+   [
+    "--interactive-background--active",
+    "#f0f0f0"
+   ],
+   [
+    "--interactive-border",
+    "#c3c3c3"
+   ],
+   [
+    "--interactive-border--hover",
+    "#afafaf"
+   ],
+   [
+    "--brand-text",
+    "#1b252b"
+   ],
+   [
+    "--brand-secondary-text",
+    "#5c6062"
+   ],
+   [
+    "--brand-text-light",
+    "#f5f9fc"
+   ],
+   [
+    "--brand-background",
+    "#f3f3f3"
+   ],
+   [
+    "--brand-background-darker",
+    "#e5e5e5"
+   ],
+   [
+    "--brand-border",
+    "#cfc9c3"
+   ],
+   [
+    "--brand-black",
+    "#000"
+   ],
+   [
+    "--font-family-brand",
+    "\"Replit Diatype\", sans-serif"
+   ],
+   [
+    "--breakpoint-mobile-min",
+    "320px"
+   ],
+   [
+    "--breakpoint-mobile-max",
+    "480px"
+   ],
+   [
+    "--breakpoint-tablet-min",
+    "768px"
+   ],
+   [
+    "--breakpoint-tablet-max",
+    "1024px"
+   ],
+   [
+    "--breakpoint-desktop-min",
+    "1280px"
+   ],
+   [
+    "--breakpoint-desktop-max",
+    "1536px"
+   ],
+   [
+    "--rui-layer-tier-system",
+    "1500000"
+   ],
+   [
+    "--spacing-25",
+    "1px"
+   ],
+   [
+    "--spacing-50",
+    "2px"
+   ],
+   [
+    "--spacing-100",
+    "4px"
+   ],
+   [
+    "--spacing-150",
+    "6px"
+   ],
+   [
+    "--spacing-200",
+    "8px"
+   ],
+   [
+    "--spacing-250",
+    "10px"
+   ],
+   [
+    "--spacing-300",
+    "12px"
+   ],
+   [
+    "--spacing-350",
+    "14px"
+   ],
+   [
+    "--spacing-400",
+    "16px"
+   ],
+   [
+    "--spacing-450",
+    "18px"
+   ],
+   [
+    "--spacing-500",
+    "20px"
+   ],
+   [
+    "--spacing-600",
+    "24px"
+   ],
+   [
+    "--spacing-700",
+    "28px"
+   ],
+   [
+    "--spacing-800",
+    "32px"
+   ],
+   [
+    "--spacing-900",
+    "36px"
+   ],
+   [
+    "--spacing-1000",
+    "40px"
+   ],
+   [
+    "--spacing-1100",
+    "44px"
+   ],
+   [
+    "--spacing-1200",
+    "48px"
+   ],
+   [
+    "--spacing-1600",
+    "64px"
+   ],
+   [
+    "--spacing-2000",
+    "80px"
+   ],
+   [
+    "--spacing-2400",
+    "96px"
+   ],
+   [
+    "--spacing-3200",
+    "128px"
+   ],
+   [
+    "--spacing-6400",
+    "256px"
+   ],
+   [
+    "--spacing-8000",
+    "320px"
+   ],
+   [
+    "--spacing-12800",
+    "512px"
+   ],
+   [
+    "--spacing-19200",
+    "768px"
+   ],
+   [
+    "--spacing-25600",
+    "1024px"
+   ],
+   [
+    "--spacing-32000",
+    "1280px"
+   ],
+   [
+    "--radius-0",
+    "0"
+   ],
+   [
+    "--radius-1",
+    "1px"
+   ],
+   [
+    "--radius-4",
+    "4px"
+   ],
+   [
+    "--radius-6",
+    "6px"
+   ],
+   [
+    "--radius-8",
+    "8px"
+   ],
+   [
+    "--radius-12",
+    "12px"
+   ],
+   [
+    "--radius-16",
+    "16px"
+   ],
+   [
+    "--radius-24",
+    "24px"
+   ],
+   [
+    "--radius-full",
+    "9999px"
+   ],
+   [
+    "--background-color-static-white",
+    "#fff"
+   ],
+   [
+    "--background-color-brand",
+    "#ff3c00"
+   ],
+   [
+    "--hairline",
+    ".5px"
+   ],
+   [
+    "--StaggerView--distance",
+    "20px"
+   ],
+   [
+    "--marketing-surface-max-width",
+    "1390px"
+   ],
+   [
+    "--below-the-fold-max-size",
+    "900px"
+   ],
+   [
+    "--PerfStats--step",
+    "0px"
+   ],
+   [
+    "--PerfStats--rise",
+    "0px"
+   ],
+   [
+    "--background-root",
+    "#fff"
+   ],
+   [
+    "--background-default",
+    "#fafafa"
+   ],
+   [
+    "--background-higher",
+    "#f0f0f0"
+   ],
+   [
+    "--background-highest",
+    "#e6e6e6"
+   ],
+   [
+    "--background-overlay",
+    "#fafafaA1"
+   ],
+   [
+    "--foreground-default",
+    "#1b1b1b"
+   ],
+   [
+    "--outline-dimmest",
+    "#d7d7d7"
+   ],
+   [
+    "--outline-dimmer",
+    "#c3c3c3"
+   ],
+   [
+    "--outline-default",
+    "#afafaf"
+   ],
+   [
+    "--outline-stronger",
+    "#afafaf"
+   ],
+   [
+    "--outline-strongest",
+    "#afafaf"
+   ],
+   [
+    "--accent-primary-dimmest",
+    "#B2D9FF"
+   ],
+   [
+    "--accent-primary-dimmer",
+    "#6BB5FF"
+   ],
+   [
+    "--accent-primary-default",
+    "#0F87FF"
+   ],
+   [
+    "--accent-primary-stronger",
+    "#005CB8"
+   ],
+   [
+    "--accent-primary-strongest",
+    "#004182"
+   ],
+   [
+    "--accent-positive-dimmest",
+    "#7AEB8D"
+   ],
+   [
+    "--accent-positive-dimmer",
+    "#3CC954"
+   ],
+   [
+    "--accent-positive-default",
+    "#00A11B"
+   ],
+   [
+    "--accent-positive-stronger",
+    "#036E15"
+   ],
+   [
+    "--accent-positive-strongest",
+    "#004D0D"
+   ],
+   [
+    "--accent-negative-dimmest",
+    "#FFC7C7"
+   ],
+   [
+    "--accent-negative-dimmer",
+    "#FF9494"
+   ],
+   [
+    "--accent-negative-default",
+    "#FA4B4B"
+   ],
+   [
+    "--accent-negative-stronger",
+    "#C20A0A"
+   ],
+   [
+    "--accent-negative-strongest",
+    "#8A0000"
+   ]
+  ],
+  "text": [
+   [
+    "#312e2e",
+    2842
+   ],
+   [
+    "#4b5563",
+    562
+   ],
+   [
+    "#6f6c6a",
+    359
+   ],
+   [
+    "#ffffff",
+    236
+   ],
+   [
+    "#322f2f",
+    234
+   ],
+   [
+    "#3a3a3a",
+    218
+   ],
+   [
+    "#1a1a1a",
+    184
+   ],
+   [
+    "#8c8c8c",
+    175
+   ],
+   [
+    "#ff3c00",
+    112
+   ],
+   [
+    "#191818",
+    88
+   ],
+   [
+    "#55524e",
+    53
+   ],
+   [
+    "#505050",
+    50
+   ],
+   [
+    "#1b1b1b",
+    39
+   ],
+   [
+    "#111827",
+    28
+   ]
+  ],
+  "bg": [
+   [
+    "#faf6f1",
+    1009
+   ],
+   [
+    "#ffffff",
+    559
+   ],
+   [
+    "#faf5f0",
+    146
+   ],
+   [
+    "#f3f2ee",
+    107
+   ],
+   [
+    "#dbd4cf",
+    65
+   ],
+   [
+    "#ffb199",
+    65
+   ],
+   [
+    "#ff764d",
+    65
+   ],
+   [
+    "#f6f5f4",
+    58
+   ],
+   [
+    "#f9aa8b",
+    21
+   ],
+   [
+    "#2c3328",
+    21
+   ],
+   [
+    "#ededed",
+    21
+   ],
+   [
+    "#f6f6f6",
+    10
+   ],
+   [
+    "#f5f5f5",
+    7
+   ],
+   [
+    "#ffffff@0.18",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #cdcdcd",
+    9
+   ],
+   [
+    "1px #c5c5c5@0.60",
+    9
+   ],
+   [
+    "1px #ff3c00",
+    6
+   ],
+   [
+    "1px #d8d5cf",
+    6
+   ],
+   [
+    "1px #e7e6e4",
+    6
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #ffffff@0.55",
+    2
+   ],
+   [
+    "1px #191818",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Replit Diatype\", sans-serif",
+    5183
+   ],
+   [
+    "\"Replit Diatype Mono\", monospace",
+    78
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/400",
+    1676
+   ],
+   [
+    "14px/400",
+    1403
+   ],
+   [
+    "16px/400",
+    563
+   ],
+   [
+    "12px/400",
+    471
+   ],
+   [
+    "32px/400",
+    141
+   ],
+   [
+    "18px/400",
+    117
+   ],
+   [
+    "10px/400",
+    103
+   ],
+   [
+    "22px/400",
+    83
+   ],
+   [
+    "20px/500",
+    80
+   ],
+   [
+    "18px/600",
+    66
+   ],
+   [
+    "14px/450",
+    61
+   ],
+   [
+    "40px/400",
+    61
+   ],
+   [
+    "11px/500",
+    60
+   ],
+   [
+    "15px/400",
+    55
+   ],
+   [
+    "14px/500",
+    52
+   ],
+   [
+    "11.7px/400",
+    39
+   ],
+   [
+    "10.4px/400",
+    34
+   ],
+   [
+    "48px/400",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    19
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "9999px",
+    16
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(216, 224, 228) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.825234 0.0000375211 0.0000165105) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0p",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.852668 0.0000386834 0.0000171065) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1380px",
+    3
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "1390px",
+    2
+   ],
+   [
+    "650px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#faf6f1",
+   "blur": "none",
+   "border": "0px #3a3a3a"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What will you build?",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.92px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#3a3a3a",
+    "transform": "none",
+    "y": 343
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Replit",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.92px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 901
+   },
+   {
+    "tag": "h3",
+    "text": "Create without token costs",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.66px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1034
+   },
+   {
+    "tag": "h3",
+    "text": "Chat that flows",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.66px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1237
+   },
+   {
+    "tag": "h3",
+    "text": "Design Freely",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.66px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1440
+   },
+   {
+    "tag": "h3",
+    "text": "The best model for every task",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.66px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1658
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with templates",
+    "size": "28px",
+    "weight": "460",
+    "lh": "34px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1971
+   },
+   {
+    "tag": "h2",
+    "text": "Powered by the Replit platform",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-2.88px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 2937
+   },
+   {
+    "tag": "h2",
+    "text": "Start Small. Scale Fast.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-2.4px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#191818",
+    "transform": "none",
+    "y": 4596
+   },
+   {
+    "tag": "h2",
+    "text": "What are you waiting for?",
+    "size": "40px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#191818",
+    "transform": "none",
+    "y": 6601
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 7341
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 7341
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 7685
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 7685
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Just ask what you need, and Replit will take care of the rest.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "-0.24px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1289
+   },
+   {
+    "tag": "p",
+    "text": "Introducing a new space that allows you to explore and tweak designs v",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "-0.24px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#322f2f",
+    "transform": "none",
+    "y": 1470
+   },
+   {
+    "tag": "p",
+    "text": "Intelligent Model Routing lets you create the same quality output at 6",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "-0.24px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1710
+   },
+   {
+    "tag": "p",
+    "text": "Describe and publish your project. Replit writes production-ready code",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3609
+   },
+   {
+    "tag": "p",
+    "text": "Built-in services with zero setup- Authentication, Database, Hosting, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3574
+   },
+   {
+    "tag": "p",
+    "text": "Enhance your apps with AI and 100+ integrations. Connect to OpenAI, St",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3609
+   },
+   {
+    "tag": "p",
+    "text": "Security controls: SSO/SAML, SOC 2, and admin controls. Screening and ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3609
+   },
+   {
+    "tag": "p",
+    "text": "By integrating with Lakebase and Databricks Apps, we're combining Repl",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"Replit Diatype\", sans-serif",
+    "color": "#312e2e",
+    "transform": "none",
+    "y": 3989
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact sales",
+    "bg": "#faf6f1",
+    "color": "#3a3a3a",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(216, 224, 228) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, ",
+    "y": 14
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ff3c00",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Start",
+    "bg": "#ff3c00",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 491
+   },
+   {
+    "text": "Try Free Mode",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1847
+   },
+   {
+    "text": "Featured",
+    "bg": "#181818",
+    "color": "#ffffff",
+    "border": "1px #181818",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "Landing Pages",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "Mobile",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "Prototypes",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2065
+   },
+   {
+    "text": "Posters",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2065
+   },
+   {
+    "text": "Social Posts",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2065
+   },
+   {
+    "text": "Email",
+    "bg": null,
+    "color": "#55524e",
+    "border": "1px #d8d5cf",
+    "radius": "9999px",
+    "pad": "0px 17px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2109
+   },
+   {
+    "text": "Browse all",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "10px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2607
+   },
+   {
+    "text": "Join Replit Core",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5223
+   },
+   {
+    "text": "Join Replit Pro",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5688
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#ff3c00",
+    "border": "1px #ff3c00",
+    "radius": "8px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6199
+   },
+   {
+    "text": "Get started",
+    "bg": "#ff3c00",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 24px",
+    "h": 52,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6807
+   }
+  ]
+ }
+}

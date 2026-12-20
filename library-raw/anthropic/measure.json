@@ -1,0 +1,3258 @@
+{
+ "url": "https://www.anthropic.com",
+ "slug": "anthropic",
+ "measuredAt": "2026-12-20T17:27:13.674Z",
+ "desktop": {
+  "title": "Home \\ Anthropic",
+  "lang": "en",
+  "pageHeight": 3083,
+  "bodyBg": "#faf9f5",
+  "tokenVars": [
+   [
+    "--grid-margin",
+    "80px"
+   ],
+   [
+    "--grid-gutter",
+    "16px"
+   ],
+   [
+    "--grid-max-width",
+    "1920px"
+   ],
+   [
+    "--grid-reading-max-width",
+    "720px"
+   ],
+   [
+    "--page-top-spacer",
+    "80px"
+   ],
+   [
+    "--section-space-sm",
+    "48px"
+   ],
+   [
+    "--section-space-md",
+    "64px"
+   ],
+   [
+    "--section-space-lg",
+    "96px"
+   ],
+   [
+    "--hero-space-loose",
+    "80px"
+   ],
+   [
+    "--grid-col",
+    "calc(( min(100vw, 1920px) - 2 * 80px - (12 - 1) * 16px ) / 12)"
+   ],
+   [
+    "--grid-edge",
+    "calc((100vw - min(100vw, 1920px)) / 2 + 80px)"
+   ],
+   [
+    "--color-gray-000",
+    "#fff"
+   ],
+   [
+    "--color-gray-050",
+    "#faf9f5"
+   ],
+   [
+    "--color-gray-100",
+    "#f5f4ed"
+   ],
+   [
+    "--color-gray-150",
+    "#f0eee6"
+   ],
+   [
+    "--color-gray-200",
+    "#e8e6dc"
+   ],
+   [
+    "--color-gray-250",
+    "#dedcd1"
+   ],
+   [
+    "--color-gray-300",
+    "#d1cfc5"
+   ],
+   [
+    "--color-gray-350",
+    "#c2c0b6"
+   ],
+   [
+    "--color-gray-400",
+    "#b0aea5"
+   ],
+   [
+    "--color-gray-450",
+    "#9c9a92"
+   ],
+   [
+    "--color-gray-500",
+    "#87867f"
+   ],
+   [
+    "--color-gray-550",
+    "#73726c"
+   ],
+   [
+    "--color-gray-600",
+    "#5e5d59"
+   ],
+   [
+    "--color-gray-650",
+    "#4d4c48"
+   ],
+   [
+    "--color-gray-700",
+    "#3d3d3a"
+   ],
+   [
+    "--color-gray-750",
+    "#30302e"
+   ],
+   [
+    "--color-gray-800",
+    "#262624"
+   ],
+   [
+    "--color-gray-850",
+    "#1f1e1d"
+   ],
+   [
+    "--color-gray-900",
+    "#1a1918"
+   ],
+   [
+    "--color-gray-950",
+    "#141413"
+   ],
+   [
+    "--color-gray-1000",
+    "#000"
+   ],
+   [
+    "--color-oat",
+    "#e3dacc"
+   ],
+   [
+    "--color-olive",
+    "#788c5d"
+   ],
+   [
+    "--color-cactus",
+    "#bcd1ca"
+   ],
+   [
+    "--color-sky",
+    "#6a9bcc"
+   ],
+   [
+    "--color-heather",
+    "#cbcadb"
+   ],
+   [
+    "--color-fig",
+    "#c46686"
+   ],
+   [
+    "--color-coral",
+    "#ebcece"
+   ],
+   [
+    "--color-clay-primary",
+    "#d97757"
+   ],
+   [
+    "--color-clay-interactive",
+    "#c6613f"
+   ],
+   [
+    "--color-iris",
+    "#dfdbfd"
+   ],
+   [
+    "--color-iris-deep",
+    "#4a3aa7"
+   ],
+   [
+    "--color-periwinkle",
+    "#cde2fb"
+   ],
+   [
+    "--color-periwinkle-deep",
+    "#184f95"
+   ],
+   [
+    "--color-periwinkle-interactive",
+    "#154c92"
+   ],
+   [
+    "--color-sky-interactive",
+    "#90c3f6"
+   ],
+   [
+    "--spacing-2",
+    "2px"
+   ],
+   [
+    "--spacing-4",
+    "4px"
+   ],
+   [
+    "--spacing-8",
+    "8px"
+   ],
+   [
+    "--spacing-12",
+    "12px"
+   ],
+   [
+    "--spacing-16",
+    "16px"
+   ],
+   [
+    "--spacing-24",
+    "24px"
+   ],
+   [
+    "--spacing-32",
+    "32px"
+   ],
+   [
+    "--spacing-48",
+    "48px"
+   ],
+   [
+    "--spacing-64",
+    "64px"
+   ],
+   [
+    "--spacing-80",
+    "80px"
+   ],
+   [
+    "--spacing-96",
+    "96px"
+   ],
+   [
+    "--spacing-128",
+    "128px"
+   ],
+   [
+    "--spacing-200",
+    "200px"
+   ],
+   [
+    "--spacing-radius-full",
+    "999999px"
+   ],
+   [
+    "--radius-xs",
+    "4px"
+   ],
+   [
+    "--radius-media",
+    "4px"
+   ],
+   [
+    "--responsive-scale-min-breakpoint",
+    "390px"
+   ],
+   [
+    "--responsive-scale-max-breakpoint",
+    "1920px"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semibold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-opsz-display",
+    "48"
+   ],
+   [
+    "--font-opsz-text",
+    "16"
+   ],
+   [
+    "--small-caps-tracking",
+    ".05em"
+   ],
+   [
+    "--drop-cap-gap",
+    "8px"
+   ],
+   [
+    "--drop-cap-rule",
+    "1px"
+   ],
+   [
+    "--theme-foreground-body",
+    "#141413"
+   ],
+   [
+    "--theme-background-primary",
+    "#faf9f5"
+   ],
+   [
+    "--theme-background-secondary",
+    "#f5f4ed"
+   ],
+   [
+    "--theme-background-tertiary",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-background-quaternary",
+    "#d1cfc5"
+   ],
+   [
+    "--theme-foreground-primary",
+    "#141413"
+   ],
+   [
+    "--theme-foreground-secondary",
+    "#30302e"
+   ],
+   [
+    "--theme-foreground-tertiary",
+    "#5e5d59"
+   ],
+   [
+    "--theme-foreground-quaternary",
+    "#87867f"
+   ],
+   [
+    "--theme-border-primary",
+    "#c2c0b6"
+   ],
+   [
+    "--theme-border-secondary",
+    "#dedcd1"
+   ],
+   [
+    "--theme-border-tertiary",
+    "#f0eee6"
+   ],
+   [
+    "--theme-button-primary-background",
+    "#141413"
+   ],
+   [
+    "--theme-button-primary-foreground",
+    "#faf9f5"
+   ],
+   [
+    "--theme-button-primary-border",
+    "#141413"
+   ],
+   [
+    "--theme-button-secondary-background",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-button-secondary-foreground",
+    "#30302e"
+   ],
+   [
+    "--theme-button-secondary-border",
+    "#dedcd1"
+   ],
+   [
+    "--theme-button-tertiary-background",
+    "#f5f4ed"
+   ],
+   [
+    "--theme-button-tertiary-foreground",
+    "#3d3d3a"
+   ],
+   [
+    "--theme-button-tertiary-border",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-focus-ring",
+    "#154c92"
+   ],
+   [
+    "--gutter-x",
+    "32px"
+   ],
+   [
+    "--gutter-y",
+    "32px"
+   ],
+   [
+    "--header-nav-height",
+    "84px"
+   ],
+   [
+    "--color-slate-1000",
+    "#0f0f0e"
+   ],
+   [
+    "--color-slate-950",
+    "#141413"
+   ],
+   [
+    "--color-slate-900",
+    "#1a1918"
+   ],
+   [
+    "--color-slate-850",
+    "#1f1e1d"
+   ],
+   [
+    "--color-slate-800",
+    "#262624"
+   ],
+   [
+    "--color-slate-750",
+    "#30302e"
+   ],
+   [
+    "--color-slate-700",
+    "#3d3d3a"
+   ],
+   [
+    "--color-slate-650",
+    "#4d4c48"
+   ],
+   [
+    "--color-slate-600",
+    "#5e5d59"
+   ],
+   [
+    "--color-slate-550",
+    "#73726c"
+   ],
+   [
+    "--color-slate-500",
+    "#87867f"
+   ],
+   [
+    "--color-slate-450",
+    "#9c9a92"
+   ],
+   [
+    "--color-slate-400",
+    "#b0aea5"
+   ],
+   [
+    "--color-slate-350",
+    "#c2c0b6"
+   ],
+   [
+    "--color-slate-300",
+    "#d1cfc5"
+   ],
+   [
+    "--color-slate-250",
+    "#dedcd1"
+   ],
+   [
+    "--color-slate-200",
+    "#e8e6dc"
+   ],
+   [
+    "--color-slate-150",
+    "#f0eee6"
+   ],
+   [
+    "--color-slate-100",
+    "#f5f4ed"
+   ],
+   [
+    "--color-slate-050",
+    "#faf9f5"
+   ],
+   [
+    "--color-slate-000",
+    "#fff"
+   ],
+   [
+    "--color-clay",
+    "#d97757"
+   ],
+   [
+    "--color-tint-10",
+    "#1919191a"
+   ],
+   [
+    "--color-tint-20",
+    "#19191933"
+   ],
+   [
+    "--color-focus",
+    "#2c84db"
+   ],
+   [
+    "--color-error",
+    "#bf4d43"
+   ],
+   [
+    "--color-dark",
+    "#0f0f0e"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-slate-dark",
+    "#141413"
+   ],
+   [
+    "--color-slate-medium",
+    "#3d3d3a"
+   ],
+   [
+    "--color-slate-light",
+    "#5e5d59"
+   ],
+   [
+    "--color-cloud-dark",
+    "#87867f"
+   ],
+   [
+    "--color-cloud-medium",
+    "#b0aea5"
+   ],
+   [
+    "--color-cloud-light",
+    "#d1cfc5"
+   ],
+   [
+    "--color-ivory-dark",
+    "#e8e6dc"
+   ],
+   [
+    "--color-ivory-medium",
+    "#f0eee6"
+   ],
+   [
+    "--color-ivory-light",
+    "#faf9f5"
+   ],
+   [
+    "--sp-2",
+    "2px"
+   ],
+   [
+    "--sp-4",
+    "4px"
+   ],
+   [
+    "--sp-6",
+    "6px"
+   ],
+   [
+    "--sp-8",
+    "8px"
+   ],
+   [
+    "--sp-12",
+    "12px"
+   ],
+   [
+    "--sp-16",
+    "16px"
+   ],
+   [
+    "--sp-20",
+    "20px"
+   ],
+   [
+    "--sp-24",
+    "24px"
+   ],
+   [
+    "--sp-32",
+    "32px"
+   ],
+   [
+    "--sp-40",
+    "40px"
+   ],
+   [
+    "--sp-48",
+    "48px"
+   ],
+   [
+    "--sp-56",
+    "56px"
+   ],
+   [
+    "--sp-64",
+    "64px"
+   ],
+   [
+    "--sp-80",
+    "80px"
+   ],
+   [
+    "--sp-96",
+    "96px"
+   ],
+   [
+    "--sp-128",
+    "128px"
+   ],
+   [
+    "--sp-200",
+    "200px"
+   ],
+   [
+    "--spacer-01",
+    "4px"
+   ],
+   [
+    "--spacer-02",
+    "8px"
+   ],
+   [
+    "--spacer-03",
+    "12px"
+   ],
+   [
+    "--spacer-04",
+    "16px"
+   ],
+   [
+    "--spacer-05",
+    "24px"
+   ],
+   [
+    "--spacer-06",
+    "32px"
+   ],
+   [
+    "--spacer-07",
+    "40px"
+   ],
+   [
+    "--spacer-08",
+    "48px"
+   ],
+   [
+    "--spacer-09",
+    "64px"
+   ],
+   [
+    "--spacer-10",
+    "80px"
+   ],
+   [
+    "--spacer-11",
+    "96px"
+   ],
+   [
+    "--spacer-12",
+    "128px"
+   ],
+   [
+    "--br-2",
+    "2px"
+   ],
+   [
+    "--br-4",
+    "4px"
+   ],
+   [
+    "--br-6",
+    "6px"
+   ],
+   [
+    "--br-8",
+    "8px"
+   ],
+   [
+    "--br-12",
+    "12px"
+   ],
+   [
+    "--br-16",
+    "16px"
+   ],
+   [
+    "--br-24",
+    "24px"
+   ],
+   [
+    "--br-32",
+    "32px"
+   ],
+   [
+    "--border-xs",
+    ".5px"
+   ],
+   [
+    "--border-sm",
+    "1px"
+   ],
+   [
+    "--border-md",
+    "1.5px"
+   ],
+   [
+    "--border-lg",
+    "2px"
+   ],
+   [
+    "--breakpoint-mobile",
+    "567px"
+   ],
+   [
+    "--breakpoint-tablet",
+    "992px"
+   ],
+   [
+    "--breakpoint-desktop",
+    "1024px"
+   ],
+   [
+    "--weight-text-semibold",
+    "600"
+   ],
+   [
+    "--weight-display-semibold",
+    "600"
+   ],
+   [
+    "--radius-sm",
+    "12px"
+   ],
+   [
+    "--radius-md",
+    "16px"
+   ],
+   [
+    "--radius-lg",
+    "24px"
+   ],
+   [
+    "--radius-max",
+    "1000px"
+   ],
+   [
+    "--gap-xxs",
+    "8px"
+   ],
+   [
+    "--gap-xs",
+    "16px"
+   ],
+   [
+    "--gap-sm",
+    "24px"
+   ],
+   [
+    "--gap-md",
+    "32px"
+   ],
+   [
+    "--gap-lg",
+    "48px"
+   ],
+   [
+    "--gap-xl",
+    "64px"
+   ],
+   [
+    "--container-max-width",
+    "1400px"
+   ],
+   [
+    "--page-margins",
+    "64px"
+   ],
+   [
+    "--gutter",
+    "32px"
+   ],
+   [
+    "--section-spacer-lg",
+    "96px"
+   ],
+   [
+    "--section-spacer-sm",
+    "48px"
+   ],
+   [
+    "--media-max-width",
+    "880px"
+   ],
+   [
+    "--media-max-height",
+    "540px"
+   ],
+   [
+    "--text-column-max-width",
+    "640px"
+   ],
+   [
+    "--card-padding-xs",
+    "16px"
+   ],
+   [
+    "--card-padding-sm",
+    "24px"
+   ],
+   [
+    "--card-padding-md",
+    "32px"
+   ],
+   [
+    "--card-padding-lg",
+    "64px"
+   ],
+   [
+    "--display-1",
+    "72px"
+   ],
+   [
+    "--display-2",
+    "64px"
+   ],
+   [
+    "--headline-1",
+    "52px"
+   ],
+   [
+    "--headline-2",
+    "44px"
+   ],
+   [
+    "--headline-3",
+    "36px"
+   ],
+   [
+    "--headline-4",
+    "32px"
+   ],
+   [
+    "--headline-5",
+    "25px"
+   ],
+   [
+    "--headline-6",
+    "19px"
+   ],
+   [
+    "--body-large-1",
+    "25px"
+   ],
+   [
+    "--body-large-2",
+    "23px"
+   ],
+   [
+    "--body-1",
+    "20px"
+   ],
+   [
+    "--body-2",
+    "17px"
+   ],
+   [
+    "--body-3",
+    "15px"
+   ],
+   [
+    "--body-4",
+    "12px"
+   ],
+   [
+    "--mono",
+    "15px"
+   ],
+   [
+    "--caption",
+    "14px"
+   ]
+  ],
+  "text": [
+   [
+    "#5e5d59",
+    490
+   ],
+   [
+    "#141413",
+    477
+   ],
+   [
+    "#30302e",
+    408
+   ],
+   [
+    "#87867f",
+    265
+   ],
+   [
+    "#faf9f5",
+    91
+   ],
+   [
+    "#3d3d3a",
+    46
+   ],
+   [
+    "#b0aea5",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#faf9f5",
+    963
+   ],
+   [
+    "#141413",
+    280
+   ],
+   [
+    "#000000",
+    257
+   ],
+   [
+    "#f5f4ed",
+    234
+   ],
+   [
+    "#e8e6dc",
+    9
+   ],
+   [
+    "#262624",
+    6
+   ]
+  ],
+  "border": [
+   [
+    "1px #3d3d3a",
+    18
+   ],
+   [
+    "1px #dedcd1",
+    17
+   ],
+   [
+    "1px #e8e6dc",
+    9
+   ],
+   [
+    "1px #faf9f5",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "anthropicSans, \"anthropicSans Fallback\", sans-serif",
+    1629
+   ],
+   [
+    "anthropicSerif, \"anthropicSerif Fallback\", serif",
+    171
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    844
+   ],
+   [
+    "16px/400",
+    656
+   ],
+   [
+    "16px/700",
+    185
+   ],
+   [
+    "16px/600",
+    57
+   ],
+   [
+    "11px/400",
+    20
+   ],
+   [
+    "48px/350",
+    17
+   ],
+   [
+    "16.32px/350",
+    11
+   ],
+   [
+    "13px/700",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "999999px",
+    12
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    8
+   ],
+   [
+    "600px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/48px",
+   "0px/48px",
+   "0px/96px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 84,
+   "pos": "sticky",
+   "bg": "#faf9f5",
+   "blur": "none",
+   "border": "0px #141413"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI research and products that put safety at the frontier. AI will have",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.16px",
+    "family": "anthropicSerif, \"anthropicSerif Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 132
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Claude Conjectures",
+    "size": "48px",
+    "weight": "350",
+    "lh": "55.68px",
+    "ls": "9.6px",
+    "family": "anthropicSerif, \"anthropicSerif Fallback\"",
+    "color": "#faf9f5",
+    "transform": "uppercase",
+    "y": 497
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Fable 5.2 and Mythos 5.2",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1138
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Claude Opus 5.5",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1138
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Claude Sonnet 5.5",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1138
+   },
+   {
+    "tag": "h2",
+    "text": "Learn moreLearn more",
+    "size": "13px",
+    "weight": "700",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1594
+   },
+   {
+    "tag": "h3",
+    "text": "The Anthropic Institute",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "h3",
+    "text": "Claude's Constitution",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "h3",
+    "text": "Responsible scaling policy",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "h3",
+    "text": "Core views on AI safety",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "h3",
+    "text": "Research",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2375
+   },
+   {
+    "tag": "h3",
+    "text": "Policy",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2427
+   },
+   {
+    "tag": "h3",
+    "text": "Commitments",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2479
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2531
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2583
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2635
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2687
+   },
+   {
+    "tag": "h3",
+    "text": "Help and security",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2739
+   },
+   {
+    "tag": "h3",
+    "text": "Terms and policies",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2791
+   },
+   {
+    "tag": "h3",
+    "text": "Our mission",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2923
+   },
+   {
+    "tag": "h3",
+    "text": "Log in",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 2923
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Our most capable models for daunting technical work. Claude Fable 5.2 ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 1170
+   },
+   {
+    "tag": "p",
+    "text": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 1170
+   },
+   {
+    "tag": "p",
+    "text": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ f",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 1170
+   },
+   {
+    "tag": "p",
+    "text": "Anthropic is a Public Benefit Corporation. Our mission is the responsi",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#87867f",
+    "transform": "none",
+    "y": 2943
+   }
+  ],
+  "btns": [
+   {
+    "text": "News",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 16px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Research",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Policy",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Commitments",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Company",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Try Claude",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Learn more",
+    "bg": "#faf9f5",
+    "color": "#141413",
+    "border": "1px #faf9f5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 717
+   },
+   {
+    "text": "News",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 16px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Research",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Policy",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Commitments",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Company",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Try Claude",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 164
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1446
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1446
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1446
+   },
+   {
+    "text": "Research",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2375
+   },
+   {
+    "text": "Policy",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2427
+   },
+   {
+    "text": "Commitments",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2479
+   },
+   {
+    "text": "Company",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2531
+   },
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2583
+   },
+   {
+    "text": "Models",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2635
+   },
+   {
+    "text": "Solutions",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2687
+   },
+   {
+    "text": "Help and security",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2739
+   },
+   {
+    "text": "Terms and policies",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2791
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(250, 249, 245)",
+ "mobile": {
+  "title": "Home \\ Anthropic",
+  "lang": "en",
+  "pageHeight": 4264,
+  "bodyBg": "#faf9f5",
+  "tokenVars": [
+   [
+    "--grid-margin",
+    "32px"
+   ],
+   [
+    "--grid-gutter",
+    "16px"
+   ],
+   [
+    "--grid-max-width",
+    "1920px"
+   ],
+   [
+    "--grid-reading-max-width",
+    "720px"
+   ],
+   [
+    "--page-top-spacer",
+    "48px"
+   ],
+   [
+    "--section-space-sm",
+    "24px"
+   ],
+   [
+    "--section-space-md",
+    "32px"
+   ],
+   [
+    "--section-space-lg",
+    "48px"
+   ],
+   [
+    "--hero-space-loose",
+    "48px"
+   ],
+   [
+    "--grid-col",
+    "calc(( min(100vw, 1920px) - 2 * 32px - (4 - 1) * 16px ) / 4)"
+   ],
+   [
+    "--grid-edge",
+    "calc((100vw - min(100vw, 1920px)) / 2 + 32px)"
+   ],
+   [
+    "--color-gray-000",
+    "#fff"
+   ],
+   [
+    "--color-gray-050",
+    "#faf9f5"
+   ],
+   [
+    "--color-gray-100",
+    "#f5f4ed"
+   ],
+   [
+    "--color-gray-150",
+    "#f0eee6"
+   ],
+   [
+    "--color-gray-200",
+    "#e8e6dc"
+   ],
+   [
+    "--color-gray-250",
+    "#dedcd1"
+   ],
+   [
+    "--color-gray-300",
+    "#d1cfc5"
+   ],
+   [
+    "--color-gray-350",
+    "#c2c0b6"
+   ],
+   [
+    "--color-gray-400",
+    "#b0aea5"
+   ],
+   [
+    "--color-gray-450",
+    "#9c9a92"
+   ],
+   [
+    "--color-gray-500",
+    "#87867f"
+   ],
+   [
+    "--color-gray-550",
+    "#73726c"
+   ],
+   [
+    "--color-gray-600",
+    "#5e5d59"
+   ],
+   [
+    "--color-gray-650",
+    "#4d4c48"
+   ],
+   [
+    "--color-gray-700",
+    "#3d3d3a"
+   ],
+   [
+    "--color-gray-750",
+    "#30302e"
+   ],
+   [
+    "--color-gray-800",
+    "#262624"
+   ],
+   [
+    "--color-gray-850",
+    "#1f1e1d"
+   ],
+   [
+    "--color-gray-900",
+    "#1a1918"
+   ],
+   [
+    "--color-gray-950",
+    "#141413"
+   ],
+   [
+    "--color-gray-1000",
+    "#000"
+   ],
+   [
+    "--color-oat",
+    "#e3dacc"
+   ],
+   [
+    "--color-olive",
+    "#788c5d"
+   ],
+   [
+    "--color-cactus",
+    "#bcd1ca"
+   ],
+   [
+    "--color-sky",
+    "#6a9bcc"
+   ],
+   [
+    "--color-heather",
+    "#cbcadb"
+   ],
+   [
+    "--color-fig",
+    "#c46686"
+   ],
+   [
+    "--color-coral",
+    "#ebcece"
+   ],
+   [
+    "--color-clay-primary",
+    "#d97757"
+   ],
+   [
+    "--color-clay-interactive",
+    "#c6613f"
+   ],
+   [
+    "--color-iris",
+    "#dfdbfd"
+   ],
+   [
+    "--color-iris-deep",
+    "#4a3aa7"
+   ],
+   [
+    "--color-periwinkle",
+    "#cde2fb"
+   ],
+   [
+    "--color-periwinkle-deep",
+    "#184f95"
+   ],
+   [
+    "--color-periwinkle-interactive",
+    "#154c92"
+   ],
+   [
+    "--color-sky-interactive",
+    "#90c3f6"
+   ],
+   [
+    "--spacing-2",
+    "2px"
+   ],
+   [
+    "--spacing-4",
+    "4px"
+   ],
+   [
+    "--spacing-8",
+    "8px"
+   ],
+   [
+    "--spacing-12",
+    "12px"
+   ],
+   [
+    "--spacing-16",
+    "16px"
+   ],
+   [
+    "--spacing-24",
+    "24px"
+   ],
+   [
+    "--spacing-32",
+    "32px"
+   ],
+   [
+    "--spacing-48",
+    "48px"
+   ],
+   [
+    "--spacing-64",
+    "64px"
+   ],
+   [
+    "--spacing-80",
+    "80px"
+   ],
+   [
+    "--spacing-96",
+    "96px"
+   ],
+   [
+    "--spacing-128",
+    "128px"
+   ],
+   [
+    "--spacing-200",
+    "200px"
+   ],
+   [
+    "--spacing-radius-full",
+    "999999px"
+   ],
+   [
+    "--radius-xs",
+    "4px"
+   ],
+   [
+    "--radius-media",
+    "4px"
+   ],
+   [
+    "--responsive-scale-min-breakpoint",
+    "390px"
+   ],
+   [
+    "--responsive-scale-max-breakpoint",
+    "1920px"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semibold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-opsz-display",
+    "48"
+   ],
+   [
+    "--font-opsz-text",
+    "16"
+   ],
+   [
+    "--small-caps-tracking",
+    ".05em"
+   ],
+   [
+    "--drop-cap-gap",
+    "8px"
+   ],
+   [
+    "--drop-cap-rule",
+    "1px"
+   ],
+   [
+    "--theme-foreground-body",
+    "#141413"
+   ],
+   [
+    "--theme-background-primary",
+    "#faf9f5"
+   ],
+   [
+    "--theme-background-secondary",
+    "#f5f4ed"
+   ],
+   [
+    "--theme-background-tertiary",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-background-quaternary",
+    "#d1cfc5"
+   ],
+   [
+    "--theme-foreground-primary",
+    "#141413"
+   ],
+   [
+    "--theme-foreground-secondary",
+    "#30302e"
+   ],
+   [
+    "--theme-foreground-tertiary",
+    "#5e5d59"
+   ],
+   [
+    "--theme-foreground-quaternary",
+    "#87867f"
+   ],
+   [
+    "--theme-border-primary",
+    "#c2c0b6"
+   ],
+   [
+    "--theme-border-secondary",
+    "#dedcd1"
+   ],
+   [
+    "--theme-border-tertiary",
+    "#f0eee6"
+   ],
+   [
+    "--theme-button-primary-background",
+    "#141413"
+   ],
+   [
+    "--theme-button-primary-foreground",
+    "#faf9f5"
+   ],
+   [
+    "--theme-button-primary-border",
+    "#141413"
+   ],
+   [
+    "--theme-button-secondary-background",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-button-secondary-foreground",
+    "#30302e"
+   ],
+   [
+    "--theme-button-secondary-border",
+    "#dedcd1"
+   ],
+   [
+    "--theme-button-tertiary-background",
+    "#f5f4ed"
+   ],
+   [
+    "--theme-button-tertiary-foreground",
+    "#3d3d3a"
+   ],
+   [
+    "--theme-button-tertiary-border",
+    "#e8e6dc"
+   ],
+   [
+    "--theme-focus-ring",
+    "#154c92"
+   ],
+   [
+    "--gutter-x",
+    "32px"
+   ],
+   [
+    "--gutter-y",
+    "32px"
+   ],
+   [
+    "--header-nav-height",
+    "84px"
+   ],
+   [
+    "--color-slate-1000",
+    "#0f0f0e"
+   ],
+   [
+    "--color-slate-950",
+    "#141413"
+   ],
+   [
+    "--color-slate-900",
+    "#1a1918"
+   ],
+   [
+    "--color-slate-850",
+    "#1f1e1d"
+   ],
+   [
+    "--color-slate-800",
+    "#262624"
+   ],
+   [
+    "--color-slate-750",
+    "#30302e"
+   ],
+   [
+    "--color-slate-700",
+    "#3d3d3a"
+   ],
+   [
+    "--color-slate-650",
+    "#4d4c48"
+   ],
+   [
+    "--color-slate-600",
+    "#5e5d59"
+   ],
+   [
+    "--color-slate-550",
+    "#73726c"
+   ],
+   [
+    "--color-slate-500",
+    "#87867f"
+   ],
+   [
+    "--color-slate-450",
+    "#9c9a92"
+   ],
+   [
+    "--color-slate-400",
+    "#b0aea5"
+   ],
+   [
+    "--color-slate-350",
+    "#c2c0b6"
+   ],
+   [
+    "--color-slate-300",
+    "#d1cfc5"
+   ],
+   [
+    "--color-slate-250",
+    "#dedcd1"
+   ],
+   [
+    "--color-slate-200",
+    "#e8e6dc"
+   ],
+   [
+    "--color-slate-150",
+    "#f0eee6"
+   ],
+   [
+    "--color-slate-100",
+    "#f5f4ed"
+   ],
+   [
+    "--color-slate-050",
+    "#faf9f5"
+   ],
+   [
+    "--color-slate-000",
+    "#fff"
+   ],
+   [
+    "--color-clay",
+    "#d97757"
+   ],
+   [
+    "--color-tint-10",
+    "#1919191a"
+   ],
+   [
+    "--color-tint-20",
+    "#19191933"
+   ],
+   [
+    "--color-focus",
+    "#2c84db"
+   ],
+   [
+    "--color-error",
+    "#bf4d43"
+   ],
+   [
+    "--color-dark",
+    "#0f0f0e"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-slate-dark",
+    "#141413"
+   ],
+   [
+    "--color-slate-medium",
+    "#3d3d3a"
+   ],
+   [
+    "--color-slate-light",
+    "#5e5d59"
+   ],
+   [
+    "--color-cloud-dark",
+    "#87867f"
+   ],
+   [
+    "--color-cloud-medium",
+    "#b0aea5"
+   ],
+   [
+    "--color-cloud-light",
+    "#d1cfc5"
+   ],
+   [
+    "--color-ivory-dark",
+    "#e8e6dc"
+   ],
+   [
+    "--color-ivory-medium",
+    "#f0eee6"
+   ],
+   [
+    "--color-ivory-light",
+    "#faf9f5"
+   ],
+   [
+    "--sp-2",
+    "2px"
+   ],
+   [
+    "--sp-4",
+    "4px"
+   ],
+   [
+    "--sp-6",
+    "6px"
+   ],
+   [
+    "--sp-8",
+    "8px"
+   ],
+   [
+    "--sp-12",
+    "12px"
+   ],
+   [
+    "--sp-16",
+    "16px"
+   ],
+   [
+    "--sp-20",
+    "20px"
+   ],
+   [
+    "--sp-24",
+    "24px"
+   ],
+   [
+    "--sp-32",
+    "32px"
+   ],
+   [
+    "--sp-40",
+    "40px"
+   ],
+   [
+    "--sp-48",
+    "48px"
+   ],
+   [
+    "--sp-56",
+    "56px"
+   ],
+   [
+    "--sp-64",
+    "64px"
+   ],
+   [
+    "--sp-80",
+    "80px"
+   ],
+   [
+    "--sp-96",
+    "96px"
+   ],
+   [
+    "--sp-128",
+    "128px"
+   ],
+   [
+    "--sp-200",
+    "200px"
+   ],
+   [
+    "--spacer-01",
+    "4px"
+   ],
+   [
+    "--spacer-02",
+    "8px"
+   ],
+   [
+    "--spacer-03",
+    "12px"
+   ],
+   [
+    "--spacer-04",
+    "16px"
+   ],
+   [
+    "--spacer-05",
+    "24px"
+   ],
+   [
+    "--spacer-06",
+    "32px"
+   ],
+   [
+    "--spacer-07",
+    "40px"
+   ],
+   [
+    "--spacer-08",
+    "48px"
+   ],
+   [
+    "--spacer-09",
+    "64px"
+   ],
+   [
+    "--spacer-10",
+    "80px"
+   ],
+   [
+    "--spacer-11",
+    "96px"
+   ],
+   [
+    "--spacer-12",
+    "128px"
+   ],
+   [
+    "--br-2",
+    "2px"
+   ],
+   [
+    "--br-4",
+    "4px"
+   ],
+   [
+    "--br-6",
+    "6px"
+   ],
+   [
+    "--br-8",
+    "8px"
+   ],
+   [
+    "--br-12",
+    "12px"
+   ],
+   [
+    "--br-16",
+    "16px"
+   ],
+   [
+    "--br-24",
+    "24px"
+   ],
+   [
+    "--br-32",
+    "32px"
+   ],
+   [
+    "--border-xs",
+    ".5px"
+   ],
+   [
+    "--border-sm",
+    "1px"
+   ],
+   [
+    "--border-md",
+    "1.5px"
+   ],
+   [
+    "--border-lg",
+    "2px"
+   ],
+   [
+    "--breakpoint-mobile",
+    "567px"
+   ],
+   [
+    "--breakpoint-tablet",
+    "992px"
+   ],
+   [
+    "--breakpoint-desktop",
+    "1024px"
+   ],
+   [
+    "--weight-text-semibold",
+    "600"
+   ],
+   [
+    "--weight-display-semibold",
+    "600"
+   ],
+   [
+    "--radius-sm",
+    "8px"
+   ],
+   [
+    "--radius-md",
+    "12px"
+   ],
+   [
+    "--radius-lg",
+    "16px"
+   ],
+   [
+    "--radius-max",
+    "1000px"
+   ],
+   [
+    "--gap-xxs",
+    "4px"
+   ],
+   [
+    "--gap-xs",
+    "12px"
+   ],
+   [
+    "--gap-sm",
+    "16px"
+   ],
+   [
+    "--gap-md",
+    "24px"
+   ],
+   [
+    "--gap-lg",
+    "32px"
+   ],
+   [
+    "--gap-xl",
+    "48px"
+   ],
+   [
+    "--container-max-width",
+    "1400px"
+   ],
+   [
+    "--page-margins",
+    "32px"
+   ],
+   [
+    "--gutter",
+    "24px"
+   ],
+   [
+    "--section-spacer-lg",
+    "64px"
+   ],
+   [
+    "--section-spacer-sm",
+    "32px"
+   ],
+   [
+    "--media-max-width",
+    "880px"
+   ],
+   [
+    "--media-max-height",
+    "560px"
+   ],
+   [
+    "--text-column-max-width",
+    "640px"
+   ],
+   [
+    "--card-padding-xs",
+    "12px"
+   ],
+   [
+    "--card-padding-sm",
+    "16px"
+   ],
+   [
+    "--card-padding-md",
+    "24px"
+   ],
+   [
+    "--card-padding-lg",
+    "48px"
+   ],
+   [
+    "--display-1",
+    "42px"
+   ],
+   [
+    "--display-2",
+    "36px"
+   ],
+   [
+    "--headline-1",
+    "32px"
+   ],
+   [
+    "--headline-2",
+    "30px"
+   ],
+   [
+    "--headline-3",
+    "28px"
+   ],
+   [
+    "--headline-4",
+    "23px"
+   ],
+   [
+    "--headline-5",
+    "20px"
+   ],
+   [
+    "--headline-6",
+    "17px"
+   ],
+   [
+    "--body-large-1",
+    "22px"
+   ],
+   [
+    "--body-large-2",
+    "20px"
+   ],
+   [
+    "--body-1",
+    "19px"
+   ],
+   [
+    "--body-2",
+    "17px"
+   ],
+   [
+    "--body-3",
+    "15px"
+   ],
+   [
+    "--body-4",
+    "12px"
+   ],
+   [
+    "--mono",
+    "15px"
+   ],
+   [
+    "--caption",
+    "14px"
+   ]
+  ],
+  "text": [
+   [
+    "#5e5d59",
+    494
+   ],
+   [
+    "#141413",
+    477
+   ],
+   [
+    "#30302e",
+    408
+   ],
+   [
+    "#87867f",
+    265
+   ],
+   [
+    "#faf9f5",
+    55
+   ],
+   [
+    "#b0aea5",
+    23
+   ],
+   [
+    "#3d3d3a",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#faf9f5",
+    885
+   ],
+   [
+    "#f5f4ed",
+    439
+   ],
+   [
+    "#141413",
+    291
+   ],
+   [
+    "#000000",
+    178
+   ],
+   [
+    "#e8e6dc",
+    20
+   ],
+   [
+    "#262624",
+    7
+   ]
+  ],
+  "border": [
+   [
+    "1px #dedcd1",
+    17
+   ],
+   [
+    "1px #3d3d3a",
+    13
+   ],
+   [
+    "1px #e8e6dc",
+    6
+   ],
+   [
+    "1px #faf9f5",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "anthropicSans, \"anthropicSans Fallback\", sans-serif",
+    1557
+   ],
+   [
+    "anthropicSerif, \"anthropicSerif Fallback\", serif",
+    171
+   ],
+   [
+    "anthropicMono, \"anthropicMono Fallback\", monospace",
+    4
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    772
+   ],
+   [
+    "16px/400",
+    656
+   ],
+   [
+    "16px/700",
+    185
+   ],
+   [
+    "16px/600",
+    57
+   ],
+   [
+    "11px/400",
+    24
+   ],
+   [
+    "28.6281px/350",
+    17
+   ],
+   [
+    "12px/350",
+    11
+   ],
+   [
+    "13px/700",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    9
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "999999px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    8
+   ],
+   [
+    "600px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/32px",
+   "0px/32px",
+   "0px/48px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 84,
+   "pos": "sticky",
+   "bg": "#faf9f5",
+   "blur": "none",
+   "border": "0px #141413"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI research and products that put safety at the frontier. AI will have",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "anthropicSerif, \"anthropicSerif Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 108
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Claude Conjectures",
+    "size": "30.42px",
+    "weight": "350",
+    "lh": "35.2872px",
+    "ls": "6.084px",
+    "family": "anthropicSerif, \"anthropicSerif Fallback\"",
+    "color": "#faf9f5",
+    "transform": "uppercase",
+    "y": 528
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Fable 5.2 and Mythos 5.2",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1104
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Claude Opus 5.5",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 1599
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Claude Sonnet 5.5",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2033
+   },
+   {
+    "tag": "h2",
+    "text": "Learn moreLearn more",
+    "size": "13px",
+    "weight": "700",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2448
+   },
+   {
+    "tag": "h3",
+    "text": "The Anthropic Institute",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2887
+   },
+   {
+    "tag": "h3",
+    "text": "Claude's Constitution",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2887
+   },
+   {
+    "tag": "h3",
+    "text": "Responsible scaling policy",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2887
+   },
+   {
+    "tag": "h3",
+    "text": "Core views on AI safety",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#141413",
+    "transform": "none",
+    "y": 2887
+   },
+   {
+    "tag": "h3",
+    "text": "Research",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3295
+   },
+   {
+    "tag": "h3",
+    "text": "Policy",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3347
+   },
+   {
+    "tag": "h3",
+    "text": "Commitments",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3399
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3451
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3503
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3555
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3607
+   },
+   {
+    "tag": "h3",
+    "text": "Help and security",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3659
+   },
+   {
+    "tag": "h3",
+    "text": "Terms and policies",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16.83px",
+    "ls": "0.198px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3711
+   },
+   {
+    "tag": "h3",
+    "text": "Our mission",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3843
+   },
+   {
+    "tag": "h3",
+    "text": "Log in",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#faf9f5",
+    "transform": "none",
+    "y": 3975
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Our most capable models for daunting technical work. Claude Fable 5.2 ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 1156
+   },
+   {
+    "tag": "p",
+    "text": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 1631
+   },
+   {
+    "tag": "p",
+    "text": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ f",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#30302e",
+    "transform": "none",
+    "y": 2065
+   },
+   {
+    "tag": "p",
+    "text": "Anthropic is a Public Benefit Corporation. Our mission is the responsi",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "0.13px",
+    "family": "anthropicSans, \"anthropicSans Fallback\"",
+    "color": "#87867f",
+    "transform": "none",
+    "y": 3863
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Claude",
+    "bg": "#f5f4ed",
+    "color": "#3d3d3a",
+    "border": "1px #e8e6dc",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Learn more",
+    "bg": "#faf9f5",
+    "color": "#141413",
+    "border": "1px #faf9f5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 692
+   },
+   {
+    "text": "Try Claude",
+    "bg": "#262624",
+    "color": "#faf9f5",
+    "border": "1px #3d3d3a",
+    "radius": "999999px",
+    "pad": "8px 12px",
+    "h": 28,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 188
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1446
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1881
+   },
+   {
+    "text": "Read announcement",
+    "bg": "#e8e6dc",
+    "color": "#30302e",
+    "border": "1px #dedcd1",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2316
+   },
+   {
+    "text": "Research",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3295
+   },
+   {
+    "text": "Policy",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3347
+   },
+   {
+    "text": "Commitments",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3399
+   },
+   {
+    "text": "Company",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3451
+   },
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3503
+   },
+   {
+    "text": "Models",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3555
+   },
+   {
+    "text": "Solutions",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3607
+   },
+   {
+    "text": "Help and security",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3659
+   },
+   {
+    "text": "Terms and policies",
+    "bg": null,
+    "color": "#87867f",
+    "border": "1px #3d3d3a",
+    "radius": "0px",
+    "pad": "12px 0px",
+    "h": 52,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3711
+   }
+  ]
+ }
+}

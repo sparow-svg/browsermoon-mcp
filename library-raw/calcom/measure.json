@@ -1,0 +1,2914 @@
+{
+ "url": "https://cal.com",
+ "slug": "calcom",
+ "measuredAt": "2026-12-20T17:38:18.060Z",
+ "desktop": {
+  "title": "Cal.com | Scheduling Software for Online Bookings",
+  "lang": "en",
+  "pageHeight": 18227,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--hp-shadow-lift",
+    "0 0 0 1px #0f234b0f, 0 1px 2px #0f234b0a"
+   ],
+   [
+    "--hp-shadow-raised",
+    "inset 0 1px 0 #fff, 0 0 0 1px #0f234b12, 0 1px 2px #0f234b0a"
+   ],
+   [
+    "--hp-shadow-well",
+    "inset 0 1px 3px #0f234b29, inset 0 0 0 1px #0f234b0d, 0 1px 0 #fff"
+   ],
+   [
+    "--hp-shadow-plate",
+    "inset 0 0 0 1px #0f234b0d"
+   ],
+   [
+    "--hp-shadow-print",
+    "0 1px 2px #0000000f, 0 10px 18px -10px #00000038"
+   ],
+   [
+    "--hp-shadow-float",
+    "0 0 0 1px #0f234b0f, 0 2px 6px -2px #0f234b14"
+   ],
+   [
+    "--hp-shadow-print-lift",
+    "0 14px 22px -12px #0003"
+   ],
+   [
+    "--hp-drop-lift",
+    "drop-shadow(0 10px 14px #0000001f)"
+   ],
+   [
+    "--background",
+    "#fff"
+   ],
+   [
+    "--foreground",
+    "#242424"
+   ],
+   [
+    "--card",
+    "#fff"
+   ],
+   [
+    "--card-foreground",
+    "#242424"
+   ],
+   [
+    "--popover",
+    "#fff"
+   ],
+   [
+    "--popover-foreground",
+    "#242424"
+   ],
+   [
+    "--primary",
+    "#242424"
+   ],
+   [
+    "--primary-foreground",
+    "#fff"
+   ],
+   [
+    "--secondary",
+    "#f3f4f6"
+   ],
+   [
+    "--secondary-foreground",
+    "#242424"
+   ],
+   [
+    "--muted",
+    "#f3f4f6"
+   ],
+   [
+    "--muted-foreground",
+    "#676b75"
+   ],
+   [
+    "--accent",
+    "#f3f4f6"
+   ],
+   [
+    "--accent-foreground",
+    "#242424"
+   ],
+   [
+    "--border",
+    "#e5e7eb"
+   ],
+   [
+    "--input",
+    "#e5e7eb"
+   ],
+   [
+    "--ring",
+    "#9ca3af"
+   ],
+   [
+    "--chart-1",
+    "#242424"
+   ],
+   [
+    "--chart-2",
+    "color-mix(in oklab, #242424 60%, #f3f4f6)"
+   ],
+   [
+    "--chart-3",
+    "color-mix(in oklab, #242424 35%, #f3f4f6)"
+   ],
+   [
+    "--chart-4",
+    "color-mix(in oklab, #242424 20%, #f3f4f6)"
+   ],
+   [
+    "--chart-5",
+    "#6a6e78"
+   ],
+   [
+    "--chart-line-primary",
+    "#242424"
+   ],
+   [
+    "--chart-line-secondary",
+    "#6a6e78"
+   ],
+   [
+    "--chart-background",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-foreground-muted",
+    "#6a6e78"
+   ],
+   [
+    "--chart-label",
+    "#6a6e78"
+   ],
+   [
+    "--chart-grid",
+    "color-mix(in oklab, #242424 10%, transparent)"
+   ],
+   [
+    "--chart-crosshair",
+    "color-mix(in oklab, #242424 30%, transparent)"
+   ],
+   [
+    "--chart-brush-border",
+    "color-mix(in oklab, #242424 10%, transparent)"
+   ],
+   [
+    "--chart-tooltip-background",
+    "#fff"
+   ],
+   [
+    "--chart-tooltip-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-tooltip-muted",
+    "#6a6e78"
+   ],
+   [
+    "--chart-indicator-color",
+    "#242424"
+   ],
+   [
+    "--chart-indicator-secondary-color",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-marker-background",
+    "#fff"
+   ],
+   [
+    "--chart-marker-border",
+    "#0f234b12"
+   ],
+   [
+    "--chart-marker-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-marker-badge-background",
+    "#242424"
+   ],
+   [
+    "--chart-marker-badge-foreground",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-segment-background",
+    "color-mix(in oklab, #242424 4%, transparent)"
+   ],
+   [
+    "--chart-segment-line",
+    "color-mix(in oklab, #242424 25%, transparent)"
+   ],
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--page-max",
+    "1320px"
+   ],
+   [
+    "--page-margin",
+    "24px"
+   ],
+   [
+    "--page-gutter",
+    "14px"
+   ],
+   [
+    "--events-card-left",
+    "calc((52% - 440px) / 2 + 20px)"
+   ],
+   [
+    "--discover-card-right",
+    "calc(clamp(85px, 6vw, 110px) - 41px)"
+   ],
+   [
+    "--hp-material",
+    "color-mix(in oklab, #f3f4f6 74%, transparent)"
+   ],
+   [
+    "--hp-mica",
+    "color-mix(in oklab, #f3f4f6 88%, transparent)"
+   ],
+   [
+    "--hp-bar",
+    "color-mix(in oklab, #fff 52%, transparent)"
+   ],
+   [
+    "--hp-shadow-window",
+    "0 0 0 .5px #00000029, 0 1px 2px #0000000f, 0 24px 64px -8px #0f1e3252"
+   ]
+  ],
+  "text": [
+   [
+    "#242424",
+    6184
+   ],
+   [
+    "#ffffff@0.60",
+    1578
+   ],
+   [
+    "#6a6e78",
+    1382
+   ],
+   [
+    "#5f6570",
+    1323
+   ],
+   [
+    "#374151",
+    1285
+   ],
+   [
+    "#858993",
+    941
+   ],
+   [
+    "#676b75",
+    720
+   ],
+   [
+    "#111111",
+    404
+   ],
+   [
+    "#ffffff",
+    267
+   ],
+   [
+    "#ffffff@0.55",
+    101
+   ],
+   [
+    "#292929",
+    98
+   ],
+   [
+    "#0d0d0d",
+    89
+   ],
+   [
+    "#ffffff@0.50",
+    29
+   ],
+   [
+    "#a83a0c",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1189
+   ],
+   [
+    "#f3f4f6",
+    369
+   ],
+   [
+    "#e3dccd",
+    131
+   ],
+   [
+    "#111111",
+    87
+   ],
+   [
+    "#001746@0.04",
+    46
+   ],
+   [
+    "#f2f4f5@0.70",
+    8
+   ],
+   [
+    "#fbfaf7",
+    7
+   ],
+   [
+    "#242424",
+    4
+   ],
+   [
+    "#e5e7eb",
+    3
+   ],
+   [
+    "#f4f4f4@0.72",
+    3
+   ],
+   [
+    "#ce450a@0.10",
+    3
+   ],
+   [
+    "#002244@0.06",
+    2
+   ],
+   [
+    "#ffffff@0.52",
+    1
+   ],
+   [
+    "#dee1e6",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e7eb",
+    26
+   ],
+   [
+    "1px #242424",
+    9
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "1px #0f234b@0.07",
+    1
+   ],
+   [
+    "1px #dee1e6",
+    1
+   ],
+   [
+    "1px #ffffff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "calSans, \"calSans Fallback\", system-ui",
+    13067
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"SF Pro Text\"",
+    1288
+   ],
+   [
+    "ui-monospace, \"SF Mono\", Menlo",
+    94
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2948
+   ],
+   [
+    "17px/400",
+    2150
+   ],
+   [
+    "13px/400",
+    1455
+   ],
+   [
+    "14px/500",
+    1264
+   ],
+   [
+    "15px/400",
+    1135
+   ],
+   [
+    "24px/500",
+    881
+   ],
+   [
+    "40px/700",
+    541
+   ],
+   [
+    "13px/500",
+    499
+   ],
+   [
+    "56px/700",
+    449
+   ],
+   [
+    "20px/700",
+    366
+   ],
+   [
+    "12px/400",
+    335
+   ],
+   [
+    "12px/500",
+    282
+   ],
+   [
+    "24px/700",
+    268
+   ],
+   [
+    "14px/600",
+    240
+   ],
+   [
+    "13px/600",
+    170
+   ],
+   [
+    "15px/500",
+    160
+   ],
+   [
+    "12.5px/400",
+    150
+   ],
+   [
+    "18px/400",
+    139
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    93
+   ],
+   [
+    "8px",
+    92
+   ],
+   [
+    "10px",
+    61
+   ],
+   [
+    "22px",
+    36
+   ],
+   [
+    "14px",
+    33
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "7px",
+    15
+   ],
+   [
+    "6px",
+    15
+   ],
+   [
+    "9px",
+    15
+   ],
+   [
+    "18px",
+    14
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 1",
+    47
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.07) 0",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.05) 0",
+    11
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(229, 231, 235) 0px -",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(222, 225, 230) 0px 0",
+    5
+   ]
+  ],
+  "widths": [
+   [
+    "1320px",
+    17
+   ],
+   [
+    "640px",
+    8
+   ],
+   [
+    "760px",
+    5
+   ],
+   [
+    "980px",
+    1
+   ],
+   [
+    "1224px",
+    1
+   ],
+   [
+    "1040px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "168px/96px",
+   "0px/128px",
+   "32px/32px",
+   "128px/128px",
+   "0px/0px",
+   "128px/128px",
+   "0px/0px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#f4f4f4@0.72",
+   "blur": "blur(12px)",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where people Intro call30m 6:00 PM 6:00 PM Booked 12:30 AM 12:30 PM fi",
+    "size": "80px",
+    "weight": "700",
+    "lh": "86.4px",
+    "ls": "-0.8px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 300
+   },
+   {
+    "tag": "h4",
+    "text": "Get Rickrolled",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1019
+   },
+   {
+    "tag": "h2",
+    "text": "Finding a time took a week of emails. Now it's one link.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2026
+   },
+   {
+    "tag": "h2",
+    "text": "One assistant, wherever you ask.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2991
+   },
+   {
+    "tag": "h2",
+    "text": "Bookings since September",
+    "size": "14px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#242424",
+    "transform": "none",
+    "y": 3377
+   },
+   {
+    "tag": "h2",
+    "text": "One calendar for every way people meet.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4171
+   },
+   {
+    "tag": "h3",
+    "text": "Booking pages",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4621
+   },
+   {
+    "tag": "h3",
+    "text": "Routing",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4621
+   },
+   {
+    "tag": "h3",
+    "text": "Round robin",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5005
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5005
+   },
+   {
+    "tag": "h3",
+    "text": "Embeds and API v2",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5389
+   },
+   {
+    "tag": "h3",
+    "text": "Cal Video",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5389
+   },
+   {
+    "tag": "h2",
+    "text": "All your key tools in sync with your meetings.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5793
+   },
+   {
+    "tag": "h2",
+    "text": "Give your agents a calendar.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 7336
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams that meet at scale.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 8210
+   },
+   {
+    "tag": "h3",
+    "text": "DeelDeel runs its entire company on Cal.com, from sales to support.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 8443
+   },
+   {
+    "tag": "h3",
+    "text": "Retell AIRetell AI powers millions of AI phone calls on Cal.com's API.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 9140
+   },
+   {
+    "tag": "h3",
+    "text": "StoryblokStoryblok balances demo bookings across 40+ countries.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 9232
+   },
+   {
+    "tag": "h3",
+    "text": "KiaoraKiaora runs mission-critical healthcare scheduling across states",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 9324
+   },
+   {
+    "tag": "h2",
+    "text": "See why our users love Cal.com.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 9980
+   },
+   {
+    "tag": "h2",
+    "text": "Hosting more than a meeting? Events takes the whole room.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 11583
+   },
+   {
+    "tag": "h2",
+    "text": "Open time on your calendar? Discover shows it to people nearby.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 12818
+   },
+   {
+    "tag": "h3",
+    "text": "ND Skinlab",
+    "size": "15px",
+    "weight": "600",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 13727
+   },
+   {
+    "tag": "h3",
+    "text": "ASMISKIN Studio",
+    "size": "15px",
+    "weight": "600",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 13736
+   },
+   {
+    "tag": "h2",
+    "text": "Scheduling the whole company actually adopts.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 14295
+   },
+   {
+    "tag": "h3",
+    "text": "From $500M to $1.5B+ ARR",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 14514
+   },
+   {
+    "tag": "h3",
+    "text": "10M+ calls handled per month",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 14627
+   },
+   {
+    "tag": "h3",
+    "text": "50% more demo efficiency",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 14765
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15146
+   },
+   {
+    "tag": "h3",
+    "text": "What is Cal.com and how does it work as a scheduling app?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15170
+   },
+   {
+    "tag": "h3",
+    "text": "What makes Cal.com different from other scheduling apps?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15258
+   },
+   {
+    "tag": "h3",
+    "text": "How much does Cal.com cost and what's included in each plan?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15346
+   },
+   {
+    "tag": "h3",
+    "text": "What are Cal.com's pricing plans, and is it good scheduling software f",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15450
+   },
+   {
+    "tag": "h3",
+    "text": "Can Cal.com be used as scheduling software for Healthcare, Sales, Supp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15554
+   },
+   {
+    "tag": "h2",
+    "text": "Scheduling for absolutely everyone.",
+    "size": "80px",
+    "weight": "700",
+    "lh": "76px",
+    "ls": "-0.8px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15968
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Sign up with email. No credit card required. For Agents: Read cal.com/",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#676b75",
+    "transform": "none",
+    "y": 633
+   },
+   {
+    "tag": "p",
+    "text": "Book me and I will never give you up. Cal will never let you down. Cal",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#5f6570",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "p",
+    "text": "Deel spends 35% less time scheduling across support, sales and ops, an",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#374151",
+    "transform": "none",
+    "y": 2524
+   },
+   {
+    "tag": "p",
+    "text": "Intro call is ready: cal.com/acme/intro. It only offers times all four",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2595
+   },
+   {
+    "tag": "p",
+    "text": "Yes. Clara picked Thursday at 10:00, and it's in all four calendars.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2563
+   },
+   {
+    "tag": "p",
+    "text": "Ask Cal.ai about your bookings in Slack, on your Mac, in the web app, ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32.4px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#858993",
+    "transform": "none",
+    "y": 2935
+   },
+   {
+    "tag": "p",
+    "text": "You had 164 bookings in the last 9 weeks, 18% more than the 9 weeks be",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#242424",
+    "transform": "none",
+    "y": 3219
+   },
+   {
+    "tag": "p",
+    "text": "Connects to Slack, Salesforce, and 100+ more. Bookings show up where y",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32.4px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#858993",
+    "transform": "none",
+    "y": 5935
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 22
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "14px",
+    "pad": "0px 15px",
+    "h": 64,
+    "size": "20px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 553
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "14px",
+    "pad": "0px 15px",
+    "h": 64,
+    "size": "20px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 553
+   },
+   {
+    "text": "Try Cal.ai",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 3089
+   },
+   {
+    "text": "Get Cal Desktop",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3089
+   },
+   {
+    "text": "Web app",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3185
+   },
+   {
+    "text": "Get started",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 6024
+   },
+   {
+    "text": "Explore apps",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6024
+   },
+   {
+    "text": "Read the API docs",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 7878
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7878
+   },
+   {
+    "text": "Read stories",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 8351
+   },
+   {
+    "text": "Read the story",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 9023
+   },
+   {
+    "text": "Show more",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 11235
+   },
+   {
+    "text": "Host an event",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 11854
+   },
+   {
+    "text": "Cal.com Discover",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12762
+   },
+   {
+    "text": "List your service",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 13115
+   },
+   {
+    "text": "Explore Discover",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 13115
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 14625
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 14625
+   },
+   {
+    "text": "DeelFrom $500M to $1.5B+ ARR",
+    "bg": "#fbfaf7",
+    "color": "#292929",
+    "border": null,
+    "radius": "3px",
+    "pad": "12px 12px",
+    "h": 287,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 14304
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 15400
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 15400
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "20px",
+    "pad": "20px 36px",
+    "h": 72,
+    "size": "32px",
+    "weight": "700",
+    "shadow": null,
+    "y": 16270
+   },
+   {
+    "text": "All systems operational",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff@0.60",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17005
+   },
+   {
+    "text": "English",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff@0.85",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17061
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(15, 15, 15)",
+ "mobile": {
+  "title": "Cal.com | Scheduling Software for Online Bookings",
+  "lang": "en",
+  "pageHeight": 22908,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--hp-shadow-lift",
+    "0 0 0 1px #0f234b0f, 0 1px 2px #0f234b0a"
+   ],
+   [
+    "--hp-shadow-raised",
+    "inset 0 1px 0 #fff, 0 0 0 1px #0f234b12, 0 1px 2px #0f234b0a"
+   ],
+   [
+    "--hp-shadow-well",
+    "inset 0 1px 3px #0f234b29, inset 0 0 0 1px #0f234b0d, 0 1px 0 #fff"
+   ],
+   [
+    "--hp-shadow-plate",
+    "inset 0 0 0 1px #0f234b0d"
+   ],
+   [
+    "--hp-shadow-print",
+    "0 1px 2px #0000000f, 0 10px 18px -10px #00000038"
+   ],
+   [
+    "--hp-shadow-float",
+    "0 0 0 1px #0f234b0f, 0 2px 6px -2px #0f234b14"
+   ],
+   [
+    "--hp-shadow-print-lift",
+    "0 14px 22px -12px #0003"
+   ],
+   [
+    "--hp-drop-lift",
+    "drop-shadow(0 10px 14px #0000001f)"
+   ],
+   [
+    "--background",
+    "#fff"
+   ],
+   [
+    "--foreground",
+    "#242424"
+   ],
+   [
+    "--card",
+    "#fff"
+   ],
+   [
+    "--card-foreground",
+    "#242424"
+   ],
+   [
+    "--popover",
+    "#fff"
+   ],
+   [
+    "--popover-foreground",
+    "#242424"
+   ],
+   [
+    "--primary",
+    "#242424"
+   ],
+   [
+    "--primary-foreground",
+    "#fff"
+   ],
+   [
+    "--secondary",
+    "#f3f4f6"
+   ],
+   [
+    "--secondary-foreground",
+    "#242424"
+   ],
+   [
+    "--muted",
+    "#f3f4f6"
+   ],
+   [
+    "--muted-foreground",
+    "#676b75"
+   ],
+   [
+    "--accent",
+    "#f3f4f6"
+   ],
+   [
+    "--accent-foreground",
+    "#242424"
+   ],
+   [
+    "--border",
+    "#e5e7eb"
+   ],
+   [
+    "--input",
+    "#e5e7eb"
+   ],
+   [
+    "--ring",
+    "#9ca3af"
+   ],
+   [
+    "--chart-1",
+    "#242424"
+   ],
+   [
+    "--chart-2",
+    "color-mix(in oklab, #242424 60%, #f3f4f6)"
+   ],
+   [
+    "--chart-3",
+    "color-mix(in oklab, #242424 35%, #f3f4f6)"
+   ],
+   [
+    "--chart-4",
+    "color-mix(in oklab, #242424 20%, #f3f4f6)"
+   ],
+   [
+    "--chart-5",
+    "#6a6e78"
+   ],
+   [
+    "--chart-line-primary",
+    "#242424"
+   ],
+   [
+    "--chart-line-secondary",
+    "#6a6e78"
+   ],
+   [
+    "--chart-background",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-foreground-muted",
+    "#6a6e78"
+   ],
+   [
+    "--chart-label",
+    "#6a6e78"
+   ],
+   [
+    "--chart-grid",
+    "color-mix(in oklab, #242424 10%, transparent)"
+   ],
+   [
+    "--chart-crosshair",
+    "color-mix(in oklab, #242424 30%, transparent)"
+   ],
+   [
+    "--chart-brush-border",
+    "color-mix(in oklab, #242424 10%, transparent)"
+   ],
+   [
+    "--chart-tooltip-background",
+    "#fff"
+   ],
+   [
+    "--chart-tooltip-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-tooltip-muted",
+    "#6a6e78"
+   ],
+   [
+    "--chart-indicator-color",
+    "#242424"
+   ],
+   [
+    "--chart-indicator-secondary-color",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-marker-background",
+    "#fff"
+   ],
+   [
+    "--chart-marker-border",
+    "#0f234b12"
+   ],
+   [
+    "--chart-marker-foreground",
+    "#242424"
+   ],
+   [
+    "--chart-marker-badge-background",
+    "#242424"
+   ],
+   [
+    "--chart-marker-badge-foreground",
+    "#f3f4f6"
+   ],
+   [
+    "--chart-segment-background",
+    "color-mix(in oklab, #242424 4%, transparent)"
+   ],
+   [
+    "--chart-segment-line",
+    "color-mix(in oklab, #242424 25%, transparent)"
+   ],
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--page-max",
+    "1320px"
+   ],
+   [
+    "--page-margin",
+    "8px"
+   ],
+   [
+    "--page-gutter",
+    "14px"
+   ],
+   [
+    "--events-card-left",
+    "calc((52% - 440px) / 2 + 20px)"
+   ],
+   [
+    "--discover-card-right",
+    "calc(clamp(85px, 6vw, 110px) - 41px)"
+   ],
+   [
+    "--hp-material",
+    "color-mix(in oklab, #f3f4f6 74%, transparent)"
+   ],
+   [
+    "--hp-mica",
+    "color-mix(in oklab, #f3f4f6 88%, transparent)"
+   ],
+   [
+    "--hp-bar",
+    "color-mix(in oklab, #fff 52%, transparent)"
+   ],
+   [
+    "--hp-shadow-window",
+    "0 0 0 .5px #00000029, 0 1px 2px #0000000f, 0 24px 64px -8px #0f1e3252"
+   ]
+  ],
+  "text": [
+   [
+    "#242424",
+    4808
+   ],
+   [
+    "#6a6e78",
+    2210
+   ],
+   [
+    "#ffffff@0.60",
+    1578
+   ],
+   [
+    "#5f6570",
+    1109
+   ],
+   [
+    "#374151",
+    931
+   ],
+   [
+    "#676b75",
+    611
+   ],
+   [
+    "#111111",
+    388
+   ],
+   [
+    "#ffffff",
+    267
+   ],
+   [
+    "#ffffff@0.55",
+    101
+   ],
+   [
+    "#292929",
+    98
+   ],
+   [
+    "#0d0d0d",
+    77
+   ],
+   [
+    "#858993",
+    60
+   ],
+   [
+    "#ffffff@0.50",
+    29
+   ],
+   [
+    "#a83a0c",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1225
+   ],
+   [
+    "#f3f4f6",
+    364
+   ],
+   [
+    "#111111",
+    158
+   ],
+   [
+    "#e3dccd",
+    78
+   ],
+   [
+    "#001746@0.04",
+    57
+   ],
+   [
+    "#fbfaf7",
+    14
+   ],
+   [
+    "#f2f4f5@0.70",
+    14
+   ],
+   [
+    "#242424",
+    10
+   ],
+   [
+    "#ce450a@0.10",
+    5
+   ],
+   [
+    "#e5e7eb",
+    5
+   ],
+   [
+    "#f4f4f4@0.72",
+    3
+   ],
+   [
+    "#f4f4f4",
+    2
+   ],
+   [
+    "#ffffff@0.06",
+    2
+   ],
+   [
+    "#dee1e6",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e7eb",
+    28
+   ],
+   [
+    "1px #242424",
+    9
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #0f234b@0.07",
+    1
+   ],
+   [
+    "1px #dee1e6",
+    1
+   ],
+   [
+    "1px #ffffff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "calSans, \"calSans Fallback\", system-ui",
+    11636
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"SF Pro Text\"",
+    627
+   ],
+   [
+    "ui-monospace, \"SF Mono\", Menlo",
+    94
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2836
+   ],
+   [
+    "13px/400",
+    1327
+   ],
+   [
+    "17px/400",
+    1148
+   ],
+   [
+    "15px/400",
+    1135
+   ],
+   [
+    "14px/500",
+    1005
+   ],
+   [
+    "19px/500",
+    957
+   ],
+   [
+    "26px/700",
+    561
+   ],
+   [
+    "13px/500",
+    524
+   ],
+   [
+    "34px/700",
+    449
+   ],
+   [
+    "17px/700",
+    438
+   ],
+   [
+    "18px/700",
+    268
+   ],
+   [
+    "14px/600",
+    236
+   ],
+   [
+    "12px/400",
+    204
+   ],
+   [
+    "13px/600",
+    170
+   ],
+   [
+    "12px/500",
+    154
+   ],
+   [
+    "18px/400",
+    139
+   ],
+   [
+    "15px/500",
+    136
+   ],
+   [
+    "19px/700",
+    86
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    88
+   ],
+   [
+    "3.35544e+07px",
+    81
+   ],
+   [
+    "10px",
+    46
+   ],
+   [
+    "14px",
+    31
+   ],
+   [
+    "22px",
+    24
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "20px",
+    18
+   ],
+   [
+    "9px",
+    15
+   ],
+   [
+    "8.57143px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 1",
+    45
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(229, 231, 235) 0px 0",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.07) 0",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.05) 0",
+    11
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.06) 0",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 35, 75, 0.16) 0",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1320px",
+    17
+   ],
+   [
+    "640px",
+    8
+   ],
+   [
+    "760px",
+    5
+   ],
+   [
+    "980px",
+    1
+   ],
+   [
+    "1224px",
+    1
+   ],
+   [
+    "1040px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "112px/96px",
+   "0px/72px",
+   "32px/32px",
+   "72px/72px",
+   "0px/0px",
+   "72px/72px",
+   "0px/0px",
+   "72px/72px",
+   "72px/72px",
+   "72px/72px",
+   "72px/72px",
+   "72px/72px",
+   "72px/72px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#f4f4f4@0.72",
+   "blur": "blur(12px)",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where people Intro call30m 6:00 PM 6:00 PM Booked 12:30 AM 12:30 PM fi",
+    "size": "42px",
+    "weight": "700",
+    "lh": "45.36px",
+    "ls": "-0.42px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 238
+   },
+   {
+    "tag": "h4",
+    "text": "Get Rickrolled",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 981
+   },
+   {
+    "tag": "h2",
+    "text": "Finding a time took a week of emails. Now it's one link.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2004
+   },
+   {
+    "tag": "h2",
+    "text": "One assistant, wherever you ask.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2978
+   },
+   {
+    "tag": "h2",
+    "text": "Bookings since September",
+    "size": "14px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#242424",
+    "transform": "none",
+    "y": 3534
+   },
+   {
+    "tag": "h2",
+    "text": "One calendar for every way people meet.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4208
+   },
+   {
+    "tag": "h3",
+    "text": "Booking pages",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4631
+   },
+   {
+    "tag": "h3",
+    "text": "Routing",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 4979
+   },
+   {
+    "tag": "h3",
+    "text": "Round robin",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5347
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 5715
+   },
+   {
+    "tag": "h3",
+    "text": "Embeds and API v2",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 6226
+   },
+   {
+    "tag": "h3",
+    "text": "Cal Video",
+    "size": "17px",
+    "weight": "700",
+    "lh": "22.1px",
+    "ls": "-0.17px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 6594
+   },
+   {
+    "tag": "h2",
+    "text": "All your key tools in sync with your meetings.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 6886
+   },
+   {
+    "tag": "h2",
+    "text": "Give your agents a calendar.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 8804
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams that meet at scale.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 10281
+   },
+   {
+    "tag": "h3",
+    "text": "DeelDeel runs its entire company on Cal.com, from sales to support.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 10452
+   },
+   {
+    "tag": "h3",
+    "text": "Retell AIRetell AI powers millions of AI phone calls on Cal.com's API.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 10893
+   },
+   {
+    "tag": "h3",
+    "text": "StoryblokStoryblok balances demo bookings across 40+ countries.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 11006
+   },
+   {
+    "tag": "h3",
+    "text": "KiaoraKiaora runs mission-critical healthcare scheduling across states",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 11119
+   },
+   {
+    "tag": "h2",
+    "text": "See why our users love Cal.com.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 11684
+   },
+   {
+    "tag": "h2",
+    "text": "Hosting more than a meeting? Events takes the whole room.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 13719
+   },
+   {
+    "tag": "h2",
+    "text": "Open time on your calendar? Discover shows it to people nearby.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 15158
+   },
+   {
+    "tag": "h3",
+    "text": "ND Skinlab",
+    "size": "15px",
+    "weight": "600",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 16139
+   },
+   {
+    "tag": "h3",
+    "text": "ASMISKIN Studio",
+    "size": "15px",
+    "weight": "600",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 16187
+   },
+   {
+    "tag": "h2",
+    "text": "Scheduling the whole company actually adopts.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 16230
+   },
+   {
+    "tag": "h3",
+    "text": "From $500M to $1.5B+ ARR",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 17051
+   },
+   {
+    "tag": "h3",
+    "text": "10M+ calls handled per month",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 17163
+   },
+   {
+    "tag": "h3",
+    "text": "50% more demo efficiency",
+    "size": "19px",
+    "weight": "500",
+    "lh": "24.32px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#292929",
+    "transform": "none",
+    "y": 17300
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "35.7px",
+    "ls": "-0.34px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 17563
+   },
+   {
+    "tag": "h3",
+    "text": "What is Cal.com and how does it work as a scheduling app?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 17826
+   },
+   {
+    "tag": "h3",
+    "text": "What makes Cal.com different from other scheduling apps?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 17914
+   },
+   {
+    "tag": "h3",
+    "text": "How much does Cal.com cost and what's included in each plan?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 18002
+   },
+   {
+    "tag": "h3",
+    "text": "What are Cal.com's pricing plans, and is it good scheduling software f",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 18113
+   },
+   {
+    "tag": "h3",
+    "text": "Can Cal.com be used as scheduling software for Healthcare, Sales, Supp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 18223
+   },
+   {
+    "tag": "h2",
+    "text": "Scheduling for absolutely everyone.",
+    "size": "44px",
+    "weight": "700",
+    "lh": "41.8px",
+    "ls": "-0.44px",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 18567
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Sign up with email. No credit card required. For Agents: Read cal.com/",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#676b75",
+    "transform": "none",
+    "y": 614
+   },
+   {
+    "tag": "p",
+    "text": "Intro call is ready: cal.com/acme/intro. It only offers times all four",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2680
+   },
+   {
+    "tag": "p",
+    "text": "Yes. Clara picked Thursday at 10:00, and it's in all four calendars.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#242424",
+    "transform": "none",
+    "y": 2648
+   },
+   {
+    "tag": "p",
+    "text": "Ask Cal.ai about your bookings in Slack, on your Mac, in the web app, ",
+    "size": "19px",
+    "weight": "500",
+    "lh": "25.65px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#6a6e78",
+    "transform": "none",
+    "y": 3074
+   },
+   {
+    "tag": "p",
+    "text": "You had 164 bookings in the last 9 weeks, 18% more than the 9 weeks be",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#242424",
+    "transform": "none",
+    "y": 3336
+   },
+   {
+    "tag": "p",
+    "text": "Connects to Slack, Salesforce, and 100+ more. Bookings show up where y",
+    "size": "19px",
+    "weight": "500",
+    "lh": "25.65px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#6a6e78",
+    "transform": "none",
+    "y": 7017
+   },
+   {
+    "tag": "p",
+    "text": "Voice agents, chat agents, your own copilot. Connect any of them to mc",
+    "size": "19px",
+    "weight": "500",
+    "lh": "25.65px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#6a6e78",
+    "transform": "none",
+    "y": 8899
+   },
+   {
+    "tag": "p",
+    "text": "Built with Attribute-based routing, Round-robin, Routing forms, Workfl",
+    "size": "14px",
+    "weight": "500",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "calSans, \"calSans Fallback\"",
+    "color": "#6a6e78",
+    "transform": "none",
+    "y": 10794
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 22
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "14px",
+    "pad": "0px 15px",
+    "h": 56,
+    "size": "18px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 470
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "14px",
+    "pad": "0px 15px",
+    "h": 56,
+    "size": "18px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 542
+   },
+   {
+    "text": "Try Cal.ai",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 3251
+   },
+   {
+    "text": "Get Cal Desktop",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3251
+   },
+   {
+    "text": "Web app",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "13px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3331
+   },
+   {
+    "text": "Get started",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 7118
+   },
+   {
+    "text": "Explore apps",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7118
+   },
+   {
+    "text": "Read the API docs",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 9363
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 9363
+   },
+   {
+    "text": "Read stories",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 10376
+   },
+   {
+    "text": "Read the story",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 10746
+   },
+   {
+    "text": "Show more",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 13483
+   },
+   {
+    "text": "Host an event",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 14021
+   },
+   {
+    "text": "Cal.com Discover",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "8px",
+    "pad": "4px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15102
+   },
+   {
+    "text": "List your service",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 15434
+   },
+   {
+    "text": "Explore Discover",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 15434
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 16495
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 16495
+   },
+   {
+    "text": "DeelFrom $500M to $1.5B+ ARR",
+    "bg": "#fbfaf7",
+    "color": "#292929",
+    "border": null,
+    "radius": "3px",
+    "pad": "12px 12px",
+    "h": 239,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 16888
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": "1px #242424",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, ",
+    "y": 17758
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#242424",
+    "border": "1px #e5e7eb",
+    "radius": "12px",
+    "pad": "1px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 17758
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#242424",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "16px 28px",
+    "h": 58,
+    "size": "26px",
+    "weight": "700",
+    "shadow": null,
+    "y": 18895
+   },
+   {
+    "text": "All systems operational",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff@0.60",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 19530
+   },
+   {
+    "text": "English",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff@0.85",
+    "border": null,
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 19586
+   }
+  ]
+ }
+}

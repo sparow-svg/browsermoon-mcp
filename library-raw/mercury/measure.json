@@ -1,0 +1,1403 @@
+{
+ "url": "https://mercury.com",
+ "slug": "mercury",
+ "measuredAt": "2026-12-20T17:40:42.603Z",
+ "desktop": {
+  "title": "Online Business Banking For Startups, Small Businesses & Scaling Companies",
+  "lang": "en",
+  "pageHeight": 11804,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--theme-transition-duration",
+    ".5s"
+   ],
+   [
+    "--theme-transition-ease",
+    "cubic-bezier(0, 0, .6, 1)"
+   ],
+   [
+    "--entrance-offset",
+    "50px"
+   ],
+   [
+    "--ama-enter-blur",
+    "calc(2 / 15 * 1em)"
+   ]
+  ],
+  "text": [
+   [
+    "#ededf3",
+    8040
+   ],
+   [
+    "#c3c3cc",
+    3100
+   ],
+   [
+    "#f4f5f9",
+    134
+   ],
+   [
+    "#ffffff",
+    36
+   ]
+  ],
+  "bg": [
+   [
+    "#171721",
+    1273
+   ],
+   [
+    "#1e1e2a",
+    43
+   ],
+   [
+    "#afb2ce@0.20",
+    2
+   ],
+   [
+    "#9cb4e8@0.20",
+    1
+   ],
+   [
+    "#5266eb",
+    1
+   ],
+   [
+    "#707393@0.10",
+    0
+   ],
+   [
+    "#ededf3",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #afb2ce@0.36",
+    10
+   ],
+   [
+    "1px #707393@0.22",
+    4
+   ],
+   [
+    "1px #70707d",
+    4
+   ],
+   [
+    "1px #ededf3",
+    3
+   ],
+   [
+    "1px #c3c3cc",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "arcadia, \"arcadia Fallback\"",
+    10314
+   ],
+   [
+    "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    1023
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    5163
+   ],
+   [
+    "16px/400",
+    1462
+   ],
+   [
+    "18px/360",
+    1414
+   ],
+   [
+    "16px/420",
+    717
+   ],
+   [
+    "12px/700",
+    577
+   ],
+   [
+    "18px/480",
+    355
+   ],
+   [
+    "16px/480",
+    292
+   ],
+   [
+    "12px/480",
+    200
+   ],
+   [
+    "42px/480",
+    167
+   ],
+   [
+    "32px/480",
+    165
+   ],
+   [
+    "28px/480",
+    153
+   ],
+   [
+    "24px/480",
+    149
+   ],
+   [
+    "21.008px/480",
+    149
+   ],
+   [
+    "28px/360",
+    147
+   ],
+   [
+    "21.008px/360",
+    118
+   ],
+   [
+    "14px/420",
+    64
+   ],
+   [
+    "120px/500",
+    27
+   ],
+   [
+    "65.344px/480",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    108
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "3.35544e+07px",
+    12
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "8px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1952px",
+    23
+   ],
+   [
+    "608px",
+    10
+   ],
+   [
+    "1376px",
+    4
+   ],
+   [
+    "1320px",
+    3
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Radically different banking",
+    "size": "120px",
+    "weight": "500",
+    "lh": "108px",
+    "ls": "normal",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 220
+   },
+   {
+    "tag": "h3",
+    "text": "Business banking & more",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1252
+   },
+   {
+    "tag": "h3",
+    "text": "Cards & expense management",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1386
+   },
+   {
+    "tag": "h3",
+    "text": "Payments & invoicing",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1432
+   },
+   {
+    "tag": "h3",
+    "text": "Accounting",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1479
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by 450K+ of the most ambitious entrepreneurs on the planet",
+    "size": "42px",
+    "weight": "480",
+    "lh": "48.3px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 1956
+   },
+   {
+    "tag": "h3",
+    "text": "Apply online in 10 minutes",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4911
+   },
+   {
+    "tag": "h3",
+    "text": "Get a credit card instantly",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5022
+   },
+   {
+    "tag": "h3",
+    "text": "Tackle banking tasks in seconds",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5069
+   },
+   {
+    "tag": "h3",
+    "text": "Send no-fee USD payments around the globe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5577
+   },
+   {
+    "tag": "h3",
+    "text": "Earn 1.5% cashback on credit spend",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5734
+   },
+   {
+    "tag": "h3",
+    "text": "Earn up to 4.47% yield with Mercury Treasury",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5781
+   },
+   {
+    "tag": "h2",
+    "text": "You’re creating something to stand the test of time. So are we.",
+    "size": "42px",
+    "weight": "480",
+    "lh": "48.3px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 7024
+   },
+   {
+    "tag": "h2",
+    "text": "$1B in annualized revenue and 4+ years profitable",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 8474
+   },
+   {
+    "tag": "h2",
+    "text": "Building banking for the agentic era",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 8474
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury hits $5.2B valuation",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 8474
+   },
+   {
+    "tag": "h2",
+    "text": "Banking – redesigned from the ground up.",
+    "size": "42px",
+    "weight": "480",
+    "lh": "48.3px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 8839
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury for business",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 9119
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury for personal",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 9119
+   },
+   {
+    "tag": "h2",
+    "text": "Disclaimers and footnotes",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.24px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 10522
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "12px",
+    "weight": "480",
+    "lh": "16.8px",
+    "ls": "0.24px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 839
+   },
+   {
+    "tag": "p",
+    "text": "You build the company.Your banking handles payroll, cards, books, and ",
+    "size": "21.008px",
+    "weight": "360",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 462
+   },
+   {
+    "tag": "p",
+    "text": "Mercury will occasionally send you emails with offers, news, and promo",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.24px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#f4f5f9",
+    "transform": "none",
+    "y": 622
+   },
+   {
+    "tag": "p",
+    "text": "Stop losing money to fees. Start using it to fuel your growth.",
+    "size": "24px",
+    "weight": "480",
+    "lh": "28.8px",
+    "ls": "0.48px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 5228
+   },
+   {
+    "tag": "p",
+    "text": "For $0/month, get started with business banking that helps you accompl",
+    "size": "18px",
+    "weight": "360",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#c3c3cc",
+    "transform": "none",
+    "y": 9161
+   },
+   {
+    "tag": "p",
+    "text": "Level up your personal finances with 3.75% APY on your savings account",
+    "size": "18px",
+    "weight": "360",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#c3c3cc",
+    "transform": "none",
+    "y": 9161
+   },
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.24px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 10522
+   },
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.24px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 10575
+   }
+  ],
+  "btns": [
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "420",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 556
+   },
+   {
+    "text": "Launch demo",
+    "bg": "#afb2ce@0.20",
+    "color": "#ededf3",
+    "border": "1px #afb2ce@0.36",
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 556
+   },
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 8975
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 8975
+   },
+   {
+    "text": "Explore demo",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 9274
+   },
+   {
+    "text": "Learn more",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 9274
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Online Business Banking For Startups, Small Businesses & Scaling Companies",
+  "lang": "en",
+  "pageHeight": 15270,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--theme-transition-duration",
+    ".5s"
+   ],
+   [
+    "--theme-transition-ease",
+    "cubic-bezier(0, 0, .6, 1)"
+   ],
+   [
+    "--entrance-offset",
+    "50px"
+   ],
+   [
+    "--ama-enter-blur",
+    "calc(2 / 15 * 1em)"
+   ]
+  ],
+  "text": [
+   [
+    "#ededf3",
+    8073
+   ],
+   [
+    "#c3c3cc",
+    3100
+   ],
+   [
+    "#f4f5f9",
+    134
+   ],
+   [
+    "#ffffff",
+    36
+   ]
+  ],
+  "bg": [
+   [
+    "#171721",
+    1418
+   ],
+   [
+    "#272735",
+    112
+   ],
+   [
+    "#1e1e2a",
+    90
+   ],
+   [
+    "#9cb4e8@0.20",
+    5
+   ],
+   [
+    "#282832@0.30",
+    5
+   ],
+   [
+    "#afb2ce@0.20",
+    5
+   ],
+   [
+    "#5266eb",
+    3
+   ],
+   [
+    "#707393@0.10",
+    1
+   ],
+   [
+    "#ededf3",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #afb2ce@0.36",
+    17
+   ],
+   [
+    "1px #70707d",
+    10
+   ],
+   [
+    "1px #707393@0.22",
+    3
+   ],
+   [
+    "1px #ededf3",
+    3
+   ],
+   [
+    "1px #c3c3cc",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "arcadia, \"arcadia Fallback\"",
+    10398
+   ],
+   [
+    "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    945
+   ]
+  ],
+  "sizes": [
+   [
+    "10px/400",
+    5163
+   ],
+   [
+    "14px/360",
+    1414
+   ],
+   [
+    "14px/400",
+    1288
+   ],
+   [
+    "16px/420",
+    777
+   ],
+   [
+    "14px/480",
+    647
+   ],
+   [
+    "10px/700",
+    577
+   ],
+   [
+    "21.008px/480",
+    302
+   ],
+   [
+    "10px/480",
+    200
+   ],
+   [
+    "28px/480",
+    194
+   ],
+   [
+    "16px/400",
+    174
+   ],
+   [
+    "24px/480",
+    165
+   ],
+   [
+    "21.008px/360",
+    147
+   ],
+   [
+    "16px/360",
+    124
+   ],
+   [
+    "18px/480",
+    119
+   ],
+   [
+    "16px/480",
+    30
+   ],
+   [
+    "36px/480",
+    18
+   ],
+   [
+    "14px/420",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    115
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "3.35544e+07px",
+    16
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "32px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 28, 35, 0.02) 0",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1952px",
+    23
+   ],
+   [
+    "608px",
+    10
+   ],
+   [
+    "1376px",
+    4
+   ],
+   [
+    "1320px",
+    3
+   ],
+   [
+    "688px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Radically different banking",
+    "size": "28px",
+    "weight": "480",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 128
+   },
+   {
+    "tag": "h3",
+    "text": "Business banking & more",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1185
+   },
+   {
+    "tag": "h3",
+    "text": "Cards & expense management",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1526
+   },
+   {
+    "tag": "h3",
+    "text": "Payments & invoicing",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1571
+   },
+   {
+    "tag": "h3",
+    "text": "Accounting",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1616
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by 450K+ of the most ambitious entrepreneurs on the planet",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 1812
+   },
+   {
+    "tag": "h3",
+    "text": "Apply online in 10 minutes",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4754
+   },
+   {
+    "tag": "h3",
+    "text": "Get a credit card instantly",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5200
+   },
+   {
+    "tag": "h3",
+    "text": "Tackle banking tasks in seconds",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5245
+   },
+   {
+    "tag": "h3",
+    "text": "Send no-fee USD payments around the globe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5436
+   },
+   {
+    "tag": "h3",
+    "text": "Earn 1.5% cashback on credit spend",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5923
+   },
+   {
+    "tag": "h3",
+    "text": "Earn up to 4.47% yield with Mercury Treasury",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5968
+   },
+   {
+    "tag": "h2",
+    "text": "You’re creating something to stand the test of time. So are we.",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 7589
+   },
+   {
+    "tag": "h2",
+    "text": "$1B in annualized revenue and 4+ years profitable",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 10256
+   },
+   {
+    "tag": "h2",
+    "text": "Building banking for the agentic era",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 10665
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury hits $5.2B valuation",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 11074
+   },
+   {
+    "tag": "h2",
+    "text": "Banking – redesigned from the ground up.",
+    "size": "28px",
+    "weight": "480",
+    "lh": "33.6px",
+    "ls": "0.42px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 11299
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury for business",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 11510
+   },
+   {
+    "tag": "h2",
+    "text": "Mercury for personal",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 11736
+   },
+   {
+    "tag": "h2",
+    "text": "Disclaimers and footnotes",
+    "size": "10px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 13628
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Mercury will occasionally send you emails with offers, news, and promo",
+    "size": "10px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#f4f5f9",
+    "transform": "none",
+    "y": 356
+   },
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "10px",
+    "weight": "480",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 766
+   },
+   {
+    "tag": "p",
+    "text": "Stop losing money to fees. Start using it to fuel your growth.",
+    "size": "21.008px",
+    "weight": "480",
+    "lh": "25.2096px",
+    "ls": "0.42016px",
+    "family": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 5369
+   },
+   {
+    "tag": "p",
+    "text": "For $0/month, get started with business banking that helps you accompl",
+    "size": "14px",
+    "weight": "360",
+    "lh": "18.9px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#c3c3cc",
+    "transform": "none",
+    "y": 11544
+   },
+   {
+    "tag": "p",
+    "text": "Level up your personal finances with 3.75% APY on your savings account",
+    "size": "14px",
+    "weight": "360",
+    "lh": "18.9px",
+    "ls": "normal",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#c3c3cc",
+    "transform": "none",
+    "y": 11770
+   },
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "10px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 13706
+   },
+   {
+    "tag": "p",
+    "text": "Mercury is a fintech company, not an FDIC-insured bank. Banking servic",
+    "size": "10px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 13782
+   },
+   {
+    "tag": "p",
+    "text": "The yield reflects a Mercury Treasury portfolio for a hypothetical com",
+    "size": "10px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "0.3px",
+    "family": "arcadia, \"arcadia Fallback\"",
+    "color": "#ededf3",
+    "transform": "none",
+    "y": 13900
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 780
+   },
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 780
+   },
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 298
+   },
+   {
+    "text": "Launch demo",
+    "bg": "#afb2ce@0.20",
+    "color": "#ededf3",
+    "border": "1px #afb2ce@0.36",
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 298
+   },
+   {
+    "text": "Open account",
+    "bg": "#5266eb",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 11398
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 11398
+   },
+   {
+    "text": "Explore demo",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 11632
+   },
+   {
+    "text": "Learn more",
+    "bg": "#9cb4e8@0.20",
+    "color": "#ededf3",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "420",
+    "shadow": null,
+    "y": 11858
+   }
+  ]
+ }
+}

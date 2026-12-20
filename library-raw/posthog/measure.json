@@ -1,0 +1,1374 @@
+{
+ "url": "https://posthog.com",
+ "slug": "posthog",
+ "measuredAt": "2026-12-20T17:33:41.469Z",
+ "desktop": {
+  "title": "PostHog – Your product’s context layer",
+  "lang": "en",
+  "pageHeight": 900,
+  "bodyBg": "#eeefe9",
+  "tokenVars": [
+   [
+    "--swiper-pagination-color",
+    "#f54e00"
+   ],
+   [
+    "--swiper-pagination-bullet-inactive-color",
+    "#000"
+   ],
+   [
+    "--viewport-padding",
+    "25px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000@0.35",
+    1922
+   ],
+   [
+    "#65675e",
+    1791
+   ],
+   [
+    "#111111",
+    1028
+   ],
+   [
+    "#374151",
+    852
+   ],
+   [
+    "#111827",
+    347
+   ],
+   [
+    "#9ea096",
+    295
+   ],
+   [
+    "#ffffff",
+    119
+   ],
+   [
+    "#65675e@0.60",
+    83
+   ],
+   [
+    "#cfcac0",
+    63
+   ],
+   [
+    "#000000",
+    60
+   ],
+   [
+    "#f4f1ea",
+    60
+   ],
+   [
+    "#9b968c",
+    47
+   ],
+   [
+    "#23251d",
+    39
+   ],
+   [
+    "#6f6b63",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfdf8@0.75",
+    744
+   ],
+   [
+    "#d3dac6",
+    705
+   ],
+   [
+    "#fdfdf8",
+    577
+   ],
+   [
+    "#e5e7e0",
+    562
+   ],
+   [
+    "#ffffff",
+    543
+   ],
+   [
+    "#0f0f10",
+    172
+   ],
+   [
+    "#111111@0.04",
+    62
+   ],
+   [
+    "#cbd5b9",
+    44
+   ],
+   [
+    "#141416",
+    38
+   ],
+   [
+    "#eb9d2a",
+    28
+   ],
+   [
+    "#cd8407",
+    21
+   ],
+   [
+    "#ffa81c",
+    17
+   ],
+   [
+    "#17171a",
+    13
+   ],
+   [
+    "#111111@0.08",
+    12
+   ]
+  ],
+  "border": [
+   [
+    "1px #bfc1b7",
+    28
+   ],
+   [
+    "1px null",
+    13
+   ],
+   [
+    "1px #b17816",
+    8
+   ],
+   [
+    "2px #ffffff",
+    7
+   ],
+   [
+    "1px #26262a",
+    4
+   ],
+   [
+    "1px #2e2e33",
+    4
+   ],
+   [
+    "1px #215aaf",
+    3
+   ],
+   [
+    "1px #a46e1d",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "RoundHog, sans-serif",
+    3453
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    2641
+   ],
+   [
+    "\"Source Code Pro\", Menlo, Consolas",
+    660
+   ],
+   [
+    "\"Reenie Beanie\", cursive",
+    23
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"avenir next\"",
+    7
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/500",
+    2505
+   ],
+   [
+    "14px/500",
+    615
+   ],
+   [
+    "13px/500",
+    559
+   ],
+   [
+    "14px/600",
+    438
+   ],
+   [
+    "12px/500",
+    394
+   ],
+   [
+    "11px/500",
+    268
+   ],
+   [
+    "13.5px/700",
+    229
+   ],
+   [
+    "18px/500",
+    218
+   ],
+   [
+    "18px/600",
+    157
+   ],
+   [
+    "14px/400",
+    151
+   ],
+   [
+    "13.5px/500",
+    135
+   ],
+   [
+    "15px/600",
+    130
+   ],
+   [
+    "17px/500",
+    123
+   ],
+   [
+    "14px/700",
+    114
+   ],
+   [
+    "18px/700",
+    103
+   ],
+   [
+    "30px/700",
+    98
+   ],
+   [
+    "10px/500",
+    96
+   ],
+   [
+    "15.5px/600",
+    82
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    37
+   ],
+   [
+    "1px",
+    26
+   ],
+   [
+    "9999px",
+    22
+   ],
+   [
+    "6px",
+    19
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "2px",
+    15
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "22%",
+    6
+   ],
+   [
+    "3px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 1px 0px 0px, rgba(0, 0, 0, 0.08) 0px 1px 2px -1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    3
+   ],
+   [
+    "1024px",
+    2
+   ],
+   [
+    "1200px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ],
+   [
+    "1408px",
+    1
+   ],
+   [
+    "1424px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 884,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your product's context layer",
+    "size": "36px",
+    "weight": "800",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 201
+   },
+   {
+    "tag": "h3",
+    "text": "Set upPostHogPostHogfor free",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#111111",
+    "transform": "none",
+    "y": 218
+   },
+   {
+    "tag": "h2",
+    "text": "How PostHog works",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 543
+   },
+   {
+    "tag": "h3",
+    "text": "1. We collect and organize your product's context",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 595
+   },
+   {
+    "tag": "h3",
+    "text": "2. You ask PostHog anything (anywhere)",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 1516
+   },
+   {
+    "tag": "h3",
+    "text": "3. Your coding agent acts on the context",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 2374
+   },
+   {
+    "tag": "h2",
+    "text": "Scaling is our problem, not yours",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 3197
+   },
+   {
+    "tag": "h3",
+    "text": "Half of 31 million queries finished in 198 ms",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3325
+   },
+   {
+    "tag": "h2",
+    "text": "Here are some logos (of real users)",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 4034
+   },
+   {
+    "tag": "h2",
+    "text": "Shameless CTA",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 4596
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "PostHog ingests and stores your analytics, errors, replays, and busine",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#374151",
+    "transform": "none",
+    "y": 263
+   },
+   {
+    "tag": "p",
+    "text": "PostHog ingests product signals from users and agents, and combines th",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 627
+   },
+   {
+    "tag": "p",
+    "text": "Use PostHog headless with our MCP, ask PostHog AI, or tag PostHog in S",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 1548
+   },
+   {
+    "tag": "p",
+    "text": "PostHog monitors product signals 24/7 for problems and opportunities, ",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 2406
+   },
+   {
+    "tag": "p",
+    "text": "Searches for \"flags\" return nothing, so readers open a support ticket ",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24.8889px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 2658
+   },
+   {
+    "tag": "p",
+    "text": "Customers hover the upgrade button to find the price, then leave to ch",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24.8889px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 2768
+   },
+   {
+    "tag": "p",
+    "text": "On Friday, we read 139 trillion rows.On Friday, we ingested 7.88 billi",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#374151",
+    "transform": "none",
+    "y": 3249
+   },
+   {
+    "tag": "p",
+    "text": "Every successful database query we ran on Friday, sorted by how long i",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 3357
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started – free",
+    "bg": "#cd8407",
+    "color": "#23251d",
+    "border": "1px #b17816",
+    "radius": "6px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Get started",
+    "bg": "#cd8407",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 348
+   },
+   {
+    "text": "Install with AI",
+    "bg": "#eb9d2a",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 348
+   },
+   {
+    "text": "US (Virginia)",
+    "bg": null,
+    "color": "#374151",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 45,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4951
+   },
+   {
+    "text": "EU (Frankfurt)",
+    "bg": null,
+    "color": "#374151",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 45,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4951
+   },
+   {
+    "text": "Get started",
+    "bg": "#cd8407",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 53,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5110
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(29, 31, 39)",
+ "mobile": {
+  "title": "PostHog – Your product’s context layer",
+  "lang": "en",
+  "pageHeight": 844,
+  "bodyBg": "#eeefe9",
+  "tokenVars": [
+   [
+    "--swiper-pagination-color",
+    "#f54e00"
+   ],
+   [
+    "--swiper-pagination-bullet-inactive-color",
+    "#000"
+   ],
+   [
+    "--viewport-padding",
+    "25px"
+   ]
+  ],
+  "text": [
+   [
+    "#65675e",
+    1650
+   ],
+   [
+    "#000000@0.35",
+    1171
+   ],
+   [
+    "#374151",
+    873
+   ],
+   [
+    "#111111",
+    835
+   ],
+   [
+    "#111827",
+    386
+   ],
+   [
+    "#9ea096",
+    229
+   ],
+   [
+    "#ffffff",
+    123
+   ],
+   [
+    "#000000",
+    60
+   ],
+   [
+    "#f4f1ea",
+    60
+   ],
+   [
+    "#9b968c",
+    47
+   ],
+   [
+    "#cfcac0",
+    46
+   ],
+   [
+    "#6f6b63",
+    23
+   ],
+   [
+    "#f54e00",
+    19
+   ],
+   [
+    "#1490e8",
+    18
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfdf8@0.75",
+    1898
+   ],
+   [
+    "#fdfdf8",
+    1617
+   ],
+   [
+    "#d3dac6",
+    953
+   ],
+   [
+    "#e5e7e0",
+    808
+   ],
+   [
+    "#ffffff",
+    764
+   ],
+   [
+    "#0f0f10",
+    441
+   ],
+   [
+    "#eb9d2a",
+    142
+   ],
+   [
+    "#111111@0.04",
+    107
+   ],
+   [
+    "#cd8407",
+    100
+   ],
+   [
+    "#141416",
+    97
+   ],
+   [
+    "#cbd5b9",
+    47
+   ],
+   [
+    "#1490e8@0.20",
+    45
+   ],
+   [
+    "#2f80fa@0.10",
+    43
+   ],
+   [
+    "#1f1f23",
+    34
+   ]
+  ],
+  "border": [
+   [
+    "1px #bfc1b7",
+    30
+   ],
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #b17816",
+    8
+   ],
+   [
+    "2px #ffffff",
+    7
+   ],
+   [
+    "1px #2e2e33",
+    4
+   ],
+   [
+    "1px #26262a",
+    3
+   ],
+   [
+    "1px #7f1d98",
+    2
+   ],
+   [
+    "1px #a46e1d",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "RoundHog, sans-serif",
+    3622
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    1774
+   ],
+   [
+    "\"Source Code Pro\", Menlo, Consolas",
+    168
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/500",
+    1554
+   ],
+   [
+    "15px/500",
+    622
+   ],
+   [
+    "14px/600",
+    438
+   ],
+   [
+    "11px/500",
+    387
+   ],
+   [
+    "14px/500",
+    363
+   ],
+   [
+    "9.80005px/700",
+    229
+   ],
+   [
+    "13px/500",
+    209
+   ],
+   [
+    "18px/600",
+    184
+   ],
+   [
+    "18px/500",
+    179
+   ],
+   [
+    "11.5px/500",
+    169
+   ],
+   [
+    "14px/400",
+    156
+   ],
+   [
+    "17px/500",
+    123
+   ],
+   [
+    "12px/600",
+    115
+   ],
+   [
+    "15px/600",
+    113
+   ],
+   [
+    "18px/700",
+    103
+   ],
+   [
+    "30px/700",
+    98
+   ],
+   [
+    "10px/500",
+    95
+   ],
+   [
+    "12.5px/600",
+    82
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    25
+   ],
+   [
+    "9999px",
+    25
+   ],
+   [
+    "1px",
+    17
+   ],
+   [
+    "6px",
+    16
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "2px",
+    15
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "22%",
+    6
+   ],
+   [
+    "3px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 1px 0px 0px, rgba(0, 0, 0, 0.08) 0px 1px 2px -1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    4
+   ],
+   [
+    "1024px",
+    2
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/0px"
+  ],
+  "nav": {
+   "h": 486,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your product's context layer",
+    "size": "30px",
+    "weight": "800",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 171
+   },
+   {
+    "tag": "h3",
+    "text": "Set upPostHogPostHogfor free",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#111111",
+    "transform": "none",
+    "y": 486
+   },
+   {
+    "tag": "h2",
+    "text": "How PostHog works",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 884
+   },
+   {
+    "tag": "h3",
+    "text": "1. We collect and organize your product's context",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 936
+   },
+   {
+    "tag": "h3",
+    "text": "2. You ask PostHog anything (anywhere)",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 2326
+   },
+   {
+    "tag": "h3",
+    "text": "3. Your coding agent acts on the context",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 3030
+   },
+   {
+    "tag": "h3",
+    "text": "4. We ship the fix for you",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.45px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 3684
+   },
+   {
+    "tag": "h2",
+    "text": "Scaling is our problem, not yours",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 4322
+   },
+   {
+    "tag": "h2",
+    "text": "On Friday, we read 139 trillion rows",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#374151",
+    "transform": "none",
+    "y": 4446
+   },
+   {
+    "tag": "h3",
+    "text": "Half of 31 million queries finished in 198 ms",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4558
+   },
+   {
+    "tag": "h2",
+    "text": "Here are some logos (of real users)",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 5122
+   },
+   {
+    "tag": "h2",
+    "text": "Shameless CTA",
+    "size": "30px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.75px",
+    "family": "RoundHog, sans-serif",
+    "color": "#111827",
+    "transform": "none",
+    "y": 6115
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "PostHog ingests and stores your analytics, errors, replays, and busine",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#374151",
+    "transform": "none",
+    "y": 266
+   },
+   {
+    "tag": "p",
+    "text": "PostHog ingests product signals from users and agents, and combines th",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 996
+   },
+   {
+    "tag": "p",
+    "text": "Use PostHog headless with our MCP, ask PostHog AI, or tag PostHog in S",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 2358
+   },
+   {
+    "tag": "p",
+    "text": "PostHog monitors product signals 24/7 for problems and opportunities, ",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 3062
+   },
+   {
+    "tag": "p",
+    "text": "Searches for \"flags\" return nothing, so readers open a support ticket ",
+    "size": "11.5px",
+    "weight": "500",
+    "lh": "20.4444px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 3350
+   },
+   {
+    "tag": "p",
+    "text": "Customers hover the upgrade button to find the price, then leave to ch",
+    "size": "11.5px",
+    "weight": "500",
+    "lh": "20.4444px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 3447
+   },
+   {
+    "tag": "p",
+    "text": "Enable Self-Driving and PostHog writes the pull request for you. You r",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 3716
+   },
+   {
+    "tag": "p",
+    "text": "Every successful database query we ran on Friday, sorted by how long i",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "RoundHog, sans-serif",
+    "color": "#65675e",
+    "transform": "none",
+    "y": 4618
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started – free",
+    "bg": "#cd8407",
+    "color": "#23251d",
+    "border": "1px #b17816",
+    "radius": "6px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4
+   },
+   {
+    "text": "Get started",
+    "bg": "#cd8407",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 616
+   },
+   {
+    "text": "Install with AI",
+    "bg": "#eb9d2a",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 670
+   },
+   {
+    "text": "US (Virginia)",
+    "bg": null,
+    "color": "#374151",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 45,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 6996
+   },
+   {
+    "text": "EU (Frankfurt)",
+    "bg": null,
+    "color": "#374151",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 45,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 6996
+   },
+   {
+    "text": "Get started",
+    "bg": "#cd8407",
+    "color": "#111111",
+    "border": "1px #b17816",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 53,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7154
+   }
+  ]
+ }
+}

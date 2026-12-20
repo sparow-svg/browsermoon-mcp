@@ -1,0 +1,2080 @@
+{
+ "url": "https://clerk.com",
+ "slug": "clerk",
+ "measuredAt": "2026-12-20T17:34:27.404Z",
+ "desktop": {
+  "title": "Clerk | Auth and User Management for Humans and Agents",
+  "lang": "en",
+  "pageHeight": 7858,
+  "bodyBg": "#f7f7f8",
+  "tokenVars": [
+   [
+    "--header-mt",
+    "3rem"
+   ]
+  ],
+  "text": [
+   [
+    "#131316",
+    5540
+   ],
+   [
+    "#42434d",
+    2643
+   ],
+   [
+    "#9394a1",
+    1665
+   ],
+   [
+    "#747686",
+    1521
+   ],
+   [
+    "#5e5f6e",
+    1381
+   ],
+   [
+    "#37373c",
+    1200
+   ],
+   [
+    "#ffffff",
+    570
+   ],
+   [
+    "#000000",
+    532
+   ],
+   [
+    "#5f5f6f",
+    345
+   ],
+   [
+    "#212126",
+    268
+   ],
+   [
+    "#2b2b34",
+    117
+   ],
+   [
+    "#b7b8c2",
+    112
+   ],
+   [
+    "#696a78",
+    81
+   ],
+   [
+    "#43434a",
+    44
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f8",
+    1893
+   ],
+   [
+    "#131316",
+    393
+   ],
+   [
+    "#ffffff",
+    300
+   ],
+   [
+    "#212126",
+    157
+   ],
+   [
+    "#f7f7f7",
+    18
+   ],
+   [
+    "#fafafb",
+    17
+   ],
+   [
+    "#2f3037",
+    16
+   ],
+   [
+    "#25252a",
+    9
+   ],
+   [
+    "#f9f9fb@0.50",
+    8
+   ],
+   [
+    "#f6f6f8@0.80",
+    7
+   ],
+   [
+    "#29292e",
+    6
+   ],
+   [
+    "#767689@0.05",
+    6
+   ],
+   [
+    "#f8f8f8@0.90",
+    5
+   ],
+   [
+    "#121216@0.50",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.20",
+    11
+   ],
+   [
+    "1px #2f3037",
+    9
+   ],
+   [
+    "1px #d9d9de",
+    4
+   ],
+   [
+    "1px #000000@0.06",
+    4
+   ],
+   [
+    "1px #9394a1",
+    4
+   ],
+   [
+    "1px #ffffff@0.05",
+    3
+   ],
+   [
+    "2px #ffffff",
+    3
+   ],
+   [
+    "1px #93939d@0.10",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "geistNumbers, suisseArrows, suisse",
+    10776
+   ],
+   [
+    "ui-sans-serif, system-ui, sans-serif",
+    3358
+   ],
+   [
+    "soehneMono, ui-monospace, SFMono-Regular",
+    2148
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    5492
+   ],
+   [
+    "15px/400",
+    2897
+   ],
+   [
+    "13px/500",
+    1701
+   ],
+   [
+    "10px/400",
+    1289
+   ],
+   [
+    "12px/400",
+    982
+   ],
+   [
+    "11px/400",
+    904
+   ],
+   [
+    "11px/500",
+    693
+   ],
+   [
+    "10px/500",
+    329
+   ],
+   [
+    "14px/400",
+    286
+   ],
+   [
+    "15px/500",
+    239
+   ],
+   [
+    "32px/600",
+    222
+   ],
+   [
+    "17px/700",
+    210
+   ],
+   [
+    "12px/500",
+    199
+   ],
+   [
+    "16px/400",
+    133
+   ],
+   [
+    "14px/500",
+    119
+   ],
+   [
+    "14px/700",
+    80
+   ],
+   [
+    "9px/500",
+    78
+   ],
+   [
+    "18px/400",
+    75
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    171
+   ],
+   [
+    "6px",
+    93
+   ],
+   [
+    "8px",
+    47
+   ],
+   [
+    "12px",
+    35
+   ],
+   [
+    "4px",
+    33
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "3.37079% 21.4286%",
+    9
+   ],
+   [
+    "2.22222% 3.07692%",
+    9
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "24px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(19, 19, 22, 0.024) 0px 0px 0px 1px, rgba(19, 19, 22, 0.024) 0px 1px 1px -0.5px, rgba(19, 19, 22, 0.024) 0px 3px 3px -1.5px, rgba(19, 19, 22, 0.024) 0px 6px",
+    60
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    52
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px ",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(84.5189 -31.4667 -23.9754 / 0.08) 0px 0px 0px 1px inse",
+    18
+   ],
+   [
+    "rgb(217, 217, 222) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px",
+    16
+   ],
+   [
+    "rgba(19, 19, 22, 0.05) 0px 0px 0px 1px, rgba(19, 19, 22, 0.05) 0px 1px 1px -0.5px, rgba(19, 19, 22, 0.05) 0px 3px 3px -1.5px, rgba(19, 19, 22, 0.05) 0px 6px 6px",
+    15
+   ]
+  ],
+  "widths": [
+   [
+    "1264px",
+    13
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "1408px",
+    1
+   ],
+   [
+    "614.4px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/80px",
+   "164px/0px",
+   "0px/0px",
+   "128px/172px",
+   "0px/0px",
+   "128px/0px",
+   "128px/172px",
+   "0px/0px",
+   "128px/172px",
+   "0px/0px",
+   "112px/384px",
+   "0px/128px"
+  ],
+  "nav": {
+   "h": 42,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #d9d9de"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Auth infrastructure for humans and agents",
+    "size": "56px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-1.96px",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 190
+   },
+   {
+    "tag": "h2",
+    "text": "Account",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 762
+   },
+   {
+    "tag": "h2",
+    "text": "Profile details",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 769
+   },
+   {
+    "tag": "h2",
+    "text": "Create Organization",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1519
+   },
+   {
+    "tag": "h2",
+    "text": "Account",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1823
+   },
+   {
+    "tag": "h2",
+    "text": "Billing",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1830
+   },
+   {
+    "tag": "h2",
+    "text": "Organization",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2819
+   },
+   {
+    "tag": "h2",
+    "text": "Billing",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2826
+   },
+   {
+    "tag": "h1",
+    "text": "Join the waitlist",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 665
+   },
+   {
+    "tag": "h1",
+    "text": "Create your account",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 935
+   },
+   {
+    "tag": "h1",
+    "text": "Sign in to your account",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1358
+   },
+   {
+    "tag": "h2",
+    "text": "Organization",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 676
+   },
+   {
+    "tag": "h2",
+    "text": "General details",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 683
+   },
+   {
+    "tag": "h1",
+    "text": "Choose an account",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1412
+   },
+   {
+    "tag": "h2",
+    "text": "Organization",
+    "size": "20px",
+    "weight": "700",
+    "lh": "26.6666px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#212126",
+    "transform": "none",
+    "y": 1766
+   },
+   {
+    "tag": "h2",
+    "text": "Members",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#212126",
+    "transform": "none",
+    "y": 1768
+   },
+   {
+    "tag": "h1",
+    "text": "Roles & Permissions",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.24px",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#2b2b34",
+    "transform": "none",
+    "y": 2747
+   },
+   {
+    "tag": "h2",
+    "text": "Organization",
+    "size": "17px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.17px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 750
+   },
+   {
+    "tag": "h2",
+    "text": "Select your identity provider",
+    "size": "14px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "-0.14px",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#131316",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h1",
+    "text": "Directory Sync (SCIM)",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.24px",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#2b2b34",
+    "transform": "none",
+    "y": 1842
+   },
+   {
+    "tag": "h2",
+    "text": "User authentication",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9785ff",
+    "transform": "none",
+    "y": 1649
+   },
+   {
+    "tag": "h3",
+    "text": "Multifactor Authentication",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2066
+   },
+   {
+    "tag": "h3",
+    "text": "Fraud and Abuse Prevention",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2194
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced security",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2870
+   },
+   {
+    "tag": "h3",
+    "text": "Session Management",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1926
+   },
+   {
+    "tag": "h3",
+    "text": "Social Sign-On",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2602
+   },
+   {
+    "tag": "h3",
+    "text": "Bot Detection",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2870
+   },
+   {
+    "tag": "h3",
+    "text": "Email and SMS one-time passcodes",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2066
+   },
+   {
+    "tag": "h3",
+    "text": "Magic Links",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2194
+   },
+   {
+    "tag": "h3",
+    "text": "Passwords",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2870
+   },
+   {
+    "tag": "h3",
+    "text": "API Keys",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2998
+   },
+   {
+    "tag": "h3",
+    "text": "Clerk CLI",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2998
+   },
+   {
+    "tag": "h2",
+    "text": "Multi-tenancy",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#6c47ff",
+    "transform": "none",
+    "y": 3554
+   },
+   {
+    "tag": "h3",
+    "text": "Custom roles and permissions",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 3815
+   },
+   {
+    "tag": "h3",
+    "text": "Auto-join",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 3955
+   },
+   {
+    "tag": "h3",
+    "text": "Invitations",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 4223
+   },
+   {
+    "tag": "h3",
+    "text": "Organization UI Components",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 3815
+   },
+   {
+    "tag": "h2",
+    "text": "Agents build faster and more securely with Clerk",
+    "size": "32px",
+    "weight": "600",
+    "lh": "35.84px",
+    "ls": "-0.48px",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 4447
+   },
+   {
+    "tag": "h3",
+    "text": "Manage it over MCP",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 4899
+   },
+   {
+    "tag": "h3",
+    "text": "A CLI built for agents",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 4899
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The complete identity layer for web, mobile, and agent-native applicat",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27.9px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 334
+   },
+   {
+    "tag": "p",
+    "text": "Enter your email address and we'll let you know when your spot is read",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#747686",
+    "transform": "none",
+    "y": 687
+   },
+   {
+    "tag": "p",
+    "text": "If you allow access this app will redirect you to cursor.com.You’ll st",
+    "size": "11px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#747686",
+    "transform": "none",
+    "y": 2071
+   },
+   {
+    "tag": "p",
+    "text": "Cursor can now act for you in Acme, limited to the permissions you app",
+    "size": "13px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#747686",
+    "transform": "none",
+    "y": 1927
+   },
+   {
+    "tag": "p",
+    "text": "Allow users to join the organization automatically or request to join ",
+    "size": "11px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#747686",
+    "transform": "none",
+    "y": 794
+   },
+   {
+    "tag": "p",
+    "text": "Ever feel like authentication requirements change with the season? Cle",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9394a1",
+    "transform": "none",
+    "y": 1745
+   },
+   {
+    "tag": "p",
+    "text": "Clerk has all the features you need to onboard and manage the users an",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 3650
+   },
+   {
+    "tag": "p",
+    "text": "Clerk’s architecture is built with agents in mind. Thinner SDKs and in",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#747686",
+    "transform": "none",
+    "y": 4531
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#42434d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 30,
+    "size": "13px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(66, 67, 77) 0p",
+    "y": -1
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#131316",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 10px",
+    "h": 26,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Sign up",
+    "bg": null,
+    "color": "#131316",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 10px",
+    "h": 26,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Next.js",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "React",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "Expo",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "React Router",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5767
+   },
+   {
+    "text": "TanStack React Start",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5767
+   },
+   {
+    "text": "Astro",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5767
+   },
+   {
+    "text": "Supabase",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 279,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "Convex",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 279,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "Vercel",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 279,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5628
+   },
+   {
+    "text": "Prompt copiedBuild with agents",
+    "bg": "#141414@0.05",
+    "color": "#131316",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 30,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6950
+   },
+   {
+    "text": "Support",
+    "bg": "#212126",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.07",
+    "y": 832
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(247, 247, 248)",
+ "mobile": {
+  "title": "Clerk | Auth and User Management for Humans and Agents",
+  "lang": "en",
+  "pageHeight": 14057,
+  "bodyBg": "#f7f7f8",
+  "tokenVars": [
+   [
+    "--header-mt",
+    "3rem"
+   ]
+  ],
+  "text": [
+   [
+    "#131316",
+    3756
+   ],
+   [
+    "#42434d",
+    2557
+   ],
+   [
+    "#9394a1",
+    1665
+   ],
+   [
+    "#37373c",
+    1200
+   ],
+   [
+    "#5e5f6e",
+    1064
+   ],
+   [
+    "#ffffff",
+    525
+   ],
+   [
+    "#747686",
+    208
+   ],
+   [
+    "#b7b8c2",
+    112
+   ],
+   [
+    "#43434a",
+    44
+   ],
+   [
+    "#9785ff",
+    31
+   ],
+   [
+    "#d9d9de",
+    25
+   ],
+   [
+    "#5de3ff",
+    24
+   ],
+   [
+    "#ffffff@0.50",
+    20
+   ],
+   [
+    "#6c47ff",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f8",
+    1508
+   ],
+   [
+    "#131316",
+    502
+   ],
+   [
+    "#212126",
+    282
+   ],
+   [
+    "#ffffff",
+    130
+   ],
+   [
+    "#2f3037",
+    26
+   ],
+   [
+    "#25252a",
+    19
+   ],
+   [
+    "#f9f9fb@0.50",
+    14
+   ],
+   [
+    "#f6f6f8@0.80",
+    12
+   ],
+   [
+    "#29292e",
+    12
+   ],
+   [
+    "#767689@0.05",
+    12
+   ],
+   [
+    "#121216@0.50",
+    9
+   ],
+   [
+    "#2d2d32",
+    7
+   ],
+   [
+    "#131316@0.50",
+    6
+   ],
+   [
+    "#313136",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #2f3037",
+    9
+   ],
+   [
+    "1px #000000@0.20",
+    7
+   ],
+   [
+    "1px #9394a1",
+    4
+   ],
+   [
+    "1px #ffffff@0.05",
+    3
+   ],
+   [
+    "2px #ffffff",
+    3
+   ],
+   [
+    "1px #93939d@0.10",
+    3
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "1px #5e5f6e",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "geistNumbers, suisseArrows, suisse",
+    9152
+   ],
+   [
+    "soehneMono, ui-monospace, SFMono-Regular",
+    2092
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    3869
+   ],
+   [
+    "15px/400",
+    2972
+   ],
+   [
+    "10px/400",
+    1257
+   ],
+   [
+    "13px/500",
+    1159
+   ],
+   [
+    "12px/400",
+    710
+   ],
+   [
+    "15px/500",
+    239
+   ],
+   [
+    "11px/400",
+    221
+   ],
+   [
+    "16px/400",
+    133
+   ],
+   [
+    "32px/600",
+    124
+   ],
+   [
+    "11px/500",
+    121
+   ],
+   [
+    "12px/500",
+    117
+   ],
+   [
+    "20px/600",
+    112
+   ],
+   [
+    "10px/500",
+    65
+   ],
+   [
+    "11px/450",
+    62
+   ],
+   [
+    "30px/600",
+    40
+   ],
+   [
+    "13px/450",
+    32
+   ],
+   [
+    "11px/600",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    152
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "4px",
+    18
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "6px",
+    15
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "2.22222% 1.82648%",
+    6
+   ],
+   [
+    "50%",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    52
+   ],
+   [
+    "rgba(19, 19, 22, 0.024) 0px 0px 0px 1px, rgba(19, 19, 22, 0.024) 0px 1px 1px -0.5px, rgba(19, 19, 22, 0.024) 0px 3px 3px -1.5px, rgba(19, 19, 22, 0.024) 0px 6px",
+    34
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(84.5189 -31.4667 -23.9754 / 0.08) 0px 0px 0px 1px inse",
+    18
+   ],
+   [
+    "rgba(19, 19, 22, 0.05) 0px 0px 0px 1px, rgba(19, 19, 22, 0.05) 0px 1px 1px -0.5px, rgba(19, 19, 22, 0.05) 0px 3px 3px -1.5px, rgba(19, 19, 22, 0.05) 0px 6px 6px",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.249858 0.00254684 -0.00901374 / 0.05) 0px 0px 0px ",
+    9
+   ]
+  ],
+  "widths": [
+   [
+    "614.4px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1136px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/80px",
+   "136px/0px",
+   "0px/0px",
+   "128px/172px",
+   "0px/0px",
+   "128px/0px",
+   "128px/172px",
+   "0px/0px",
+   "128px/172px",
+   "0px/0px",
+   "40px/384px",
+   "0px/80px"
+  ],
+  "nav": {
+   "h": 42,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #d9d9de"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Auth infrastructure for humans and agents",
+    "size": "30px",
+    "weight": "600",
+    "lh": "33.6px",
+    "ls": "-0.45px",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 162
+   },
+   {
+    "tag": "h2",
+    "text": "User authentication",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9785ff",
+    "transform": "none",
+    "y": 1709
+   },
+   {
+    "tag": "h3",
+    "text": "Multifactor Authentication",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2210
+   },
+   {
+    "tag": "h3",
+    "text": "Fraud and Abuse Prevention",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2338
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced security",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3054
+   },
+   {
+    "tag": "h3",
+    "text": "Session Management",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3202
+   },
+   {
+    "tag": "h3",
+    "text": "Social Sign-On",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3918
+   },
+   {
+    "tag": "h3",
+    "text": "Bot Detection",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4226
+   },
+   {
+    "tag": "h3",
+    "text": "Email and SMS one-time passcodes",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4514
+   },
+   {
+    "tag": "h3",
+    "text": "Magic Links",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4642
+   },
+   {
+    "tag": "h3",
+    "text": "Passwords",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5358
+   },
+   {
+    "tag": "h3",
+    "text": "API Keys",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5506
+   },
+   {
+    "tag": "h3",
+    "text": "Clerk CLI",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5814
+   },
+   {
+    "tag": "h2",
+    "text": "Multi-tenancy",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#6c47ff",
+    "transform": "none",
+    "y": 6390
+   },
+   {
+    "tag": "h3",
+    "text": "Custom roles and permissions",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 6983
+   },
+   {
+    "tag": "h3",
+    "text": "Auto-join",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 6855
+   },
+   {
+    "tag": "h3",
+    "text": "Invitations",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 7659
+   },
+   {
+    "tag": "h3",
+    "text": "Organization UI Components",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 7787
+   },
+   {
+    "tag": "h2",
+    "text": "Agents build faster and more securely with Clerk",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 8419
+   },
+   {
+    "tag": "h3",
+    "text": "Manage it over MCP",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 8875
+   },
+   {
+    "tag": "h3",
+    "text": "A CLI built for agents",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 9011
+   },
+   {
+    "tag": "h3",
+    "text": "Works with your agent",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 9147
+   },
+   {
+    "tag": "h2",
+    "text": "Frameworks",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5de3ff",
+    "transform": "none",
+    "y": 9551
+   },
+   {
+    "tag": "h2",
+    "text": "Integrations",
+    "size": "13px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9785ff",
+    "transform": "none",
+    "y": 10390
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#131316",
+    "transform": "none",
+    "y": 11206
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The complete identity layer for web, mobile, and agent-native applicat",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 245
+   },
+   {
+    "tag": "p",
+    "text": "Ever feel like authentication requirements change with the season? Cle",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9394a1",
+    "transform": "none",
+    "y": 1845
+   },
+   {
+    "tag": "p",
+    "text": "Clerk has all the features you need to onboard and manage the users an",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 6526
+   },
+   {
+    "tag": "p",
+    "text": "Clerk’s architecture is built with agents in mind. Thinner SDKs and in",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#747686",
+    "transform": "none",
+    "y": 8483
+   },
+   {
+    "tag": "p",
+    "text": "Let your agent configure your Clerk app’s settings, users, and domains",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 8903
+   },
+   {
+    "tag": "p",
+    "text": "Claude Code, Codex, Cursor, and more set up Clerk from a single prompt",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#5e5f6e",
+    "transform": "none",
+    "y": 9175
+   },
+   {
+    "tag": "p",
+    "text": "Clerk keeps developer experience front-and-center by providing helpful",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9394a1",
+    "transform": "none",
+    "y": 9687
+   },
+   {
+    "tag": "p",
+    "text": "Leverage Clerk as the source of truth for your user data and integrate",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "geistNumbers, suisseArrows",
+    "color": "#9394a1",
+    "transform": "none",
+    "y": 10526
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#42434d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 30,
+    "size": "13px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(66, 67, 77) 0p",
+    "y": -1
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#131316",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 10px",
+    "h": 26,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Sign up",
+    "bg": null,
+    "color": "#131316",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 10px",
+    "h": 26,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Next.js",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9876
+   },
+   {
+    "text": "React",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9876
+   },
+   {
+    "text": "Expo",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10015
+   },
+   {
+    "text": "React Router",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10015
+   },
+   {
+    "text": "TanStack React Start",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10154
+   },
+   {
+    "text": "Astro",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10154
+   },
+   {
+    "text": "Supabase",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10715
+   },
+   {
+    "text": "Convex",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10715
+   },
+   {
+    "text": "Vercel",
+    "bg": "#131316",
+    "color": "#000000",
+    "border": "1px #2f3037",
+    "radius": "0px",
+    "pad": "32px 0px",
+    "h": 140,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10854
+   },
+   {
+    "text": "Prompt copiedBuild with agents",
+    "bg": "#141414@0.05",
+    "color": "#131316",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 30,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12058
+   },
+   {
+    "text": "Support",
+    "bg": "#212126",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.07",
+    "y": 776
+   }
+  ]
+ }
+}

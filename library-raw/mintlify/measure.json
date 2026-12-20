@@ -1,0 +1,3394 @@
+{
+ "url": "https://mintlify.com",
+ "slug": "mintlify",
+ "measuredAt": "2026-12-20T17:38:00.933Z",
+ "desktop": {
+  "title": "Mintlify - The documentation platform for agents",
+  "lang": "en",
+  "pageHeight": 8413,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--twoslash-border-color",
+    "#dbdfde"
+   ],
+   [
+    "--twoslash-popup-bg",
+    "#f3f7f6"
+   ],
+   [
+    "--twoslash-popup-shadow",
+    "rgba(0,0,0,.08) 0px 1px 4px"
+   ],
+   [
+    "--twoslash-code-font-size",
+    "1em"
+   ],
+   [
+    "--twoslash-highlighted-border",
+    "rgba(195,125,13,.314)"
+   ],
+   [
+    "--twoslash-highlighted-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-unmatched-color",
+    "#888"
+   ],
+   [
+    "--twoslash-cursor-color",
+    "rgba(136,136,136,.533)"
+   ],
+   [
+    "--twoslash-error-color",
+    "#d45656"
+   ],
+   [
+    "--twoslash-error-bg",
+    "rgba(212,86,86,.125)"
+   ],
+   [
+    "--twoslash-warn-color",
+    "#c37d0d"
+   ],
+   [
+    "--twoslash-warn-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-tag-color",
+    "#3772cf"
+   ],
+   [
+    "--twoslash-tag-bg",
+    "rgba(55,114,207,.125)"
+   ],
+   [
+    "--twoslash-tag-warn-color",
+    "#c37d0d"
+   ],
+   [
+    "--twoslash-tag-warn-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-tag-annotate-color",
+    "#1ba673"
+   ],
+   [
+    "--twoslash-tag-annotate-bg",
+    "rgba(27,166,115,.125)"
+   ],
+   [
+    "--twoslash-text-size",
+    ".8rem"
+   ],
+   [
+    "--accordion-padding",
+    "1rem"
+   ],
+   [
+    "--accordion-radius",
+    "8px"
+   ],
+   [
+    "--accordion-icon-size",
+    "1.25rem"
+   ],
+   [
+    "--accordion-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--accordion-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--accordion-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--accordion-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--accordion-text-color",
+    "#121715"
+   ],
+   [
+    "--accordion-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--accordion-icon-color",
+    "#485450"
+   ],
+   [
+    "--accordion-icon-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-arrow-color",
+    "#485450"
+   ],
+   [
+    "--accordion-arrow-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-content-color",
+    "#485450"
+   ],
+   [
+    "--accordion-content-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--accordion-focus-ring-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--accordion-focus-shadow",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--accordion-focus-shadow-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-primary",
+    "#0c8c5e"
+   ],
+   [
+    "--button-primary-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--button-primary-hover",
+    "color-mix(in oklab, #0c8c5e 85%, transparent)"
+   ],
+   [
+    "--button-primary-hover-dark",
+    "color-mix(in oklab, #0c8c5e 85%, transparent)"
+   ],
+   [
+    "--button-neutral",
+    "#485450"
+   ],
+   [
+    "--button-neutral-dark",
+    "#485450"
+   ],
+   [
+    "--button-neutral-hover",
+    "#121715"
+   ],
+   [
+    "--button-neutral-hover-dark",
+    "#121715"
+   ],
+   [
+    "--button-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--button-focus-ring-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--button-text",
+    "#121715"
+   ],
+   [
+    "--button-text-dark",
+    "#121715"
+   ],
+   [
+    "--button-text-hover",
+    "#121715"
+   ],
+   [
+    "--button-text-hover-dark",
+    "#121715"
+   ],
+   [
+    "--button-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--button-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--button-border",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-border-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-primary-hover-tint",
+    "color-mix(in srgb,#0c8c5e/**/10%,transparent)"
+   ],
+   [
+    "--button-neutral-hover-tint",
+    "color-mix(in srgb,#121715/**/10%,transparent)"
+   ],
+   [
+    "--button-border-width",
+    "1px"
+   ],
+   [
+    "--button-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-border-radius",
+    "8px"
+   ],
+   [
+    "--button-font-weight",
+    "500"
+   ],
+   [
+    "--button-font-size",
+    "0.875rem"
+   ],
+   [
+    "--button-shadow",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05)"
+   ],
+   [
+    "--button-shadow-dark",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05)"
+   ],
+   [
+    "--button-shadow-primary-focus",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-neutral-focus",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-focus-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-neutral-focus-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05),inset 0 0 0 1px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-dark",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05),inset 0 0 0 1px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-hover",
+    "none"
+   ],
+   [
+    "--button-shadow-primary-hover-dark",
+    "none"
+   ],
+   [
+    "--button-shadow-neutral-hover",
+    "none"
+   ],
+   [
+    "--button-shadow-neutral-hover-dark",
+    "none"
+   ],
+   [
+    "--collapsible-content-color",
+    "#485450"
+   ],
+   [
+    "--legal-links-gap",
+    ".75rem"
+   ],
+   [
+    "--legal-links-font-size",
+    ".875rem"
+   ],
+   [
+    "--legal-links-outline",
+    "2px solid currentColor"
+   ],
+   [
+    "--legal-links-outline-offset",
+    "2px"
+   ],
+   [
+    "--legal-links-color",
+    "#476cff"
+   ],
+   [
+    "--legal-links-focus-color",
+    "#476cff"
+   ],
+   [
+    "--legal-links-focus-color-dark",
+    "#2547d0"
+   ],
+   [
+    "--preference-item-gap",
+    ".75rem"
+   ],
+   [
+    "--preference-item-leading-gap",
+    ".5rem"
+   ],
+   [
+    "--preference-item-content-color",
+    "#485450"
+   ],
+   [
+    "--preference-item-duration",
+    "150ms"
+   ],
+   [
+    "--preference-item-ease",
+    "cubic-bezier(0.4, 0, 0.2, 1)"
+   ],
+   [
+    "--preference-item-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--tabs-list-background",
+    "#fefdfb"
+   ],
+   [
+    "--tabs-list-border",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--tabs-trigger-color",
+    "#485450"
+   ],
+   [
+    "--tabs-trigger-active-color",
+    "#121715"
+   ],
+   [
+    "--tabs-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-banner-border-radius-sm",
+    "4px"
+   ],
+   [
+    "--consent-banner-border-radius",
+    "12px"
+   ],
+   [
+    "--consent-banner-max-width",
+    "440px"
+   ],
+   [
+    "--consent-banner-branding-tag-offset",
+    "2rem"
+   ],
+   [
+    "--consent-banner-border-width",
+    "1px"
+   ],
+   [
+    "--consent-banner-border-width-hairline",
+    ".5px"
+   ],
+   [
+    "--consent-banner-shadow",
+    "0 8px 24px hsla(0, 0%, 0%, 0.12)"
+   ],
+   [
+    "--consent-banner-shadow-dark",
+    "0 8px 24px hsla(0, 0%, 0%, 0.12)"
+   ],
+   [
+    "--consent-banner-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-banner-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-banner-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-banner-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-banner-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-banner-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-banner-title-color",
+    "#121715"
+   ],
+   [
+    "--consent-banner-title-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-banner-description-color",
+    "#485450"
+   ],
+   [
+    "--consent-banner-description-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-banner-overlay-background-color",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-banner-overlay-background-color-dark",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-title-font-size",
+    "0.875rem"
+   ],
+   [
+    "--consent-dialog-title-font-weight",
+    "600"
+   ],
+   [
+    "--consent-dialog-title-letter-spacing",
+    "-.025em"
+   ],
+   [
+    "--consent-dialog-description-font-size",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-description-font-weight",
+    "400"
+   ],
+   [
+    "--consent-dialog-footer-gap",
+    "0.5rem"
+   ],
+   [
+    "--consent-dialog-footer-font-size",
+    "14px"
+   ],
+   [
+    "--consent-dialog-branding-font-size",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-branding-font-weight",
+    "500"
+   ],
+   [
+    "--consent-dialog-branding-letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--consent-dialog-stroke-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-stroke-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-branding-focus-color",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-dialog-branding-focus-color-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-dialog-link-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-link-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-dialog-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-dialog-foreground-color",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-foreground-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-muted-color",
+    "#485450"
+   ],
+   [
+    "--consent-dialog-muted-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-dialog-overlay-background-color",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-overlay-background-color-dark",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-card-padding",
+    "1.5rem"
+   ],
+   [
+    "--consent-dialog-card-padding-mobile",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-card-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-dialog-header-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-dialog-content-gap",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-footer-padding-y",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-card-radius",
+    "12px"
+   ],
+   [
+    "--consent-dialog-max-width",
+    "28rem"
+   ],
+   [
+    "--consent-dialog-card-shadow",
+    "0 1px 2px 0 rgba(0,0,0,.05)"
+   ],
+   [
+    "--consent-dialog-border-width",
+    "1px"
+   ],
+   [
+    "--consent-dialog-border-width-hairline",
+    ".5px"
+   ],
+   [
+    "--consent-dialog-branding-gap",
+    ".5rem"
+   ],
+   [
+    "--consent-dialog-branding-icon-height",
+    "1.25rem"
+   ],
+   [
+    "--consent-dialog-branding-label-size",
+    ".6875rem"
+   ],
+   [
+    "--consent-widget-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-text-muted-color",
+    "#485450"
+   ],
+   [
+    "--consent-widget-text-muted-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-widget-link-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-link-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-branding-link-color",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-widget-radius",
+    "0"
+   ],
+   [
+    "--consent-widget-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-widget-max-width",
+    "32rem"
+   ],
+   [
+    "--consent-widget-footer-padding",
+    "1.5rem/**/0 0 0"
+   ],
+   [
+    "--consent-widget-title-size",
+    "0.875rem"
+   ],
+   [
+    "--consent-widget-title-tracking",
+    "-.006em"
+   ],
+   [
+    "--consent-widget-accordion-padding",
+    "0.5rem"
+   ],
+   [
+    "--consent-widget-accordion-stack-gap",
+    ".75rem"
+   ],
+   [
+    "--consent-widget-accordion-radius",
+    "8px"
+   ],
+   [
+    "--consent-widget-accordion-icon-size",
+    "1.25rem"
+   ],
+   [
+    "--consent-widget-accordion-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-accordion-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-accordion-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-accordion-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-accordion-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-accordion-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-accordion-icon-color",
+    "#485450"
+   ],
+   [
+    "--consent-widget-accordion-icon-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-widget-accordion-arrow-color",
+    "#a3a3a3"
+   ],
+   [
+    "--consent-widget-accordion-arrow-color-dark",
+    "#ccc"
+   ],
+   [
+    "--consent-widget-accordion-content-color",
+    "#5c5c5c"
+   ],
+   [
+    "--consent-widget-accordion-content-color-dark",
+    "#999"
+   ],
+   [
+    "--consent-widget-accordion-focus-ring",
+    "#476cff"
+   ],
+   [
+    "--consent-widget-accordion-focus-ring-dark",
+    "#2547d0"
+   ],
+   [
+    "--consent-widget-accordion-focus-shadow",
+    "0 0 0 2px #476cff"
+   ],
+   [
+    "--consent-widget-accordion-focus-shadow-dark",
+    "0 0 0 2px #2547d0"
+   ],
+   [
+    "--frame-placeholder-gap",
+    "1rem"
+   ],
+   [
+    "--frame-placeholder-border-radius",
+    "1.25rem"
+   ],
+   [
+    "--frame-placeholder-border-width",
+    "1px"
+   ],
+   [
+    "--frame-placeholder-border-color",
+    "#ebebeb"
+   ],
+   [
+    "--frame-placeholder-border-color-dark",
+    "#333"
+   ],
+   [
+    "--frame-placeholder-background-color",
+    "#fff"
+   ],
+   [
+    "--frame-placeholder-background-color-dark",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-text-color",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-text-color-dark",
+    "#e6e6e6"
+   ],
+   [
+    "--frame-placeholder-title-color",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-title-color-dark",
+    "#e6e6e6"
+   ],
+   [
+    "--frame-placeholder-shadow",
+    "0 16px 32px -12px rgba(14,18,27,.1)"
+   ],
+   [
+    "--frame-placeholder-shadow-dark",
+    "0 16px 32px -12px rgba(14,18,27,.1)"
+   ],
+   [
+    "--color-rail-dot",
+    "rgba(0,0,0,.12)"
+   ],
+   [
+    "--color-background-gray-emphasis",
+    "lab(90.9058% .404745 1.13158)"
+   ],
+   [
+    "--grid-gap",
+    "16px"
+   ],
+   [
+    "--grid-margin",
+    "32px"
+   ],
+   [
+    "--grid-max-width",
+    "1088px"
+   ],
+   [
+    "--carousel-gutter",
+    "calc(max(calc((100vw - 1088px)/2),32px) + 16px)"
+   ],
+   [
+    "--color-neutral-0",
+    "#fefdfb"
+   ],
+   [
+    "--color-neutral-100",
+    "#faf8f5"
+   ],
+   [
+    "--color-neutral-200",
+    "#ebe9e6"
+   ],
+   [
+    "--color-neutral-250",
+    "#d9d7d4"
+   ],
+   [
+    "--color-neutral-300",
+    "#cfcdca"
+   ],
+   [
+    "--color-neutral-400",
+    "#969e9b"
+   ],
+   [
+    "--color-neutral-500",
+    "#717d79"
+   ],
+   [
+    "--color-neutral-700",
+    "#485450"
+   ],
+   [
+    "--color-neutral-800",
+    "#121715"
+   ],
+   [
+    "--color-orange",
+    "#eb9411"
+   ]
+  ],
+  "text": [
+   [
+    "#08090a@0.80",
+    780
+   ],
+   [
+    "#08090a",
+    762
+   ],
+   [
+    "#07080a@0.60",
+    753
+   ],
+   [
+    "#121715",
+    416
+   ],
+   [
+    "#ffffff",
+    352
+   ],
+   [
+    "#485450",
+    292
+   ],
+   [
+    "#717d79",
+    234
+   ],
+   [
+    "#ffffff@0.70",
+    198
+   ],
+   [
+    "#0c8c5e",
+    162
+   ],
+   [
+    "#969e9b",
+    41
+   ],
+   [
+    "#000000",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    356
+   ],
+   [
+    "#f9f6f3",
+    106
+   ],
+   [
+    "#faf8f5",
+    62
+   ],
+   [
+    "#c44120",
+    41
+   ],
+   [
+    "#0052ff",
+    41
+   ],
+   [
+    "#c2452a",
+    41
+   ],
+   [
+    "#0077a6",
+    41
+   ],
+   [
+    "#08090a",
+    5
+   ],
+   [
+    "#fefdfb",
+    4
+   ],
+   [
+    "#1fa77a@0.08",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    17
+   ],
+   [
+    "1px #000000@0.04",
+    14
+   ],
+   [
+    "1px #000000@0.07",
+    9
+   ],
+   [
+    "1px #f1f0ee",
+    6
+   ],
+   [
+    "1px #000000@0.06",
+    5
+   ],
+   [
+    "1px #1fa77a@0.08",
+    1
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", ui-sans-serif",
+    3948
+   ],
+   [
+    "arizonaFlare, \"arizonaFlare Fallback\", serif",
+    38
+   ],
+   [
+    "paperMono, \"paperMono Fallback\", ui-monospace",
+    12
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1494
+   ],
+   [
+    "14px/500",
+    904
+   ],
+   [
+    "36px/500",
+    717
+   ],
+   [
+    "16px/400",
+    263
+   ],
+   [
+    "16px/500",
+    254
+   ],
+   [
+    "12px/500",
+    151
+   ],
+   [
+    "24px/500",
+    72
+   ],
+   [
+    "18px/400",
+    44
+   ],
+   [
+    "50px/400",
+    38
+   ],
+   [
+    "18px/500",
+    25
+   ],
+   [
+    "44px/500",
+    24
+   ],
+   [
+    "12px/400",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    45
+   ],
+   [
+    "4px",
+    39
+   ],
+   [
+    "6px",
+    37
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "23.4654px",
+    1
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.02) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1088px",
+    25
+   ],
+   [
+    "664px",
+    6
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "1920px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #f1f0ee"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The intelligent documentation platform",
+    "size": "50px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "-2px",
+    "family": "arizonaFlare, \"arizonaFlare Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 195
+   },
+   {
+    "tag": "h2",
+    "text": "Join 20,000+ of the world's most ambitious companies building for agen",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 1086
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for your entire knowledge stack.Agents that keep work mov",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 1705
+   },
+   {
+    "tag": "h3",
+    "text": "Agent-native platform",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2204
+   },
+   {
+    "tag": "h3",
+    "text": "Self-updating knowledge",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2204
+   },
+   {
+    "tag": "h3",
+    "text": "Control who has access",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Connect with your systems",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Collaborate with your team & agents",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Build on top of your existing setup",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 3060
+   },
+   {
+    "tag": "h2",
+    "text": "Powering businesses of all sizes.Run your business on a reliable platf",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 3365
+   },
+   {
+    "tag": "h3",
+    "text": "See how Anthropic accelerates AI adoption with Mintlify",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3625
+   },
+   {
+    "tag": "h3",
+    "text": "How Coinbase became agent-ready with Mintlify",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3625
+   },
+   {
+    "tag": "h3",
+    "text": "How HubSpot powers next-gen developer experience with Mintlify",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3625
+   },
+   {
+    "tag": "h3",
+    "text": "See how AT&T modernized their knowledge infrastructure with Mintlify",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3625
+   },
+   {
+    "tag": "h2",
+    "text": "Built to scale with the agent web.Built for scale with enterprise-grad",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 4229
+   },
+   {
+    "tag": "h2",
+    "text": "Enabling the next generation of startups.Powering a quarter of the las",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 5106
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams building for agents.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 6012
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 6895
+   },
+   {
+    "tag": "h2",
+    "text": "The knowledge platform built for agents",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 7647
+   },
+   {
+    "tag": "h3",
+    "text": "Explore",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 7840
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 7840
+   },
+   {
+    "tag": "h3",
+    "text": "Documentation",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 7840
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 7840
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 7840
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Self-updating documentation for startups, enterprises, and agents.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 367
+   },
+   {
+    "tag": "p",
+    "text": "Lovable builds its AI-native coding platform and developer experience ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "p",
+    "text": "Decagon ships sleek, AI-native documentation built on Mintlify.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "p",
+    "text": "Learn how Replit uses Mintlify to turn documentation into a fast, coll",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "p",
+    "text": "Perplexity keeps its developer documentation fast and accurate with Mi",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "p",
+    "text": "Polymarket builds clear, AI-native documentation on Mintlify.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "p",
+    "text": "Harvey keeps its developer documentation accurate and current with Min",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 5688
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign inDashboard",
+    "bg": "#ffffff",
+    "color": "#08090a",
+    "border": "1px #000000@0.07",
+    "radius": "4px",
+    "pad": "8px 14px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "8px 14px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15
+   },
+   {
+    "text": "Agent traffic82.7547.%",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000@0.07",
+    "radius": "2px",
+    "pad": "4px 4px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 145
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 447
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#08090a",
+    "border": "1px #000000@0.07",
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 447
+   },
+   {
+    "text": "Read customer stories",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1345
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1779
+   },
+   {
+    "text": "For enterprises",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3439
+   },
+   {
+    "text": "For enterprises",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4303
+   },
+   {
+    "text": "For startups",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5180
+   },
+   {
+    "text": "Read more",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6012
+   },
+   {
+    "text": "All posts",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6895
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#fefdfb",
+    "color": "#121715",
+    "border": "1px #000000@0.05",
+    "radius": "4px",
+    "pad": "12px 20px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7646
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7646
+   },
+   {
+    "text": "All systems normal",
+    "bg": "#fefdfb",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8186
+   }
+  ]
+ },
+ "darkBodyBg": "lab(2.42579 -0.165291 -0.470081)",
+ "mobile": {
+  "title": "Mintlify - The documentation platform for agents",
+  "lang": "en",
+  "pageHeight": 12535,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--twoslash-border-color",
+    "#dbdfde"
+   ],
+   [
+    "--twoslash-popup-bg",
+    "#f3f7f6"
+   ],
+   [
+    "--twoslash-popup-shadow",
+    "rgba(0,0,0,.08) 0px 1px 4px"
+   ],
+   [
+    "--twoslash-code-font-size",
+    "1em"
+   ],
+   [
+    "--twoslash-highlighted-border",
+    "rgba(195,125,13,.314)"
+   ],
+   [
+    "--twoslash-highlighted-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-unmatched-color",
+    "#888"
+   ],
+   [
+    "--twoslash-cursor-color",
+    "rgba(136,136,136,.533)"
+   ],
+   [
+    "--twoslash-error-color",
+    "#d45656"
+   ],
+   [
+    "--twoslash-error-bg",
+    "rgba(212,86,86,.125)"
+   ],
+   [
+    "--twoslash-warn-color",
+    "#c37d0d"
+   ],
+   [
+    "--twoslash-warn-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-tag-color",
+    "#3772cf"
+   ],
+   [
+    "--twoslash-tag-bg",
+    "rgba(55,114,207,.125)"
+   ],
+   [
+    "--twoslash-tag-warn-color",
+    "#c37d0d"
+   ],
+   [
+    "--twoslash-tag-warn-bg",
+    "rgba(195,125,13,.125)"
+   ],
+   [
+    "--twoslash-tag-annotate-color",
+    "#1ba673"
+   ],
+   [
+    "--twoslash-tag-annotate-bg",
+    "rgba(27,166,115,.125)"
+   ],
+   [
+    "--twoslash-text-size",
+    ".8rem"
+   ],
+   [
+    "--accordion-padding",
+    "1rem"
+   ],
+   [
+    "--accordion-radius",
+    "8px"
+   ],
+   [
+    "--accordion-icon-size",
+    "1.25rem"
+   ],
+   [
+    "--accordion-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--accordion-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--accordion-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--accordion-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--accordion-text-color",
+    "#121715"
+   ],
+   [
+    "--accordion-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--accordion-icon-color",
+    "#485450"
+   ],
+   [
+    "--accordion-icon-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-arrow-color",
+    "#485450"
+   ],
+   [
+    "--accordion-arrow-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-content-color",
+    "#485450"
+   ],
+   [
+    "--accordion-content-color-dark",
+    "#485450"
+   ],
+   [
+    "--accordion-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--accordion-focus-ring-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--accordion-focus-shadow",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--accordion-focus-shadow-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-primary",
+    "#0c8c5e"
+   ],
+   [
+    "--button-primary-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--button-primary-hover",
+    "color-mix(in oklab, #0c8c5e 85%, transparent)"
+   ],
+   [
+    "--button-primary-hover-dark",
+    "color-mix(in oklab, #0c8c5e 85%, transparent)"
+   ],
+   [
+    "--button-neutral",
+    "#485450"
+   ],
+   [
+    "--button-neutral-dark",
+    "#485450"
+   ],
+   [
+    "--button-neutral-hover",
+    "#121715"
+   ],
+   [
+    "--button-neutral-hover-dark",
+    "#121715"
+   ],
+   [
+    "--button-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--button-focus-ring-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--button-text",
+    "#121715"
+   ],
+   [
+    "--button-text-dark",
+    "#121715"
+   ],
+   [
+    "--button-text-hover",
+    "#121715"
+   ],
+   [
+    "--button-text-hover-dark",
+    "#121715"
+   ],
+   [
+    "--button-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--button-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--button-border",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-border-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-primary-hover-tint",
+    "color-mix(in srgb,#0c8c5e/**/10%,transparent)"
+   ],
+   [
+    "--button-neutral-hover-tint",
+    "color-mix(in srgb,#121715/**/10%,transparent)"
+   ],
+   [
+    "--button-border-width",
+    "1px"
+   ],
+   [
+    "--button-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--button-border-radius",
+    "8px"
+   ],
+   [
+    "--button-font-weight",
+    "500"
+   ],
+   [
+    "--button-font-size",
+    "0.875rem"
+   ],
+   [
+    "--button-shadow",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05)"
+   ],
+   [
+    "--button-shadow-dark",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05)"
+   ],
+   [
+    "--button-shadow-primary-focus",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-neutral-focus",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-focus-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-neutral-focus-dark",
+    "0 0 0 2px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05),inset 0 0 0 1px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-dark",
+    "0 1px 2px hsla(0, 0%, 0%, 0.05),inset 0 0 0 1px #0c8c5e"
+   ],
+   [
+    "--button-shadow-primary-hover",
+    "none"
+   ],
+   [
+    "--button-shadow-primary-hover-dark",
+    "none"
+   ],
+   [
+    "--button-shadow-neutral-hover",
+    "none"
+   ],
+   [
+    "--button-shadow-neutral-hover-dark",
+    "none"
+   ],
+   [
+    "--collapsible-content-color",
+    "#485450"
+   ],
+   [
+    "--legal-links-gap",
+    ".75rem"
+   ],
+   [
+    "--legal-links-font-size",
+    ".875rem"
+   ],
+   [
+    "--legal-links-outline",
+    "2px solid currentColor"
+   ],
+   [
+    "--legal-links-outline-offset",
+    "2px"
+   ],
+   [
+    "--legal-links-color",
+    "#476cff"
+   ],
+   [
+    "--legal-links-focus-color",
+    "#476cff"
+   ],
+   [
+    "--legal-links-focus-color-dark",
+    "#2547d0"
+   ],
+   [
+    "--preference-item-gap",
+    ".75rem"
+   ],
+   [
+    "--preference-item-leading-gap",
+    ".5rem"
+   ],
+   [
+    "--preference-item-content-color",
+    "#485450"
+   ],
+   [
+    "--preference-item-duration",
+    "150ms"
+   ],
+   [
+    "--preference-item-ease",
+    "cubic-bezier(0.4, 0, 0.2, 1)"
+   ],
+   [
+    "--preference-item-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--tabs-list-background",
+    "#fefdfb"
+   ],
+   [
+    "--tabs-list-border",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--tabs-trigger-color",
+    "#485450"
+   ],
+   [
+    "--tabs-trigger-active-color",
+    "#121715"
+   ],
+   [
+    "--tabs-focus-ring",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-banner-border-radius-sm",
+    "4px"
+   ],
+   [
+    "--consent-banner-border-radius",
+    "12px"
+   ],
+   [
+    "--consent-banner-max-width",
+    "440px"
+   ],
+   [
+    "--consent-banner-branding-tag-offset",
+    "2rem"
+   ],
+   [
+    "--consent-banner-border-width",
+    "1px"
+   ],
+   [
+    "--consent-banner-border-width-hairline",
+    ".5px"
+   ],
+   [
+    "--consent-banner-shadow",
+    "0 8px 24px hsla(0, 0%, 0%, 0.12)"
+   ],
+   [
+    "--consent-banner-shadow-dark",
+    "0 8px 24px hsla(0, 0%, 0%, 0.12)"
+   ],
+   [
+    "--consent-banner-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-banner-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-banner-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-banner-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-banner-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-banner-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-banner-title-color",
+    "#121715"
+   ],
+   [
+    "--consent-banner-title-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-banner-description-color",
+    "#485450"
+   ],
+   [
+    "--consent-banner-description-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-banner-overlay-background-color",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-banner-overlay-background-color-dark",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-title-font-size",
+    "0.875rem"
+   ],
+   [
+    "--consent-dialog-title-font-weight",
+    "600"
+   ],
+   [
+    "--consent-dialog-title-letter-spacing",
+    "-.025em"
+   ],
+   [
+    "--consent-dialog-description-font-size",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-description-font-weight",
+    "400"
+   ],
+   [
+    "--consent-dialog-footer-gap",
+    "0.5rem"
+   ],
+   [
+    "--consent-dialog-footer-font-size",
+    "14px"
+   ],
+   [
+    "--consent-dialog-branding-font-size",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-branding-font-weight",
+    "500"
+   ],
+   [
+    "--consent-dialog-branding-letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--consent-dialog-stroke-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-stroke-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-branding-focus-color",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-dialog-branding-focus-color-dark",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-dialog-link-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-link-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-dialog-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-dialog-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-dialog-foreground-color",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-foreground-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-dialog-muted-color",
+    "#485450"
+   ],
+   [
+    "--consent-dialog-muted-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-dialog-overlay-background-color",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-overlay-background-color-dark",
+    "color-mix(in oklab, #0a0b0f 50%, transparent)"
+   ],
+   [
+    "--consent-dialog-card-padding",
+    "1.5rem"
+   ],
+   [
+    "--consent-dialog-card-padding-mobile",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-card-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-dialog-header-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-dialog-content-gap",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-footer-padding-y",
+    "1rem"
+   ],
+   [
+    "--consent-dialog-card-radius",
+    "12px"
+   ],
+   [
+    "--consent-dialog-max-width",
+    "28rem"
+   ],
+   [
+    "--consent-dialog-card-shadow",
+    "0 1px 2px 0 rgba(0,0,0,.05)"
+   ],
+   [
+    "--consent-dialog-border-width",
+    "1px"
+   ],
+   [
+    "--consent-dialog-border-width-hairline",
+    ".5px"
+   ],
+   [
+    "--consent-dialog-branding-gap",
+    ".5rem"
+   ],
+   [
+    "--consent-dialog-branding-icon-height",
+    "1.25rem"
+   ],
+   [
+    "--consent-dialog-branding-label-size",
+    ".6875rem"
+   ],
+   [
+    "--consent-widget-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-text-muted-color",
+    "#485450"
+   ],
+   [
+    "--consent-widget-text-muted-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-widget-link-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-link-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-branding-link-color",
+    "#0c8c5e"
+   ],
+   [
+    "--consent-widget-radius",
+    "0"
+   ],
+   [
+    "--consent-widget-gap",
+    "0.25rem"
+   ],
+   [
+    "--consent-widget-max-width",
+    "32rem"
+   ],
+   [
+    "--consent-widget-footer-padding",
+    "1.5rem/**/0 0 0"
+   ],
+   [
+    "--consent-widget-title-size",
+    "0.875rem"
+   ],
+   [
+    "--consent-widget-title-tracking",
+    "-.006em"
+   ],
+   [
+    "--consent-widget-accordion-padding",
+    "0.5rem"
+   ],
+   [
+    "--consent-widget-accordion-stack-gap",
+    ".75rem"
+   ],
+   [
+    "--consent-widget-accordion-radius",
+    "8px"
+   ],
+   [
+    "--consent-widget-accordion-icon-size",
+    "1.25rem"
+   ],
+   [
+    "--consent-widget-accordion-background-color",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-accordion-background-color-dark",
+    "#fefdfb"
+   ],
+   [
+    "--consent-widget-accordion-border-color",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-accordion-border-color-dark",
+    "rgba(0,0,0,.06)"
+   ],
+   [
+    "--consent-widget-accordion-text-color",
+    "#121715"
+   ],
+   [
+    "--consent-widget-accordion-text-color-dark",
+    "#121715"
+   ],
+   [
+    "--consent-widget-accordion-icon-color",
+    "#485450"
+   ],
+   [
+    "--consent-widget-accordion-icon-color-dark",
+    "#485450"
+   ],
+   [
+    "--consent-widget-accordion-arrow-color",
+    "#a3a3a3"
+   ],
+   [
+    "--consent-widget-accordion-arrow-color-dark",
+    "#ccc"
+   ],
+   [
+    "--consent-widget-accordion-content-color",
+    "#5c5c5c"
+   ],
+   [
+    "--consent-widget-accordion-content-color-dark",
+    "#999"
+   ],
+   [
+    "--consent-widget-accordion-focus-ring",
+    "#476cff"
+   ],
+   [
+    "--consent-widget-accordion-focus-ring-dark",
+    "#2547d0"
+   ],
+   [
+    "--consent-widget-accordion-focus-shadow",
+    "0 0 0 2px #476cff"
+   ],
+   [
+    "--consent-widget-accordion-focus-shadow-dark",
+    "0 0 0 2px #2547d0"
+   ],
+   [
+    "--frame-placeholder-gap",
+    "1rem"
+   ],
+   [
+    "--frame-placeholder-border-radius",
+    "1.25rem"
+   ],
+   [
+    "--frame-placeholder-border-width",
+    "1px"
+   ],
+   [
+    "--frame-placeholder-border-color",
+    "#ebebeb"
+   ],
+   [
+    "--frame-placeholder-border-color-dark",
+    "#333"
+   ],
+   [
+    "--frame-placeholder-background-color",
+    "#fff"
+   ],
+   [
+    "--frame-placeholder-background-color-dark",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-text-color",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-text-color-dark",
+    "#e6e6e6"
+   ],
+   [
+    "--frame-placeholder-title-color",
+    "#171717"
+   ],
+   [
+    "--frame-placeholder-title-color-dark",
+    "#e6e6e6"
+   ],
+   [
+    "--frame-placeholder-shadow",
+    "0 16px 32px -12px rgba(14,18,27,.1)"
+   ],
+   [
+    "--frame-placeholder-shadow-dark",
+    "0 16px 32px -12px rgba(14,18,27,.1)"
+   ],
+   [
+    "--color-rail-dot",
+    "rgba(0,0,0,.12)"
+   ],
+   [
+    "--color-background-gray-emphasis",
+    "lab(90.9058% .404745 1.13158)"
+   ],
+   [
+    "--grid-gap",
+    "16px"
+   ],
+   [
+    "--grid-margin",
+    "16px"
+   ],
+   [
+    "--grid-max-width",
+    "1088px"
+   ],
+   [
+    "--carousel-gutter",
+    "max(calc((100vw - 1088px)/2),16px)"
+   ],
+   [
+    "--color-neutral-0",
+    "#fefdfb"
+   ],
+   [
+    "--color-neutral-100",
+    "#faf8f5"
+   ],
+   [
+    "--color-neutral-200",
+    "#ebe9e6"
+   ],
+   [
+    "--color-neutral-250",
+    "#d9d7d4"
+   ],
+   [
+    "--color-neutral-300",
+    "#cfcdca"
+   ],
+   [
+    "--color-neutral-400",
+    "#969e9b"
+   ],
+   [
+    "--color-neutral-500",
+    "#717d79"
+   ],
+   [
+    "--color-neutral-700",
+    "#485450"
+   ],
+   [
+    "--color-neutral-800",
+    "#121715"
+   ],
+   [
+    "--color-orange",
+    "#eb9411"
+   ]
+  ],
+  "text": [
+   [
+    "#08090a@0.80",
+    1019
+   ],
+   [
+    "#07080a@0.60",
+    753
+   ],
+   [
+    "#08090a",
+    722
+   ],
+   [
+    "#121715",
+    420
+   ],
+   [
+    "#ffffff",
+    339
+   ],
+   [
+    "#485450",
+    321
+   ],
+   [
+    "#717d79",
+    234
+   ],
+   [
+    "#ffffff@0.70",
+    198
+   ],
+   [
+    "#0c8c5e",
+    162
+   ],
+   [
+    "#969e9b",
+    41
+   ],
+   [
+    "#000000",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    333
+   ],
+   [
+    "#f9f6f3",
+    157
+   ],
+   [
+    "#faf8f5",
+    132
+   ],
+   [
+    "#c44120",
+    52
+   ],
+   [
+    "#0052ff",
+    52
+   ],
+   [
+    "#c2452a",
+    52
+   ],
+   [
+    "#0077a6",
+    52
+   ],
+   [
+    "#fefdfb",
+    19
+   ],
+   [
+    "#08090a",
+    11
+   ],
+   [
+    "#1fa77a@0.08",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    16
+   ],
+   [
+    "1px #000000@0.04",
+    14
+   ],
+   [
+    "1px #000000@0.07",
+    9
+   ],
+   [
+    "1px #f1f0ee",
+    6
+   ],
+   [
+    "1px #000000@0.06",
+    5
+   ],
+   [
+    "1px #1fa77a@0.08",
+    1
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", ui-sans-serif",
+    4167
+   ],
+   [
+    "arizonaFlare, \"arizonaFlare Fallback\", serif",
+    38
+   ],
+   [
+    "paperMono, \"paperMono Fallback\", ui-monospace",
+    12
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1935
+   ],
+   [
+    "14px/500",
+    835
+   ],
+   [
+    "28px/500",
+    703
+   ],
+   [
+    "16px/500",
+    235
+   ],
+   [
+    "12px/500",
+    190
+   ],
+   [
+    "16px/400",
+    90
+   ],
+   [
+    "24px/500",
+    72
+   ],
+   [
+    "18px/400",
+    44
+   ],
+   [
+    "40px/400",
+    38
+   ],
+   [
+    "36px/500",
+    38
+   ],
+   [
+    "18px/500",
+    25
+   ],
+   [
+    "12px/400",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    45
+   ],
+   [
+    "4px",
+    39
+   ],
+   [
+    "6px",
+    37
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "13.0314px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.02) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1088px",
+    24
+   ],
+   [
+    "664px",
+    6
+   ],
+   [
+    "1920px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #f1f0ee"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The intelligent documentation platform",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "arizonaFlare, \"arizonaFlare Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 138
+   },
+   {
+    "tag": "h2",
+    "text": "Join 20,000+ of the world's most ambitious companies building for agen",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 938
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for your entire knowledge stack.Agents that keep work mov",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 1887
+   },
+   {
+    "tag": "h3",
+    "text": "Agent-native platform",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2451
+   },
+   {
+    "tag": "h3",
+    "text": "Self-updating knowledge",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 2858
+   },
+   {
+    "tag": "h3",
+    "text": "Control who has access",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 3265
+   },
+   {
+    "tag": "h3",
+    "text": "Connect with your systems",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 3672
+   },
+   {
+    "tag": "h3",
+    "text": "Collaborate with your team & agents",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 4054
+   },
+   {
+    "tag": "h3",
+    "text": "Build on top of your existing setup",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 4485
+   },
+   {
+    "tag": "h2",
+    "text": "Powering businesses of all sizes.Run your business on a reliable platf",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 4742
+   },
+   {
+    "tag": "h3",
+    "text": "See how Anthropic accelerates AI adoption with Mintlify",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5112
+   },
+   {
+    "tag": "h3",
+    "text": "How Coinbase became agent-ready with Mintlify",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5112
+   },
+   {
+    "tag": "h3",
+    "text": "How HubSpot powers next-gen developer experience with Mintlify",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5112
+   },
+   {
+    "tag": "h3",
+    "text": "See how AT&T modernized their knowledge infrastructure with Mintlify",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5112
+   },
+   {
+    "tag": "h2",
+    "text": "Built to scale with the agent web.Built for scale with enterprise-grad",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 5974
+   },
+   {
+    "tag": "h2",
+    "text": "Enabling the next generation of startups.Powering a quarter of the las",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 7207
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams building for agents.",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 8162
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 10209
+   },
+   {
+    "tag": "h2",
+    "text": "The knowledge platform built for agents",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#121715",
+    "transform": "none",
+    "y": 10950
+   },
+   {
+    "tag": "h3",
+    "text": "Explore",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 11320
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 11320
+   },
+   {
+    "tag": "h3",
+    "text": "Documentation",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 11752
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 11752
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#969e9b",
+    "transform": "none",
+    "y": 12008
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Self-updating documentation for startups, enterprises, and agents.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 286
+   },
+   {
+    "tag": "p",
+    "text": "Lovable builds its AI-native coding platform and developer experience ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "p",
+    "text": "Decagon ships sleek, AI-native documentation built on Mintlify.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "p",
+    "text": "Learn how Replit uses Mintlify to turn documentation into a fast, coll",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "p",
+    "text": "Perplexity keeps its developer documentation fast and accurate with Mi",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "p",
+    "text": "Polymarket builds clear, AI-native documentation on Mintlify.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "p",
+    "text": "Harvey keeps its developer documentation accurate and current with Min",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#07080a@0.60",
+    "transform": "none",
+    "y": 7886
+   }
+  ],
+  "btns": [
+   {
+    "text": "Agent traffic82.7549.%",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000@0.07",
+    "radius": "2px",
+    "pad": "4px 4px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 88
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 366
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#08090a",
+    "border": "1px #000000@0.07",
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 366
+   },
+   {
+    "text": "Read customer stories",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1090
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2055
+   },
+   {
+    "text": "For enterprises",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4942
+   },
+   {
+    "text": "For enterprises",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6206
+   },
+   {
+    "text": "For startups",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7407
+   },
+   {
+    "text": "Read more",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8266
+   },
+   {
+    "text": "All posts",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10281
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#fefdfb",
+    "color": "#121715",
+    "border": "1px #000000@0.05",
+    "radius": "4px",
+    "pad": "12px 20px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11086
+   },
+   {
+    "text": "Get started",
+    "bg": "#08090a",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11086
+   },
+   {
+    "text": "All systems normal",
+    "bg": "#fefdfb",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12324
+   }
+  ]
+ }
+}

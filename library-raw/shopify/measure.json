@@ -1,0 +1,1669 @@
+{
+ "url": "https://www.shopify.com",
+ "slug": "shopify",
+ "measuredAt": "2026-12-20T17:32:17.644Z",
+ "desktop": {
+  "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+  "lang": "en",
+  "pageHeight": 10958,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--text-body-sm--line-height",
+    "1.2rem"
+   ],
+   [
+    "--text-t2--letter-spacing",
+    "-.03em"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1872
+   ],
+   [
+    "#9797a2",
+    595
+   ],
+   [
+    "#a1a1aa",
+    568
+   ],
+   [
+    "#99b3ad",
+    438
+   ],
+   [
+    "#9dabad",
+    277
+   ],
+   [
+    "#bdbdca",
+    264
+   ],
+   [
+    "#000000",
+    177
+   ],
+   [
+    "#36f4a4",
+    121
+   ],
+   [
+    "#71717a",
+    66
+   ],
+   [
+    "#e0e0e0",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#02090a",
+    577
+   ],
+   [
+    "#041e18",
+    289
+   ],
+   [
+    "#000a1e",
+    168
+   ],
+   [
+    "#061a1c",
+    103
+   ],
+   [
+    "#000000",
+    51
+   ],
+   [
+    "#010624",
+    50
+   ],
+   [
+    "#020a08",
+    41
+   ],
+   [
+    "#ffffff@0.10",
+    39
+   ],
+   [
+    "#060607",
+    31
+   ],
+   [
+    "#ffffff",
+    14
+   ],
+   [
+    "#051919@0.20",
+    11
+   ],
+   [
+    "#072720",
+    9
+   ],
+   [
+    "#644aee",
+    2
+   ],
+   [
+    "#102620",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    25
+   ],
+   [
+    "1px #e4e4e7",
+    7
+   ],
+   [
+    "2px null",
+    5
+   ],
+   [
+    "2px #e5e7eb",
+    3
+   ],
+   [
+    "1px #ffffff@0.10",
+    3
+   ],
+   [
+    "2px #ffffff",
+    2
+   ],
+   [
+    "1px #11352d",
+    2
+   ],
+   [
+    "1px #1e2c31",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Shopify-Inter, Helvetica, Arial",
+    4353
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    38
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/420",
+    1088
+   ],
+   [
+    "18px/400",
+    1030
+   ],
+   [
+    "16px/400",
+    482
+   ],
+   [
+    "56px/330",
+    292
+   ],
+   [
+    "20px/400",
+    264
+   ],
+   [
+    "20px/450",
+    235
+   ],
+   [
+    "44px/330",
+    140
+   ],
+   [
+    "24px/400",
+    131
+   ],
+   [
+    "16px/420",
+    97
+   ],
+   [
+    "18px/550",
+    94
+   ],
+   [
+    "34px/330",
+    91
+   ],
+   [
+    "13px/420",
+    79
+   ],
+   [
+    "12px/420",
+    77
+   ],
+   [
+    "64px/330",
+    61
+   ],
+   [
+    "14px/500",
+    47
+   ],
+   [
+    "16px/550",
+    45
+   ],
+   [
+    "56px/300",
+    43
+   ],
+   [
+    "12px/400",
+    38
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    42
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "3.35544e+07px",
+    20
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "340px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "100%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.03",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.08",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 8",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(64, 71, 77, 0.4) 0p",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "650px",
+    5
+   ],
+   [
+    "850px",
+    1
+   ],
+   [
+    "630px",
+    1
+   ]
+  ],
+  "sections": [
+   "72px/0px",
+   "0px/0px",
+   "0px/80px",
+   "64px/64px",
+   "64px/64px",
+   "64px/64px",
+   "64px/128px",
+   "100px/100px",
+   "0px/0px",
+   "0px/80px",
+   "0px/128px",
+   "0px/0px",
+   "80px/0px",
+   "128px/80px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Your brand has entered the chat",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1817
+   },
+   {
+    "tag": "h3",
+    "text": "Show up everywhere. Without going anywhere.",
+    "size": "56px",
+    "weight": "300",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2197
+   },
+   {
+    "tag": "h4",
+    "text": "Get a store that’s built to sell",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "h4",
+    "text": "Control everything in one place",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "h4",
+    "text": "Sell on every channel",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "h3",
+    "text": "Grow around the world",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3085
+   },
+   {
+    "tag": "h4",
+    "text": "Sell across borders",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3665
+   },
+   {
+    "tag": "h3",
+    "text": "For anyone from entrepreneurs to enterprise",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3909
+   },
+   {
+    "tag": "h4",
+    "text": "Get started fast",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4426
+   },
+   {
+    "tag": "h4",
+    "text": "Grow as big as you want",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4426
+   },
+   {
+    "tag": "h4",
+    "text": "Raise the bar",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4426
+   },
+   {
+    "tag": "h2",
+    "text": "Meet your secret weapon, Sidekick",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4871
+   },
+   {
+    "tag": "h3",
+    "text": "Your very own commerce AI",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5410
+   },
+   {
+    "tag": "h3",
+    "text": "What winning looks like",
+    "size": "20px",
+    "weight": "450",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5410
+   },
+   {
+    "tag": "h3",
+    "text": "Customize everything with apps",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5692
+   },
+   {
+    "tag": "h3",
+    "text": "Hyperdriven by AI. Commerce to the core.",
+    "size": "56px",
+    "weight": "330",
+    "lh": "60.48px",
+    "ls": "-1.68px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6252
+   },
+   {
+    "tag": "h2",
+    "text": "There’s no better place for you to build",
+    "size": "64px",
+    "weight": "330",
+    "lh": "69.12px",
+    "ls": "-1.28px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7321
+   },
+   {
+    "tag": "h3",
+    "text": "The world’s best-converting checkout",
+    "size": "44px",
+    "weight": "330",
+    "lh": "48.4px",
+    "ls": "-0.44px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7590
+   },
+   {
+    "tag": "h3",
+    "text": "Rock steady. Blazing fast.",
+    "size": "44px",
+    "weight": "330",
+    "lh": "48.4px",
+    "ls": "-0.44px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8392
+   },
+   {
+    "tag": "h3",
+    "text": "Shopify has your back",
+    "size": "44px",
+    "weight": "330",
+    "lh": "48.4px",
+    "ls": "-0.44px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9026
+   },
+   {
+    "tag": "h2",
+    "text": "Build fast on Shopify",
+    "size": "64px",
+    "weight": "330",
+    "lh": "69.12px",
+    "ls": "-1.28px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9701
+   },
+   {
+    "tag": "h3",
+    "text": "Shopify",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10481
+   },
+   {
+    "tag": "h3",
+    "text": "Ecosystem",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10481
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10481
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10481
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Dream big and build fast on Shopify. The world’s best commerce platfor",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.48px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 535
+   },
+   {
+    "tag": "p",
+    "text": "Get discovered across AI channels. Shoppers check out right in the cha",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9dabad",
+    "transform": "none",
+    "y": 1954
+   },
+   {
+    "tag": "p",
+    "text": "Build your online store instantly with AI. Or use prebuilt themes.",
+    "size": "14px",
+    "weight": "420",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 2888
+   },
+   {
+    "tag": "p",
+    "text": "Payments, Fulfillment, Retail. Run it all from one central command cen",
+    "size": "14px",
+    "weight": "420",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 2888
+   },
+   {
+    "tag": "p",
+    "text": "Take the complexity out of international selling with Shopify Markets.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9dabad",
+    "transform": "none",
+    "y": 3699
+   },
+   {
+    "tag": "p",
+    "text": "Jackie Prince launched Guests on Earth out of her home. Now it's a $4M",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4460
+   },
+   {
+    "tag": "p",
+    "text": "Our Place grew from a one-product shop into a cookware empire.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4460
+   },
+   {
+    "tag": "p",
+    "text": "Iconic toymaker Mattel sells direct to shoppers all around the world. ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4460
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to Content",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": -80
+   },
+   {
+    "text": "Fall ’26 Edition",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "9999px",
+    "pad": "8px 13px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255)",
+    "y": 14
+   },
+   {
+    "text": "Start for free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Start for free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 56,
+    "size": "18px",
+    "weight": "550",
+    "shadow": null,
+    "y": 630
+   },
+   {
+    "text": "Pick a plan that fits",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 56,
+    "size": "18px",
+    "weight": "550",
+    "shadow": null,
+    "y": 4582
+   },
+   {
+    "text": "Build custom storefronts",
+    "bg": "#ffffff@0.20",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6573
+   },
+   {
+    "text": "Build for AI",
+    "bg": "#ffffff@0.20",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6640
+   },
+   {
+    "text": "Build apps",
+    "bg": "#ffffff@0.20",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6741
+   },
+   {
+    "text": "Take your shot",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 56,
+    "size": "18px",
+    "weight": "550",
+    "shadow": null,
+    "y": 10212
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+  "lang": "en",
+  "pageHeight": 11505,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--text-body-sm--line-height",
+    "1.2rem"
+   ],
+   [
+    "--text-t2--letter-spacing",
+    "-.02em"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1132
+   ],
+   [
+    "#9797a2",
+    595
+   ],
+   [
+    "#99b3ad",
+    438
+   ],
+   [
+    "#a1a1aa",
+    290
+   ],
+   [
+    "#9dabad",
+    277
+   ],
+   [
+    "#bdbdca",
+    264
+   ],
+   [
+    "#000000",
+    163
+   ],
+   [
+    "#71717a",
+    66
+   ],
+   [
+    "#36f4a4",
+    44
+   ],
+   [
+    "#e0e0e0",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#02090a",
+    507
+   ],
+   [
+    "#041e18",
+    254
+   ],
+   [
+    "#000000",
+    152
+   ],
+   [
+    "#061a1c",
+    134
+   ],
+   [
+    "#000a1e",
+    119
+   ],
+   [
+    "#020a08",
+    60
+   ],
+   [
+    "#ffffff@0.10",
+    56
+   ],
+   [
+    "#060607",
+    44
+   ],
+   [
+    "#ffffff",
+    30
+   ],
+   [
+    "#010624",
+    25
+   ],
+   [
+    "#051919@0.20",
+    20
+   ],
+   [
+    "#072720",
+    17
+   ],
+   [
+    "#644aee",
+    3
+   ],
+   [
+    "#000000@0.20",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    25
+   ],
+   [
+    "1px #e4e4e7",
+    7
+   ],
+   [
+    "2px null",
+    4
+   ],
+   [
+    "1px #ffffff@0.10",
+    3
+   ],
+   [
+    "1px #11352d",
+    2
+   ],
+   [
+    "1px #1e2c31",
+    1
+   ],
+   [
+    "2px #ffffff",
+    1
+   ],
+   [
+    "1px #133b32",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Shopify-Inter, Helvetica, Arial",
+    3244
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    38
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/420",
+    1004
+   ],
+   [
+    "16px/400",
+    341
+   ],
+   [
+    "14px/420",
+    335
+   ],
+   [
+    "36px/330",
+    292
+   ],
+   [
+    "18px/400",
+    264
+   ],
+   [
+    "16px/450",
+    203
+   ],
+   [
+    "30px/330",
+    140
+   ],
+   [
+    "18px/420",
+    131
+   ],
+   [
+    "16px/550",
+    98
+   ],
+   [
+    "26px/330",
+    91
+   ],
+   [
+    "13px/420",
+    79
+   ],
+   [
+    "44px/330",
+    61
+   ],
+   [
+    "8.96px/500",
+    47
+   ],
+   [
+    "36px/300",
+    43
+   ],
+   [
+    "12px/400",
+    38
+   ],
+   [
+    "20px/450",
+    32
+   ],
+   [
+    "16px/600",
+    30
+   ],
+   [
+    "56px/330",
+    27
+   ]
+  ],
+  "radii": [
+   [
+    "4.80045px",
+    32
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "3.35544e+07px",
+    20
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "4px",
+    12
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "9999px",
+    5
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "340px",
+    3
+   ],
+   [
+    "6px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.03",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.08",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 8",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(64, 71, 77, 0.4) 0p",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(7, 13, 23) 0px 16px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(7, 13, 23, 0.1) 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "650px",
+    8
+   ],
+   [
+    "850px",
+    1
+   ]
+  ],
+  "sections": [
+   "72px/0px",
+   "0px/0px",
+   "0px/64px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/80px",
+   "64px/64px",
+   "0px/0px",
+   "0px/64px",
+   "0px/80px",
+   "0px/0px",
+   "40px/8px",
+   "32px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Your brand has entered the chat",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1224
+   },
+   {
+    "tag": "h3",
+    "text": "Show up everywhere. Without going anywhere.",
+    "size": "36px",
+    "weight": "300",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1836
+   },
+   {
+    "tag": "h4",
+    "text": "Get a store that’s built to sell",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2237
+   },
+   {
+    "tag": "h4",
+    "text": "Control everything in one place",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2568
+   },
+   {
+    "tag": "h4",
+    "text": "Sell on every channel",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2899
+   },
+   {
+    "tag": "h3",
+    "text": "Grow around the world",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3069
+   },
+   {
+    "tag": "h4",
+    "text": "Sell across borders",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3768
+   },
+   {
+    "tag": "h3",
+    "text": "For anyone from entrepreneurs to enterprise",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3989
+   },
+   {
+    "tag": "h4",
+    "text": "Get started fast",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4357
+   },
+   {
+    "tag": "h4",
+    "text": "Grow as big as you want",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4357
+   },
+   {
+    "tag": "h4",
+    "text": "Raise the bar",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4357
+   },
+   {
+    "tag": "h2",
+    "text": "Meet your secret weapon, Sidekick",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4726
+   },
+   {
+    "tag": "h3",
+    "text": "Your very own commerce AI",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5010
+   },
+   {
+    "tag": "h3",
+    "text": "What winning looks like",
+    "size": "16px",
+    "weight": "450",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5505
+   },
+   {
+    "tag": "h3",
+    "text": "Customize everything with apps",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5705
+   },
+   {
+    "tag": "h3",
+    "text": "Hyperdriven by AI. Commerce to the core.",
+    "size": "36px",
+    "weight": "330",
+    "lh": "40.32px",
+    "ls": "-0.72px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6213
+   },
+   {
+    "tag": "h2",
+    "text": "There’s no better place for you to build",
+    "size": "44px",
+    "weight": "330",
+    "lh": "47.52px",
+    "ls": "-0.22px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6876
+   },
+   {
+    "tag": "h3",
+    "text": "The world’s best-converting checkout",
+    "size": "30px",
+    "weight": "330",
+    "lh": "34.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7061
+   },
+   {
+    "tag": "h3",
+    "text": "Rock steady. Blazing fast.",
+    "size": "30px",
+    "weight": "330",
+    "lh": "34.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7928
+   },
+   {
+    "tag": "h3",
+    "text": "Shopify has your back",
+    "size": "30px",
+    "weight": "330",
+    "lh": "34.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8512
+   },
+   {
+    "tag": "h2",
+    "text": "Build fast on Shopify",
+    "size": "44px",
+    "weight": "330",
+    "lh": "47.52px",
+    "ls": "-0.22px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9299
+   },
+   {
+    "tag": "h3",
+    "text": "Shopify",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9942
+   },
+   {
+    "tag": "h3",
+    "text": "Ecosystem",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10266
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10550
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "20px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10834
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Dream big and build fast on Shopify. The world’s best commerce platfor",
+    "size": "18px",
+    "weight": "420",
+    "lh": "23.4px",
+    "ls": "-0.36px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 363
+   },
+   {
+    "tag": "p",
+    "text": "Get discovered across AI channels. Shoppers check out right in the cha",
+    "size": "16px",
+    "weight": "420",
+    "lh": "22.4px",
+    "ls": "-0.096px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9dabad",
+    "transform": "none",
+    "y": 1321
+   },
+   {
+    "tag": "p",
+    "text": "Build your online store instantly with AI. Or use prebuilt themes.",
+    "size": "14px",
+    "weight": "420",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 2265
+   },
+   {
+    "tag": "p",
+    "text": "Payments, Fulfillment, Retail. Run it all from one central command cen",
+    "size": "14px",
+    "weight": "420",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 2596
+   },
+   {
+    "tag": "p",
+    "text": "Take the complexity out of international selling with Shopify Markets.",
+    "size": "16px",
+    "weight": "420",
+    "lh": "22.4px",
+    "ls": "-0.096px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9dabad",
+    "transform": "none",
+    "y": 3796
+   },
+   {
+    "tag": "p",
+    "text": "Jackie Prince launched Guests on Earth out of her home. Now it's a $4M",
+    "size": "16px",
+    "weight": "420",
+    "lh": "22.4px",
+    "ls": "-0.096px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4386
+   },
+   {
+    "tag": "p",
+    "text": "Our Place grew from a one-product shop into a cookware empire.",
+    "size": "16px",
+    "weight": "420",
+    "lh": "22.4px",
+    "ls": "-0.096px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4386
+   },
+   {
+    "tag": "p",
+    "text": "Iconic toymaker Mattel sells direct to shoppers all around the world. ",
+    "size": "16px",
+    "weight": "420",
+    "lh": "22.4px",
+    "ls": "-0.096px",
+    "family": "Shopify-Inter, Helvetica",
+    "color": "#9797a2",
+    "transform": "none",
+    "y": 4386
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to Content",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": -80
+   },
+   {
+    "text": "Start for free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": 434
+   },
+   {
+    "text": "Pick a plan that fits",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": 4533
+   },
+   {
+    "text": "Take your shot",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "550",
+    "shadow": null,
+    "y": 9627
+   }
+  ]
+ }
+}

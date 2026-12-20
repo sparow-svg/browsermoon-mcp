@@ -1,0 +1,1527 @@
+{
+ "url": "https://www.netlify.com",
+ "slug": "netlify",
+ "measuredAt": "2026-12-20T17:36:44.521Z",
+ "desktop": {
+  "title": "Where apps come to life | Netlify",
+  "lang": "en",
+  "pageHeight": 7628,
+  "bodyBg": "#f7f6f4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#56534c",
+    1545
+   ],
+   [
+    "#131619",
+    1277
+   ],
+   [
+    "#ffffff",
+    282
+   ],
+   [
+    "#317149",
+    36
+   ],
+   [
+    "#358152",
+    25
+   ],
+   [
+    "#736f67",
+    19
+   ],
+   [
+    "#f7f6f4",
+    10
+   ],
+   [
+    "#14171a",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f6f4",
+    1000
+   ],
+   [
+    "#ffffff",
+    391
+   ],
+   [
+    "#f0eeea",
+    102
+   ],
+   [
+    "#131619",
+    97
+   ],
+   [
+    "#eceaff",
+    90
+   ],
+   [
+    "#065eff",
+    4
+   ],
+   [
+    "#01d4e5",
+    2
+   ],
+   [
+    "#3db769@0.18",
+    1
+   ],
+   [
+    "#56534c",
+    0
+   ],
+   [
+    "#e7e5e0",
+    0
+   ],
+   [
+    "#04d4e5",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e7e5e0",
+    26
+   ],
+   [
+    "2px #01d4e5",
+    5
+   ],
+   [
+    "1px #131619",
+    5
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "8px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Systemia, system-ui, Helvetica",
+    3064
+   ],
+   [
+    "\"IBM Plex Mono\", ui-monospace, \"Cascadia Code\"",
+    138
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    939
+   ],
+   [
+    "11.9595px/400",
+    333
+   ],
+   [
+    "45.36px/600",
+    257
+   ],
+   [
+    "12px/400",
+    242
+   ],
+   [
+    "60px/600",
+    155
+   ],
+   [
+    "15px/400",
+    142
+   ],
+   [
+    "15px/500",
+    133
+   ],
+   [
+    "14px/400",
+    127
+   ],
+   [
+    "12.663px/400",
+    108
+   ],
+   [
+    "14.07px/400",
+    97
+   ],
+   [
+    "14px/500",
+    97
+   ],
+   [
+    "12.663px/500",
+    87
+   ],
+   [
+    "16px/500",
+    69
+   ],
+   [
+    "10px/400",
+    64
+   ],
+   [
+    "14.07px/500",
+    48
+   ],
+   [
+    "10.5525px/400",
+    45
+   ],
+   [
+    "26px/600",
+    44
+   ],
+   [
+    "10.5525px/500",
+    36
+   ]
+  ],
+  "radii": [
+   [
+    "360px",
+    47
+   ],
+   [
+    "11.256px",
+    10
+   ],
+   [
+    "2.814px",
+    7
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "52.3034px 30px",
+    4
+   ],
+   [
+    "15.477px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(19, 22, 25, 0.06) 0px 10px 20px -5px",
+    6
+   ],
+   [
+    "rgba(19, 22, 25, 0.12) 0px 12px 40px -12px",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0px 1px, rgba(19, 22, 25, 0.12) 0px 12px 40px -12px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "800px",
+    5
+   ],
+   [
+    "896px",
+    2
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "32px/0px",
+   "86.4px/64px",
+   "96px/24px",
+   "19.698px/19.698px",
+   "19.698px/19.698px",
+   "96px/48px",
+   "96px/48px",
+   "0px/0px",
+   "48px/128px",
+   "0px/96px",
+   "48px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 73,
+   "pos": "relative",
+   "bg": "#f7f6f4",
+   "blur": "none",
+   "border": "1px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where apps come to life",
+    "size": "80px",
+    "weight": "600",
+    "lh": "80px",
+    "ls": "-3.2px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 319
+   },
+   {
+    "tag": "h2",
+    "text": "Go from day 1 to day 100 on one platform",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-2.4px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "h3",
+    "text": "Make it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 1702
+   },
+   {
+    "tag": "h3",
+    "text": "Share it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 2249
+   },
+   {
+    "tag": "h3",
+    "text": "Run it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 2784
+   },
+   {
+    "tag": "h2",
+    "text": "Focus on your app. Not everything around it",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-2.4px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 3790
+   },
+   {
+    "tag": "h3",
+    "text": "League of Legends launches to 100 million users.",
+    "size": "45.36px",
+    "weight": "600",
+    "lh": "45.36px",
+    "ls": "-1.8144px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4532
+   },
+   {
+    "tag": "h3",
+    "text": "Anil built a sales agent in days, not months.",
+    "size": "45.36px",
+    "weight": "600",
+    "lh": "45.36px",
+    "ls": "-1.8144px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4550
+   },
+   {
+    "tag": "h3",
+    "text": "Rapha’s team ships as often as they want, sometimes 10 times a day.",
+    "size": "45.36px",
+    "weight": "600",
+    "lh": "45.36px",
+    "ls": "-1.8144px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4505
+   },
+   {
+    "tag": "h3",
+    "text": "Jay turned the 101 freeway into music.",
+    "size": "45.36px",
+    "weight": "600",
+    "lh": "45.36px",
+    "ls": "-1.8144px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4559
+   },
+   {
+    "tag": "h3",
+    "text": "Mattel went from 500+ scattered properties to one platform.",
+    "size": "45.36px",
+    "weight": "600",
+    "lh": "45.36px",
+    "ls": "-1.8144px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4506
+   },
+   {
+    "tag": "h2",
+    "text": "Already have a workflow?",
+    "size": "26px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.52px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 5525
+   },
+   {
+    "tag": "h2",
+    "text": "Deciding for a team?",
+    "size": "26px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.52px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 5525
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your imagination into reality",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-2.4px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 6008
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 6597
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 6597
+   },
+   {
+    "tag": "h2",
+    "text": "Contact us",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 6597
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start with a prompt, agent, or code. Netlify gives you everything you ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 503
+   },
+   {
+    "tag": "p",
+    "text": "Create an app in minutes with intuitive tools to build from a prompt, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 1750
+   },
+   {
+    "tag": "p",
+    "text": "Share working previews, get feedback, and collaborate with your team i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 2297
+   },
+   {
+    "tag": "p",
+    "text": "Deploy and run your app on solid infrastructure, with security feature",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 2832
+   },
+   {
+    "tag": "p",
+    "text": "“Netlify allows you to take your idea to execution within an afternoon",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-2.4px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 3294
+   },
+   {
+    "tag": "p",
+    "text": "Netlify gives your application what it needs to work, so you can spend",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 4002
+   },
+   {
+    "tag": "p",
+    "text": "“I can push a change, and within 30 seconds the site is completely reb",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-2.4px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 5057
+   },
+   {
+    "tag": "p",
+    "text": "Netlify handles the boring bits, so you keep working where you want.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 5567
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Start building",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 599
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 599
+   },
+   {
+    "text": "See how it works",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1397
+   },
+   {
+    "text": "Marketing site",
+    "bg": "#ffffff",
+    "color": "#131619",
+    "border": null,
+    "radius": "360px",
+    "pad": "1px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4114
+   },
+   {
+    "text": "Explore the platform",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5647
+   },
+   {
+    "text": "Connect your agent",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5647
+   },
+   {
+    "text": "Enterprise",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5647
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5647
+   },
+   {
+    "text": "Build now",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "0px 17px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6281
+   },
+   {
+    "text": "Bluesky",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7097
+   },
+   {
+    "text": "YouTube",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7097
+   },
+   {
+    "text": "LinkedIn",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7097
+   },
+   {
+    "text": "Discord",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7097
+   },
+   {
+    "text": "Ask Netlify",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 845
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(247, 246, 244)",
+ "mobile": {
+  "title": "Where apps come to life | Netlify",
+  "lang": "en",
+  "pageHeight": 8283,
+  "bodyBg": "#f7f6f4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#56534c",
+    1506
+   ],
+   [
+    "#131619",
+    1190
+   ],
+   [
+    "#ffffff",
+    53
+   ],
+   [
+    "#317149",
+    36
+   ],
+   [
+    "#736f67",
+    27
+   ],
+   [
+    "#358152",
+    25
+   ],
+   [
+    "#f7f6f4",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f6f4",
+    1000
+   ],
+   [
+    "#ffffff",
+    422
+   ],
+   [
+    "#f0eeea",
+    61
+   ],
+   [
+    "#131619",
+    42
+   ],
+   [
+    "#01d4e5",
+    7
+   ],
+   [
+    "#065eff",
+    2
+   ],
+   [
+    "#56534c",
+    1
+   ],
+   [
+    "#e7e5e0",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e7e5e0",
+    26
+   ],
+   [
+    "1px #131619",
+    5
+   ],
+   [
+    "2px #01d4e5",
+    4
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "4px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Systemia, system-ui, Helvetica",
+    2709
+   ],
+   [
+    "\"IBM Plex Mono\", ui-monospace, \"Cascadia Code\"",
+    138
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    908
+   ],
+   [
+    "4.9266px/400",
+    333
+   ],
+   [
+    "12px/400",
+    242
+   ],
+   [
+    "40.6811px/600",
+    155
+   ],
+   [
+    "15px/400",
+    142
+   ],
+   [
+    "15px/500",
+    126
+   ],
+   [
+    "5.2164px/400",
+    108
+   ],
+   [
+    "5.796px/400",
+    97
+   ],
+   [
+    "14px/400",
+    88
+   ],
+   [
+    "5.2164px/500",
+    87
+   ],
+   [
+    "14px/500",
+    82
+   ],
+   [
+    "32px/600",
+    69
+   ],
+   [
+    "10px/400",
+    64
+   ],
+   [
+    "5.796px/500",
+    48
+   ],
+   [
+    "4.347px/400",
+    45
+   ],
+   [
+    "26px/600",
+    44
+   ],
+   [
+    "4.347px/500",
+    36
+   ],
+   [
+    "18px/500",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "360px",
+    31
+   ],
+   [
+    "4.6368px",
+    10
+   ],
+   [
+    "1.1592px",
+    7
+   ],
+   [
+    "30px",
+    5
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "6.3756px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "5.796px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(19, 22, 25, 0.06) 0px 10px 20px -5px",
+    6
+   ],
+   [
+    "rgba(19, 22, 25, 0.12) 0px 12px 40px -12px",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0px 1px, rgba(19, 22, 25, 0.12) 0px 12px 40px -12px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "800px",
+    5
+   ],
+   [
+    "896px",
+    2
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "32px/0px",
+   "64px/64px",
+   "96px/24px",
+   "8.1144px/8.1144px",
+   "8.1144px/8.1144px",
+   "96px/48px",
+   "96px/48px",
+   "0px/0px",
+   "48px/128px",
+   "0px/96px",
+   "48px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 73,
+   "pos": "relative",
+   "bg": "#f7f6f4",
+   "blur": "none",
+   "border": "1px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where apps come to life",
+    "size": "49.0908px",
+    "weight": "600",
+    "lh": "49.0908px",
+    "ls": "-1.96363px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 416
+   },
+   {
+    "tag": "h2",
+    "text": "Go from day 1 to day 100 on one platform",
+    "size": "40.6811px",
+    "weight": "600",
+    "lh": "40.6811px",
+    "ls": "-1.62725px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 1052
+   },
+   {
+    "tag": "h3",
+    "text": "Make it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 1584
+   },
+   {
+    "tag": "h3",
+    "text": "Share it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 2154
+   },
+   {
+    "tag": "h3",
+    "text": "Run it",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 2725
+   },
+   {
+    "tag": "h2",
+    "text": "Focus on your app. Not everything around it",
+    "size": "40.6811px",
+    "weight": "600",
+    "lh": "40.6811px",
+    "ls": "-1.62725px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 3698
+   },
+   {
+    "tag": "h3",
+    "text": "League of Legends launches to 100 million users.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Systemia, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4316
+   },
+   {
+    "tag": "h2",
+    "text": "Already have a workflow?",
+    "size": "26px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.52px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 5676
+   },
+   {
+    "tag": "h2",
+    "text": "Deciding for a team?",
+    "size": "26px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.52px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 6157
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your imagination into reality",
+    "size": "40.6811px",
+    "weight": "600",
+    "lh": "40.6811px",
+    "ls": "-1.62725px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 6821
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 7297
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 7297
+   },
+   {
+    "tag": "h2",
+    "text": "Contact us",
+    "size": "12px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "0.96px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#56534c",
+    "transform": "uppercase",
+    "y": 7685
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start with a prompt, agent, or code. Netlify gives you everything you ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 538
+   },
+   {
+    "tag": "p",
+    "text": "Create an app in minutes with intuitive tools to build from a prompt, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 1632
+   },
+   {
+    "tag": "p",
+    "text": "Share working previews, get feedback, and collaborate with your team i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 2202
+   },
+   {
+    "tag": "p",
+    "text": "Deploy and run your app on solid infrastructure, with security feature",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 2773
+   },
+   {
+    "tag": "p",
+    "text": "“Netlify allows you to take your idea to execution within an afternoon",
+    "size": "40.6811px",
+    "weight": "600",
+    "lh": "40.6811px",
+    "ls": "-1.62725px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 3157
+   },
+   {
+    "tag": "p",
+    "text": "Netlify gives your application what it needs to work, so you can spend",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 3852
+   },
+   {
+    "tag": "p",
+    "text": "“I can push a change, and within 30 seconds the site is completely reb",
+    "size": "40.6811px",
+    "weight": "600",
+    "lh": "40.6811px",
+    "ls": "-1.62725px",
+    "family": "Systemia, system-ui",
+    "color": "#131619",
+    "transform": "none",
+    "y": 5005
+   },
+   {
+    "tag": "p",
+    "text": "Netlify handles the boring bits, so you keep working where you want.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Systemia, system-ui",
+    "color": "#56534c",
+    "transform": "none",
+    "y": 5744
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start building",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "See how it works",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1222
+   },
+   {
+    "text": "Marketing site",
+    "bg": "#ffffff",
+    "color": "#131619",
+    "border": null,
+    "radius": "360px",
+    "pad": "1px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3988
+   },
+   {
+    "text": "Explore the platform",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5824
+   },
+   {
+    "text": "Connect your agent",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5875
+   },
+   {
+    "text": "Enterprise",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6303
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#131619",
+    "border": "1px #131619",
+    "radius": "360px",
+    "pad": "11px 18px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6303
+   },
+   {
+    "text": "Build now",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "0px 17px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7096
+   },
+   {
+    "text": "Bluesky",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7929
+   },
+   {
+    "text": "YouTube",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7929
+   },
+   {
+    "text": "LinkedIn",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7929
+   },
+   {
+    "text": "Discord",
+    "bg": "#56534c",
+    "color": "#f7f6f4",
+    "border": null,
+    "radius": "360px",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7929
+   },
+   {
+    "text": "Ask Netlify",
+    "bg": "#01d4e5",
+    "color": "#131619",
+    "border": "2px #01d4e5",
+    "radius": "360px",
+    "pad": "10px 17px",
+    "h": 39,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 789
+   }
+  ]
+ }
+}

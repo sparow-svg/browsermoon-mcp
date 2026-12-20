@@ -1,0 +1,1960 @@
+{
+ "url": "https://www.intercom.com",
+ "slug": "intercom",
+ "measuredAt": "2026-12-20T17:33:09.715Z",
+ "desktop": {
+  "title": "Intercom | A complete system for human and AI customer service",
+  "lang": "en",
+  "pageHeight": 9747,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-fallback-jp-serif",
+    "\"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\""
+   ],
+   [
+    "--button-radius",
+    ".25rem"
+   ],
+   [
+    "--button-height",
+    "2.5rem"
+   ],
+   [
+    "--button-padding-x",
+    ".875rem"
+   ],
+   [
+    "--button-primary-background",
+    "#111"
+   ],
+   [
+    "--button-primary-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-hover-background",
+    "#0007cb"
+   ],
+   [
+    "--button-primary-hover-border",
+    "color-mix(in oklab, #000 80%, transparent)"
+   ],
+   [
+    "--button-primary-hover-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-active-background",
+    "color-mix(in oklab, #0007cb 85%, transparent)"
+   ],
+   [
+    "--button-primary-active-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-disabled-background",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-primary-disabled-foreground",
+    "#fff"
+   ],
+   [
+    "--button-secondary-foreground",
+    "#111"
+   ],
+   [
+    "--button-secondary-border",
+    "#111"
+   ],
+   [
+    "--button-secondary-hover-border",
+    "color-mix(in oklab, #111 75%, transparent)"
+   ],
+   [
+    "--button-secondary-active-background",
+    "color-mix(in oklab, #111 2%, transparent)"
+   ],
+   [
+    "--button-secondary-disabled-foreground",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-secondary-disabled-border",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-secondary-hover-foreground",
+    "color-mix(in oklab, #111 75%, transparent)"
+   ],
+   [
+    "--button-secondary-active-foreground",
+    "#000"
+   ]
+  ],
+  "text": [
+   [
+    "#101010@0.80",
+    3191
+   ],
+   [
+    "#111111",
+    2498
+   ],
+   [
+    "#000000",
+    901
+   ],
+   [
+    "#ffffff",
+    549
+   ],
+   [
+    "#111111@0.60",
+    235
+   ],
+   [
+    "#000000@0.60",
+    216
+   ],
+   [
+    "#0f0f0f@0.40",
+    49
+   ],
+   [
+    "#000ce1",
+    47
+   ],
+   [
+    "#000000@0.50",
+    40
+   ],
+   [
+    "#000000@0.45",
+    39
+   ],
+   [
+    "#165fc6",
+    34
+   ]
+  ],
+  "bg": [
+   [
+    "#faf9f6",
+    1011
+   ],
+   [
+    "#ffffff",
+    840
+   ],
+   [
+    "#f1eee9",
+    450
+   ],
+   [
+    "#d3cec6",
+    43
+   ],
+   [
+    "#eff0eb",
+    39
+   ],
+   [
+    "#fbfbf9",
+    15
+   ],
+   [
+    "#0007cb",
+    11
+   ],
+   [
+    "#111111",
+    8
+   ],
+   [
+    "#eef2f8",
+    4
+   ],
+   [
+    "#f1f1f1",
+    4
+   ],
+   [
+    "#e1e2e5",
+    3
+   ],
+   [
+    "#ffffff@0.05",
+    0
+   ],
+   [
+    "#000000@0.05",
+    0
+   ],
+   [
+    "#1a1a1a",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #111111",
+    7
+   ],
+   [
+    "1px #000000@0.10",
+    5
+   ],
+   [
+    "1px #000000@0.08",
+    5
+   ],
+   [
+    "1px #d3cec6",
+    4
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #f1eee9",
+    2
+   ],
+   [
+    "1px #dedbd6",
+    2
+   ],
+   [
+    "1px #000000",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans, \"Saans Fallback\", \"Hiragino Kaku Gothic ProN\"",
+    5386
+   ],
+   [
+    "Serrif, \"Serrif Fallback\", \"Hiragino Mincho ProN\"",
+    1401
+   ],
+   [
+    "system-ui, -apple-system, \"Segoe UI\"",
+    1107
+   ],
+   [
+    "LLMedium, sans-serif",
+    415
+   ],
+   [
+    "SaansMono, \"SaansMono Fallback\", \"Hiragino Kaku Gothic ProN\"",
+    307
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2431
+   ],
+   [
+    "28px/400",
+    1634
+   ],
+   [
+    "16px/300",
+    1384
+   ],
+   [
+    "16px/400",
+    1036
+   ],
+   [
+    "13px/400",
+    452
+   ],
+   [
+    "12.5px/400",
+    434
+   ],
+   [
+    "20px/400",
+    238
+   ],
+   [
+    "48px/400",
+    226
+   ],
+   [
+    "12px/400",
+    180
+   ],
+   [
+    "11px/400",
+    149
+   ],
+   [
+    "24px/400",
+    107
+   ],
+   [
+    "12px/500",
+    98
+   ],
+   [
+    "64px/400",
+    48
+   ],
+   [
+    "14px/700",
+    47
+   ],
+   [
+    "12px/600",
+    42
+   ],
+   [
+    "40px/400",
+    34
+   ],
+   [
+    "11px/500",
+    31
+   ],
+   [
+    "14px/600",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    17
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    12
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px ",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(233, 234, 230) 0px 0px 0px 1px, rgba(20, 20, 20, 0.15)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.75) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px",
+    1
+   ],
+   [
+    "rgba(9, 14, 21, 0.06) 0px 1px 6px 0px, rgba(9, 14, 21, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    5
+   ],
+   [
+    "620px",
+    4
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "1600px",
+    2
+   ],
+   [
+    "660px",
+    1
+   ],
+   [
+    "1164px",
+    1
+   ]
+  ],
+  "sections": [
+   "80px/100px",
+   "80px/80px",
+   "80px/80px",
+   "0px/80px",
+   "0px/80px",
+   "0px/80px",
+   "80px/80px",
+   "0px/80px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 108,
+   "pos": "fixed",
+   "bg": "#faf9f6",
+   "blur": "none",
+   "border": "0px #111111"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A complete system forAI and humancustomer service",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-2.4px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 232
+   },
+   {
+    "tag": "h2",
+    "text": "Two products, one seamless experience",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 794
+   },
+   {
+    "tag": "h2",
+    "text": "Intercom is a fully-featuredAI-powered helpdesk",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 2339
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize efficiency with Copilot 2 in the Inbox",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3203
+   },
+   {
+    "tag": "h3",
+    "text": "Ticketing, built for collaboration",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3203
+   },
+   {
+    "tag": "h3",
+    "text": "Support for customers, before they need it",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3203
+   },
+   {
+    "tag": "h2",
+    "text": "Fin is thehighest-performing AI agent",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3601
+   },
+   {
+    "tag": "h3",
+    "text": "Train and test Fin to handle complex queries",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3948
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy across every channel",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4126
+   },
+   {
+    "tag": "h3",
+    "text": "Analyze performance with AI-powered insights",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4265
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Fin 4",
+    "size": "40px",
+    "weight": "300",
+    "lh": "40px",
+    "ls": "-1.2px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4730
+   },
+   {
+    "tag": "h2",
+    "text": "Together, they deliver bettersupport experiences",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 5055
+   },
+   {
+    "tag": "h3",
+    "text": "Work together, seamlessly",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 5797
+   },
+   {
+    "tag": "h3",
+    "text": "Self-improving system",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 5797
+   },
+   {
+    "tag": "h3",
+    "text": "Centralized Knowledge Hub",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 5797
+   },
+   {
+    "tag": "h2",
+    "text": "Works with the toolsyou already use",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 7003
+   },
+   {
+    "tag": "h2",
+    "text": "Transparent pricing",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 7599
+   },
+   {
+    "tag": "h3",
+    "text": "Intercom helpdesk with Fin AI Agent",
+    "size": "40px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 7727
+   },
+   {
+    "tag": "h2",
+    "text": "Perfect customer experiences",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1.6px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 8666
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 448
+   },
+   {
+    "tag": "p",
+    "text": "Sorry about that. Your workspace rotated its API key at 9:14am, and yo",
+    "size": "12.5px",
+    "weight": "400",
+    "lh": "18.125px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1173
+   },
+   {
+    "tag": "p",
+    "text": "Revoked keys can’t be restored, but your new key is ready. Swap it int",
+    "size": "12.5px",
+    "weight": "400",
+    "lh": "18.125px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1330
+   },
+   {
+    "tag": "p",
+    "text": "Sorry about that. Your workspace rotated its API key at 9:14am, and yo",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.85px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1162
+   },
+   {
+    "tag": "p",
+    "text": "Revoked keys can’t be restored, but your new key is ready. Swap it int",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.85px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1331
+   },
+   {
+    "tag": "p",
+    "text": "With an omnichannel inbox, AI-powered ticketing, and Copilot working a",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "p",
+    "text": "Copilot proactively works before your team asks, connects to the tools",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 3283
+   },
+   {
+    "tag": "p",
+    "text": "One ticketing system for customer issues, back-office collaboration, a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 3259
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 55
+   },
+   {
+    "text": "Fin AI Agent→",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 55
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 539
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "4px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 539
+   },
+   {
+    "text": "MMarcus Webb7mAdding seats",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 10px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1040
+   },
+   {
+    "text": "SSofia Reyes12mCSV export bug",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 10px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1097
+   },
+   {
+    "text": "TTom Becker18mSSO setup",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 10px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1154
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2572
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2572
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3857
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3857
+   },
+   {
+    "text": "Play",
+    "bg": "#111111",
+    "color": "#111111",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 95,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4731
+   },
+   {
+    "text": "Learn more",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4759
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5289
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5289
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7283
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7283
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8012
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8012
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8738
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8738
+   },
+   {
+    "text": "Select your language",
+    "bg": "#faf9f6",
+    "color": "#111111",
+    "border": "1px #0f0f0f@0.20",
+    "radius": "2px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9119
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Intercom | A complete system for human and AI customer service",
+  "lang": "en",
+  "pageHeight": 10273,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-fallback-jp-serif",
+    "\"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif JP\""
+   ],
+   [
+    "--button-radius",
+    ".25rem"
+   ],
+   [
+    "--button-height",
+    "2.5rem"
+   ],
+   [
+    "--button-padding-x",
+    ".875rem"
+   ],
+   [
+    "--button-primary-background",
+    "#111"
+   ],
+   [
+    "--button-primary-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-hover-background",
+    "#0007cb"
+   ],
+   [
+    "--button-primary-hover-border",
+    "color-mix(in oklab, #000 80%, transparent)"
+   ],
+   [
+    "--button-primary-hover-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-active-background",
+    "color-mix(in oklab, #0007cb 85%, transparent)"
+   ],
+   [
+    "--button-primary-active-foreground",
+    "#fff"
+   ],
+   [
+    "--button-primary-disabled-background",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-primary-disabled-foreground",
+    "#fff"
+   ],
+   [
+    "--button-secondary-foreground",
+    "#111"
+   ],
+   [
+    "--button-secondary-border",
+    "#111"
+   ],
+   [
+    "--button-secondary-hover-border",
+    "color-mix(in oklab, #111 75%, transparent)"
+   ],
+   [
+    "--button-secondary-active-background",
+    "color-mix(in oklab, #111 2%, transparent)"
+   ],
+   [
+    "--button-secondary-disabled-foreground",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-secondary-disabled-border",
+    "color-mix(in oklab, #000 30%, transparent)"
+   ],
+   [
+    "--button-secondary-hover-foreground",
+    "color-mix(in oklab, #111 75%, transparent)"
+   ],
+   [
+    "--button-secondary-active-foreground",
+    "#000"
+   ]
+  ],
+  "text": [
+   [
+    "#101010@0.80",
+    3161
+   ],
+   [
+    "#111111",
+    1517
+   ],
+   [
+    "#000000",
+    466
+   ],
+   [
+    "#ffffff",
+    388
+   ],
+   [
+    "#111111@0.60",
+    235
+   ],
+   [
+    "#0f0f0f@0.40",
+    49
+   ],
+   [
+    "#000ce1",
+    47
+   ],
+   [
+    "#000000@0.60",
+    40
+   ],
+   [
+    "#101010@0.50",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#faf9f6",
+    1098
+   ],
+   [
+    "#ffffff",
+    805
+   ],
+   [
+    "#f1eee9",
+    363
+   ],
+   [
+    "#d3cec6",
+    50
+   ],
+   [
+    "#0007cb",
+    24
+   ],
+   [
+    "#111111",
+    22
+   ],
+   [
+    "#e1e2e5",
+    3
+   ],
+   [
+    "#d9d9d9",
+    3
+   ],
+   [
+    "#ffffff@0.05",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #111111",
+    7
+   ],
+   [
+    "1px #dedbd6",
+    6
+   ],
+   [
+    "1px #d3cec6",
+    4
+   ],
+   [
+    "1px #0a0a0a@0.10",
+    1
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ],
+   [
+    "1px #0f0f0f@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans, \"Saans Fallback\", \"Hiragino Kaku Gothic ProN\"",
+    4760
+   ],
+   [
+    "Serrif, \"Serrif Fallback\", \"Hiragino Mincho ProN\"",
+    1279
+   ],
+   [
+    "LLMedium, sans-serif",
+    415
+   ],
+   [
+    "SaansMono, \"SaansMono Fallback\", \"Hiragino Kaku Gothic ProN\"",
+    278
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1776
+   ],
+   [
+    "24px/400",
+    1634
+   ],
+   [
+    "16px/300",
+    1262
+   ],
+   [
+    "16px/400",
+    1065
+   ],
+   [
+    "20px/400",
+    345
+   ],
+   [
+    "12px/400",
+    278
+   ],
+   [
+    "30px/400",
+    226
+   ],
+   [
+    "40px/400",
+    48
+   ],
+   [
+    "14px/700",
+    47
+   ],
+   [
+    "22px/400",
+    34
+   ],
+   [
+    "22px/300",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    16
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.75) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    4
+   ],
+   [
+    "1600px",
+    2
+   ],
+   [
+    "620px",
+    1
+   ],
+   [
+    "606px",
+    1
+   ],
+   [
+    "700px",
+    1
+   ],
+   [
+    "1568px",
+    1
+   ]
+  ],
+  "sections": [
+   "32px/48px",
+   "48px/80px",
+   "40px/40px",
+   "0px/40px",
+   "0px/40px",
+   "0px/40px",
+   "40px/40px",
+   "0px/40px",
+   "40px/40px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 108,
+   "pos": "fixed",
+   "bg": "#faf9f6",
+   "blur": "none",
+   "border": "0px #111111"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A complete system forAI and humancustomer service",
+    "size": "40px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "-1.2px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 184
+   },
+   {
+    "tag": "h2",
+    "text": "Two products, one seamless experience",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.4px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 776
+   },
+   {
+    "tag": "h2",
+    "text": "Intercom is a fully-featuredAI-powered helpdesk",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1771
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize efficiency with Copilot 2 in the Inbox",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 2086
+   },
+   {
+    "tag": "h3",
+    "text": "Ticketing, built for collaboration",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 2625
+   },
+   {
+    "tag": "h3",
+    "text": "Support for customers, before they need it",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 2817
+   },
+   {
+    "tag": "h2",
+    "text": "Fin is thehighest-performing AI agent",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3121
+   },
+   {
+    "tag": "h3",
+    "text": "Train and test Fin to handle complex queries",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3458
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy across every channel",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4012
+   },
+   {
+    "tag": "h3",
+    "text": "Analyze performance with AI-powered insights",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4183
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Fin 4",
+    "size": "22px",
+    "weight": "300",
+    "lh": "24.2px",
+    "ls": "-0.64px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4622
+   },
+   {
+    "tag": "h2",
+    "text": "Together, they deliver bettersupport experiences",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 4907
+   },
+   {
+    "tag": "h3",
+    "text": "Work together, seamlessly",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.4px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 5585
+   },
+   {
+    "tag": "h3",
+    "text": "Self-improving system",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.4px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 6099
+   },
+   {
+    "tag": "h3",
+    "text": "Centralized Knowledge Hub",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.4px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 6680
+   },
+   {
+    "tag": "h2",
+    "text": "Works with the toolsyou already use",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 7648
+   },
+   {
+    "tag": "h2",
+    "text": "Transparent pricing",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 8444
+   },
+   {
+    "tag": "h3",
+    "text": "Intercom helpdesk with Fin AI Agent",
+    "size": "22px",
+    "weight": "400",
+    "lh": "24.2px",
+    "ls": "-0.64px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 8554
+   },
+   {
+    "tag": "h2",
+    "text": "Perfect customer experiences",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.96px",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 9293
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 360
+   },
+   {
+    "tag": "p",
+    "text": "With an omnichannel inbox, AI-powered ticketing, and Copilot working a",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 1885
+   },
+   {
+    "tag": "p",
+    "text": "Copilot proactively works before your team asks, connects to the tools",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 2178
+   },
+   {
+    "tag": "p",
+    "text": "One ticketing system for customer issues, back-office collaboration, a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 2717
+   },
+   {
+    "tag": "p",
+    "text": "Onboard, educate, and notify your customers with in-context, automated",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 2909
+   },
+   {
+    "tag": "p",
+    "text": "Fin has industry leading resolution rates, averaging 76% across 12,000",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "Serrif, \"Serrif Fallback\"",
+    "color": "#111111",
+    "transform": "none",
+    "y": 3235
+   },
+   {
+    "tag": "p",
+    "text": "Start with the knowledge you already have, then train Fin on your proc",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 3550
+   },
+   {
+    "tag": "p",
+    "text": "Deploy Fin across phone, email, chat, Slack, and more so every custome",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Saans, \"Saans Fallback\"",
+    "color": "#101010@0.80",
+    "transform": "none",
+    "y": 4084
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 55
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 428
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "4px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 428
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3393
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3393
+   },
+   {
+    "text": "Play",
+    "bg": "#111111",
+    "color": "#111111",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 155,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4450
+   },
+   {
+    "text": "Learn more",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4719
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5179
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5179
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7960
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7960
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8811
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8811
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9377
+   },
+   {
+    "text": "View demo",
+    "bg": null,
+    "color": "#111111",
+    "border": "1px #111111",
+    "radius": "4px",
+    "pad": "0px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9377
+   },
+   {
+    "text": "Select your language",
+    "bg": "#faf9f6",
+    "color": "#111111",
+    "border": "1px #0f0f0f@0.20",
+    "radius": "2px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9621
+   }
+  ]
+ }
+}

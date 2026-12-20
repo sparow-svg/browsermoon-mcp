@@ -1,0 +1,2069 @@
+{
+ "url": "https://ramp.com",
+ "slug": "ramp",
+ "measuredAt": "2026-12-20T17:40:10.979Z",
+ "desktop": {
+  "title": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp",
+  "lang": "en-us",
+  "pageHeight": 16007,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--page-theme",
+    "lab(100% 0 0)"
+   ],
+   [
+    "--lausanne-units-per-em",
+    "2048"
+   ],
+   [
+    "--white-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--white-0",
+    "rgba(255, 255, 255, 0)"
+   ],
+   [
+    "--white-25",
+    "rgba(255, 255, 255, .025)"
+   ],
+   [
+    "--white-50",
+    "rgba(255, 255, 255, .05)"
+   ],
+   [
+    "--white-100",
+    "rgba(255, 255, 255, .1)"
+   ],
+   [
+    "--white-200",
+    "rgba(255, 255, 255, .2)"
+   ],
+   [
+    "--white-300",
+    "rgba(255, 255, 255, .3)"
+   ],
+   [
+    "--white-400",
+    "rgba(255, 255, 255, .4)"
+   ],
+   [
+    "--white-500",
+    "rgba(255, 255, 255, .5)"
+   ],
+   [
+    "--white-600",
+    "rgba(255, 255, 255, .6)"
+   ],
+   [
+    "--white-700",
+    "rgba(255, 255, 255, .7)"
+   ],
+   [
+    "--white-800",
+    "rgba(255, 255, 255, .8)"
+   ],
+   [
+    "--white-900",
+    "rgba(255, 255, 255, .9)"
+   ],
+   [
+    "--black-rgb",
+    "33, 33, 33"
+   ],
+   [
+    "--black-0",
+    "rgba(33, 33, 33, 0)"
+   ],
+   [
+    "--black-25",
+    "rgba(33, 33, 33, .025)"
+   ],
+   [
+    "--black-50",
+    "rgba(33, 33, 33, .05)"
+   ],
+   [
+    "--black-100",
+    "rgba(33, 33, 33, .1)"
+   ],
+   [
+    "--black-200",
+    "rgba(33, 33, 33, .2)"
+   ],
+   [
+    "--black-300",
+    "rgba(33, 33, 33, .3)"
+   ],
+   [
+    "--black-400",
+    "rgba(33, 33, 33, .4)"
+   ],
+   [
+    "--black-500",
+    "rgba(33, 33, 33, .5)"
+   ],
+   [
+    "--black-600",
+    "rgba(33, 33, 33, .6)"
+   ],
+   [
+    "--black-700",
+    "rgba(33, 33, 33, .7)"
+   ],
+   [
+    "--black-800",
+    "rgba(33, 33, 33, .8)"
+   ],
+   [
+    "--black-900",
+    "rgba(33, 33, 33, .9)"
+   ],
+   [
+    "--midnight",
+    "linear-gradient(in oklab to bottom, #000 0%, #112d5b 100%)"
+   ],
+   [
+    "--daylight",
+    "linear-gradient(in oklab to bottom, #d2dff3 22%, #f2f5f9 93%)"
+   ],
+   [
+    "--spacer-m",
+    "64px"
+   ],
+   [
+    "--spacer-l",
+    "128px"
+   ],
+   [
+    "--nav-banner-height",
+    "40px"
+   ],
+   [
+    "--nav-height",
+    "calc(62px + 40px)"
+   ]
+  ],
+  "text": [
+   [
+    "#0c0a07@0.60",
+    5600
+   ],
+   [
+    "#ffffff@0.60",
+    3161
+   ],
+   [
+    "#0c0a08",
+    2839
+   ],
+   [
+    "#1c1b17",
+    1051
+   ],
+   [
+    "#ffffff",
+    991
+   ],
+   [
+    "#777776",
+    472
+   ],
+   [
+    "#1a1919",
+    441
+   ],
+   [
+    "#6e6a68",
+    235
+   ],
+   [
+    "#000000@0.90",
+    192
+   ],
+   [
+    "#858480",
+    99
+   ],
+   [
+    "#395f97",
+    95
+   ],
+   [
+    "#01a741",
+    66
+   ],
+   [
+    "#888888",
+    49
+   ],
+   [
+    "#9a9894",
+    18
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    227
+   ],
+   [
+    "#1a1919",
+    117
+   ],
+   [
+    "#f9f8f5",
+    99
+   ],
+   [
+    "#54524d",
+    94
+   ],
+   [
+    "#f4f2f0",
+    88
+   ],
+   [
+    "#d7d4ce",
+    30
+   ],
+   [
+    "#1a1818@0.50",
+    19
+   ],
+   [
+    "#d2cecb",
+    15
+   ],
+   [
+    "#f4f2ef",
+    10
+   ],
+   [
+    "#2c2c2c",
+    6
+   ],
+   [
+    "#e4f222",
+    2
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#0c0a08",
+    1
+   ],
+   [
+    "#212121@0.20",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #d2cecb",
+    33
+   ],
+   [
+    "1px #e5e7eb",
+    22
+   ],
+   [
+    "1px #212121@0.10",
+    3
+   ],
+   [
+    "1px #d7d4ce",
+    3
+   ],
+   [
+    "1px #141414@0.10",
+    2
+   ],
+   [
+    "1px #ffffff@0.20",
+    2
+   ],
+   [
+    "1px #684162",
+    1
+   ],
+   [
+    "1px #d2cecb@0.69",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lausanne, Arial, sans-serif",
+    14841
+   ],
+   [
+    "\"IBM Plex Mono\", ui-monospace, monospace",
+    211
+   ],
+   [
+    "-apple-system, \"SF Pro Text\", system-ui",
+    192
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"Segoe UI\"",
+    192
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    4190
+   ],
+   [
+    "16px/400",
+    3750
+   ],
+   [
+    "13px/400",
+    2489
+   ],
+   [
+    "7.295px/400",
+    750
+   ],
+   [
+    "6.7px/350",
+    630
+   ],
+   [
+    "24px/400",
+    517
+   ],
+   [
+    "28px/400",
+    404
+   ],
+   [
+    "48px/400",
+    256
+   ],
+   [
+    "10px/400",
+    193
+   ],
+   [
+    "8.217px/400",
+    192
+   ],
+   [
+    "15.326px/400",
+    192
+   ],
+   [
+    "40px/400",
+    163
+   ],
+   [
+    "15.52px/400",
+    158
+   ],
+   [
+    "12px/400",
+    116
+   ],
+   [
+    "5.9px/400",
+    108
+   ],
+   [
+    "15.336px/400",
+    99
+   ],
+   [
+    "7.295px/700",
+    98
+   ],
+   [
+    "8.085px/300",
+    95
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    25
+   ],
+   [
+    "6px",
+    21
+   ],
+   [
+    "3.35544e+07px",
+    14
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "5.42px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "13.6px",
+    3
+   ],
+   [
+    "1.6px",
+    3
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(83.023 1.02887 2.00963 / 0.1) 0px 0px 0px 0.654px, rgb",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.6)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 34.691px 7.303px 0px, rgba(0, 0, 0, 0.08) 0px 20.084px 5.478px 0px, rgba(0, 0, 0, 0.13) 0px 9.129px 4.565px 0px, rgba(0, 0, 0, 0.15) 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4.684px 28.103px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 18px 40px 0px, rgba(0, 0, 0, 0.08) 0px 2px 6px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 17.983px 42.795px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1.48px 4.45px 0px, rgba(0, 0, 0, 0.1) 0px 5.93px 20.76px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    14
+   ],
+   [
+    "640px",
+    4
+   ],
+   [
+    "1090px",
+    2
+   ],
+   [
+    "960px",
+    2
+   ],
+   [
+    "1312px",
+    1
+   ],
+   [
+    "891px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/44px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 102,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #0c0a08"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Time is money. Save both.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 241
+   },
+   {
+    "tag": "h2",
+    "text": "Businesses on Ramp grow revenue 3.2x faster than the average American ",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 1115
+   },
+   {
+    "tag": "h3",
+    "text": "$1M+",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1723
+   },
+   {
+    "tag": "h3",
+    "text": ">97%",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1723
+   },
+   {
+    "tag": "h3",
+    "text": "50 hrs",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1723
+   },
+   {
+    "tag": "h2",
+    "text": "Money out",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.28px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#0c0a07@0.60",
+    "transform": "uppercase",
+    "y": 2227
+   },
+   {
+    "tag": "h3",
+    "text": "Cut waste without slowing teams down.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "42px",
+    "ls": "-0.005px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 2267
+   },
+   {
+    "tag": "h3",
+    "text": "Expenses that do themselves.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 2680
+   },
+   {
+    "tag": "h3",
+    "text": "Stop paying for surprise renewals.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3402
+   },
+   {
+    "tag": "h3",
+    "text": "Process and pay bills in seconds with AI.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3402
+   },
+   {
+    "tag": "h3",
+    "text": "Track budgets and actuals in real-time.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3402
+   },
+   {
+    "tag": "h2",
+    "text": "Accounts Receivable & Business Banking",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.28px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#0c0a07@0.60",
+    "transform": "uppercase",
+    "y": 3780
+   },
+   {
+    "tag": "h3",
+    "text": "One system for the full cash cycle.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "42px",
+    "ls": "-0.005px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3820
+   },
+   {
+    "tag": "h3",
+    "text": "Net 30 shouldn’t turn into Net 60.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4249
+   },
+   {
+    "tag": "h3",
+    "text": "Keep systems in sync.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 5015
+   },
+   {
+    "tag": "h3",
+    "text": "Forecast cash flow in real time.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 5015
+   },
+   {
+    "tag": "h2",
+    "text": "Ramp Accounting",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.28px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#0c0a07@0.60",
+    "transform": "uppercase",
+    "y": 5321
+   },
+   {
+    "tag": "h3",
+    "text": "An AI accountant that closes your books as you go.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "42px",
+    "ls": "-0.005px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 5361
+   },
+   {
+    "tag": "h3",
+    "text": "Hand it off like you would to a staff accountant.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6074
+   },
+   {
+    "tag": "h3",
+    "text": "Accrue what hasn’t been billed yet.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6046
+   },
+   {
+    "tag": "h2",
+    "text": "Money on AI",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.28px",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#0c0a07@0.60",
+    "transform": "uppercase",
+    "y": 6380
+   },
+   {
+    "tag": "h3",
+    "text": "Tokens are money. Manage them like finances.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "42px",
+    "ls": "-0.005px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 6420
+   },
+   {
+    "tag": "h3",
+    "text": "See Anthropic, OpenAI, Gemini, and Cursor side by side.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6841
+   },
+   {
+    "tag": "h3",
+    "text": "Understand which API key caused the spike.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 7616
+   },
+   {
+    "tag": "h3",
+    "text": "Control AI spend by user or team.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 7616
+   },
+   {
+    "tag": "h2",
+    "text": "See recommendationsfor your business.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 7938
+   },
+   {
+    "tag": "h2",
+    "text": "Built on the intelligence of 100k+ finance teams. One platform for the",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 8620
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Glass by Ramp. Bring your company’s knowledge, teammates, ",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 8922
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your finance team focused on strategy. Let agents handle the busy",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 9810
+   },
+   {
+    "tag": "h2",
+    "text": "AI that learns from your team. And gets smarter with every team that j",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 10698
+   },
+   {
+    "tag": "h2",
+    "text": "Scale the team.Shrink the paperwork.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 11888
+   },
+   {
+    "tag": "h2",
+    "text": "Set user access on autopilot.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 12634
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for all your global spend.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 12634
+   },
+   {
+    "tag": "h2",
+    "text": "200+ integrations to the tools you already use.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 12938
+   },
+   {
+    "tag": "h2",
+    "text": "We've got the receipts.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 13330
+   },
+   {
+    "tag": "h2",
+    "text": "Time is money. Save both.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 14271
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ramp raised $3B to help businesses save more and build what’s next.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10
+   },
+   {
+    "tag": "p",
+    "text": "💳 $184.50 at Osteria Bistro, spent from “Team Dinner” ($200 limit).",
+    "size": "8.217px",
+    "weight": "400",
+    "lh": "10.2712px",
+    "ls": "-0.1034px",
+    "family": "-apple-system, \"SF Pro Text\"",
+    "color": "#1a1919",
+    "transform": "none",
+    "y": 664
+   },
+   {
+    "tag": "p",
+    "text": "Join more than 100,000 running spend, cash, accounting, and AI on one ",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 1263
+   },
+   {
+    "tag": "p",
+    "text": "Let AI help your company spend inside policy, catch renewals early, fl",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 2361
+   },
+   {
+    "tag": "p",
+    "text": "Corporate Cards, Travel, and Expense Management that enforce policy at",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 2716
+   },
+   {
+    "tag": "p",
+    "text": "💳 $184.50 at Osteria Bistro, spent from “Team Dinner” ($200 limit).",
+    "size": "15.326px",
+    "weight": "400",
+    "lh": "19.1575px",
+    "ls": "-0.1928px",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2591
+   },
+   {
+    "tag": "p",
+    "text": "Vendor Management tracks contract terms and renewal dates, so you comp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 3471
+   },
+   {
+    "tag": "p",
+    "text": "Handle end-to-end Accounts Payable from Invoice ingestion through paym",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 3471
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign in",
+    "bg": "#ffffff@0.05",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 53
+   },
+   {
+    "text": "See a demo",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 53
+   },
+   {
+    "text": "Get started",
+    "bg": "#1a1919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 53
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 324
+   },
+   {
+    "text": "Switch in days, not months",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1367
+   },
+   {
+    "text": "View the demo",
+    "bg": "#f4f2f0",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1367
+   },
+   {
+    "text": "Get my recommendations",
+    "bg": "#1a1919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "20px 20px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8328
+   },
+   {
+    "text": "Explore Ramp Intelligence",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8752
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#ffffff",
+    "color": "#0c0a08",
+    "border": "1px #141414@0.10",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 755,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8922
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#ffffff",
+    "color": "#0c0a08",
+    "border": "1px #141414@0.10",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 755,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9810
+   },
+   {
+    "text": "View demo",
+    "bg": "#1a1919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "20px 20px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11645
+   },
+   {
+    "text": "View demo",
+    "bg": "#f4f2f0",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13388
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14328
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15821
+   }
+  ]
+ },
+ "darkBodyBg": "lab(100 0 0)",
+ "mobile": {
+  "title": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp",
+  "lang": "en-us",
+  "pageHeight": 14653,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--page-theme",
+    "lab(100% 0 0)"
+   ],
+   [
+    "--lausanne-units-per-em",
+    "2048"
+   ],
+   [
+    "--white-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--white-0",
+    "rgba(255, 255, 255, 0)"
+   ],
+   [
+    "--white-25",
+    "rgba(255, 255, 255, .025)"
+   ],
+   [
+    "--white-50",
+    "rgba(255, 255, 255, .05)"
+   ],
+   [
+    "--white-100",
+    "rgba(255, 255, 255, .1)"
+   ],
+   [
+    "--white-200",
+    "rgba(255, 255, 255, .2)"
+   ],
+   [
+    "--white-300",
+    "rgba(255, 255, 255, .3)"
+   ],
+   [
+    "--white-400",
+    "rgba(255, 255, 255, .4)"
+   ],
+   [
+    "--white-500",
+    "rgba(255, 255, 255, .5)"
+   ],
+   [
+    "--white-600",
+    "rgba(255, 255, 255, .6)"
+   ],
+   [
+    "--white-700",
+    "rgba(255, 255, 255, .7)"
+   ],
+   [
+    "--white-800",
+    "rgba(255, 255, 255, .8)"
+   ],
+   [
+    "--white-900",
+    "rgba(255, 255, 255, .9)"
+   ],
+   [
+    "--black-rgb",
+    "33, 33, 33"
+   ],
+   [
+    "--black-0",
+    "rgba(33, 33, 33, 0)"
+   ],
+   [
+    "--black-25",
+    "rgba(33, 33, 33, .025)"
+   ],
+   [
+    "--black-50",
+    "rgba(33, 33, 33, .05)"
+   ],
+   [
+    "--black-100",
+    "rgba(33, 33, 33, .1)"
+   ],
+   [
+    "--black-200",
+    "rgba(33, 33, 33, .2)"
+   ],
+   [
+    "--black-300",
+    "rgba(33, 33, 33, .3)"
+   ],
+   [
+    "--black-400",
+    "rgba(33, 33, 33, .4)"
+   ],
+   [
+    "--black-500",
+    "rgba(33, 33, 33, .5)"
+   ],
+   [
+    "--black-600",
+    "rgba(33, 33, 33, .6)"
+   ],
+   [
+    "--black-700",
+    "rgba(33, 33, 33, .7)"
+   ],
+   [
+    "--black-800",
+    "rgba(33, 33, 33, .8)"
+   ],
+   [
+    "--black-900",
+    "rgba(33, 33, 33, .9)"
+   ],
+   [
+    "--midnight",
+    "linear-gradient(in oklab to bottom, #000 0%, #112d5b 100%)"
+   ],
+   [
+    "--daylight",
+    "linear-gradient(in oklab to bottom, #d2dff3 22%, #f2f5f9 93%)"
+   ],
+   [
+    "--spacer-m",
+    "40px"
+   ],
+   [
+    "--spacer-l",
+    "80px"
+   ],
+   [
+    "--nav-banner-height",
+    "70px"
+   ],
+   [
+    "--nav-height",
+    "calc(62px + 70px)"
+   ]
+  ],
+  "text": [
+   [
+    "#0c0a07@0.60",
+    3477
+   ],
+   [
+    "#ffffff@0.60",
+    2364
+   ],
+   [
+    "#0c0a08",
+    1671
+   ],
+   [
+    "#ffffff",
+    316
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    320
+   ],
+   [
+    "#f4f2f0",
+    220
+   ],
+   [
+    "#1a1919",
+    156
+   ],
+   [
+    "#1f1f1d",
+    17
+   ],
+   [
+    "#f4f2ef",
+    12
+   ],
+   [
+    "#e4f222",
+    11
+   ],
+   [
+    "#ffffff@0.50",
+    9
+   ],
+   [
+    "#ffffff@0.10",
+    3
+   ],
+   [
+    "#0c0a08",
+    2
+   ],
+   [
+    "#212121@0.05",
+    1
+   ],
+   [
+    "#212121@0.20",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #d2cecb",
+    23
+   ],
+   [
+    "1px #e5e7eb",
+    17
+   ],
+   [
+    "1px #212121@0.10",
+    14
+   ],
+   [
+    "1px #141414@0.10",
+    2
+   ],
+   [
+    "1px #ffffff@0.20",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #ffffff@0.30",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lausanne, Arial, sans-serif",
+    7828
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2700
+   ],
+   [
+    "12px/400",
+    2489
+   ],
+   [
+    "15px/400",
+    1220
+   ],
+   [
+    "22px/400",
+    413
+   ],
+   [
+    "20px/400",
+    246
+   ],
+   [
+    "34px/400",
+    205
+   ],
+   [
+    "10px/400",
+    193
+   ],
+   [
+    "16px/400",
+    166
+   ],
+   [
+    "28px/400",
+    72
+   ],
+   [
+    "17px/400",
+    66
+   ],
+   [
+    "40px/400",
+    29
+   ],
+   [
+    "18px/400",
+    29
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    42
+   ],
+   [
+    "6px",
+    25
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "8px",
+    17
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "960px",
+    3
+   ],
+   [
+    "1090px",
+    2
+   ],
+   [
+    "1050px",
+    1
+   ],
+   [
+    "1312px",
+    1
+   ],
+   [
+    "656px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 132,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #0c0a08"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Time is money. Save both.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "42px",
+    "ls": "-0.01px",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 227
+   },
+   {
+    "tag": "h2",
+    "text": "Join 100,000 of the world’s most ambitious companies growing 3.2x fast",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 1058
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for all of finance. Agents for every workflow, working 24",
+    "size": "28px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 2081
+   },
+   {
+    "tag": "h3",
+    "text": "Cards & Expenses that handle themselves",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 2309
+   },
+   {
+    "tag": "h3",
+    "text": "Procure to pay without chasing approvals",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 2853
+   },
+   {
+    "tag": "h3",
+    "text": "Accounting automation eliminates month-end madness",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3397
+   },
+   {
+    "tag": "h3",
+    "text": "Banking that flows money to the highest return",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 3869
+   },
+   {
+    "tag": "h3",
+    "text": "200+ Integrations to the tools you already use",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 4340
+   },
+   {
+    "tag": "h2",
+    "text": "See recommendationsfor your business.",
+    "size": "34px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 4883
+   },
+   {
+    "tag": "h2",
+    "text": "Systems that never spoke",
+    "size": "34px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 5680
+   },
+   {
+    "tag": "h2",
+    "text": "Built on the intelligence of 100k+ finance teams. One platform for the",
+    "size": "34px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 7225
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Stack by Ramp. The AI operating system built for today’s t",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 7548
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your finance team focused on strategy. Let agents handle the busy",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 8353
+   },
+   {
+    "tag": "h2",
+    "text": "AI that learns from your team. And gets smarter with every team that j",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 9183
+   },
+   {
+    "tag": "h2",
+    "text": "Scale the team.Shrink the paperwork.",
+    "size": "34px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 10211
+   },
+   {
+    "tag": "h2",
+    "text": "Set user access on autopilot.",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 10688
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for all your global spend.",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 11147
+   },
+   {
+    "tag": "h2",
+    "text": "We've got the receipts.",
+    "size": "34px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 11421
+   },
+   {
+    "tag": "h2",
+    "text": "Time is money. Save both.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 12268
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "By continuing, you understand that Ramp uses AI to suggest content and",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 5430
+   },
+   {
+    "tag": "p",
+    "text": "This is what five separate systems to reimburse a flight looks like.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 5774
+   },
+   {
+    "tag": "p",
+    "text": "Stack has finally automated what we all knew was coming with AI, but i",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 8081
+   },
+   {
+    "tag": "p",
+    "text": "Gone are the days of scrambling to chase receipts, manually coding rea",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 8898
+   },
+   {
+    "tag": "p",
+    "text": "We have thousands of transactions a month, and the number of manual ed",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a08",
+    "transform": "none",
+    "y": 9711
+   },
+   {
+    "tag": "p",
+    "text": "Get a personalized look at the busy work agents can take off your team",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 10001
+   },
+   {
+    "tag": "p",
+    "text": "As soon as I texted my first Ramp receipt, I realized Ramp is a game-c",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 11639
+   },
+   {
+    "tag": "p",
+    "text": "We got positive feedback, which just doesn't happen very often. That p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Lausanne, Arial",
+    "color": "#0c0a07@0.60",
+    "transform": "none",
+    "y": 11639
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 16px",
+    "h": 42,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 450
+   },
+   {
+    "text": "Switch in days, not months",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2201
+   },
+   {
+    "text": "View demo",
+    "bg": "#f4f2f0",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2201
+   },
+   {
+    "text": "Get my recommendations",
+    "bg": "#1a1919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "20px 20px",
+    "h": 51,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5355
+   },
+   {
+    "text": "Explore Ramp Intelligence",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7409
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#ffffff",
+    "color": "#0c0a08",
+    "border": "1px #141414@0.10",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 358,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7694
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#ffffff",
+    "color": "#0c0a08",
+    "border": "1px #141414@0.10",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 358,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8511
+   },
+   {
+    "text": "View demo",
+    "bg": "#1a1919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10057
+   },
+   {
+    "text": "View demo",
+    "bg": "#f4f2f0",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11469
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 16px",
+    "h": 42,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12367
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#e4f222",
+    "color": "#0c0a08",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 16px",
+    "h": 42,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13430
+   }
+  ]
+ }
+}

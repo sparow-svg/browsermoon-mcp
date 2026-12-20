@@ -1,0 +1,1916 @@
+{
+ "url": "https://slack.com",
+ "slug": "slack",
+ "measuredAt": "2026-12-20T17:31:41.431Z",
+ "desktop": {
+  "title": "Slack | AI Work Platform & Productivity Tools",
+  "lang": "en-US",
+  "pageHeight": 10972,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--article-theme-primary",
+    "#481a54"
+   ],
+   [
+    "--article-theme-secondary",
+    "#fff"
+   ],
+   [
+    "--font-family-monospace",
+    "\"Monaco\", \"Menlo\", \"Consolas\", \"Courier New\", monospace"
+   ],
+   [
+    "--sidebar-color",
+    "#400d40"
+   ],
+   [
+    "--sidebar-highlight-color",
+    "#1264a3"
+   ],
+   [
+    "--attachment-color",
+    "#000"
+   ],
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--q-scrollbar-width",
+    "0px"
+   ],
+   [
+    "--q-docked-width",
+    "0px"
+   ],
+   [
+    "--q-docked-viewport-width",
+    "calc(100dvw - 0px - 0px)"
+   ]
+  ],
+  "text": [
+   [
+    "#181818",
+    2602
+   ],
+   [
+    "#000000",
+    1100
+   ],
+   [
+    "#5c5c5c",
+    1084
+   ],
+   [
+    "#ffffff",
+    704
+   ],
+   [
+    "#730394",
+    228
+   ],
+   [
+    "#0b5cab",
+    176
+   ],
+   [
+    "#9602c7",
+    117
+   ],
+   [
+    "#1d1d1d",
+    112
+   ],
+   [
+    "#481a54",
+    55
+   ],
+   [
+    "#747474",
+    30
+   ],
+   [
+    "#757575",
+    20
+   ],
+   [
+    "#8d25b1",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    195
+   ],
+   [
+    "#481a54",
+    149
+   ],
+   [
+    "#000000@0.50",
+    11
+   ],
+   [
+    "#ffffff@0.50",
+    5
+   ],
+   [
+    "#ffffff@0.40",
+    4
+   ],
+   [
+    "#730394",
+    2
+   ],
+   [
+    "#f9f0ff",
+    2
+   ],
+   [
+    "#f9edff",
+    0
+   ],
+   [
+    "#481a54@0.60",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e5e5",
+    14
+   ],
+   [
+    "2px null",
+    6
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "1px #ffffff@0.15",
+    2
+   ],
+   [
+    "1px #c9c9c9",
+    2
+   ],
+   [
+    "1px #edeaed",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Salesforce-Sans, system-ui, -apple-system",
+    4720
+   ],
+   [
+    "Salesforce-Avant-Garde, system-ui, -apple-system",
+    1622
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1279
+   ],
+   [
+    "18px/400",
+    1204
+   ],
+   [
+    "14px/400",
+    1050
+   ],
+   [
+    "24px/600",
+    912
+   ],
+   [
+    "16px/700",
+    300
+   ],
+   [
+    "18px/700",
+    211
+   ],
+   [
+    "14px/700",
+    204
+   ],
+   [
+    "18px/300",
+    192
+   ],
+   [
+    "32px/700",
+    191
+   ],
+   [
+    "50px/600",
+    178
+   ],
+   [
+    "12px/700",
+    159
+   ],
+   [
+    "24px/700",
+    156
+   ],
+   [
+    "24px/400",
+    96
+   ],
+   [
+    "15px/700",
+    49
+   ],
+   [
+    "16px/300",
+    38
+   ],
+   [
+    "64px/700",
+    35
+   ],
+   [
+    "50px/700",
+    35
+   ],
+   [
+    "12px/400",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    27
+   ],
+   [
+    "16px",
+    20
+   ],
+   [
+    "4px",
+    19
+   ],
+   [
+    "999px",
+    15
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "100px",
+    5
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "1000px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.25) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgb(115, 3, 148) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgba(24, 24, 24, 0.1) 0px 0px 32px 0px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1395.2px",
+    20
+   ],
+   [
+    "801px",
+    1
+   ],
+   [
+    "1230px",
+    1
+   ],
+   [
+    "900px",
+    1
+   ]
+  ],
+  "sections": [
+   "104px/50px",
+   "0px/0px",
+   "72px/72px",
+   "0px/0px",
+   "42px/42px",
+   "8px/8px",
+   "0px/0px",
+   "80px/80px",
+   "0px/72px",
+   "48px/32px",
+   "0px/32px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your team and agents work together in channelsYour team and @GitHub wo",
+    "size": "64px",
+    "weight": "700",
+    "lh": "68px",
+    "ls": "-0.768px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 112
+   },
+   {
+    "tag": "h2",
+    "text": "Reimagine what’s possible with AI and agents",
+    "size": "50px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-0.6px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1225
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new in Slack",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2023
+   },
+   {
+    "tag": "h3",
+    "text": "Slack Code PR lifecycle",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Swarming in Slack with Service Cloud",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Create Audio Clips with Slackbot",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Salesforce tasks in Slack To-Do's with Slack CRM",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "New Agents Session view",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Create code channel step in Workflow Builder",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Human review for AI-generated content in Workflow Builder",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Surface enhancements",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "Slackbot and member analytics APIs",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2400
+   },
+   {
+    "tag": "h3",
+    "text": "AI huddle notes without transcription",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2220
+   },
+   {
+    "tag": "h2",
+    "text": "The most innovative companies run their business in Slack",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6891
+   },
+   {
+    "tag": "h3",
+    "text": "Slack reimagines work for Anthropic at the speed of AI",
+    "size": "24px",
+    "weight": "700",
+    "lh": "31.992px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7291
+   },
+   {
+    "tag": "h2",
+    "text": "We’re in the business of growing businesses",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7604
+   },
+   {
+    "tag": "h2",
+    "text": "Millions of people love working in Slack",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7978
+   },
+   {
+    "tag": "h2",
+    "text": "Your Slack deep dive starts here",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.256px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8786
+   },
+   {
+    "tag": "h3",
+    "text": "Everyday AI for every employee, at one predictable price",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 9115
+   },
+   {
+    "tag": "h3",
+    "text": "Unlock Agentic Productivity for Every Employee",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 9115
+   },
+   {
+    "tag": "h3",
+    "text": "The Cost of Business as Usual in the AI Era.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 9115
+   },
+   {
+    "tag": "h3",
+    "text": "10 Ways to Replace Ineffective Meetings with Slack",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 9115
+   },
+   {
+    "tag": "h3",
+    "text": "See all you can accomplish in Slack",
+    "size": "50px",
+    "weight": "700",
+    "lh": "56px",
+    "ls": "-0.6px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9739
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Review and merge pull requests without leaving your code channel.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2472
+   },
+   {
+    "tag": "p",
+    "text": "Swarming just got smarter, and a lot more connected to your cases.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2504
+   },
+   {
+    "tag": "p",
+    "text": "Turn text into a narrated audio clip you can play right in Slack.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2472
+   },
+   {
+    "tag": "p",
+    "text": "Your Salesforce tasks now show up as Slack to-dos, automatically.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2504
+   },
+   {
+    "tag": "p",
+    "text": "Find every code channel faster with Agent Sessions in your Home sideba",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2472
+   },
+   {
+    "tag": "p",
+    "text": "Start a code channel from any workflow, with the agent of your choice.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2504
+   },
+   {
+    "tag": "p",
+    "text": "Add a human check before AI-generated content goes any further.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2504
+   },
+   {
+    "tag": "p",
+    "text": "Get a clearer look at how Slackbot built your Surface, and shape it.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2472
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 39,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#1d1d1d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "8px 0px",
+    "h": 42,
+    "size": "15px",
+    "weight": "700",
+    "shadow": null,
+    "y": 19
+   },
+   {
+    "text": "Get started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 19
+   },
+   {
+    "text": "Get started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 272
+   },
+   {
+    "text": "Find your plan",
+    "bg": "#ffffff",
+    "color": "#730394",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": "rgb(115, 3, 148) 0px 0px 0px 1px inset",
+    "y": 272
+   },
+   {
+    "text": "Ask Slackbot",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "100px",
+    "pad": "13px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1043
+   },
+   {
+    "text": "See all updates",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2079
+   },
+   {
+    "text": "Learn more about Slackbot",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3227
+   },
+   {
+    "text": "Learn about channels",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4182
+   },
+   {
+    "text": "Learn about workflows",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5193
+   },
+   {
+    "text": "See all integrations",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 6227
+   },
+   {
+    "text": "Get Started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 7427
+   },
+   {
+    "text": "Find Your Plan",
+    "bg": "#ffffff",
+    "color": "#730394",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": "rgb(115, 3, 148) 0px 0px 0px 1px inset",
+    "y": 7427
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#730394",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 9827
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Slack | AI Work Platform & Productivity Tools | Slack",
+  "lang": "en-US",
+  "pageHeight": 11758,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--article-theme-primary",
+    "#481a54"
+   ],
+   [
+    "--article-theme-secondary",
+    "#fff"
+   ],
+   [
+    "--font-family-monospace",
+    "\"Monaco\", \"Menlo\", \"Consolas\", \"Courier New\", monospace"
+   ],
+   [
+    "--sidebar-color",
+    "#400d40"
+   ],
+   [
+    "--sidebar-highlight-color",
+    "#1264a3"
+   ],
+   [
+    "--attachment-color",
+    "#000"
+   ],
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ]
+  ],
+  "text": [
+   [
+    "#181818",
+    2818
+   ],
+   [
+    "#ffffff",
+    829
+   ],
+   [
+    "#000000",
+    656
+   ],
+   [
+    "#5c5c5c",
+    213
+   ],
+   [
+    "#730394",
+    198
+   ],
+   [
+    "#0b5cab",
+    176
+   ],
+   [
+    "#9602c7",
+    127
+   ],
+   [
+    "#1d1d1d",
+    63
+   ],
+   [
+    "#481a54",
+    55
+   ],
+   [
+    "#747474",
+    30
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    424
+   ],
+   [
+    "#481a54",
+    137
+   ],
+   [
+    "#000000@0.50",
+    90
+   ],
+   [
+    "#730394",
+    12
+   ],
+   [
+    "#f9f0ff",
+    7
+   ],
+   [
+    "#ffffff@0.40",
+    5
+   ],
+   [
+    "#ffffff@0.50",
+    4
+   ],
+   [
+    "#f9edff",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e5e5",
+    14
+   ],
+   [
+    "2px null",
+    5
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #c9c9c9",
+    2
+   ],
+   [
+    "1px #ffffff@0.15",
+    2
+   ],
+   [
+    "1px #730394",
+    1
+   ],
+   [
+    "1px #000000",
+    1
+   ],
+   [
+    "1px #edeaed",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Salesforce-Sans, system-ui, -apple-system",
+    3487
+   ],
+   [
+    "Salesforce-Avant-Garde, system-ui, -apple-system",
+    1678
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    1491
+   ],
+   [
+    "24px/600",
+    923
+   ],
+   [
+    "16px/400",
+    676
+   ],
+   [
+    "16px/700",
+    511
+   ],
+   [
+    "14px/700",
+    231
+   ],
+   [
+    "18px/300",
+    192
+   ],
+   [
+    "28px/700",
+    191
+   ],
+   [
+    "20px/700",
+    179
+   ],
+   [
+    "28px/600",
+    178
+   ],
+   [
+    "14px/400",
+    175
+   ],
+   [
+    "12px/700",
+    159
+   ],
+   [
+    "24px/700",
+    102
+   ],
+   [
+    "32px/700",
+    81
+   ],
+   [
+    "16px/300",
+    38
+   ],
+   [
+    "14px/600",
+    14
+   ],
+   [
+    "48px/400",
+    10
+   ],
+   [
+    "80px/700",
+    9
+   ],
+   [
+    "48px/700",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    28
+   ],
+   [
+    "4px",
+    22
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "999px",
+    13
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "100px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.25) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgb(115, 3, 148) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "900px",
+    1
+   ],
+   [
+    "864px",
+    1
+   ]
+  ],
+  "sections": [
+   "112px/50px",
+   "56px/56px",
+   "32px/48px",
+   "0px/0px",
+   "0px/0px",
+   "48px/24px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "24px/0px",
+   "80px/80px",
+   "0px/16px",
+   "56px/56px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All your people and AI agents working together",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.84px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 112
+   },
+   {
+    "tag": "h2",
+    "text": "Reimagine what’s possible with AI and agents",
+    "size": "28px",
+    "weight": "600",
+    "lh": "35px",
+    "ls": "-0.224px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 972
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new in Slack",
+    "size": "28px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "-0.224px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1568
+   },
+   {
+    "tag": "h3",
+    "text": "Slack Code PR lifecycle",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Swarming in Slack with Service Cloud",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "Create Audio Clips with Slackbot",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "Salesforce tasks in Slack To-Do's with Slack CRM",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "New Agents Session view",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "Create code channel step in Workflow Builder",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1936
+   },
+   {
+    "tag": "h3",
+    "text": "Human review for AI-generated content in Workflow Builder",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1756
+   },
+   {
+    "tag": "h3",
+    "text": "Surface enhancements",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1756
+   },
+   {
+    "tag": "h3",
+    "text": "Slackbot and member analytics APIs",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1756
+   },
+   {
+    "tag": "h3",
+    "text": "AI huddle notes without transcription",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1756
+   },
+   {
+    "tag": "h2",
+    "text": "Knowledge",
+    "size": "14px",
+    "weight": "700",
+    "lh": "17.5px",
+    "ls": "-0.112px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 2350
+   },
+   {
+    "tag": "h2",
+    "text": "People",
+    "size": "14px",
+    "weight": "700",
+    "lh": "17.5px",
+    "ls": "-0.112px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 3542
+   },
+   {
+    "tag": "h2",
+    "text": "Process",
+    "size": "14px",
+    "weight": "700",
+    "lh": "17.5px",
+    "ls": "-0.112px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4749
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "14px",
+    "weight": "700",
+    "lh": "17.5px",
+    "ls": "-0.112px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 5853
+   },
+   {
+    "tag": "h2",
+    "text": "The most innovative companies run their business in Slack",
+    "size": "28px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "-0.336px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7013
+   },
+   {
+    "tag": "h3",
+    "text": "Slack reimagines work for Anthropic at the speed of AI",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "-0.08px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7251
+   },
+   {
+    "tag": "h3",
+    "text": "Slack helps Box bring agents to every employee",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "-0.08px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7267
+   },
+   {
+    "tag": "h3",
+    "text": "Notion builds \"Smilers\" in Slack",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "-0.08px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7267
+   },
+   {
+    "tag": "h3",
+    "text": "Slack helps Rivian do business in the fast lane",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "-0.08px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7254
+   },
+   {
+    "tag": "h2",
+    "text": "We’re in the business of growing businesses",
+    "size": "28px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "-0.224px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7809
+   },
+   {
+    "tag": "h2",
+    "text": "Millions of people love working in Slack",
+    "size": "28px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "-0.224px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8458
+   },
+   {
+    "tag": "h3",
+    "text": "Don’t just take our word for it.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "31.992px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9128
+   },
+   {
+    "tag": "h2",
+    "text": "Your Slack deep dive starts here",
+    "size": "28px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "-0.224px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9704
+   },
+   {
+    "tag": "h3",
+    "text": "Everyday AI for every employee, at one predictable price",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 10071
+   },
+   {
+    "tag": "h3",
+    "text": "Big things are launching. Relive the highlights of World Tour New York",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 10071
+   },
+   {
+    "tag": "h3",
+    "text": "The Cost of Business as Usual in the AI Era.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 10071
+   },
+   {
+    "tag": "h3",
+    "text": "Top Slack Tips to Boost Productivity",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.096px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 9891
+   },
+   {
+    "tag": "h3",
+    "text": "See all you can accomplish in Slack",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.84px",
+    "ls": "-0.384px",
+    "family": "Salesforce-Avant-Garde, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10606
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Slack connects your team. Slackbot multiplies what they can do.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27.99px",
+    "ls": "-0.0216px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 235
+   },
+   {
+    "tag": "p",
+    "text": "Review and merge pull requests without leaving your code channel.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2008
+   },
+   {
+    "tag": "p",
+    "text": "Swarming just got smarter, and a lot more connected to your cases.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2040
+   },
+   {
+    "tag": "p",
+    "text": "Turn text into a narrated audio clip you can play right in Slack.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2008
+   },
+   {
+    "tag": "p",
+    "text": "Your Salesforce tasks now show up as Slack to-dos, automatically.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2040
+   },
+   {
+    "tag": "p",
+    "text": "Find every code channel faster with Agent Sessions in your Home sideba",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2008
+   },
+   {
+    "tag": "p",
+    "text": "Start a code channel from any workflow, with the agent of your choice.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 2040
+   },
+   {
+    "tag": "p",
+    "text": "Add a human check before AI-generated content goes any further.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.0192px",
+    "family": "Salesforce-Sans, system-ui",
+    "color": "#181818",
+    "transform": "none",
+    "y": 1860
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 39,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Get started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 8px",
+    "h": 34,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 11
+   },
+   {
+    "text": "Get started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 307
+   },
+   {
+    "text": "Find your plan",
+    "bg": "#ffffff",
+    "color": "#730394",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": "rgb(115, 3, 148) 0px 0px 0px 1px inset",
+    "y": 380
+   },
+   {
+    "text": "Ask Slackbot",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": "1px #730394",
+    "radius": "100px",
+    "pad": "6px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 790
+   },
+   {
+    "text": "Close deals",
+    "bg": null,
+    "color": "#481a54",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "6px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 790
+   },
+   {
+    "text": "Plan launches",
+    "bg": null,
+    "color": "#481a54",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "6px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 790
+   },
+   {
+    "text": "Build with agents",
+    "bg": null,
+    "color": "#481a54",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "6px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 790
+   },
+   {
+    "text": "Automate tasks",
+    "bg": null,
+    "color": "#481a54",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "6px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 790
+   },
+   {
+    "text": "See all updates",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1619
+   },
+   {
+    "text": "Learn more about Slackbot",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2809
+   },
+   {
+    "text": "Learn about channels",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3936
+   },
+   {
+    "text": "Learn about workflows",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5151
+   },
+   {
+    "text": "See all integrations",
+    "bg": null,
+    "color": "#0b5cab",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 6292
+   },
+   {
+    "text": "Get started",
+    "bg": "#730394",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 7599
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#730394",
+    "border": null,
+    "radius": "4px",
+    "pad": "19px 40px",
+    "h": 57,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 10702
+   }
+  ]
+ }
+}

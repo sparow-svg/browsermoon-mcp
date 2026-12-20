@@ -1,0 +1,3349 @@
+{
+ "url": "https://render.com",
+ "slug": "render",
+ "measuredAt": "2026-12-20T17:36:04.454Z",
+ "desktop": {
+  "title": "Render | The cloud for builders",
+  "lang": "en",
+  "pageHeight": 8241,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(255,255,255,0)"
+   ],
+   [
+    "--osano-button-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#180D43"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#382d50"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-close-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#382d50"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#180D43"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#2c2157"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#786d90"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#008d4f"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#23b97b"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#786d90"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#008d4f"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--column-scale",
+    "calc(14.4px * 100)"
+   ],
+   [
+    "--column-size",
+    "calc(calc(14.4px * 100) / 16)"
+   ],
+   [
+    "--header-height",
+    "60px"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-purple-25",
+    "#f8f8fe"
+   ],
+   [
+    "--color-purple-50",
+    "#eeeffd"
+   ],
+   [
+    "--color-purple-100",
+    "#e1e3fc"
+   ],
+   [
+    "--color-purple-200",
+    "#cdcefb"
+   ],
+   [
+    "--color-purple-300",
+    "#b3b1fa"
+   ],
+   [
+    "--color-purple-400",
+    "#968dfa"
+   ],
+   [
+    "--color-purple-500",
+    "#7e64fb"
+   ],
+   [
+    "--color-purple-600",
+    "#6c35f5"
+   ],
+   [
+    "--color-purple-700",
+    "#581ccb"
+   ],
+   [
+    "--color-purple-800",
+    "#411d92"
+   ],
+   [
+    "--color-purple-900",
+    "#2e1964"
+   ],
+   [
+    "--color-blue-25",
+    "#f5fbff"
+   ],
+   [
+    "--color-blue-50",
+    "#e0f4ff"
+   ],
+   [
+    "--color-blue-100",
+    "#c2eaff"
+   ],
+   [
+    "--color-blue-200",
+    "#8ad6ff"
+   ],
+   [
+    "--color-blue-300",
+    "#70c5ff"
+   ],
+   [
+    "--color-blue-400",
+    "#33acff"
+   ],
+   [
+    "--color-blue-500",
+    "#0088e5"
+   ],
+   [
+    "--color-blue-600",
+    "#005e9e"
+   ],
+   [
+    "--color-blue-700",
+    "#002c6f"
+   ],
+   [
+    "--color-blue-800",
+    "#00183e"
+   ],
+   [
+    "--color-blue-900",
+    "#00102a"
+   ],
+   [
+    "--color-pink-25",
+    "#fef5ff"
+   ],
+   [
+    "--color-pink-50",
+    "#fce2fe"
+   ],
+   [
+    "--color-pink-100",
+    "#fac7ff"
+   ],
+   [
+    "--color-pink-200",
+    "#f79ffe"
+   ],
+   [
+    "--color-pink-300",
+    "#f680ff"
+   ],
+   [
+    "--color-pink-400",
+    "#f347ff"
+   ],
+   [
+    "--color-pink-500",
+    "#e615f2"
+   ],
+   [
+    "--color-pink-600",
+    "#b500bf"
+   ],
+   [
+    "--color-pink-700",
+    "#5c0056"
+   ],
+   [
+    "--color-pink-800",
+    "#3b0026"
+   ],
+   [
+    "--color-pink-900",
+    "#2c001d"
+   ],
+   [
+    "--color-green-25",
+    "#f5fff9"
+   ],
+   [
+    "--color-green-50",
+    "#dffeed"
+   ],
+   [
+    "--color-green-100",
+    "#b8ffd7"
+   ],
+   [
+    "--color-green-200",
+    "#5cffb8"
+   ],
+   [
+    "--color-green-300",
+    "#1efe9d"
+   ],
+   [
+    "--color-green-400",
+    "#00db7c"
+   ],
+   [
+    "--color-green-500",
+    "#009e7a"
+   ],
+   [
+    "--color-green-600",
+    "#006d4c"
+   ],
+   [
+    "--color-green-700",
+    "#003924"
+   ],
+   [
+    "--color-green-800",
+    "#001f16"
+   ],
+   [
+    "--color-green-900",
+    "#001913"
+   ],
+   [
+    "--color-lime-25",
+    "#f4ffeb"
+   ],
+   [
+    "--color-lime-50",
+    "#e6fed2"
+   ],
+   [
+    "--color-lime-100",
+    "#c6fb9d"
+   ],
+   [
+    "--color-lime-200",
+    "#96f64c"
+   ],
+   [
+    "--color-lime-300",
+    "#75ec18"
+   ],
+   [
+    "--color-lime-400",
+    "#5dc70a"
+   ],
+   [
+    "--color-lime-500",
+    "#449108"
+   ],
+   [
+    "--color-lime-600",
+    "#306605"
+   ],
+   [
+    "--color-lime-700",
+    "#193503"
+   ],
+   [
+    "--color-lime-800",
+    "#0b1801"
+   ],
+   [
+    "--color-lime-900",
+    "#070f01"
+   ],
+   [
+    "--color-yellow-25",
+    "#fffeeb"
+   ],
+   [
+    "--color-yellow-50",
+    "#fffbc2"
+   ],
+   [
+    "--color-yellow-100",
+    "#faf1a3"
+   ],
+   [
+    "--color-yellow-200",
+    "#ecd60e"
+   ],
+   [
+    "--color-yellow-300",
+    "#e0bf00"
+   ],
+   [
+    "--color-yellow-400",
+    "#c29800"
+   ],
+   [
+    "--color-yellow-500",
+    "#8f6d00"
+   ],
+   [
+    "--color-yellow-600",
+    "#614e00"
+   ],
+   [
+    "--color-yellow-700",
+    "#2e2600"
+   ],
+   [
+    "--color-yellow-800",
+    "#171503"
+   ],
+   [
+    "--color-yellow-900",
+    "#0f0c00"
+   ],
+   [
+    "--color-orange-25",
+    "#fdfaf6"
+   ],
+   [
+    "--color-orange-50",
+    "#faefe5"
+   ],
+   [
+    "--color-orange-100",
+    "#f5dfcc"
+   ],
+   [
+    "--color-orange-200",
+    "#eabe95"
+   ],
+   [
+    "--color-orange-300",
+    "#e2a66e"
+   ],
+   [
+    "--color-orange-400",
+    "#d67f2e"
+   ],
+   [
+    "--color-orange-500",
+    "#a25e20"
+   ],
+   [
+    "--color-orange-600",
+    "#6f4116"
+   ],
+   [
+    "--color-orange-700",
+    "#351e09"
+   ],
+   [
+    "--color-orange-800",
+    "#1f1105"
+   ],
+   [
+    "--color-orange-900",
+    "#0d0702"
+   ],
+   [
+    "--color-gray-25",
+    "#fafafa"
+   ],
+   [
+    "--color-gray-50",
+    "#f0f0f0"
+   ],
+   [
+    "--color-gray-100",
+    "#e3e3e3"
+   ],
+   [
+    "--color-gray-200",
+    "#c7c7c7"
+   ],
+   [
+    "--color-gray-300",
+    "#b3b3b3"
+   ],
+   [
+    "--color-gray-400",
+    "#8f8f8f"
+   ],
+   [
+    "--color-gray-500",
+    "#6b6b6b"
+   ],
+   [
+    "--color-gray-600",
+    "#4d4d4d"
+   ],
+   [
+    "--color-gray-700",
+    "#272727"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    2001
+   ],
+   [
+    "#0d0d0d",
+    1252
+   ],
+   [
+    "#6b6b6b",
+    824
+   ],
+   [
+    "#ffffff",
+    187
+   ],
+   [
+    "#eeeeee",
+    167
+   ],
+   [
+    "#581ccb",
+    137
+   ],
+   [
+    "#0b7d55",
+    37
+   ],
+   [
+    "#aaaaaa",
+    23
+   ],
+   [
+    "#009e7a",
+    23
+   ],
+   [
+    "#6c35f5",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1004
+   ],
+   [
+    "#ffffff@0.58",
+    28
+   ],
+   [
+    "#141414",
+    9
+   ],
+   [
+    "#ffffff@0.78",
+    5
+   ],
+   [
+    "#efefff",
+    4
+   ],
+   [
+    "#0d0d0d",
+    3
+   ],
+   [
+    "#6c35f5",
+    3
+   ],
+   [
+    "#f1f1f1@0.07",
+    1
+   ],
+   [
+    "#087b52@0.12",
+    0
+   ],
+   [
+    "#141414@0.05",
+    0
+   ],
+   [
+    "#6c31f5@0.10",
+    0
+   ],
+   [
+    "#ede7fe",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #0a0a0a@0.10",
+    70
+   ],
+   [
+    "1px #d5d5d5",
+    8
+   ],
+   [
+    "1px #e3e3e3",
+    5
+   ],
+   [
+    "1px #0d0d0d",
+    3
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #581ccb",
+    1
+   ],
+   [
+    "1px #6c35f5",
+    1
+   ],
+   [
+    "1px #303030",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PPNeueMontreal, \"PPNeueMontreal Fallback\", sans-serif",
+    4659
+   ],
+   [
+    "PPNeueMontrealMono, \"PPNeueMontrealMono Fallback\", monospace",
+    221
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    1273
+   ],
+   [
+    "16px/400",
+    1206
+   ],
+   [
+    "12px/400",
+    368
+   ],
+   [
+    "32px/500",
+    274
+   ],
+   [
+    "20px/500",
+    264
+   ],
+   [
+    "40px/500",
+    262
+   ],
+   [
+    "48px/500",
+    252
+   ],
+   [
+    "14px/500",
+    230
+   ],
+   [
+    "16px/500",
+    220
+   ],
+   [
+    "14px/400",
+    126
+   ],
+   [
+    "20px/400",
+    94
+   ],
+   [
+    "12px/500",
+    64
+   ],
+   [
+    "11px/400",
+    63
+   ],
+   [
+    "18px/500",
+    61
+   ],
+   [
+    "13px/500",
+    59
+   ],
+   [
+    "24px/400",
+    25
+   ],
+   [
+    "64px/500",
+    15
+   ],
+   [
+    "13px/400",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    112
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0 0 0 / 0.05) 0px 1px 1px 0px, color(srgb 0 0 0 / 0.22) 0px 10px 12px 0px",
+    4
+   ],
+   [
+    "color(srgb 0.423529 0.207843 0.960784 / 0.34) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(227, 227, 227) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "color(srgb 0.423529 0.207843 0.960784 / 0.14) 0px 0px 0px 3px, color(srgb 0 0 0 / 0.22) 0px 10px 24px -14px",
+    1
+   ],
+   [
+    "color(srgb 0 0 0 / 0.3) 0px 10px 30px -16px",
+    1
+   ],
+   [
+    "rgb(108, 53, 245) 2px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "900px",
+    1
+   ]
+  ],
+  "sections": [
+   "6px/6px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #e3e3e3"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your fastest path to production forYour fastest path to production for",
+    "size": "80px",
+    "weight": "500",
+    "lh": "80px",
+    "ls": "-2.4px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 158
+   },
+   {
+    "tag": "h2",
+    "text": "Click, click, done.Click, click, done.",
+    "size": "64px",
+    "weight": "500",
+    "lh": "68px",
+    "ls": "-1.92px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1198
+   },
+   {
+    "tag": "h3",
+    "text": "Create a service",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.64px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1382
+   },
+   {
+    "tag": "h3",
+    "text": "Push your code",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.64px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1382
+   },
+   {
+    "tag": "h3",
+    "text": "Render does the rest",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.64px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1382
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever your stack, it runs on Render",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2149
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy app and agent workloads with zero opsDeploy app and agent workl",
+    "size": "64px",
+    "weight": "500",
+    "lh": "68px",
+    "ls": "-1.92px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2529
+   },
+   {
+    "tag": "h3",
+    "text": "Full-stack previews for every pull request",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2813
+   },
+   {
+    "tag": "h3",
+    "text": "Load-based autoscaling that handles 100x traffic bursts and beyond",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3361
+   },
+   {
+    "tag": "h3",
+    "text": "Integrated logs and monitoring for builds, deploys and live services",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3361
+   },
+   {
+    "tag": "h3",
+    "text": "Durable, highly-parallel workflows as code",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3954
+   },
+   {
+    "tag": "h3",
+    "text": "Isolated, fast-starting sandboxes for agents",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3954
+   },
+   {
+    "tag": "h2",
+    "text": "Intuitive infrastructure designed for buildersIntuitive infrastructure",
+    "size": "64px",
+    "weight": "500",
+    "lh": "68px",
+    "ls": "-1.92px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5134
+   },
+   {
+    "tag": "h3",
+    "text": "Native language runtimes",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5408
+   },
+   {
+    "tag": "h3",
+    "text": "Infrastructure as code",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5408
+   },
+   {
+    "tag": "h3",
+    "text": "Isolated environments",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5408
+   },
+   {
+    "tag": "h3",
+    "text": "Object storage",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5408
+   },
+   {
+    "tag": "h3",
+    "text": "Redis-compatible Key Value",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5574
+   },
+   {
+    "tag": "h3",
+    "text": "WebSockets",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5574
+   },
+   {
+    "tag": "h3",
+    "text": "Edge caching",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5574
+   },
+   {
+    "tag": "h3",
+    "text": "Fully-managed TLS",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5574
+   },
+   {
+    "tag": "h2",
+    "text": "Stay secure and resilient by defaultStay secure and resilient by defau",
+    "size": "64px",
+    "weight": "500",
+    "lh": "68px",
+    "ls": "-1.92px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5863
+   },
+   {
+    "tag": "h3",
+    "text": "Private networking",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6137
+   },
+   {
+    "tag": "h3",
+    "text": "Built-in DDoS protection",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6137
+   },
+   {
+    "tag": "h3",
+    "text": "Managed compliance",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6137
+   },
+   {
+    "tag": "h3",
+    "text": "Audit controls",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6315
+   },
+   {
+    "tag": "h3",
+    "text": "Encryption at rest",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6315
+   },
+   {
+    "tag": "h3",
+    "text": "Unique user identification",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.3px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6315
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with RenderStart building with Render",
+    "size": "64px",
+    "weight": "500",
+    "lh": "68px",
+    "ls": "-1.92px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6889
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Intuitive infrastructure to scale any app or agent from your first use",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 350
+   },
+   {
+    "tag": "p",
+    "text": "Choose what you need to run your apps, APIs, agent logic, databases, c",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1430
+   },
+   {
+    "tag": "p",
+    "text": "Just connect your repo. Render detects your framework and deploys it o",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1430
+   },
+   {
+    "tag": "p",
+    "text": "Get instant networking, scaling, previews, deploys, rollbacks, and mon",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1430
+   },
+   {
+    "tag": "p",
+    "text": "Intuitive hosting and private networking for web services, Postgres da",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 2716
+   },
+   {
+    "tag": "p",
+    "text": "Iterate quickly with ephemeral previews of your entire application arc",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2917
+   },
+   {
+    "tag": "p",
+    "text": "Keep your workloads running smoothly through viral moments, seasonal s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3509
+   },
+   {
+    "tag": "p",
+    "text": "See critical metrics for all of your Render infrastructure from day ze",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3509
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#581ccb",
+    "border": "1px #581ccb",
+    "radius": "2px",
+    "pad": "0px 6px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6
+   },
+   {
+    "text": "Sign in",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": "1px #0d0d0d",
+    "radius": "2px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 46
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 46
+   },
+   {
+    "text": "Talk to salesTalk to sales",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": "1px #0d0d0d",
+    "radius": "2px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 400
+   },
+   {
+    "text": "HIPAA on RenderHIPAA on Render",
+    "bg": null,
+    "color": "#0d0d0d",
+    "border": "1px #0d0d0d",
+    "radius": "2px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6447
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(13, 13, 13)",
+ "mobile": {
+  "title": "Render | The cloud for builders",
+  "lang": "en",
+  "pageHeight": 13191,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(255,255,255,0)"
+   ],
+   [
+    "--osano-button-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#180D43"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#382d50"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-close-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#fff"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#382d50"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#37CD8F"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#180D43"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#2c2157"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#786d90"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#008d4f"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#4c4164"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#23b97b"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#23b97b"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#4c4164"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#786d90"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#23b97b"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#008d4f"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#23b97b"
+   ],
+   [
+    "--column-scale",
+    "calc(3.9px * 100)"
+   ],
+   [
+    "--column-size",
+    "calc(calc(3.9px * 100) / 8)"
+   ],
+   [
+    "--header-height",
+    "60px"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-purple-25",
+    "#f8f8fe"
+   ],
+   [
+    "--color-purple-50",
+    "#eeeffd"
+   ],
+   [
+    "--color-purple-100",
+    "#e1e3fc"
+   ],
+   [
+    "--color-purple-200",
+    "#cdcefb"
+   ],
+   [
+    "--color-purple-300",
+    "#b3b1fa"
+   ],
+   [
+    "--color-purple-400",
+    "#968dfa"
+   ],
+   [
+    "--color-purple-500",
+    "#7e64fb"
+   ],
+   [
+    "--color-purple-600",
+    "#6c35f5"
+   ],
+   [
+    "--color-purple-700",
+    "#581ccb"
+   ],
+   [
+    "--color-purple-800",
+    "#411d92"
+   ],
+   [
+    "--color-purple-900",
+    "#2e1964"
+   ],
+   [
+    "--color-blue-25",
+    "#f5fbff"
+   ],
+   [
+    "--color-blue-50",
+    "#e0f4ff"
+   ],
+   [
+    "--color-blue-100",
+    "#c2eaff"
+   ],
+   [
+    "--color-blue-200",
+    "#8ad6ff"
+   ],
+   [
+    "--color-blue-300",
+    "#70c5ff"
+   ],
+   [
+    "--color-blue-400",
+    "#33acff"
+   ],
+   [
+    "--color-blue-500",
+    "#0088e5"
+   ],
+   [
+    "--color-blue-600",
+    "#005e9e"
+   ],
+   [
+    "--color-blue-700",
+    "#002c6f"
+   ],
+   [
+    "--color-blue-800",
+    "#00183e"
+   ],
+   [
+    "--color-blue-900",
+    "#00102a"
+   ],
+   [
+    "--color-pink-25",
+    "#fef5ff"
+   ],
+   [
+    "--color-pink-50",
+    "#fce2fe"
+   ],
+   [
+    "--color-pink-100",
+    "#fac7ff"
+   ],
+   [
+    "--color-pink-200",
+    "#f79ffe"
+   ],
+   [
+    "--color-pink-300",
+    "#f680ff"
+   ],
+   [
+    "--color-pink-400",
+    "#f347ff"
+   ],
+   [
+    "--color-pink-500",
+    "#e615f2"
+   ],
+   [
+    "--color-pink-600",
+    "#b500bf"
+   ],
+   [
+    "--color-pink-700",
+    "#5c0056"
+   ],
+   [
+    "--color-pink-800",
+    "#3b0026"
+   ],
+   [
+    "--color-pink-900",
+    "#2c001d"
+   ],
+   [
+    "--color-green-25",
+    "#f5fff9"
+   ],
+   [
+    "--color-green-50",
+    "#dffeed"
+   ],
+   [
+    "--color-green-100",
+    "#b8ffd7"
+   ],
+   [
+    "--color-green-200",
+    "#5cffb8"
+   ],
+   [
+    "--color-green-300",
+    "#1efe9d"
+   ],
+   [
+    "--color-green-400",
+    "#00db7c"
+   ],
+   [
+    "--color-green-500",
+    "#009e7a"
+   ],
+   [
+    "--color-green-600",
+    "#006d4c"
+   ],
+   [
+    "--color-green-700",
+    "#003924"
+   ],
+   [
+    "--color-green-800",
+    "#001f16"
+   ],
+   [
+    "--color-green-900",
+    "#001913"
+   ],
+   [
+    "--color-lime-25",
+    "#f4ffeb"
+   ],
+   [
+    "--color-lime-50",
+    "#e6fed2"
+   ],
+   [
+    "--color-lime-100",
+    "#c6fb9d"
+   ],
+   [
+    "--color-lime-200",
+    "#96f64c"
+   ],
+   [
+    "--color-lime-300",
+    "#75ec18"
+   ],
+   [
+    "--color-lime-400",
+    "#5dc70a"
+   ],
+   [
+    "--color-lime-500",
+    "#449108"
+   ],
+   [
+    "--color-lime-600",
+    "#306605"
+   ],
+   [
+    "--color-lime-700",
+    "#193503"
+   ],
+   [
+    "--color-lime-800",
+    "#0b1801"
+   ],
+   [
+    "--color-lime-900",
+    "#070f01"
+   ],
+   [
+    "--color-yellow-25",
+    "#fffeeb"
+   ],
+   [
+    "--color-yellow-50",
+    "#fffbc2"
+   ],
+   [
+    "--color-yellow-100",
+    "#faf1a3"
+   ],
+   [
+    "--color-yellow-200",
+    "#ecd60e"
+   ],
+   [
+    "--color-yellow-300",
+    "#e0bf00"
+   ],
+   [
+    "--color-yellow-400",
+    "#c29800"
+   ],
+   [
+    "--color-yellow-500",
+    "#8f6d00"
+   ],
+   [
+    "--color-yellow-600",
+    "#614e00"
+   ],
+   [
+    "--color-yellow-700",
+    "#2e2600"
+   ],
+   [
+    "--color-yellow-800",
+    "#171503"
+   ],
+   [
+    "--color-yellow-900",
+    "#0f0c00"
+   ],
+   [
+    "--color-orange-25",
+    "#fdfaf6"
+   ],
+   [
+    "--color-orange-50",
+    "#faefe5"
+   ],
+   [
+    "--color-orange-100",
+    "#f5dfcc"
+   ],
+   [
+    "--color-orange-200",
+    "#eabe95"
+   ],
+   [
+    "--color-orange-300",
+    "#e2a66e"
+   ],
+   [
+    "--color-orange-400",
+    "#d67f2e"
+   ],
+   [
+    "--color-orange-500",
+    "#a25e20"
+   ],
+   [
+    "--color-orange-600",
+    "#6f4116"
+   ],
+   [
+    "--color-orange-700",
+    "#351e09"
+   ],
+   [
+    "--color-orange-800",
+    "#1f1105"
+   ],
+   [
+    "--color-orange-900",
+    "#0d0702"
+   ],
+   [
+    "--color-gray-25",
+    "#fafafa"
+   ],
+   [
+    "--color-gray-50",
+    "#f0f0f0"
+   ],
+   [
+    "--color-gray-100",
+    "#e3e3e3"
+   ],
+   [
+    "--color-gray-200",
+    "#c7c7c7"
+   ],
+   [
+    "--color-gray-300",
+    "#b3b3b3"
+   ],
+   [
+    "--color-gray-400",
+    "#8f8f8f"
+   ],
+   [
+    "--color-gray-500",
+    "#6b6b6b"
+   ],
+   [
+    "--color-gray-600",
+    "#4d4d4d"
+   ],
+   [
+    "--color-gray-700",
+    "#272727"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    2001
+   ],
+   [
+    "#0d0d0d",
+    1192
+   ],
+   [
+    "#6b6b6b",
+    824
+   ],
+   [
+    "#ffffff",
+    187
+   ],
+   [
+    "#eeeeee",
+    167
+   ],
+   [
+    "#581ccb",
+    137
+   ],
+   [
+    "#aaaaaa",
+    23
+   ],
+   [
+    "#009e7a",
+    23
+   ],
+   [
+    "#6c35f5",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1014
+   ],
+   [
+    "#ffffff@0.58",
+    33
+   ],
+   [
+    "#141414",
+    18
+   ],
+   [
+    "#0d0d0d",
+    11
+   ],
+   [
+    "#6c35f5",
+    8
+   ],
+   [
+    "#ffffff@0.78",
+    5
+   ],
+   [
+    "#efefff",
+    4
+   ],
+   [
+    "#f1f1f1@0.07",
+    1
+   ],
+   [
+    "#141414@0.05",
+    0
+   ],
+   [
+    "#ede7fe",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #0a0a0a@0.10",
+    71
+   ],
+   [
+    "1px #d5d5d5",
+    8
+   ],
+   [
+    "1px #e3e3e3",
+    8
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #0d0d0d",
+    2
+   ],
+   [
+    "1px #581ccb",
+    1
+   ],
+   [
+    "1px #6c35f5",
+    1
+   ],
+   [
+    "1px #303030",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PPNeueMontreal, \"PPNeueMontreal Fallback\", sans-serif",
+    4553
+   ],
+   [
+    "PPNeueMontrealMono, \"PPNeueMontrealMono Fallback\", monospace",
+    221
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    1298
+   ],
+   [
+    "16px/400",
+    1206
+   ],
+   [
+    "18px/500",
+    325
+   ],
+   [
+    "40px/500",
+    267
+   ],
+   [
+    "32px/500",
+    262
+   ],
+   [
+    "12px/400",
+    225
+   ],
+   [
+    "20px/500",
+    224
+   ],
+   [
+    "16px/500",
+    220
+   ],
+   [
+    "14px/500",
+    170
+   ],
+   [
+    "11px/400",
+    140
+   ],
+   [
+    "14px/400",
+    126
+   ],
+   [
+    "20px/400",
+    94
+   ],
+   [
+    "12px/500",
+    64
+   ],
+   [
+    "13px/500",
+    59
+   ],
+   [
+    "24px/500",
+    50
+   ],
+   [
+    "10px/400",
+    20
+   ],
+   [
+    "13px/400",
+    14
+   ],
+   [
+    "11px/500",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    100
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0 0 0 / 0.05) 0px 1px 1px 0px, color(srgb 0 0 0 / 0.22) 0px 10px 12px 0px",
+    4
+   ],
+   [
+    "color(srgb 0.423529 0.207843 0.960784 / 0.34) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(227, 227, 227) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "color(srgb 0.423529 0.207843 0.960784 / 0.14) 0px 0px 0px 3px, color(srgb 0 0 0 / 0.22) 0px 10px 24px -14px",
+    1
+   ],
+   [
+    "color(srgb 0 0 0 / 0.3) 0px 10px 30px -16px",
+    1
+   ],
+   [
+    "rgb(108, 53, 245) 2px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    10
+   ],
+   [
+    "900px",
+    1
+   ]
+  ],
+  "sections": [
+   "6px/6px",
+   "0px/0px",
+   "0px/0px",
+   "56px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "168px/168px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #e3e3e3"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your fastest path to production forYour fastest path to production for",
+    "size": "44px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-1.32px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 173
+   },
+   {
+    "tag": "h2",
+    "text": "Click, click, done.Click, click, done.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1619
+   },
+   {
+    "tag": "h3",
+    "text": "Create a service",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "-0.48px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1758
+   },
+   {
+    "tag": "h3",
+    "text": "Push your code",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "-0.48px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2420
+   },
+   {
+    "tag": "h3",
+    "text": "Render does the rest",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "-0.48px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3081
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever your stack, it runs on Render",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3730
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy app and agent workloads with zero opsDeploy app and agent workl",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 4160
+   },
+   {
+    "tag": "h3",
+    "text": "Full-stack previews for every pull request",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "-0.8px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 4817
+   },
+   {
+    "tag": "h3",
+    "text": "Load-based autoscaling that handles 100x traffic bursts and beyond",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "-0.8px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5247
+   },
+   {
+    "tag": "h3",
+    "text": "Integrated logs and monitoring for builds, deploys and live services",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "-0.8px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5731
+   },
+   {
+    "tag": "h3",
+    "text": "Durable, highly-parallel workflows as code",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "-0.8px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6258
+   },
+   {
+    "tag": "h3",
+    "text": "Isolated, fast-starting sandboxes for agents",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "-0.8px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6749
+   },
+   {
+    "tag": "h2",
+    "text": "Intuitive infrastructure designed for buildersIntuitive infrastructure",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 7917
+   },
+   {
+    "tag": "h3",
+    "text": "Native language runtimes",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8169
+   },
+   {
+    "tag": "h3",
+    "text": "Infrastructure as code",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8333
+   },
+   {
+    "tag": "h3",
+    "text": "Isolated environments",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8497
+   },
+   {
+    "tag": "h3",
+    "text": "Object storage",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8661
+   },
+   {
+    "tag": "h3",
+    "text": "Redis-compatible Key Value",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8825
+   },
+   {
+    "tag": "h3",
+    "text": "WebSockets",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 8989
+   },
+   {
+    "tag": "h3",
+    "text": "Edge caching",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 9153
+   },
+   {
+    "tag": "h3",
+    "text": "Fully-managed TLS",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 9317
+   },
+   {
+    "tag": "h2",
+    "text": "Stay secure and resilient by defaultStay secure and resilient by defau",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 9524
+   },
+   {
+    "tag": "h3",
+    "text": "Private networking",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 9748
+   },
+   {
+    "tag": "h3",
+    "text": "Built-in DDoS protection",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 9924
+   },
+   {
+    "tag": "h3",
+    "text": "Managed compliance",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 10100
+   },
+   {
+    "tag": "h3",
+    "text": "Audit controls",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 10276
+   },
+   {
+    "tag": "h3",
+    "text": "Encryption at rest",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 10452
+   },
+   {
+    "tag": "h3",
+    "text": "Unique user identification",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.27px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 10628
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with RenderStart building with Render",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1.2px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 11082
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Intuitive infrastructure to scale any app or agent from your first use",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 329
+   },
+   {
+    "tag": "p",
+    "text": "Choose what you need to run your apps, APIs, agent logic, databases, c",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1797
+   },
+   {
+    "tag": "p",
+    "text": "Just connect your repo. Render detects your framework and deploys it o",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "p",
+    "text": "Get instant networking, scaling, previews, deploys, rollbacks, and mon",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "0.18px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3120
+   },
+   {
+    "tag": "p",
+    "text": "Intuitive hosting and private networking for web services, Postgres da",
+    "size": "40px",
+    "weight": "500",
+    "lh": "43px",
+    "ls": "-1px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4340
+   },
+   {
+    "tag": "p",
+    "text": "Iterate quickly with ephemeral previews of your entire application arc",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4903
+   },
+   {
+    "tag": "p",
+    "text": "Keep your workloads running smoothly through viral moments, seasonal s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5403
+   },
+   {
+    "tag": "p",
+    "text": "See critical metrics for all of your Render infrastructure from day ze",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.09px",
+    "family": "PPNeueMontreal, \"PPNeueMontreal Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5887
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#581ccb",
+    "border": "1px #581ccb",
+    "radius": "2px",
+    "pad": "0px 6px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 29
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 67
+   },
+   {
+    "text": "Talk to salesTalk to sales",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": "1px #0d0d0d",
+    "radius": "2px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 457
+   },
+   {
+    "text": "HIPAA on RenderHIPAA on Render",
+    "bg": null,
+    "color": "#0d0d0d",
+    "border": "1px #0d0d0d",
+    "radius": "2px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10758
+   }
+  ]
+ }
+}

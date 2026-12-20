@@ -1,0 +1,2156 @@
+{
+ "url": "https://bolt.new",
+ "slug": "bolt",
+ "measuredAt": "2026-12-20T17:28:26.222Z",
+ "desktop": {
+  "title": "Bolt AI builder: Websites, apps & prototypes",
+  "lang": "en",
+  "pageHeight": 6744,
+  "bodyBg": "#171719",
+  "tokenVars": [
+   [
+    "--bolt-ds-brandBgSubtle",
+    "#2ba6ff1a"
+   ],
+   [
+    "--bolt-ds-brandBgSubtleHover",
+    "#2ba6ff33"
+   ],
+   [
+    "--bolt-ds-brandBorderSubtle",
+    "#2ba6ff1a"
+   ],
+   [
+    "--bolt-ds-utilHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--bolt-ds-borderPrimary",
+    "#3C3C41"
+   ],
+   [
+    "--bolt-ds-borderSecondary",
+    "#1E1E21"
+   ],
+   [
+    "--bolt-ds-divider",
+    "#3C3C41"
+   ],
+   [
+    "--bolt-ds-successBgSubtle",
+    "#22c55e1a"
+   ],
+   [
+    "--bolt-ds-successBgSubtleHover",
+    "#22c55e33"
+   ],
+   [
+    "--bolt-ds-successBorderSubtle",
+    "#22c55e1a"
+   ],
+   [
+    "--bolt-ds-warningBgSubtle",
+    "#F790091a"
+   ],
+   [
+    "--bolt-ds-warningBgSubtleHover",
+    "#F7900933"
+   ],
+   [
+    "--bolt-ds-warningBorderSubtle",
+    "#F790091a"
+   ],
+   [
+    "--bolt-ds-dangerBgSubtle",
+    "#ef44441a"
+   ],
+   [
+    "--bolt-ds-dangerBgSubtleHover",
+    "#ef444433"
+   ],
+   [
+    "--bolt-ds-dangerBorderSubtle",
+    "#ef44441a"
+   ],
+   [
+    "--bolt-ds-neutralBgSubtle",
+    "#6C6B731a"
+   ],
+   [
+    "--bolt-ds-neutralBgSubtleHover",
+    "#6C6B7333"
+   ],
+   [
+    "--bolt-ds-neutralBorderSubtle",
+    "#6C6B731a"
+   ],
+   [
+    "--radius",
+    ".5rem"
+   ],
+   [
+    "--bolt-terminal-background",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--bolt-terminal-foreground",
+    "#eff0eb"
+   ],
+   [
+    "--bolt-terminal-cursor-accent",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--bolt-terminal-selection-background",
+    "#97979b33"
+   ],
+   [
+    "--bolt-terminal-selection-foreground",
+    "#eff0eb"
+   ],
+   [
+    "--bolt-terminal-selection-inactive-background",
+    "#97979b33"
+   ],
+   [
+    "--bolt-terminal-black",
+    "#000000"
+   ],
+   [
+    "--bolt-terminal-red",
+    "#ff5c57"
+   ],
+   [
+    "--bolt-terminal-green",
+    "#5af78e"
+   ],
+   [
+    "--bolt-terminal-yellow",
+    "#f3f99d"
+   ],
+   [
+    "--bolt-terminal-blue",
+    "#57c7ff"
+   ],
+   [
+    "--bolt-terminal-magenta",
+    "#ff6ac1"
+   ],
+   [
+    "--bolt-terminal-cyan",
+    "#9aedfe"
+   ],
+   [
+    "--bolt-terminal-white",
+    "#f1f1f0"
+   ],
+   [
+    "--bolt-terminal-brightBlack",
+    "#686868"
+   ],
+   [
+    "--bolt-terminal-brightRed",
+    "#ff5c57"
+   ],
+   [
+    "--bolt-terminal-brightGreen",
+    "#5af78e"
+   ],
+   [
+    "--bolt-terminal-brightYellow",
+    "#f3f99d"
+   ],
+   [
+    "--bolt-terminal-brightBlue",
+    "#57c7ff"
+   ],
+   [
+    "--bolt-terminal-brightMagenta",
+    "#ff6ac1"
+   ],
+   [
+    "--bolt-terminal-brightCyan",
+    "#9aedfe"
+   ],
+   [
+    "--bolt-terminal-brightWhite",
+    "#f1f1f0"
+   ],
+   [
+    "--brands-netlify-background",
+    "#05bdba22"
+   ],
+   [
+    "--brands-supabase-accent",
+    "rgb(12,143,95)"
+   ],
+   [
+    "--brands-supabase-button-background",
+    "rgb(12,143,95)"
+   ],
+   [
+    "--brands-supabase-button-backgroundHover",
+    "rgb(24,177,117)"
+   ],
+   [
+    "--chat-padding",
+    "1rem"
+   ],
+   [
+    "--header-height",
+    "50px"
+   ],
+   [
+    "--panel-header-height",
+    "50px"
+   ],
+   [
+    "--side-menu-width",
+    "35px"
+   ],
+   [
+    "--dashboard-sidebar-width",
+    "300px"
+   ],
+   [
+    "--dashboard-sidebar-collapsed-width",
+    "64px"
+   ],
+   [
+    "--account-selector-width",
+    "282px"
+   ],
+   [
+    "--chat-default-width",
+    "450px"
+   ],
+   [
+    "--chat-min-width",
+    "clamp(375px, 450px, calc(100vw - 400px) )"
+   ],
+   [
+    "--chat-only-max-width",
+    "clamp(720px, 50vw, 1024px)"
+   ],
+   [
+    "--chat-width",
+    "450px"
+   ],
+   [
+    "--dashboard-content-max-width",
+    "1428px"
+   ],
+   [
+    "--chat-max-width",
+    "clamp(375px, 450px, calc(100vw - 400px) )"
+   ],
+   [
+    "--workbench-width",
+    "calc(100% - clamp(375px, 450px, calc(100vw - 400px) ))"
+   ],
+   [
+    "--workbench-inner-width",
+    "calc(calc(100% - clamp(375px, 450px, calc(100vw - 400px) )) - 1rem)"
+   ],
+   [
+    "--workbench-left",
+    "calc(100% - calc(100% - clamp(375px, 450px, calc(100vw - 400px) )))"
+   ],
+   [
+    "--toastify-color-progress-success",
+    "rgb(22 163 74)"
+   ],
+   [
+    "--toastify-color-progress-error",
+    "rgb(239 68 68)"
+   ],
+   [
+    "--shimmer-color",
+    "rgba(255, 255, 255, .06)"
+   ],
+   [
+    "--cm-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-gutter-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-gutter-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-gutter-activeLineTextColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-foldGutter-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-foldGutter-textColorHover",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-activeLineBackgroundColor",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-cursor-width",
+    "2px"
+   ],
+   [
+    "--cm-cursor-backgroundColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-matching-bracket",
+    "rgb(20 136 252 / .3)"
+   ],
+   [
+    "--cm-selection-backgroundColorFocused",
+    "rgb(20 136 252)"
+   ],
+   [
+    "--cm-selection-backgroundColorBlured",
+    "rgb(20 136 252)"
+   ],
+   [
+    "--cm-panels-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-search-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-search-textColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-search-closeButton-backgroundColorHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-search-closeButton-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-search-closeButton-textColorHover",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--cm-search-button-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-search-button-backgroundColorHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-search-button-textColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-search-button-textColorHover",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-search-button-borderColorFocused",
+    "#2ba6ff1a"
+   ],
+   [
+    "--cm-search-input-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-search-input-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-search-input-borderColorFocused",
+    "#2ba6ff1a"
+   ],
+   [
+    "--cm-tooltip-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-tooltip-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-tooltip-backgroundColorSelected",
+    "#2ba6ff33"
+   ],
+   [
+    "--cm-tooltip-textColorSelected",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-tooltip-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-searchMatch-backgroundColor",
+    "rgb(247 144 9 / .33)"
+   ],
+   [
+    "--mkt-nav-height",
+    "68px"
+   ],
+   [
+    "--mkt-content-width",
+    "min(1200px, calc(100vw - 160px) )"
+   ],
+   [
+    "--mkt-content-width-narrow",
+    "min(900px, calc(100vw - 80px) )"
+   ]
+  ],
+  "text": [
+   [
+    "#a4a3ac",
+    906
+   ],
+   [
+    "#d1d1d4",
+    529
+   ],
+   [
+    "#f7f7f8",
+    487
+   ],
+   [
+    "#ffffff@0.75",
+    190
+   ],
+   [
+    "#ffffff@0.70",
+    185
+   ],
+   [
+    "#f5f5f5",
+    109
+   ],
+   [
+    "#ffffff",
+    102
+   ],
+   [
+    "#ffffff@0.60",
+    30
+   ],
+   [
+    "#ffffff@0.40",
+    29
+   ],
+   [
+    "#2ba6ff",
+    8
+   ],
+   [
+    "#d4d4dd",
+    3
+   ]
+  ],
+  "bg": [
+   [
+    "#111114",
+    1826
+   ],
+   [
+    "#171719",
+    1244
+   ],
+   [
+    "#000000",
+    132
+   ],
+   [
+    "#1e1e21",
+    90
+   ],
+   [
+    "#a4a3ac",
+    62
+   ],
+   [
+    "#10141c@0.55",
+    3
+   ],
+   [
+    "#1488fc",
+    1
+   ],
+   [
+    "#ffffff@0.04",
+    1
+   ],
+   [
+    "#d1d1d4",
+    0
+   ],
+   [
+    "#ffffff@0.06",
+    0
+   ],
+   [
+    "#2ba6ff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #3c3c41",
+    17
+   ],
+   [
+    "1px #ffffff@0.10",
+    10
+   ],
+   [
+    "1px #96beff@0.16",
+    7
+   ],
+   [
+    "1px #2ba6ff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Schibsted Grotesk\", Inter, -apple-system",
+    2510
+   ],
+   [
+    "\"Schibsted Grotesk\", Inter, sans-serif",
+    39
+   ],
+   [
+    "Silkscreen, monospace",
+    29
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1050
+   ],
+   [
+    "18px/400",
+    358
+   ],
+   [
+    "48px/600",
+    171
+   ],
+   [
+    "14px/400",
+    163
+   ],
+   [
+    "20px/600",
+    132
+   ],
+   [
+    "18px/600",
+    129
+   ],
+   [
+    "14px/500",
+    118
+   ],
+   [
+    "24px/600",
+    109
+   ],
+   [
+    "12px/500",
+    106
+   ],
+   [
+    "36px/600",
+    56
+   ],
+   [
+    "14px/600",
+    55
+   ],
+   [
+    "18px/500",
+    52
+   ],
+   [
+    "11px/400",
+    29
+   ],
+   [
+    "16px/500",
+    27
+   ],
+   [
+    "30px/600",
+    12
+   ],
+   [
+    "12px/400",
+    8
+   ],
+   [
+    "96px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    16
+   ],
+   [
+    "9999px",
+    13
+   ],
+   [
+    "6px",
+    11
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px 0px 40px -12px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    4
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "1296px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/120px",
+   "120px/80px",
+   "80px/48px",
+   "192px/192px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What will you build today?",
+    "size": "48px",
+    "weight": "600",
+    "lh": "57.6px",
+    "ls": "-1.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 255
+   },
+   {
+    "tag": "h2",
+    "text": "Empowering product builderswith the most powerful coding agents",
+    "size": "48px",
+    "weight": "600",
+    "lh": "57.6px",
+    "ls": "-1.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 1294
+   },
+   {
+    "tag": "h3",
+    "text": "The best model, every time",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 1671
+   },
+   {
+    "tag": "h3",
+    "text": "Build big without breaking",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 1926
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to scale. Built in.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "57.6px",
+    "ls": "-1.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3046
+   },
+   {
+    "tag": "h3",
+    "text": "Unlimited databases",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3354
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise-grade",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3354
+   },
+   {
+    "tag": "h3",
+    "text": "User Management & Authentication",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3354
+   },
+   {
+    "tag": "h3",
+    "text": "SEO optimization so your project ranks from day one.",
+    "size": "14px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "0.14px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3768
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting with analytics & custom domains",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3776
+   },
+   {
+    "tag": "h2",
+    "text": "Bolt gives you superpowers",
+    "size": "48px",
+    "weight": "600",
+    "lh": "57.6px",
+    "ls": "-1.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4248
+   },
+   {
+    "tag": "h3",
+    "text": "Product managers",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4475
+   },
+   {
+    "tag": "h3",
+    "text": "Entrepreneurs",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4475
+   },
+   {
+    "tag": "h3",
+    "text": "Marketers",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4475
+   },
+   {
+    "tag": "h3",
+    "text": "Agencies",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5169
+   },
+   {
+    "tag": "h3",
+    "text": "Students & builders",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5169
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to build something amazing?",
+    "size": "36px",
+    "weight": "600",
+    "lh": "43.2px",
+    "ls": "-0.9px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5527
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Bolt does the heavy lifting for you, so you can focus on your vision i",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#d1d1d4",
+    "transform": "none",
+    "y": 1425
+   },
+   {
+    "tag": "p",
+    "text": "Bolt automatically routes to the right model for each task, balancing ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 1703
+   },
+   {
+    "tag": "p",
+    "text": "Bolt automatically tests, refactors, and iterates to reduce errors — s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 2140
+   },
+   {
+    "tag": "p",
+    "text": "Bolt handles projects 1,000 times larger than before. Its improved bui",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 1962
+   },
+   {
+    "tag": "p",
+    "text": "Stop stitching together platforms. Bolt Cloud gives you enterprise-gra",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#ffffff@0.75",
+    "transform": "none",
+    "y": 3209
+   },
+   {
+    "tag": "p",
+    "text": "Bolt gives you everything you need inside one familiar interface. No e",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "0.24px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f5f5f5",
+    "transform": "none",
+    "y": 3951
+   },
+   {
+    "tag": "p",
+    "text": "From idea to live product, Bolt adapts to the way you work — turning e",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#d1d1d4",
+    "transform": "none",
+    "y": 4322
+   },
+   {
+    "tag": "p",
+    "text": "Go from insight to prototype in hours and test ideas with your team be",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 4507
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started",
+    "bg": "#1488fc",
+    "color": "#f7f7f8",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Build now",
+    "bg": "#1488fc",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 482
+   },
+   {
+    "text": "Figma",
+    "bg": "#10141c@0.55",
+    "color": "#d1d1d4",
+    "border": "1px #96beff@0.16",
+    "radius": "9999px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 701
+   },
+   {
+    "text": "GitHub",
+    "bg": "#10141c@0.55",
+    "color": "#d1d1d4",
+    "border": "1px #96beff@0.16",
+    "radius": "9999px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 701
+   },
+   {
+    "text": "Team template",
+    "bg": "#10141c@0.55",
+    "color": "#d1d1d4",
+    "border": "1px #96beff@0.16",
+    "radius": "9999px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 701
+   },
+   {
+    "text": "Build now",
+    "bg": "#1488fc",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5616
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(23, 23, 25)",
+ "mobile": {
+  "title": "Bolt AI builder: Websites, apps & prototypes",
+  "lang": "en",
+  "pageHeight": 8378,
+  "bodyBg": "#171719",
+  "tokenVars": [
+   [
+    "--bolt-ds-brandBgSubtle",
+    "#2ba6ff1a"
+   ],
+   [
+    "--bolt-ds-brandBgSubtleHover",
+    "#2ba6ff33"
+   ],
+   [
+    "--bolt-ds-brandBorderSubtle",
+    "#2ba6ff1a"
+   ],
+   [
+    "--bolt-ds-utilHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--bolt-ds-borderPrimary",
+    "#3C3C41"
+   ],
+   [
+    "--bolt-ds-borderSecondary",
+    "#1E1E21"
+   ],
+   [
+    "--bolt-ds-divider",
+    "#3C3C41"
+   ],
+   [
+    "--bolt-ds-successBgSubtle",
+    "#22c55e1a"
+   ],
+   [
+    "--bolt-ds-successBgSubtleHover",
+    "#22c55e33"
+   ],
+   [
+    "--bolt-ds-successBorderSubtle",
+    "#22c55e1a"
+   ],
+   [
+    "--bolt-ds-warningBgSubtle",
+    "#F790091a"
+   ],
+   [
+    "--bolt-ds-warningBgSubtleHover",
+    "#F7900933"
+   ],
+   [
+    "--bolt-ds-warningBorderSubtle",
+    "#F790091a"
+   ],
+   [
+    "--bolt-ds-dangerBgSubtle",
+    "#ef44441a"
+   ],
+   [
+    "--bolt-ds-dangerBgSubtleHover",
+    "#ef444433"
+   ],
+   [
+    "--bolt-ds-dangerBorderSubtle",
+    "#ef44441a"
+   ],
+   [
+    "--bolt-ds-neutralBgSubtle",
+    "#6C6B731a"
+   ],
+   [
+    "--bolt-ds-neutralBgSubtleHover",
+    "#6C6B7333"
+   ],
+   [
+    "--bolt-ds-neutralBorderSubtle",
+    "#6C6B731a"
+   ],
+   [
+    "--radius",
+    ".5rem"
+   ],
+   [
+    "--bolt-terminal-background",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--bolt-terminal-foreground",
+    "#eff0eb"
+   ],
+   [
+    "--bolt-terminal-cursor-accent",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--bolt-terminal-selection-background",
+    "#97979b33"
+   ],
+   [
+    "--bolt-terminal-selection-foreground",
+    "#eff0eb"
+   ],
+   [
+    "--bolt-terminal-selection-inactive-background",
+    "#97979b33"
+   ],
+   [
+    "--bolt-terminal-black",
+    "#000000"
+   ],
+   [
+    "--bolt-terminal-red",
+    "#ff5c57"
+   ],
+   [
+    "--bolt-terminal-green",
+    "#5af78e"
+   ],
+   [
+    "--bolt-terminal-yellow",
+    "#f3f99d"
+   ],
+   [
+    "--bolt-terminal-blue",
+    "#57c7ff"
+   ],
+   [
+    "--bolt-terminal-magenta",
+    "#ff6ac1"
+   ],
+   [
+    "--bolt-terminal-cyan",
+    "#9aedfe"
+   ],
+   [
+    "--bolt-terminal-white",
+    "#f1f1f0"
+   ],
+   [
+    "--bolt-terminal-brightBlack",
+    "#686868"
+   ],
+   [
+    "--bolt-terminal-brightRed",
+    "#ff5c57"
+   ],
+   [
+    "--bolt-terminal-brightGreen",
+    "#5af78e"
+   ],
+   [
+    "--bolt-terminal-brightYellow",
+    "#f3f99d"
+   ],
+   [
+    "--bolt-terminal-brightBlue",
+    "#57c7ff"
+   ],
+   [
+    "--bolt-terminal-brightMagenta",
+    "#ff6ac1"
+   ],
+   [
+    "--bolt-terminal-brightCyan",
+    "#9aedfe"
+   ],
+   [
+    "--bolt-terminal-brightWhite",
+    "#f1f1f0"
+   ],
+   [
+    "--brands-netlify-background",
+    "#05bdba22"
+   ],
+   [
+    "--brands-supabase-accent",
+    "rgb(12,143,95)"
+   ],
+   [
+    "--brands-supabase-button-background",
+    "rgb(12,143,95)"
+   ],
+   [
+    "--brands-supabase-button-backgroundHover",
+    "rgb(24,177,117)"
+   ],
+   [
+    "--chat-padding",
+    ".5rem"
+   ],
+   [
+    "--header-height",
+    "50px"
+   ],
+   [
+    "--panel-header-height",
+    "50px"
+   ],
+   [
+    "--side-menu-width",
+    "35px"
+   ],
+   [
+    "--dashboard-sidebar-width",
+    "300px"
+   ],
+   [
+    "--dashboard-sidebar-collapsed-width",
+    "64px"
+   ],
+   [
+    "--account-selector-width",
+    "282px"
+   ],
+   [
+    "--chat-default-width",
+    "450px"
+   ],
+   [
+    "--chat-min-width",
+    "450px"
+   ],
+   [
+    "--chat-only-max-width",
+    "clamp(720px, 50vw, 1024px)"
+   ],
+   [
+    "--chat-width",
+    "450px"
+   ],
+   [
+    "--dashboard-content-max-width",
+    "1428px"
+   ],
+   [
+    "--chat-max-width",
+    "450px"
+   ],
+   [
+    "--workbench-width",
+    "calc(100% - 450px)"
+   ],
+   [
+    "--workbench-inner-width",
+    "calc(calc(100% - 450px) - 1rem)"
+   ],
+   [
+    "--workbench-left",
+    "calc(100% - calc(100% - 450px))"
+   ],
+   [
+    "--toastify-color-progress-success",
+    "rgb(22 163 74)"
+   ],
+   [
+    "--toastify-color-progress-error",
+    "rgb(239 68 68)"
+   ],
+   [
+    "--shimmer-color",
+    "rgba(255, 255, 255, .06)"
+   ],
+   [
+    "--cm-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-gutter-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-gutter-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-gutter-activeLineTextColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-foldGutter-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-foldGutter-textColorHover",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-activeLineBackgroundColor",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-cursor-width",
+    "2px"
+   ],
+   [
+    "--cm-cursor-backgroundColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-matching-bracket",
+    "rgb(20 136 252 / .3)"
+   ],
+   [
+    "--cm-selection-backgroundColorFocused",
+    "rgb(20 136 252)"
+   ],
+   [
+    "--cm-selection-backgroundColorBlured",
+    "rgb(20 136 252)"
+   ],
+   [
+    "--cm-panels-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-search-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-search-textColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-search-closeButton-backgroundColorHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-search-closeButton-textColor",
+    "rgb(164 163 172)"
+   ],
+   [
+    "--cm-search-closeButton-textColorHover",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--cm-search-button-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-search-button-backgroundColorHover",
+    "#FFFFFF0a"
+   ],
+   [
+    "--cm-search-button-textColor",
+    "rgb(209 209 212)"
+   ],
+   [
+    "--cm-search-button-textColorHover",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-search-button-borderColorFocused",
+    "#2ba6ff1a"
+   ],
+   [
+    "--cm-search-input-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-search-input-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-search-input-borderColorFocused",
+    "#2ba6ff1a"
+   ],
+   [
+    "--cm-tooltip-backgroundColor",
+    "rgb(23 23 25)"
+   ],
+   [
+    "--cm-tooltip-textColor",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-tooltip-backgroundColorSelected",
+    "#2ba6ff33"
+   ],
+   [
+    "--cm-tooltip-textColorSelected",
+    "rgb(247 247 248)"
+   ],
+   [
+    "--cm-tooltip-borderColor",
+    "#3C3C41"
+   ],
+   [
+    "--cm-searchMatch-backgroundColor",
+    "rgb(247 144 9 / .33)"
+   ],
+   [
+    "--mkt-nav-height",
+    "68px"
+   ],
+   [
+    "--mkt-content-width",
+    "min(1200px, calc(100vw - 160px) )"
+   ],
+   [
+    "--mkt-content-width-narrow",
+    "min(900px, calc(100vw - 80px) )"
+   ]
+  ],
+  "text": [
+   [
+    "#a4a3ac",
+    906
+   ],
+   [
+    "#d1d1d4",
+    523
+   ],
+   [
+    "#f7f7f8",
+    499
+   ],
+   [
+    "#ffffff@0.70",
+    185
+   ],
+   [
+    "#ffffff@0.75",
+    151
+   ],
+   [
+    "#ffffff",
+    116
+   ],
+   [
+    "#f5f5f5",
+    109
+   ],
+   [
+    "#ffffff@0.60",
+    30
+   ],
+   [
+    "#ffffff@0.40",
+    29
+   ],
+   [
+    "#2ba6ff",
+    8
+   ],
+   [
+    "#d4d4dd",
+    3
+   ]
+  ],
+  "bg": [
+   [
+    "#111114",
+    1863
+   ],
+   [
+    "#171719",
+    1347
+   ],
+   [
+    "#1e1e21",
+    216
+   ],
+   [
+    "#a4a3ac",
+    183
+   ],
+   [
+    "#000000",
+    102
+   ],
+   [
+    "#10141c@0.55",
+    6
+   ],
+   [
+    "#ffffff@0.04",
+    3
+   ],
+   [
+    "#1488fc",
+    2
+   ],
+   [
+    "#ffffff@0.06",
+    1
+   ],
+   [
+    "#2ba6ff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #3c3c41",
+    18
+   ],
+   [
+    "1px #ffffff@0.10",
+    10
+   ],
+   [
+    "1px #96beff@0.16",
+    6
+   ],
+   [
+    "1px #2ba6ff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Schibsted Grotesk\", Inter, -apple-system",
+    2498
+   ],
+   [
+    "\"Schibsted Grotesk\", Inter, sans-serif",
+    32
+   ],
+   [
+    "Silkscreen, monospace",
+    29
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    973
+   ],
+   [
+    "16px/400",
+    413
+   ],
+   [
+    "18px/600",
+    331
+   ],
+   [
+    "17px/400",
+    185
+   ],
+   [
+    "30px/600",
+    121
+   ],
+   [
+    "24px/600",
+    118
+   ],
+   [
+    "12px/500",
+    106
+   ],
+   [
+    "14px/500",
+    94
+   ],
+   [
+    "16px/500",
+    52
+   ],
+   [
+    "16px/600",
+    52
+   ],
+   [
+    "20px/600",
+    39
+   ],
+   [
+    "20px/500",
+    32
+   ],
+   [
+    "11px/400",
+    29
+   ],
+   [
+    "12px/400",
+    8
+   ],
+   [
+    "14px/600",
+    3
+   ],
+   [
+    "72px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    17
+   ],
+   [
+    "6px",
+    12
+   ],
+   [
+    "9999px",
+    12
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px 0px 40px -12px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    4
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/120px",
+   "120px/48px",
+   "48px/48px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What will you build today?",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 227
+   },
+   {
+    "tag": "h2",
+    "text": "Empowering product builderswith the most powerful coding agents",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 1180
+   },
+   {
+    "tag": "h3",
+    "text": "The best model, every time",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 1439
+   },
+   {
+    "tag": "h3",
+    "text": "Build big without breaking",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 2214
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to scale. Built in.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3313
+   },
+   {
+    "tag": "h3",
+    "text": "Unlimited databases",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3546
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise-grade",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 3830
+   },
+   {
+    "tag": "h3",
+    "text": "User Management & Authentication",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4113
+   },
+   {
+    "tag": "h3",
+    "text": "SEO optimization so your project ranks from day one.",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4396
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting with analytics & custom domains",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.2px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 4679
+   },
+   {
+    "tag": "h2",
+    "text": "Bolt gives you superpowers",
+    "size": "30px",
+    "weight": "600",
+    "lh": "37.5px",
+    "ls": "-0.75px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5231
+   },
+   {
+    "tag": "h3",
+    "text": "Product managers",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5457
+   },
+   {
+    "tag": "h3",
+    "text": "Entrepreneurs",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 5780
+   },
+   {
+    "tag": "h3",
+    "text": "Marketers",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 6104
+   },
+   {
+    "tag": "h3",
+    "text": "Agencies",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 6599
+   },
+   {
+    "tag": "h3",
+    "text": "Students & builders",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 6923
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to build something amazing?",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "-0.6px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f7f7f8",
+    "transform": "none",
+    "y": 7176
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Bolt does the heavy lifting for you, so you can focus on your vision i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#d1d1d4",
+    "transform": "none",
+    "y": 1288
+   },
+   {
+    "tag": "p",
+    "text": "Bolt automatically routes to the right model for each task, balancing ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 1467
+   },
+   {
+    "tag": "p",
+    "text": "Bolt automatically tests, refactors, and iterates to reduce errors — s",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 2080
+   },
+   {
+    "tag": "p",
+    "text": "Bolt handles projects 1,000 times larger than before. Its improved bui",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 2246
+   },
+   {
+    "tag": "p",
+    "text": "Stop stitching together platforms. Bolt Cloud gives you enterprise-gra",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#ffffff@0.75",
+    "transform": "none",
+    "y": 3401
+   },
+   {
+    "tag": "p",
+    "text": "Bolt gives you everything you need inside one familiar interface. No e",
+    "size": "18px",
+    "weight": "600",
+    "lh": "29.25px",
+    "ls": "0.18px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#f5f5f5",
+    "transform": "none",
+    "y": 5002
+   },
+   {
+    "tag": "p",
+    "text": "From idea to live product, Bolt adapts to the way you work — turning e",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.16px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#d1d1d4",
+    "transform": "none",
+    "y": 5314
+   },
+   {
+    "tag": "p",
+    "text": "Go from insight to prototype in hours and test ideas with your team be",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "\"Schibsted Grotesk\", Inter",
+    "color": "#a4a3ac",
+    "transform": "none",
+    "y": 5489
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started",
+    "bg": "#1488fc",
+    "color": "#f7f7f8",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Build now",
+    "bg": "#1488fc",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 461
+   },
+   {
+    "text": "Figma",
+    "bg": "#10141c@0.55",
+    "color": "#d1d1d4",
+    "border": "1px #96beff@0.16",
+    "radius": "9999px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 674
+   },
+   {
+    "text": "Team template",
+    "bg": "#10141c@0.55",
+    "color": "#d1d1d4",
+    "border": "1px #96beff@0.16",
+    "radius": "9999px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 674
+   },
+   {
+    "text": "Build now",
+    "bg": "#1488fc",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7394
+   },
+   {
+    "text": "Back to chat",
+    "bg": null,
+    "color": "#f7f7f8",
+    "border": "1px #3c3c41",
+    "radius": "6px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "url": "https://openai.com",
+ "slug": "openai",
+ "measuredAt": "2026-12-20T17:27:04.534Z",
+ "desktop": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 900,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    2
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "Arial, Helvetica, sans-serif",
+    2
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [],
+  "bodyP": [],
+  "btns": []
+ },
+ "darkBodyBg": "rgb(52, 53, 65)",
+ "mobile": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 2120,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    2
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "Arial, Helvetica, sans-serif",
+    2
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [],
+  "bodyP": [],
+  "btns": []
+ }
+}

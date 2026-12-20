@@ -1,0 +1,1500 @@
+{
+ "url": "https://mistral.ai",
+ "slug": "mistral",
+ "measuredAt": "2026-12-20T17:28:00.458Z",
+ "desktop": {
+  "title": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+  "lang": "en",
+  "pageHeight": 6271,
+  "bodyBg": "#fbfbf8",
+  "tokenVars": [],
+  "text": [
+   [
+    "#18181b",
+    1819
+   ],
+   [
+    "#ffffff",
+    982
+   ],
+   [
+    "#27272a",
+    542
+   ],
+   [
+    "#e4e4e7",
+    288
+   ],
+   [
+    "#71717b",
+    214
+   ],
+   [
+    "#3f3f47",
+    47
+   ],
+   [
+    "#fafafa",
+    41
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfbf8",
+    1199
+   ],
+   [
+    "#f5f4ef",
+    184
+   ],
+   [
+    "#151524",
+    82
+   ],
+   [
+    "#ff5229",
+    15
+   ],
+   [
+    "#ff8204",
+    13
+   ],
+   [
+    "#e51300",
+    10
+   ],
+   [
+    "#c4001d",
+    10
+   ],
+   [
+    "#09090b",
+    8
+   ],
+   [
+    "#07070b@0.05",
+    8
+   ],
+   [
+    "#f4f4f5",
+    6
+   ],
+   [
+    "#ffaf01",
+    4
+   ],
+   [
+    "#b9daff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e4e3de",
+    68
+   ],
+   [
+    "1px #31313a",
+    1
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ALTMistral, sans-serif",
+    2362
+   ],
+   [
+    "Inter, sans-serif",
+    1538
+   ],
+   [
+    "\"Space Mono\", monospace",
+    33
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1286
+   ],
+   [
+    "32px/500",
+    1016
+   ],
+   [
+    "16px/500",
+    662
+   ],
+   [
+    "24px/500",
+    540
+   ],
+   [
+    "20px/400",
+    152
+   ],
+   [
+    "56px/500",
+    101
+   ],
+   [
+    "14px/500",
+    94
+   ],
+   [
+    "44px/500",
+    35
+   ],
+   [
+    "96px/500",
+    30
+   ],
+   [
+    "13px/400",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    12
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1728px",
+    11
+   ],
+   [
+    "1024px",
+    1
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "160px/0px",
+   "160px/0px",
+   "80px/40px",
+   "0px/0px",
+   "40px/80px",
+   "0px/0px",
+   "40px/40px"
+  ],
+  "nav": {
+   "h": 49,
+   "pos": "fixed",
+   "bg": "#fbfbf8",
+   "blur": "none",
+   "border": "1px #e4e3de"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Mistral lets you decidehow AI works in your organization.",
+    "size": "56px",
+    "weight": "500",
+    "lh": "60px",
+    "ls": "-0.56px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 1932
+   },
+   {
+    "tag": "h2",
+    "text": "See Sovereign AI at work.",
+    "size": "44px",
+    "weight": "500",
+    "lh": "52px",
+    "ls": "-0.44px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 4028
+   },
+   {
+    "tag": "h2",
+    "text": "Go deeper.",
+    "size": "44px",
+    "weight": "500",
+    "lh": "52px",
+    "ls": "-0.44px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#e4e4e7",
+    "transform": "none",
+    "y": 4933
+   },
+   {
+    "tag": "h3",
+    "text": "Build with us",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5448
+   },
+   {
+    "tag": "h3",
+    "text": "Dive deeper",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5448
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5448
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start with Mistral’s frontier and specialist open-weight models. Use t",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 2301
+   },
+   {
+    "tag": "p",
+    "text": "Customize models around your data, use cases, and requirements with Fo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 2757
+   },
+   {
+    "tag": "p",
+    "text": "Build, govern and improve agents and applications with Studio. Vibe br",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 3214
+   },
+   {
+    "tag": "p",
+    "text": "Run on-prem, in your VPC, or have us run it for you. Keep inference in",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 3626
+   },
+   {
+    "tag": "p",
+    "text": "“By combining a century of geoscience data, the expertise of our teams",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4186
+   },
+   {
+    "tag": "p",
+    "text": "The world’s largest semiconductor equipment and aircraft manufacturers",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 4306
+   },
+   {
+    "tag": "p",
+    "text": "“Thanks to the high-performance models and made-to-measure support of ",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4186
+   },
+   {
+    "tag": "p",
+    "text": "BNP Paribas is speeding up the KYC process from weeks to days.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 4651
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get in touch",
+    "bg": "#07070b@0.05",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 796
+   },
+   {
+    "text": "Try Vibe",
+    "bg": "#09090b",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 844
+   },
+   {
+    "text": "Why Sovereign AI",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Method",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Sovereign AI in practice",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Inference",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Compute",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Energy & utilities",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Manufacturing",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Financial services",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Public sector",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Cybersecurity",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "All customers",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 382
+   },
+   {
+    "text": "Blog",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Docs",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "About us",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Careers",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Start building",
+    "bg": "#09090b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Discover Research",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2437
+   },
+   {
+    "text": "Discover Forge",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2893
+   },
+   {
+    "text": "Discover Vibe",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3350
+   },
+   {
+    "text": "Discover Studio",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3410
+   },
+   {
+    "text": "Discover Inference",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3786
+   },
+   {
+    "text": "Discover Compute",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3846
+   },
+   {
+    "text": "Learn about our customers",
+    "bg": "#07070b@0.05",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4030
+   },
+   {
+    "text": "Download for macOS",
+    "bg": "#09090b",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5769
+   },
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5937
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(16, 16, 19)",
+ "mobile": {
+  "title": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+  "lang": "en",
+  "pageHeight": 7049,
+  "bodyBg": "#fbfbf8",
+  "tokenVars": [],
+  "text": [
+   [
+    "#18181b",
+    1410
+   ],
+   [
+    "#ffffff",
+    958
+   ],
+   [
+    "#71717b",
+    737
+   ],
+   [
+    "#27272a",
+    542
+   ],
+   [
+    "#e4e4e7",
+    288
+   ],
+   [
+    "#3f3f47",
+    47
+   ],
+   [
+    "#fafafa",
+    39
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfbf8",
+    1038
+   ],
+   [
+    "#f5f4ef",
+    175
+   ],
+   [
+    "#151524",
+    102
+   ],
+   [
+    "#f4f4f5",
+    19
+   ],
+   [
+    "#07070b@0.05",
+    12
+   ],
+   [
+    "#ff8204",
+    10
+   ],
+   [
+    "#ff5229",
+    10
+   ],
+   [
+    "#e51300",
+    10
+   ],
+   [
+    "#c4001d",
+    9
+   ],
+   [
+    "#09090b",
+    8
+   ],
+   [
+    "#ffaf01",
+    3
+   ],
+   [
+    "#b9daff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e4e3de",
+    81
+   ],
+   [
+    "1px #31313a",
+    1
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ALTMistral, sans-serif",
+    2476
+   ],
+   [
+    "Inter, sans-serif",
+    1512
+   ],
+   [
+    "\"Space Mono\", monospace",
+    33
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1422
+   ],
+   [
+    "20px/500",
+    1199
+   ],
+   [
+    "16px/500",
+    585
+   ],
+   [
+    "24px/500",
+    575
+   ],
+   [
+    "28px/500",
+    101
+   ],
+   [
+    "13px/500",
+    92
+   ],
+   [
+    "40px/500",
+    30
+   ],
+   [
+    "13px/400",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    13
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1728px",
+    11
+   ],
+   [
+    "1024px",
+    1
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "80px/0px",
+   "40px/0px",
+   "40px/40px",
+   "0px/0px",
+   "40px/40px",
+   "0px/0px",
+   "40px/40px"
+  ],
+  "nav": {
+   "h": 49,
+   "pos": "fixed",
+   "bg": "#fbfbf8",
+   "blur": "none",
+   "border": "1px #e4e3de"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Mistral lets you decidehow AI works in your organization.",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.28px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "h2",
+    "text": "See Sovereign AI at work.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#18181b",
+    "transform": "none",
+    "y": 4074
+   },
+   {
+    "tag": "h2",
+    "text": "Go deeper.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "ALTMistral, sans-serif",
+    "color": "#e4e4e7",
+    "transform": "none",
+    "y": 4652
+   },
+   {
+    "tag": "h3",
+    "text": "Build with us",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5353
+   },
+   {
+    "tag": "h3",
+    "text": "Dive deeper",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5634
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#3f3f47",
+    "transform": "none",
+    "y": 5963
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start with Mistral’s frontier and specialist open-weight models. Use t",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 2133
+   },
+   {
+    "tag": "p",
+    "text": "Customize models around your data, use cases, and requirements with Fo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 2803
+   },
+   {
+    "tag": "p",
+    "text": "Build, govern and improve agents and applications with Studio. Vibe br",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 3051
+   },
+   {
+    "tag": "p",
+    "text": "Run on-prem, in your VPC, or have us run it for you. Keep inference in",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#27272a",
+    "transform": "none",
+    "y": 3749
+   },
+   {
+    "tag": "p",
+    "text": "“By combining a century of geoscience data, the expertise of our teams",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4709
+   },
+   {
+    "tag": "p",
+    "text": "The world’s largest semiconductor equipment and aircraft manufacturers",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#71717b",
+    "transform": "none",
+    "y": 4498
+   },
+   {
+    "tag": "p",
+    "text": "“Thanks to the high-performance models and made-to-measure support of ",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4862
+   },
+   {
+    "tag": "p",
+    "text": "BNP Paribas is speeding up the KYC process from weeks to days.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "ALTMistral, sans-serif",
+    "color": "#71717b",
+    "transform": "none",
+    "y": 4773
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get in touch",
+    "bg": "#07070b@0.05",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 740
+   },
+   {
+    "text": "Try Vibe",
+    "bg": "#09090b",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 788
+   },
+   {
+    "text": "Why Sovereign AI",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Method",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Sovereign AI in practice",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Inference",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Compute",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Energy & utilities",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Manufacturing",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Financial services",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Public sector",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Cybersecurity",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "All customers",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 382
+   },
+   {
+    "text": "Blog",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 97
+   },
+   {
+    "text": "Docs",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "About us",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 211
+   },
+   {
+    "text": "Careers",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 57,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 268
+   },
+   {
+    "text": "Flexible compute",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 58,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1986
+   },
+   {
+    "text": "Discover Research",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2245
+   },
+   {
+    "text": "Discover Forge",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2915
+   },
+   {
+    "text": "Discover Vibe",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3163
+   },
+   {
+    "text": "Discover Studio",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3223
+   },
+   {
+    "text": "Discover Inference",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3909
+   },
+   {
+    "text": "Discover Compute",
+    "bg": "#f4f4f5",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3969
+   },
+   {
+    "text": "Learn about our customers",
+    "bg": "#07070b@0.05",
+    "color": "#18181b",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4126
+   },
+   {
+    "text": "Download for iOS",
+    "bg": "#09090b",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6417
+   },
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#18181b",
+    "border": "1px #e4e3de",
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6739
+   }
+  ]
+ }
+}

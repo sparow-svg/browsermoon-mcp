@@ -1,0 +1,2513 @@
+{
+ "url": "https://attio.com",
+ "slug": "attio",
+ "measuredAt": "2026-12-20T17:40:59.738Z",
+ "desktop": {
+  "title": "Attio: The CRM for agentic revenue",
+  "lang": "en",
+  "pageHeight": 17627,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--button-outline-bg",
+    "#fff"
+   ],
+   [
+    "--button-outline-border",
+    "#cad0d9"
+   ],
+   [
+    "--button-outline-text",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-hover",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-hover",
+    "#717a88"
+   ],
+   [
+    "--button-outline-text-hover",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-focus",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-focus",
+    "#717a88"
+   ],
+   [
+    "--button-outline-text-focus",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-active",
+    "#f3f4f6"
+   ],
+   [
+    "--button-outline-border-active",
+    "#383e47"
+   ],
+   [
+    "--button-outline-text-active",
+    "#23252a"
+   ],
+   [
+    "--button-outline-bg-disabled",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-disabled",
+    "#e4e7ec"
+   ],
+   [
+    "--button-outline-text-disabled-foreground",
+    "#cad0d9"
+   ],
+   [
+    "--button-ghost-text",
+    "#2e3238"
+   ],
+   [
+    "--button-ghost-bg-hover",
+    "#f3f4f6"
+   ],
+   [
+    "--button-ghost-text-hover",
+    "#23252a"
+   ],
+   [
+    "--button-ghost-bg-focus",
+    "#f3f4f6"
+   ],
+   [
+    "--button-ghost-text-focus",
+    "#23252a"
+   ],
+   [
+    "--button-ghost-bg-active",
+    "#edeff3"
+   ],
+   [
+    "--button-ghost-text-active",
+    "#202124"
+   ],
+   [
+    "--button-ghost-text-disabled-foreground",
+    "#b5bdc9"
+   ],
+   [
+    "--site-header-height",
+    "calc(0px + 68px + 0px + 48px)"
+   ],
+   [
+    "--site-header-nav-height",
+    "68px"
+   ],
+   [
+    "--site-header-banner-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-banner-visible-height",
+    "48px"
+   ],
+   [
+    "--site-header-banner-height",
+    "48px"
+   ],
+   [
+    "--site-header-polaris-toolbar-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-polaris-toolbar-visible-height",
+    "36px"
+   ],
+   [
+    "--site-header-polaris-toolbar-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-desktop-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-mobile-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-mobile-visible-height",
+    "63px"
+   ],
+   [
+    "--site-header-subheader-mobile-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-height",
+    "0px"
+   ],
+   [
+    "--color-page-background",
+    "#fff"
+   ],
+   [
+    "--color-banner-background",
+    "#000"
+   ],
+   [
+    "--color-overscroll-top",
+    "#000"
+   ],
+   [
+    "--color-overscroll-bottom",
+    "#101010"
+   ]
+  ],
+  "text": [
+   [
+    "#717a88",
+    1832
+   ],
+   [
+    "#242629",
+    1727
+   ],
+   [
+    "#1c1d1f",
+    1181
+   ],
+   [
+    "#8f99a8",
+    931
+   ],
+   [
+    "#000000@0.55",
+    925
+   ],
+   [
+    "#505967",
+    745
+   ],
+   [
+    "#101112",
+    556
+   ],
+   [
+    "#b5bdc9",
+    456
+   ],
+   [
+    "#23252a",
+    265
+   ],
+   [
+    "#000000@0.50",
+    263
+   ],
+   [
+    "#000000@0.40",
+    259
+   ],
+   [
+    "#fafafb",
+    216
+   ],
+   [
+    "#ffffff",
+    164
+   ],
+   [
+    "#505155",
+    155
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    596
+   ],
+   [
+    "#fafafb",
+    526
+   ],
+   [
+    "#101010",
+    513
+   ],
+   [
+    "#f3f4f6",
+    307
+   ],
+   [
+    "#f2f4f5@0.80",
+    32
+   ],
+   [
+    "#ffffff@0.80",
+    25
+   ],
+   [
+    "#ffffff@0.60",
+    21
+   ],
+   [
+    "#fbfbfb",
+    15
+   ],
+   [
+    "#e4e7ec",
+    15
+   ],
+   [
+    "#ffffff@0.95",
+    7
+   ],
+   [
+    "#000000@0.80",
+    4
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#1c1d1f",
+    1
+   ],
+   [
+    "#23252a",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.05",
+    44
+   ],
+   [
+    "1px #000000@0.06",
+    38
+   ],
+   [
+    "1px #e6e7ea",
+    17
+   ],
+   [
+    "1px #cbf7e1",
+    14
+   ],
+   [
+    "1px #e4e7ec",
+    13
+   ],
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #000000@0.10",
+    8
+   ],
+   [
+    "1px #2e3238",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\"",
+    8327
+   ],
+   [
+    "interDisplay, \"interDisplay Fallback\"",
+    1474
+   ],
+   [
+    "\"JetBrains Mono\", \"JetBrains Mono Fallback\"",
+    511
+   ],
+   [
+    "tiemposText, \"tiemposText Fallback\", Georgia",
+    94
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/500",
+    3600
+   ],
+   [
+    "12px/500",
+    1342
+   ],
+   [
+    "16px/500",
+    938
+   ],
+   [
+    "10px/500",
+    856
+   ],
+   [
+    "24px/500",
+    632
+   ],
+   [
+    "40px/500",
+    600
+   ],
+   [
+    "18px/500",
+    448
+   ],
+   [
+    "14px/400",
+    360
+   ],
+   [
+    "15px/500",
+    352
+   ],
+   [
+    "13px/500",
+    302
+   ],
+   [
+    "13px/300",
+    231
+   ],
+   [
+    "12px/400",
+    109
+   ],
+   [
+    "11px/500",
+    104
+   ],
+   [
+    "48px/400",
+    94
+   ],
+   [
+    "32px/500",
+    94
+   ],
+   [
+    "11px/600",
+    88
+   ],
+   [
+    "9px/500",
+    48
+   ],
+   [
+    "14px/600",
+    45
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    137
+   ],
+   [
+    "12px",
+    52
+   ],
+   [
+    "3.35544e+07px",
+    50
+   ],
+   [
+    "6px",
+    33
+   ],
+   [
+    "10px",
+    30
+   ],
+   [
+    "23px",
+    30
+   ],
+   [
+    "7px",
+    20
+   ],
+   [
+    "5px",
+    20
+   ],
+   [
+    "9px",
+    17
+   ],
+   [
+    "4.8px",
+    15
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.1) 0.2px 0.2px 2px 0px inset, rgba(0, 0, 0, 0.25) 0px 1.5px 1.5px 0px",
+    30
+   ],
+   [
+    "rgba(0, 22, 62, 0.01) 0px 0px 1px 1px, rgba(0, 22, 62, 0.04) 0px 4px 12px -1px, rgba(0, 22, 62, 0.18) 0px 1px 3px -1px",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 3px 0px, rgba(28, 40, 64, 0.18) 0px 0px 2px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0) 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.09) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.03) 0px 2px 2px -1px",
+    6
+   ],
+   [
+    "rgba(11, 13, 24, 0.06) 0px 0px 0px 1px, rgba(11, 13, 24, 0.024) 0px 1px 2px 0px, rgba(11, 13, 24, 0.03) 0px 3px 6px 0px, rgba(11, 13, 24, 0.035) 0px 8px 14px 0p",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 107, 233, 0.12)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 40, 64, 0.18) 0",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    21
+   ],
+   [
+    "880px",
+    3
+   ],
+   [
+    "720px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "926px",
+    1
+   ],
+   [
+    "1157px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "152px/112px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 116,
+   "pos": "static",
+   "bg": "#ffffff@0.95",
+   "blur": "none",
+   "border": "1px #e4e7ec"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Welcome to agentic revenue.",
+    "size": "64px",
+    "weight": "600",
+    "lh": "60.8px",
+    "ls": "-1.28px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 278
+   },
+   {
+    "tag": "h2",
+    "text": "The intelligent system that never sleeps. Picks up leads at 2am. Catch",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 1717
+   },
+   {
+    "tag": "h3",
+    "text": "Your team, amplified. Agents prospect and reach out when buyers are lo",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2042
+   },
+   {
+    "tag": "h4",
+    "text": "Free your reps to sell.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2904
+   },
+   {
+    "tag": "h4",
+    "text": "Agents dig. You close.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2904
+   },
+   {
+    "tag": "h3",
+    "text": "Speed to lead, every time. New leads get enriched, scored, and routed ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 3453
+   },
+   {
+    "tag": "h3",
+    "text": "Run every motion, your way. Pipeline built for how you sell, while age",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 4384
+   },
+   {
+    "tag": "h4",
+    "text": "Catch changes to the deal.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 5246
+   },
+   {
+    "tag": "h4",
+    "text": "Skip the review scramble.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 5246
+   },
+   {
+    "tag": "h3",
+    "text": "For the people who own the number. Ask any revenue question. From the ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 5795
+   },
+   {
+    "tag": "h3",
+    "text": "Keep more. Grow more. Agents track the whole book, so you save what's ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 6726
+   },
+   {
+    "tag": "h4",
+    "text": "Spot the shift early.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 7560
+   },
+   {
+    "tag": "h4",
+    "text": "The move's ready. You make the call.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 7560
+   },
+   {
+    "tag": "h2",
+    "text": "Live from day one. Connect your inbox and calendar. Attio learns your ",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 8326
+   },
+   {
+    "tag": "h2",
+    "text": "All of the signals, none of the noise. Ready to act on.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 10392
+   },
+   {
+    "tag": "h3",
+    "text": "Your whole stack, connected.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 11200
+   },
+   {
+    "tag": "h2",
+    "text": "SDK. API. MCP.Build anything on Attio.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 11829
+   },
+   {
+    "tag": "h2",
+    "text": "Run at any scale. Production-grade for your team and agents.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 13813
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 30,000+ customers. From first agent to enterprise scale.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 14574
+   },
+   {
+    "tag": "h2",
+    "text": "Better as you grow. New features every week to keep pace with you.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 15639
+   },
+   {
+    "tag": "h3",
+    "text": "Activities in full view",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 15893
+   },
+   {
+    "tag": "h3",
+    "text": "Record summaries",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 15893
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows to trust",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 15893
+   },
+   {
+    "tag": "h3",
+    "text": "Changelog (November 30, 2026)",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 15893
+   },
+   {
+    "tag": "h2",
+    "text": "Agentic revenue runs on Attio.",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.84px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 16618
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 16995
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 17191
+   },
+   {
+    "tag": "h2",
+    "text": "Import from",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 16995
+   },
+   {
+    "tag": "h2",
+    "text": "Attio for",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 17219
+   },
+   {
+    "tag": "h2",
+    "text": "Apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 16995
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 16995
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Attio is the platform that builds pipeline, advances deals, and grows ",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 375
+   },
+   {
+    "tag": "p",
+    "text": "Demo call with GreenLeaf team to help them get the most out of their P",
+    "size": "13px",
+    "weight": "500",
+    "lh": "16px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505155",
+    "transform": "none",
+    "y": 1053
+   },
+   {
+    "tag": "p",
+    "text": "Everything's in spreadsheets right now and it's getting unmanageable. ",
+    "size": "10px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 885
+   },
+   {
+    "tag": "p",
+    "text": "We can have you live well before then. How many seats are you thinking",
+    "size": "10px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 960
+   },
+   {
+    "tag": "p",
+    "text": "Perfect — I'll send a Pro quote over today. It covers the workflow aut",
+    "size": "10px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 1064
+   },
+   {
+    "tag": "p",
+    "text": "Yep — we'll map it during onboarding, and I'll include a migration che",
+    "size": "10px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 1169
+   },
+   {
+    "tag": "p",
+    "text": "Love it. Looking forward to finally getting off spreadsheets.",
+    "size": "10px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "p",
+    "text": "GreenLeaf (verbal yes, no quote out) and Ramp (stalled in Legal 5d).",
+    "size": "11px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 707
+   }
+  ],
+  "btns": [
+   {
+    "text": "Platform",
+    "bg": null,
+    "color": "#2e3238",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "0px 8px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#2e3238",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "0px 8px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Developers",
+    "bg": null,
+    "color": "#2e3238",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Customers",
+    "bg": null,
+    "color": "#2e3238",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#2e3238",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Sign in",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Start for free",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 446
+   },
+   {
+    "text": "Start for free",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 446
+   },
+   {
+    "text": "Start for free",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8482
+   },
+   {
+    "text": "See more",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10512
+   },
+   {
+    "text": "Explore the ecosystem",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11332
+   },
+   {
+    "text": "View docs",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11941
+   },
+   {
+    "text": "Read more",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14686
+   },
+   {
+    "text": "View all",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15751
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "12px",
+    "pad": "0px 13px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16252
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16758
+   },
+   {
+    "text": "Start for free",
+    "bg": "#2e3238",
+    "color": "#edeff3",
+    "border": "1px #505967@0.50",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16758
+   },
+   {
+    "text": "Continue",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 827
+   },
+   {
+    "text": "Reject",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 827
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Attio: The CRM for agentic revenue",
+  "lang": "en",
+  "pageHeight": 16267,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--button-outline-bg",
+    "#fff"
+   ],
+   [
+    "--button-outline-border",
+    "#cad0d9"
+   ],
+   [
+    "--button-outline-text",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-hover",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-hover",
+    "#717a88"
+   ],
+   [
+    "--button-outline-text-hover",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-focus",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-focus",
+    "#717a88"
+   ],
+   [
+    "--button-outline-text-focus",
+    "#2e3238"
+   ],
+   [
+    "--button-outline-bg-active",
+    "#f3f4f6"
+   ],
+   [
+    "--button-outline-border-active",
+    "#383e47"
+   ],
+   [
+    "--button-outline-text-active",
+    "#23252a"
+   ],
+   [
+    "--button-outline-bg-disabled",
+    "#fff"
+   ],
+   [
+    "--button-outline-border-disabled",
+    "#e4e7ec"
+   ],
+   [
+    "--button-outline-text-disabled-foreground",
+    "#cad0d9"
+   ],
+   [
+    "--button-ghost-text",
+    "#2e3238"
+   ],
+   [
+    "--button-ghost-bg-hover",
+    "#f3f4f6"
+   ],
+   [
+    "--button-ghost-text-hover",
+    "#23252a"
+   ],
+   [
+    "--button-ghost-bg-focus",
+    "#f3f4f6"
+   ],
+   [
+    "--button-ghost-text-focus",
+    "#23252a"
+   ],
+   [
+    "--button-ghost-bg-active",
+    "#edeff3"
+   ],
+   [
+    "--button-ghost-text-active",
+    "#202124"
+   ],
+   [
+    "--button-ghost-text-disabled-foreground",
+    "#b5bdc9"
+   ],
+   [
+    "--site-header-height",
+    "calc(0px + 52px + 0px + 48px)"
+   ],
+   [
+    "--site-header-nav-height",
+    "52px"
+   ],
+   [
+    "--site-header-banner-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-banner-visible-height",
+    "48px"
+   ],
+   [
+    "--site-header-banner-height",
+    "48px"
+   ],
+   [
+    "--site-header-polaris-toolbar-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-polaris-toolbar-visible-height",
+    "36px"
+   ],
+   [
+    "--site-header-polaris-toolbar-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-desktop-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-mobile-hidden-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-mobile-visible-height",
+    "63px"
+   ],
+   [
+    "--site-header-subheader-mobile-height",
+    "0px"
+   ],
+   [
+    "--site-header-subheader-height",
+    "0px"
+   ],
+   [
+    "--color-page-background",
+    "#fff"
+   ],
+   [
+    "--color-banner-background",
+    "#000"
+   ],
+   [
+    "--color-overscroll-top",
+    "#000"
+   ],
+   [
+    "--color-overscroll-bottom",
+    "#101010"
+   ]
+  ],
+  "text": [
+   [
+    "#242629",
+    1399
+   ],
+   [
+    "#717a88",
+    1256
+   ],
+   [
+    "#1c1d1f",
+    1083
+   ],
+   [
+    "#8f99a8",
+    840
+   ],
+   [
+    "#000000@0.55",
+    817
+   ],
+   [
+    "#505967",
+    780
+   ],
+   [
+    "#101112",
+    556
+   ],
+   [
+    "#b5bdc9",
+    360
+   ],
+   [
+    "#000000@0.50",
+    263
+   ],
+   [
+    "#000000@0.40",
+    217
+   ],
+   [
+    "#fafafb",
+    187
+   ],
+   [
+    "#23252a",
+    171
+   ],
+   [
+    "#505155",
+    155
+   ],
+   [
+    "#a4adba",
+    94
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    624
+   ],
+   [
+    "#fafafb",
+    584
+   ],
+   [
+    "#101010",
+    372
+   ],
+   [
+    "#f3f4f6",
+    235
+   ],
+   [
+    "#ffffff@0.60",
+    37
+   ],
+   [
+    "#e4e7ec",
+    27
+   ],
+   [
+    "#ffffff@0.80",
+    19
+   ],
+   [
+    "#f2f4f5@0.80",
+    19
+   ],
+   [
+    "#ffffff@0.95",
+    6
+   ],
+   [
+    "#fbfbfb",
+    4
+   ],
+   [
+    "#202124",
+    4
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#23252a",
+    2
+   ],
+   [
+    "#e8f0ff",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.06",
+    38
+   ],
+   [
+    "1px #000000@0.05",
+    34
+   ],
+   [
+    "1px #e6e7ea",
+    17
+   ],
+   [
+    "1px #cbf7e1",
+    14
+   ],
+   [
+    "1px #e4e7ec",
+    12
+   ],
+   [
+    "1px null",
+    8
+   ],
+   [
+    "1px #000000@0.10",
+    8
+   ],
+   [
+    "1px #2e3238",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\"",
+    7026
+   ],
+   [
+    "interDisplay, \"interDisplay Fallback\"",
+    1474
+   ],
+   [
+    "\"JetBrains Mono\", \"JetBrains Mono Fallback\"",
+    139
+   ],
+   [
+    "tiemposText, \"tiemposText Fallback\", Georgia",
+    94
+   ]
+  ],
+  "sizes": [
+   [
+    "7px/500",
+    1957
+   ],
+   [
+    "14px/500",
+    1377
+   ],
+   [
+    "16px/500",
+    1006
+   ],
+   [
+    "6px/500",
+    965
+   ],
+   [
+    "24px/500",
+    632
+   ],
+   [
+    "32px/500",
+    600
+   ],
+   [
+    "14px/400",
+    360
+   ],
+   [
+    "12px/500",
+    296
+   ],
+   [
+    "18px/500",
+    246
+   ],
+   [
+    "7.5px/500",
+    236
+   ],
+   [
+    "6.5px/500",
+    184
+   ],
+   [
+    "6.5px/300",
+    139
+   ],
+   [
+    "13px/500",
+    118
+   ],
+   [
+    "12px/400",
+    109
+   ],
+   [
+    "15px/500",
+    96
+   ],
+   [
+    "32px/400",
+    94
+   ],
+   [
+    "28px/500",
+    94
+   ],
+   [
+    "8px/600",
+    34
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    72
+   ],
+   [
+    "6px",
+    35
+   ],
+   [
+    "19px",
+    31
+   ],
+   [
+    "4px",
+    21
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "3px",
+    13
+   ],
+   [
+    "5px",
+    13
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ],
+   [
+    "7px",
+    9
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.1) 0.2px 0.2px 2px 0px inset, rgba(0, 0, 0, 0.25) 0px 1.5px 1.5px 0px",
+    30
+   ],
+   [
+    "rgba(0, 22, 62, 0.01) 0px 0px 1px 1px, rgba(0, 22, 62, 0.04) 0px 4px 12px -1px, rgba(0, 22, 62, 0.18) 0px 1px 3px -1px",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 3px 0px, rgba(28, 40, 64, 0.18) 0px 0px 2px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.09) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.03) 0px 2px 2px -1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 107, 233, 0.12)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0 0 0 / 0.01) 0px ",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 40, 64, 0.18) 0",
+    3
+   ],
+   [
+    "oklch(0 0 0 / 0.01) 0px 1px 2px 0px, oklch(0 0 0 / 0.02) 0px 2px 4px -1px, oklch(0 0 0 / 0.03) 0px 4px 8px -2px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "704px",
+    3
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "926px",
+    1
+   ],
+   [
+    "1157px",
+    1
+   ],
+   [
+    "696px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "88px/72px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 100,
+   "pos": "static",
+   "bg": "#ffffff@0.95",
+   "blur": "none",
+   "border": "1px #e4e7ec"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Welcome to agentic revenue.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "38px",
+    "ls": "-0.4px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 226
+   },
+   {
+    "tag": "h2",
+    "text": "The intelligent system that never sleeps. Picks up leads at 2am. Catch",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 1266
+   },
+   {
+    "tag": "h3",
+    "text": "Your team, amplified. Agents prospect and reach out when buyers are lo",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 1699
+   },
+   {
+    "tag": "h4",
+    "text": "Free your reps to sell.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "h4",
+    "text": "Agents dig. You close.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2566
+   },
+   {
+    "tag": "h3",
+    "text": "Speed to lead, every time. New leads get enriched, scored, and routed ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 2967
+   },
+   {
+    "tag": "h3",
+    "text": "Run every motion, your way. Pipeline built for how you sell, while age",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 3514
+   },
+   {
+    "tag": "h4",
+    "text": "Catch changes to the deal.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 3939
+   },
+   {
+    "tag": "h4",
+    "text": "Skip the review scramble.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 4299
+   },
+   {
+    "tag": "h3",
+    "text": "For the people who own the number. Ask any revenue question. From the ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 4700
+   },
+   {
+    "tag": "h3",
+    "text": "Keep more. Grow more. Agents track the whole book, so you save what's ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.24px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 5275
+   },
+   {
+    "tag": "h4",
+    "text": "Spot the shift early.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 5700
+   },
+   {
+    "tag": "h4",
+    "text": "The move's ready. You make the call.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h2",
+    "text": "Live from day one. Connect your inbox and calendar. Attio learns your ",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 6662
+   },
+   {
+    "tag": "h2",
+    "text": "All of the signals, none of the noise. Ready to act on.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 9024
+   },
+   {
+    "tag": "h3",
+    "text": "Your whole stack, connected.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 9962
+   },
+   {
+    "tag": "h2",
+    "text": "SDK. API. MCP.Build anything on Attio.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#fafafb",
+    "transform": "none",
+    "y": 10435
+   },
+   {
+    "tag": "h2",
+    "text": "Run at any scale. Production-grade for your team and agents.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 12315
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 30,000+ customers. From first agent to enterprise scale.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 13024
+   },
+   {
+    "tag": "h2",
+    "text": "Better as you grow. New features every week to keep pace with you.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#1c1d1f",
+    "transform": "none",
+    "y": 13927
+   },
+   {
+    "tag": "h3",
+    "text": "Activities in full view",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 14221
+   },
+   {
+    "tag": "h3",
+    "text": "Record summaries",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 14221
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows to trust",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 14221
+   },
+   {
+    "tag": "h3",
+    "text": "Changelog (November 30, 2026)",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.18px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#23252a",
+    "transform": "none",
+    "y": 14221
+   },
+   {
+    "tag": "h2",
+    "text": "Agentic revenue runs on Attio.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.36px",
+    "family": "interDisplay, \"interDisplay Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14851
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15245
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15441
+   },
+   {
+    "tag": "h2",
+    "text": "Import from",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15721
+   },
+   {
+    "tag": "h2",
+    "text": "Attio for",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15245
+   },
+   {
+    "tag": "h2",
+    "text": "Apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15357
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505967",
+    "transform": "none",
+    "y": 15749
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Attio is the platform that builds pipeline, advances deals, and grows ",
+    "size": "15px",
+    "weight": "500",
+    "lh": "19.5px",
+    "ls": "-0.17px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#717a88",
+    "transform": "none",
+    "y": 326
+   },
+   {
+    "tag": "p",
+    "text": "Demo call with GreenLeaf team to help them get the most out of their P",
+    "size": "6.5px",
+    "weight": "500",
+    "lh": "8px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#505155",
+    "transform": "none",
+    "y": 752
+   },
+   {
+    "tag": "p",
+    "text": "The intro email ties Maya's new VP role, the Series C, and 14 open AE ",
+    "size": "6px",
+    "weight": "500",
+    "lh": "8px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000@0.55",
+    "transform": "none",
+    "y": 1958
+   },
+   {
+    "tag": "p",
+    "text": "Hi Maya, Congrats on the new VP Sales role. With the Series C closed a",
+    "size": "7px",
+    "weight": "500",
+    "lh": "10px",
+    "ls": "-0.07px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#242629",
+    "transform": "none",
+    "y": 2013
+   },
+   {
+    "tag": "p",
+    "text": "Agents handle the research and busywork. Reps focus their time where d",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#8f99a8",
+    "transform": "none",
+    "y": 2232
+   },
+   {
+    "tag": "p",
+    "text": "Every lead is enriched and qualified, so reps know when and why to eng",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#8f99a8",
+    "transform": "none",
+    "y": 2592
+   },
+   {
+    "tag": "p",
+    "text": "Spot new stakeholders, competitor moves, and stalls before your next c",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#8f99a8",
+    "transform": "none",
+    "y": 3965
+   },
+   {
+    "tag": "p",
+    "text": "Walk in with quota coverage, deal velocity, and potential risks alread",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#8f99a8",
+    "transform": "none",
+    "y": 4325
+   }
+  ],
+  "btns": [
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 413
+   },
+   {
+    "text": "Start for free",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 413
+   },
+   {
+    "text": "Build pipeline",
+    "bg": "#f3f4f6",
+    "color": "#1c1d1f",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 20px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1583
+   },
+   {
+    "text": "Convert leads",
+    "bg": "#fafafb",
+    "color": "#505967",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 20px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1583
+   },
+   {
+    "text": "Run sales motions",
+    "bg": "#fafafb",
+    "color": "#505967",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 20px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1583
+   },
+   {
+    "text": "Forecast revenue",
+    "bg": "#fafafb",
+    "color": "#505967",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 20px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1583
+   },
+   {
+    "text": "Retain and expand",
+    "bg": "#fafafb",
+    "color": "#505967",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 20px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1583
+   },
+   {
+    "text": "Start for free",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6974
+   },
+   {
+    "text": "See more",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9164
+   },
+   {
+    "text": "Explore the ecosystem",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10122
+   },
+   {
+    "text": "View docs",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10531
+   },
+   {
+    "text": "Read more",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 13192
+   },
+   {
+    "text": "View all",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "10px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14095
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "12px",
+    "pad": "0px 13px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14650
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#101010",
+    "color": "#edeff3",
+    "border": "1px #2e3238",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14959
+   },
+   {
+    "text": "Start for free",
+    "bg": "#2e3238",
+    "color": "#edeff3",
+    "border": "1px #505967@0.50",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14959
+   },
+   {
+    "text": "Continue",
+    "bg": "#202124",
+    "color": "#f3f4f6",
+    "border": "1px #505967",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 761
+   },
+   {
+    "text": "Reject",
+    "bg": "#ffffff",
+    "color": "#2e3238",
+    "border": "1px #cad0d9",
+    "radius": "12px",
+    "pad": "0px 14px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 761
+   }
+  ]
+ }
+}

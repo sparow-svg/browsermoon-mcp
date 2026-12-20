@@ -1,0 +1,1771 @@
+{
+ "url": "https://www.headspace.com",
+ "slug": "headspace",
+ "measuredAt": "2026-12-20T17:42:21.002Z",
+ "desktop": {
+  "title": "Mental Health App for Meditation & Sleep - Headspace",
+  "lang": "en",
+  "pageHeight": 8755,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#2d2c2b",
+    3666
+   ],
+   [
+    "#ffffff",
+    1332
+   ],
+   [
+    "#44423f",
+    975
+   ],
+   [
+    "#63605d",
+    177
+   ],
+   [
+    "#000000",
+    126
+   ],
+   [
+    "#4b4c4d",
+    67
+   ],
+   [
+    "#0061ef",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#0061ef",
+    161
+   ],
+   [
+    "#f9f4f2",
+    129
+   ],
+   [
+    "#ffce00",
+    129
+   ],
+   [
+    "#00a4ff",
+    77
+   ],
+   [
+    "#ffffff",
+    72
+   ],
+   [
+    "#ffa1cc",
+    63
+   ],
+   [
+    "#3b197f",
+    63
+   ],
+   [
+    "#02873e",
+    63
+   ],
+   [
+    "#44423f",
+    12
+   ],
+   [
+    "#2d2c2b",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    24
+   ],
+   [
+    "2px #e2ded9",
+    6
+   ],
+   [
+    "2px #ffffff",
+    4
+   ],
+   [
+    "1px #d2d5de",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Headspace Apercu\", sans-serif",
+    6357
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/400",
+    1966
+   ],
+   [
+    "12px/500",
+    927
+   ],
+   [
+    "16px/400",
+    874
+   ],
+   [
+    "24px/400",
+    538
+   ],
+   [
+    "24px/500",
+    303
+   ],
+   [
+    "32px/700",
+    259
+   ],
+   [
+    "18px/700",
+    244
+   ],
+   [
+    "32px/500",
+    228
+   ],
+   [
+    "40px/700",
+    178
+   ],
+   [
+    "18px/400",
+    142
+   ],
+   [
+    "64px/700",
+    112
+   ],
+   [
+    "20px/500",
+    89
+   ],
+   [
+    "16px/500",
+    84
+   ],
+   [
+    "24px/700",
+    83
+   ],
+   [
+    "16px/700",
+    77
+   ],
+   [
+    "14px/500",
+    55
+   ],
+   [
+    "18px/500",
+    38
+   ],
+   [
+    "48px/700",
+    38
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    21
+   ],
+   [
+    "32px",
+    17
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "50%",
+    11
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "800px",
+    3
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "112px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    3
+   ],
+   [
+    "rgba(20, 19, 19, 0.2) 0px 3.23px 6.45px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    7
+   ],
+   [
+    "636px",
+    3
+   ],
+   [
+    "620px",
+    2
+   ],
+   [
+    "1447px",
+    1
+   ],
+   [
+    "1380px",
+    1
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "24px/24px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #4b4c4d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "all with Headspace",
+    "size": "52px",
+    "weight": "700",
+    "lh": "57.2px",
+    "ls": "-1.56px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 199
+   },
+   {
+    "tag": "h2",
+    "text": "What kind of headspace are you looking for?",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 978
+   },
+   {
+    "tag": "h2",
+    "text": "The mental health app for every moment",
+    "size": "48px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "-1.44px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 1424
+   },
+   {
+    "tag": "h3",
+    "text": "Feel-good library",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1766
+   },
+   {
+    "tag": "h3",
+    "text": "Bedtime essentials",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1766
+   },
+   {
+    "tag": "h3",
+    "text": "Do-anywhere exercises",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1743
+   },
+   {
+    "tag": "h3",
+    "text": "Convenient online therapy",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "h2",
+    "text": "Members are enjoying happier and healthier lives",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-1.92px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 2560
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by thousands of employers, health plans, and partners globally",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3730
+   },
+   {
+    "tag": "h2",
+    "text": "Explore our library",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-1.92px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 4528
+   },
+   {
+    "tag": "h2",
+    "text": "Join the millions who use Headspace every day",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-1.92px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5535
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "40px",
+    "weight": "700",
+    "lh": "45px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6164
+   },
+   {
+    "tag": "h4",
+    "text": "Get some Headspace",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   },
+   {
+    "tag": "h4",
+    "text": "Our content",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   },
+   {
+    "tag": "h4",
+    "text": "About us",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   },
+   {
+    "tag": "h4",
+    "text": "Support",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   },
+   {
+    "tag": "h4",
+    "text": "My Headspace",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   },
+   {
+    "tag": "h4",
+    "text": "Get the app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8121
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "I appreciate the consistent reminders to be kind and patient with myse",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 2876
+   },
+   {
+    "tag": "p",
+    "text": "Headspace helped me begin the process of stepping back from toxic thin",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 2876
+   },
+   {
+    "tag": "p",
+    "text": "The strategies in the courses allow me to work on a part of myself tha",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 2876
+   },
+   {
+    "tag": "p",
+    "text": "Support your team today with mindfulness, coaching, EAP, therapy, and ",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3880
+   },
+   {
+    "tag": "p",
+    "text": "Headspace is your lifelong guide to better mental health. Through evid",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6318
+   },
+   {
+    "tag": "p",
+    "text": "Headspace was founded in 2010 with the mission to revolutionize mental",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6398
+   },
+   {
+    "tag": "p",
+    "text": "The Headspace app is currently available on Apple (iPhone, iPad, iPod ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6479
+   },
+   {
+    "tag": "p",
+    "text": "If you need help choosing a plan or subscribing, please visit our FAQs",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6871
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#2d2c2b",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 74
+   },
+   {
+    "text": "Try for free",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14.3px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 74
+   },
+   {
+    "text": "Try for $0",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 458
+   },
+   {
+    "text": "Check your coverage",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 458
+   },
+   {
+    "text": "Guided meditations",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1568
+   },
+   {
+    "text": "Sleep resources",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1568
+   },
+   {
+    "text": "Expert-led programs",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1568
+   },
+   {
+    "text": "Online therapy",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1568
+   },
+   {
+    "text": "Learn more",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "12.1px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2056
+   },
+   {
+    "text": "Explore sleep resources",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "12.1px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2056
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "12.1px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2079
+   },
+   {
+    "text": "Get started",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "12.1px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2013
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px #ffffff",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3972
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3972
+   },
+   {
+    "text": "Featured",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4640
+   },
+   {
+    "text": "Popular",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4640
+   },
+   {
+    "text": "Sleep",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4640
+   },
+   {
+    "text": "Stress",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4640
+   },
+   {
+    "text": "Meditation and Mindfulness",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4640
+   },
+   {
+    "text": "View all",
+    "bg": null,
+    "color": "#2d2c2b",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "11px 24px",
+    "h": 48,
+    "size": "20px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5174
+   },
+   {
+    "text": "Try for free",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "16px 24px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5695
+   },
+   {
+    "text": "Get your headspace",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "112px",
+    "pad": "56px 64px",
+    "h": 188,
+    "size": "72px",
+    "weight": "700",
+    "shadow": "rgba(20, 19, 19, 0.2) 0px 3.23px 6.45px 0px",
+    "y": 7087
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "18px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 7998
+   },
+   {
+    "text": "Login",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 32px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 8209
+   },
+   {
+    "text": "English",
+    "bg": "#44423f",
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "32px",
+    "pad": "12px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8679
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Mental Health App for Meditation & Sleep - Headspace",
+  "lang": "en",
+  "pageHeight": 8769,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#2d2c2b",
+    3601
+   ],
+   [
+    "#ffffff",
+    1224
+   ],
+   [
+    "#44423f",
+    1120
+   ],
+   [
+    "#000000",
+    126
+   ],
+   [
+    "#63605d",
+    45
+   ],
+   [
+    "#4b4c4d",
+    23
+   ],
+   [
+    "#0061ef",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#f9f4f2",
+    287
+   ],
+   [
+    "#0061ef",
+    156
+   ],
+   [
+    "#ffffff",
+    135
+   ],
+   [
+    "#00a4ff",
+    73
+   ],
+   [
+    "#ffa1cc",
+    66
+   ],
+   [
+    "#3b197f",
+    66
+   ],
+   [
+    "#02873e",
+    66
+   ],
+   [
+    "#ffce00",
+    63
+   ],
+   [
+    "#2d2c2b",
+    13
+   ],
+   [
+    "#44423f",
+    13
+   ],
+   [
+    "#141313",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    26
+   ],
+   [
+    "2px #e2ded9",
+    6
+   ],
+   [
+    "2px #ffffff",
+    3
+   ],
+   [
+    "1px #d2d5de",
+    1
+   ],
+   [
+    "2px #44423f",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Headspace Apercu\", sans-serif",
+    6153
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2575
+   ],
+   [
+    "12px/500",
+    927
+   ],
+   [
+    "20px/500",
+    539
+   ],
+   [
+    "24px/400",
+    448
+   ],
+   [
+    "16px/700",
+    312
+   ],
+   [
+    "12px/400",
+    259
+   ],
+   [
+    "32px/700",
+    227
+   ],
+   [
+    "24px/700",
+    174
+   ],
+   [
+    "16px/500",
+    165
+   ],
+   [
+    "20px/700",
+    124
+   ],
+   [
+    "40px/700",
+    112
+   ],
+   [
+    "20px/400",
+    90
+   ],
+   [
+    "14px/500",
+    55
+   ],
+   [
+    "18px/500",
+    38
+   ],
+   [
+    "36px/700",
+    35
+   ],
+   [
+    "14px/700",
+    32
+   ],
+   [
+    "28px/700",
+    18
+   ],
+   [
+    "12px/700",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    21
+   ],
+   [
+    "32px",
+    17
+   ],
+   [
+    "50%",
+    14
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "800px",
+    3
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "112px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    3
+   ],
+   [
+    "rgba(20, 19, 19, 0.2) 0px 3.23px 6.45px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "636px",
+    3
+   ],
+   [
+    "1447px",
+    1
+   ],
+   [
+    "1380px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "1032px",
+    1
+   ],
+   [
+    "659.2px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "24px/24px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #4b4c4d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "all with Headspace",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-1.08px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 167
+   },
+   {
+    "tag": "h2",
+    "text": "What kind of headspace are you looking for?",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "-0.72px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 1205
+   },
+   {
+    "tag": "h2",
+    "text": "The mental health app for every moment",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 1907
+   },
+   {
+    "tag": "h3",
+    "text": "Feel-good library",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36.8px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2117
+   },
+   {
+    "tag": "h3",
+    "text": "Bedtime essentials",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36.8px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2117
+   },
+   {
+    "tag": "h3",
+    "text": "Do-anywhere exercises",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36.8px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2117
+   },
+   {
+    "tag": "h3",
+    "text": "Convenient online therapy",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36.8px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2117
+   },
+   {
+    "tag": "h2",
+    "text": "Members are enjoying happier and healthier lives",
+    "size": "40px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 2955
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by thousands of employers, health plans, and partners globally",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36.8px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3951
+   },
+   {
+    "tag": "h2",
+    "text": "Explore our library",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 4856
+   },
+   {
+    "tag": "h2",
+    "text": "Join the millions who use Headspace every day",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "-1.2px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5602
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "32px",
+    "weight": "700",
+    "lh": "42px",
+    "ls": "-0.96px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6244
+   },
+   {
+    "tag": "h4",
+    "text": "My Headspace",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 7994
+   },
+   {
+    "tag": "h4",
+    "text": "Get the app",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#4b4c4d",
+    "transform": "none",
+    "y": 8379
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "I appreciate the consistent reminders to be kind and patient with myse",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 3292
+   },
+   {
+    "tag": "p",
+    "text": "Headspace helped me begin the process of stepping back from toxic thin",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 3292
+   },
+   {
+    "tag": "p",
+    "text": "The strategies in the courses allow me to work on a part of myself tha",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 3292
+   },
+   {
+    "tag": "p",
+    "text": "Support your team today with mindfulness, coaching, EAP, therapy, and ",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4078
+   },
+   {
+    "tag": "p",
+    "text": "Headspace is your lifelong guide to better mental health. Through evid",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6430
+   },
+   {
+    "tag": "p",
+    "text": "Headspace was founded in 2010 with the mission to revolutionize mental",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6505
+   },
+   {
+    "tag": "p",
+    "text": "The Headspace app is currently available on Apple (iPhone, iPad, iPod ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 6606
+   },
+   {
+    "tag": "p",
+    "text": "If you need help choosing a plan or subscribing, please visit our FAQs",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"Headspace Apercu\", sans-serif",
+    "color": "#2d2c2b",
+    "transform": "none",
+    "y": 7115
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for free",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14.3px 24px",
+    "h": 33,
+    "size": "14px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 74
+   },
+   {
+    "text": "Try for $0",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 321
+   },
+   {
+    "text": "Check your coverage",
+    "bg": "#141313",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "14px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 778
+   },
+   {
+    "text": "Guided meditations",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2013
+   },
+   {
+    "text": "Sleep resources",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2013
+   },
+   {
+    "text": "Expert-led programs",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2013
+   },
+   {
+    "text": "Online therapy",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2013
+   },
+   {
+    "text": "Learn more",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2383
+   },
+   {
+    "text": "Explore sleep resources",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2383
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2383
+   },
+   {
+    "text": "Get started",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2303
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px #ffffff",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4166
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "32px",
+    "pad": "13.2px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4226
+   },
+   {
+    "text": "Featured",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4948
+   },
+   {
+    "text": "Popular",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4948
+   },
+   {
+    "text": "Sleep",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4948
+   },
+   {
+    "text": "Stress",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4948
+   },
+   {
+    "text": "Meditation and Mindfulness",
+    "bg": "#f9f4f2",
+    "color": "#2d2c2b",
+    "border": null,
+    "radius": "24px",
+    "pad": "0px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4948
+   },
+   {
+    "text": "View all",
+    "bg": null,
+    "color": "#2d2c2b",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "11px 24px",
+    "h": 48,
+    "size": "20px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5310
+   },
+   {
+    "text": "Try for free",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "16px 24px",
+    "h": 54,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5810
+   },
+   {
+    "text": "Get your headspace",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "112px",
+    "pad": "12px 32px",
+    "h": 100,
+    "size": "28px",
+    "weight": "700",
+    "shadow": "rgba(20, 19, 19, 0.2) 0px 3.23px 6.45px 0px",
+    "y": 7211
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#2d2c2b",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "18px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 7911
+   },
+   {
+    "text": "Login",
+    "bg": "#0061ef",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "32px",
+    "pad": "13.2px 32px",
+    "h": 48,
+    "size": "16px",
+    "weight": "700",
+    "shadow": "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px",
+    "y": 8082
+   },
+   {
+    "text": "English",
+    "bg": "#f9f4f2",
+    "color": "#44423f",
+    "border": "2px #44423f",
+    "radius": "32px",
+    "pad": "12px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8581
+   }
+  ]
+ }
+}

@@ -1,0 +1,1656 @@
+{
+ "url": "https://miro.com",
+ "slug": "miro",
+ "measuredAt": "2026-12-20T17:30:00.105Z",
+ "desktop": {
+  "title": "AI Innovation Workspace | Miro",
+  "lang": "en",
+  "pageHeight": 9532,
+  "bodyBg": "#fbfaf7",
+  "tokenVars": [
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--tw-text-display-xlg",
+    "3.5rem"
+   ],
+   [
+    "--tw-text-display-lg",
+    "3rem"
+   ],
+   [
+    "--tw-text-heading-lg",
+    "2.25rem"
+   ],
+   [
+    "--tw-text-heading-md",
+    "1.75rem"
+   ],
+   [
+    "--tw-text-heading-sm",
+    "1.5rem"
+   ],
+   [
+    "--tw-text-body-lg",
+    "1.25rem"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1142
+   ],
+   [
+    "#0000ee",
+    1075
+   ],
+   [
+    "#1c1c1e",
+    497
+   ],
+   [
+    "#555a6a",
+    334
+   ],
+   [
+    "#666666",
+    273
+   ],
+   [
+    "#000000",
+    246
+   ],
+   [
+    "#bdbcb8",
+    84
+   ],
+   [
+    "#1c1b14",
+    66
+   ],
+   [
+    "#dededc",
+    63
+   ],
+   [
+    "#42413a",
+    61
+   ],
+   [
+    "#d7b029",
+    17
+   ],
+   [
+    "#600000",
+    9
+   ],
+   [
+    "#187574",
+    9
+   ],
+   [
+    "#067429",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfaf7",
+    2959
+   ],
+   [
+    "#191812",
+    928
+   ],
+   [
+    "#ffffff",
+    277
+   ],
+   [
+    "#0d0c07",
+    103
+   ],
+   [
+    "#000000@0.10",
+    32
+   ],
+   [
+    "#2a2923",
+    6
+   ],
+   [
+    "#ffffff@0.15",
+    4
+   ],
+   [
+    "#ffffff@0.80",
+    3
+   ],
+   [
+    "#1c1c1e",
+    3
+   ],
+   [
+    "#33aaff",
+    2
+   ],
+   [
+    "#ffffff@0.64",
+    1
+   ],
+   [
+    "#c9512c",
+    1
+   ],
+   [
+    "#314cd9",
+    1
+   ],
+   [
+    "#fde050",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #c7cad5",
+    2
+   ],
+   [
+    "1px #e9eaef",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif",
+    1288
+   ],
+   [
+    "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\", sans-serif",
+    1106
+   ],
+   [
+    "\"Noto Sans\", sans-serif",
+    1051
+   ],
+   [
+    "\"Apris Regular\", \"Apris Regular Placeholder\", sans-serif",
+    156
+   ],
+   [
+    "\"Roobert PRO SemiBold\", \"Roobert PRO SemiBold Placeholder\", sans-serif",
+    137
+   ],
+   [
+    "\"Roobert PRO\", \"Roobert PRO Medium\", sans-serif",
+    84
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    1380
+   ],
+   [
+    "13px/400",
+    795
+   ],
+   [
+    "16px/400",
+    620
+   ],
+   [
+    "20px/400",
+    226
+   ],
+   [
+    "24px/400",
+    186
+   ],
+   [
+    "14px/600",
+    166
+   ],
+   [
+    "16px/600",
+    127
+   ],
+   [
+    "48px/400",
+    118
+   ],
+   [
+    "36px/400",
+    94
+   ],
+   [
+    "14px/700",
+    59
+   ],
+   [
+    "14px/500",
+    49
+   ],
+   [
+    "56px/400",
+    38
+   ],
+   [
+    "20px/500",
+    33
+   ],
+   [
+    "13px/600",
+    13
+   ],
+   [
+    "14px/400",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    37
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "999px",
+    12
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "3.35544e+07px",
+    6
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 2px 8px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 0.602187px 0.602187px -1.25px, rgba(0, 0, 0, 0.16) 0px 2.28853px 2.28853px -2.5px, rgba(0, 0, 0, 0.06) 0px 10px 10px -3.75px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(110, 79, 3, 0.05) 0",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 8px 0px",
+    1
+   ],
+   [
+    "rgb(224, 226, 232) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 12px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    7
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "1366px",
+    1
+   ],
+   [
+    "740px",
+    1
+   ],
+   [
+    "1000px",
+    1
+   ],
+   [
+    "1100px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 1,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Human collaboration at the speed of AI",
+    "size": "56px",
+    "weight": "400",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 134
+   },
+   {
+    "tag": "h2",
+    "text": "Turn research into shared direction",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 1142
+   },
+   {
+    "tag": "h1",
+    "text": "The only thing more important than moving fast is moving the needle",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1716
+   },
+   {
+    "tag": "h1",
+    "text": "100M+",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2494
+   },
+   {
+    "tag": "h1",
+    "text": "250+",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2494
+   },
+   {
+    "tag": "h1",
+    "text": "6,000+",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2494
+   },
+   {
+    "tag": "h2",
+    "text": "Experience the Intelligent Canvas",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 2826
+   },
+   {
+    "tag": "h3",
+    "text": "Intelligent Canvas",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3233
+   },
+   {
+    "tag": "h3",
+    "text": "Create anything from anything",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3233
+   },
+   {
+    "tag": "h3",
+    "text": "MCP",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3233
+   },
+   {
+    "tag": "h3",
+    "text": "Connect your tools",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3233
+   },
+   {
+    "tag": "h1",
+    "text": "The AI platform for teamwork",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5723
+   },
+   {
+    "tag": "h2",
+    "text": "Need help getting started?",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 7920
+   },
+   {
+    "tag": "h3",
+    "text": "Select a plan",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   },
+   {
+    "tag": "h3",
+    "text": "Get started fast",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   },
+   {
+    "tag": "h3",
+    "text": "Explore the network",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   },
+   {
+    "tag": "h3",
+    "text": "Connect with Miro users",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   },
+   {
+    "tag": "h3",
+    "text": "Dive in to ways of working",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   },
+   {
+    "tag": "h3",
+    "text": "Get started with Miro",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 8075
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The Intelligent Canvas where your team and agents think, plan, and bui",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 281
+   },
+   {
+    "tag": "p",
+    "text": "Map this process as a workflow diagram so the whole team can follow it",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 567
+   },
+   {
+    "tag": "p",
+    "text": "Pull outputs from Claude, NotebookLM, or any research tool into one ca",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 1256
+   },
+   {
+    "tag": "p",
+    "text": "Flow insights back out to roadmaps, specs, or your next AI prompt",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 1328
+   },
+   {
+    "tag": "p",
+    "text": "See how over 250,000 companies are getting great done in Miro",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#42413a",
+    "transform": "none",
+    "y": 1846
+   },
+   {
+    "tag": "p",
+    "text": "See and shape the work on a shared visual canvas and decide what happe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 3269
+   },
+   {
+    "tag": "p",
+    "text": "Turn a prompt, a doc, or your data into a diagram, a timeline, or a de",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 3269
+   },
+   {
+    "tag": "p",
+    "text": "Teams and AI work from shared context pulled from the tools you alread",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 3269
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact salesBook a demo",
+    "bg": null,
+    "color": "#1c1c1e",
+    "border": "1px #c7cad5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Get started free",
+    "bg": "#1c1c1e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Explore research",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1432
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3345
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3345
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3345
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3345
+   },
+   {
+    "text": "Explore Intelligent Canvas",
+    "bg": "#2a2923",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 120,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6169
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#1c1c1e",
+    "border": "1px #c7cad5",
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 834
+   },
+   {
+    "text": "Get started free",
+    "bg": "#314cd9",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 834
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(251, 250, 247)",
+ "mobile": {
+  "title": "AI Innovation Workspace | Miro",
+  "lang": "en",
+  "pageHeight": 7732,
+  "bodyBg": "#fbfaf7",
+  "tokenVars": [
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--tw-text-display-xlg",
+    "2.25rem"
+   ],
+   [
+    "--tw-text-display-lg",
+    "2rem"
+   ],
+   [
+    "--tw-text-heading-lg",
+    "1.75rem"
+   ],
+   [
+    "--tw-text-heading-md",
+    "1.5rem"
+   ],
+   [
+    "--tw-text-heading-sm",
+    "1.25rem"
+   ],
+   [
+    "--tw-text-body-lg",
+    "1rem"
+   ]
+  ],
+  "text": [
+   [
+    "#0000ee",
+    1075
+   ],
+   [
+    "#ffffff",
+    408
+   ],
+   [
+    "#1c1c1e",
+    360
+   ],
+   [
+    "#555a6a",
+    334
+   ],
+   [
+    "#666666",
+    273
+   ],
+   [
+    "#000000",
+    246
+   ],
+   [
+    "#bdbcb8",
+    84
+   ],
+   [
+    "#1c1b14",
+    66
+   ],
+   [
+    "#dededc",
+    63
+   ],
+   [
+    "#42413a",
+    61
+   ],
+   [
+    "#d7b029",
+    17
+   ],
+   [
+    "#187574",
+    9
+   ],
+   [
+    "#067429",
+    9
+   ],
+   [
+    "#0aae3a",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfaf7",
+    1076
+   ],
+   [
+    "#ffffff",
+    509
+   ],
+   [
+    "#0d0c07",
+    137
+   ],
+   [
+    "#000000@0.10",
+    82
+   ],
+   [
+    "#191812",
+    71
+   ],
+   [
+    "#1c1c1e",
+    12
+   ],
+   [
+    "#ffffff@0.15",
+    7
+   ],
+   [
+    "#ffffff@0.80",
+    5
+   ],
+   [
+    "#2a2923",
+    3
+   ],
+   [
+    "#ffffff@0.64",
+    2
+   ],
+   [
+    "#fde050",
+    1
+   ],
+   [
+    "#fffae7",
+    1
+   ],
+   [
+    "#e3f7ea",
+    1
+   ],
+   [
+    "#e1fbf9",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e9eaef",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif",
+    1288
+   ],
+   [
+    "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\", sans-serif",
+    1098
+   ],
+   [
+    "\"Noto Sans\", sans-serif",
+    286
+   ],
+   [
+    "\"Apris Regular\", \"Apris Regular Placeholder\", sans-serif",
+    156
+   ],
+   [
+    "\"Roobert PRO SemiBold\", \"Roobert PRO SemiBold Placeholder\", sans-serif",
+    119
+   ],
+   [
+    "\"Noto Sans\", \"Noto Sans Placeholder\", sans-serif",
+    82
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    1380
+   ],
+   [
+    "16px/400",
+    612
+   ],
+   [
+    "18px/400",
+    226
+   ],
+   [
+    "24px/400",
+    186
+   ],
+   [
+    "14px/600",
+    119
+   ],
+   [
+    "34px/400",
+    118
+   ],
+   [
+    "13px/400",
+    106
+   ],
+   [
+    "16px/600",
+    98
+   ],
+   [
+    "36px/400",
+    94
+   ],
+   [
+    "14px/700",
+    52
+   ],
+   [
+    "40px/400",
+    38
+   ],
+   [
+    "14px/400",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    27
+   ],
+   [
+    "20px",
+    16
+   ],
+   [
+    "999px",
+    12
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "40px",
+    8
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "3.35544e+07px",
+    6
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 2px 8px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 0.740973px 0.666876px -0.75px, rgba(0, 0, 0, 0.06) 0px 2.01787px 1.81608px -1.5px, rgba(0, 0, 0, 0.05) 0px 4.43051px 3.98745px -2.25px, ",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 0.602187px 0.602187px -1.25px, rgba(0, 0, 0, 0.16) 0px 2.28853px 2.28853px -2.5px, rgba(0, 0, 0, 0.06) 0px 10px 10px -3.75px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(110, 79, 3, 0.05) 0",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 8px 0px",
+    1
+   ],
+   [
+    "rgb(224, 226, 232) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    7
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "740px",
+    1
+   ],
+   [
+    "1100px",
+    1
+   ],
+   [
+    "840px",
+    1
+   ],
+   [
+    "1008px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 1,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Human collaboration at the speed of AI",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 134
+   },
+   {
+    "tag": "h2",
+    "text": "Turn research into shared direction",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 1470
+   },
+   {
+    "tag": "h1",
+    "text": "The only thing more important than moving fast is moving the needle",
+    "size": "34px",
+    "weight": "400",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2089
+   },
+   {
+    "tag": "h1",
+    "text": "100M+",
+    "size": "34px",
+    "weight": "400",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3167
+   },
+   {
+    "tag": "h1",
+    "text": "250+",
+    "size": "34px",
+    "weight": "400",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3272
+   },
+   {
+    "tag": "h1",
+    "text": "6,000+",
+    "size": "34px",
+    "weight": "400",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3378
+   },
+   {
+    "tag": "h2",
+    "text": "Experience the Intelligent Canvas",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3547
+   },
+   {
+    "tag": "h3",
+    "text": "Intelligent Canvas",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 3912
+   },
+   {
+    "tag": "h3",
+    "text": "Create anything from anything",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 4314
+   },
+   {
+    "tag": "h3",
+    "text": "MCP",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 4715
+   },
+   {
+    "tag": "h3",
+    "text": "Connect your tools",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 5117
+   },
+   {
+    "tag": "h1",
+    "text": "The AI platform for teamwork",
+    "size": "34px",
+    "weight": "400",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "\"Apris Regular\", \"Apris Regular Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5413
+   },
+   {
+    "tag": "h2",
+    "text": "Need help getting started?",
+    "size": "36px",
+    "weight": "400",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 5978
+   },
+   {
+    "tag": "h3",
+    "text": "Select a plan",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Get started fast",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Explore the network",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Connect with Miro users",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Dive in to ways of working",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Get started with Miro",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#1c1c1e",
+    "transform": "none",
+    "y": 6158
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6626
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6679
+   },
+   {
+    "tag": "h3",
+    "text": "Tools",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6732
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6785
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6838
+   },
+   {
+    "tag": "h3",
+    "text": "Plans & Pricing",
+    "size": "14.04px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6891
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The Intelligent Canvas where your team and agents think, plan, and bui",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 290
+   },
+   {
+    "tag": "p",
+    "text": "Map this process as a workflow diagram so the whole team can follow it",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 729
+   },
+   {
+    "tag": "p",
+    "text": "Pull outputs from Claude, NotebookLM, or any research tool into one ca",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 1585
+   },
+   {
+    "tag": "p",
+    "text": "Flow insights back out to roadmaps, specs, or your next AI prompt",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#666666",
+    "transform": "none",
+    "y": 1705
+   },
+   {
+    "tag": "p",
+    "text": "See how over 250,000 companies are getting great done in Miro",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#42413a",
+    "transform": "none",
+    "y": 2262
+   },
+   {
+    "tag": "p",
+    "text": "See and shape the work on a shared visual canvas and decide what happe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 3938
+   },
+   {
+    "tag": "p",
+    "text": "Turn a prompt, a doc, or your data into a diagram, a timeline, or a de",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 4354
+   },
+   {
+    "tag": "p",
+    "text": "Teams and AI work from shared context pulled from the tools you alread",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Roobert PRO Regular\", \"Roobert PRO Regular Placeholder\"",
+    "color": "#555a6a",
+    "transform": "none",
+    "y": 5144
+   }
+  ],
+  "btns": [
+   {
+    "text": "Explore research",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1809
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4020
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4422
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4823
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1e",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5225
+   },
+   {
+    "text": "Explore Intelligent Canvas",
+    "bg": "#2a2923",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5597
+   }
+  ]
+ }
+}

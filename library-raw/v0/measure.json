@@ -1,0 +1,3228 @@
+{
+ "url": "https://v0.app",
+ "slug": "v0",
+ "measuredAt": "2026-12-20T17:29:21.165Z",
+ "desktop": {
+  "title": "v0 by Vercel - Build Full-Stack Web Apps with AI",
+  "lang": "en",
+  "pageHeight": 900,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--geist-space",
+    "4px"
+   ],
+   [
+    "--geist-space-2x",
+    "8px"
+   ],
+   [
+    "--geist-space-3x",
+    "12px"
+   ],
+   [
+    "--geist-space-4x",
+    "16px"
+   ],
+   [
+    "--geist-space-6x",
+    "24px"
+   ],
+   [
+    "--geist-space-8x",
+    "32px"
+   ],
+   [
+    "--geist-space-10x",
+    "40px"
+   ],
+   [
+    "--geist-space-16x",
+    "64px"
+   ],
+   [
+    "--geist-space-24x",
+    "96px"
+   ],
+   [
+    "--geist-space-32x",
+    "128px"
+   ],
+   [
+    "--geist-space-48x",
+    "192px"
+   ],
+   [
+    "--geist-space-64x",
+    "256px"
+   ],
+   [
+    "--geist-space-small",
+    "32px"
+   ],
+   [
+    "--geist-space-medium",
+    "36px"
+   ],
+   [
+    "--geist-space-large",
+    "40px"
+   ],
+   [
+    "--geist-space-gap",
+    "24px"
+   ],
+   [
+    "--geist-space-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-space-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap",
+    "24px"
+   ],
+   [
+    "--geist-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap-double",
+    "40px"
+   ],
+   [
+    "--geist-gap-section",
+    "32px"
+   ],
+   [
+    "--geist-space-negative",
+    "-4px"
+   ],
+   [
+    "--geist-space-2x-negative",
+    "-8px"
+   ],
+   [
+    "--geist-space-4x-negative",
+    "-16px"
+   ],
+   [
+    "--geist-space-8x-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-16x-negative",
+    "-64px"
+   ],
+   [
+    "--geist-space-24x-negative",
+    "-96px"
+   ],
+   [
+    "--geist-space-32x-negative",
+    "-128px"
+   ],
+   [
+    "--geist-space-48x-negative",
+    "-192px"
+   ],
+   [
+    "--geist-space-64x-negative",
+    "-256px"
+   ],
+   [
+    "--geist-space-small-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-medium-negative",
+    "-36px"
+   ],
+   [
+    "--geist-space-large-negative",
+    "-40px"
+   ],
+   [
+    "--geist-space-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-space-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-space-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-double-negative",
+    "-40px"
+   ],
+   [
+    "--geist-page-margin",
+    "24px"
+   ],
+   [
+    "--geist-page-width",
+    "1200px"
+   ],
+   [
+    "--geist-page-width-with-margin",
+    "calc(1200px + calc(2 * 24px))"
+   ],
+   [
+    "--ds-page-width",
+    "1400px"
+   ],
+   [
+    "--ds-page-width-with-margin",
+    "calc(1400px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-radius",
+    "6px"
+   ],
+   [
+    "--geist-marketing-radius",
+    "8px"
+   ],
+   [
+    "--geist-text-gradient",
+    "linear-gradient(180deg, #000c 0%, #000 100%)"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-border-bottom",
+    "0 1px 0 0 #0000001a"
+   ],
+   [
+    "--header-sub-menu-height",
+    "46px"
+   ],
+   [
+    "--header-import-flow-background",
+    "#fafafacc"
+   ],
+   [
+    "--footer-height",
+    "79px"
+   ],
+   [
+    "--geist-form-large-font",
+    "1rem"
+   ],
+   [
+    "--geist-form-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--geist-form-large-height",
+    "40px"
+   ],
+   [
+    "--geist-form-small-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-line-height",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-height",
+    "32px"
+   ],
+   [
+    "--geist-form-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-line-height",
+    "1.25rem"
+   ],
+   [
+    "--geist-form-height",
+    "36px"
+   ],
+   [
+    "--ds-shadow-background-border",
+    "0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-border-base",
+    "0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border-inset",
+    "inset 0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border",
+    "0 0 0 1px #00000014, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-2xs",
+    "0px 1px 1px #0000000a"
+   ],
+   [
+    "--ds-shadow-xs",
+    "0px 1px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-small",
+    "0px 2px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-border-small",
+    "0 0 0 1px #00000014, 0px 2px 2px #0000000a, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-medium",
+    "0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a"
+   ],
+   [
+    "--ds-shadow-large",
+    "0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a"
+   ],
+   [
+    "--ds-shadow-xl",
+    "0px 1px 1px #00000005, 0px 4px 8px -4px #0000000a, 0px 16px 24px -8px #0000000f"
+   ],
+   [
+    "--ds-focus-ring",
+    "0 0 0 2px hsla(0, 0%, 100%, 1), 0 0 0 4px hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-focus-ring-outline",
+    "2px solid hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-overlay-backdrop-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--ds-size-small",
+    "32px"
+   ],
+   [
+    "--ds-size-medium",
+    "36px"
+   ],
+   [
+    "--ds-size-large",
+    "40px"
+   ],
+   [
+    "--ds-control-decoration-size",
+    "14px"
+   ],
+   [
+    "--ds-popover-padding",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-height",
+    "36px"
+   ],
+   [
+    "--ds-popover-row-radius",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-padding",
+    "0 8px"
+   ],
+   [
+    "--geist-success-lighter",
+    "#d3e5ff"
+   ],
+   [
+    "--geist-success-light",
+    "#3291ff"
+   ],
+   [
+    "--geist-success",
+    "#0070f3"
+   ],
+   [
+    "--geist-success-dark",
+    "#0761d1"
+   ],
+   [
+    "--geist-error-lighter",
+    "#f7d4d6"
+   ],
+   [
+    "--geist-error-light",
+    "#ff1a1a"
+   ],
+   [
+    "--geist-error",
+    "#e00"
+   ],
+   [
+    "--geist-error-dark",
+    "#c50000"
+   ],
+   [
+    "--geist-warning-lighter",
+    "#ffefcf"
+   ],
+   [
+    "--geist-warning-light",
+    "#f7b955"
+   ],
+   [
+    "--geist-warning",
+    "#f5a623"
+   ],
+   [
+    "--geist-warning-dark",
+    "#ab570a"
+   ],
+   [
+    "--geist-violet-lighter",
+    "#d8ccf1"
+   ],
+   [
+    "--geist-violet-light",
+    "#8a63d2"
+   ],
+   [
+    "--geist-violet",
+    "#7928ca"
+   ],
+   [
+    "--geist-violet-dark",
+    "#4c2889"
+   ],
+   [
+    "--geist-violet-background",
+    "#fff"
+   ],
+   [
+    "--geist-violet-background-secondary",
+    "#291c3a"
+   ],
+   [
+    "--geist-violet-background-tertiary",
+    "#eae5f4"
+   ],
+   [
+    "--geist-background-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--geist-foreground-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--geist-console-header",
+    "#efe7ed"
+   ],
+   [
+    "--geist-console-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-console-text-color-default",
+    "#000"
+   ],
+   [
+    "--geist-console-text-color-blue",
+    "#0070f3"
+   ],
+   [
+    "--geist-console-text-color-pink",
+    "#eb367f"
+   ],
+   [
+    "--geist-console-text-color-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-cyan-lighter",
+    "#aaffec"
+   ],
+   [
+    "--geist-cyan-light",
+    "#79ffe1"
+   ],
+   [
+    "--geist-cyan",
+    "#50e3c2"
+   ],
+   [
+    "--geist-cyan-dark",
+    "#29bc9b"
+   ],
+   [
+    "--geist-highlight-purple",
+    "#f81ce5"
+   ],
+   [
+    "--geist-highlight-magenta",
+    "#eb367f"
+   ],
+   [
+    "--geist-highlight-pink",
+    "#ff0080"
+   ],
+   [
+    "--geist-highlight-yellow",
+    "#fff500"
+   ],
+   [
+    "--geist-foreground",
+    "#000"
+   ],
+   [
+    "--geist-background",
+    "#fff"
+   ],
+   [
+    "--geist-selection",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--geist-selection-text-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--accents-1",
+    "#fafafa"
+   ],
+   [
+    "--accents-2",
+    "#eaeaea"
+   ],
+   [
+    "--accents-3",
+    "#999"
+   ],
+   [
+    "--accents-4",
+    "#888"
+   ],
+   [
+    "--accents-5",
+    "#666"
+   ],
+   [
+    "--accents-6",
+    "#444"
+   ],
+   [
+    "--accents-7",
+    "#333"
+   ],
+   [
+    "--accents-8",
+    "#111"
+   ],
+   [
+    "--geist-link-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--geist-marketing-gray",
+    "#fafbfc"
+   ],
+   [
+    "--geist-code",
+    "#000"
+   ],
+   [
+    "--geist-secondary-lighter",
+    "#eaeaea"
+   ],
+   [
+    "--geist-secondary-light",
+    "#999"
+   ],
+   [
+    "--geist-secondary",
+    "#666"
+   ],
+   [
+    "--geist-secondary-dark",
+    "#333"
+   ],
+   [
+    "--dropdown-box-shadow",
+    "0 4px 4px 0 #00000005"
+   ],
+   [
+    "--dropdown-triangle-stroke",
+    "#fff"
+   ],
+   [
+    "--scroller-start",
+    "#fff"
+   ],
+   [
+    "--scroller-end",
+    "#fff0"
+   ],
+   [
+    "--shadow-smallest",
+    "0px 2px 4px #0000001a"
+   ],
+   [
+    "--shadow-extra-small",
+    "0px 4px 8px #0000001f"
+   ],
+   [
+    "--shadow-small",
+    "0 5px 10px #0000001f"
+   ],
+   [
+    "--shadow-medium",
+    "0 8px 30px #0000001f"
+   ],
+   [
+    "--shadow-large",
+    "0 30px 60px #0000001f"
+   ],
+   [
+    "--shadow-hover",
+    "0 30px 60px #0000001f"
+   ],
+   [
+    "--shadow-sticky",
+    "0 12px 10px -10px #0000001f"
+   ],
+   [
+    "--wv-green",
+    "#0cce6b"
+   ],
+   [
+    "--wv-orange",
+    "#ffa400"
+   ],
+   [
+    "--wv-red",
+    "#ff4e42"
+   ],
+   [
+    "--develop-start-gradient",
+    "#007cf0"
+   ],
+   [
+    "--develop-end-gradient",
+    "#00dfd8"
+   ],
+   [
+    "--develop-line-end",
+    "#019ae9"
+   ],
+   [
+    "--develop-text",
+    "#0a72ef"
+   ],
+   [
+    "--preview-start-gradient",
+    "#7928ca"
+   ],
+   [
+    "--preview-end-gradient",
+    "#ff0080"
+   ],
+   [
+    "--preview-line-end",
+    "#9a1fb8"
+   ],
+   [
+    "--preview-text",
+    "#de1d8d"
+   ],
+   [
+    "--ship-start-gradient",
+    "#ff4d4d"
+   ],
+   [
+    "--ship-end-gradient",
+    "#f9cb28"
+   ],
+   [
+    "--ship-line-end",
+    "#f9cb28"
+   ],
+   [
+    "--ship-text",
+    "#ff5b4f"
+   ],
+   [
+    "--next-icon-border",
+    "#000"
+   ],
+   [
+    "--banner-height",
+    "0px"
+   ],
+   [
+    "--vh100-offset",
+    "calc(64px + 0px)"
+   ],
+   [
+    "--ds-gray-alpha-100",
+    "#0000000d"
+   ],
+   [
+    "--ds-gray-alpha-200",
+    "#00000014"
+   ],
+   [
+    "--ds-gray-alpha-300",
+    "#0000001a"
+   ],
+   [
+    "--ds-gray-alpha-400",
+    "#00000014"
+   ],
+   [
+    "--ds-gray-alpha-500",
+    "#00000036"
+   ],
+   [
+    "--ds-gray-alpha-600",
+    "#00000057"
+   ],
+   [
+    "--ds-gray-alpha-700",
+    "#00000070"
+   ],
+   [
+    "--ds-gray-alpha-800",
+    "#00000082"
+   ],
+   [
+    "--ds-gray-alpha-900",
+    "#000000b3"
+   ],
+   [
+    "--ds-gray-alpha-1000",
+    "#000000e8"
+   ],
+   [
+    "--ds-gray-100",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--ds-gray-200",
+    "hsla(0, 0%, 92%, 1)"
+   ],
+   [
+    "--ds-gray-300",
+    "hsla(0, 0%, 90%, 1)"
+   ],
+   [
+    "--ds-gray-400",
+    "hsla(0, 0%, 92%, 1)"
+   ],
+   [
+    "--ds-gray-500",
+    "hsla(0, 0%, 79%, 1)"
+   ],
+   [
+    "--ds-gray-600",
+    "hsla(0, 0%, 66%, 1)"
+   ],
+   [
+    "--ds-gray-700",
+    "hsla(0, 0%, 56%, 1)"
+   ],
+   [
+    "--ds-gray-800",
+    "hsla(0, 0%, 49%, 1)"
+   ],
+   [
+    "--ds-gray-900",
+    "hsla(0, 0%, 30%, 1)"
+   ],
+   [
+    "--ds-gray-1000",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--ds-background-100",
+    "hsla(0, 0%, 100%, 1)"
+   ],
+   [
+    "--ds-background-200",
+    "hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-contrast-fg",
+    "#fff"
+   ],
+   [
+    "--ds-focus-border",
+    "0 0 0 1px #00000057, 0px 0px 0px 4px #00000029"
+   ],
+   [
+    "--ds-focus-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-100",
+    "hsla(212, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-blue-200",
+    "hsla(210, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-blue-300",
+    "hsla(210, 100%, 94%, 1)"
+   ],
+   [
+    "--ds-blue-400",
+    "hsla(209, 100%, 90%, 1)"
+   ],
+   [
+    "--ds-blue-500",
+    "hsla(209, 100%, 80%, 1)"
+   ],
+   [
+    "--ds-blue-600",
+    "hsla(208, 100%, 66%, 1)"
+   ],
+   [
+    "--ds-blue-700",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-800",
+    "hsla(212, 100%, 41%, 1)"
+   ],
+   [
+    "--ds-blue-900",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--ds-blue-1000",
+    "hsla(211, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-amber-100",
+    "hsla(39, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-amber-200",
+    "hsla(44, 100%, 92%, 1)"
+   ],
+   [
+    "--ds-amber-300",
+    "hsla(43, 96%, 90%, 1)"
+   ],
+   [
+    "--ds-amber-400",
+    "hsla(42, 100%, 78%, 1)"
+   ],
+   [
+    "--ds-amber-500",
+    "hsla(38, 100%, 71%, 1)"
+   ],
+   [
+    "--ds-amber-600",
+    "hsla(36, 90%, 62%, 1)"
+   ],
+   [
+    "--ds-amber-700",
+    "hsla(39, 100%, 57%, 1)"
+   ],
+   [
+    "--ds-amber-800",
+    "hsla(35, 100%, 52%, 1)"
+   ],
+   [
+    "--ds-amber-900",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--ds-amber-1000",
+    "hsla(20, 79%, 17%, 1)"
+   ],
+   [
+    "--ds-red-100",
+    "hsla(0, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-red-200",
+    "hsla(0, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-red-300",
+    "hsla(0, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-red-400",
+    "hsla(0, 90%, 92%, 1)"
+   ],
+   [
+    "--ds-red-500",
+    "hsla(0, 82%, 85%, 1)"
+   ],
+   [
+    "--ds-red-600",
+    "hsla(359, 90%, 71%, 1)"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    1027
+   ],
+   [
+    "#171717",
+    807
+   ],
+   [
+    "#ffffff",
+    90
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    3956
+   ],
+   [
+    "#ffffff",
+    1391
+   ],
+   [
+    "#ebebeb",
+    35
+   ],
+   [
+    "#171717",
+    26
+   ],
+   [
+    "#000000@0.08",
+    6
+   ],
+   [
+    "#f2f2f2",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    81
+   ],
+   [
+    "1px #000000@0.08",
+    12
+   ],
+   [
+    "1px #171717",
+    8
+   ],
+   [
+    "1px #e6e6e6",
+    6
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #e4e4e7",
+    2
+   ],
+   [
+    "1px #c9c9c9",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans, \"GeistSans Fallback\", ui-sans-serif",
+    1903
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    21
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    611
+   ],
+   [
+    "14px/500",
+    446
+   ],
+   [
+    "16px/500",
+    239
+   ],
+   [
+    "14px/400",
+    157
+   ],
+   [
+    "20px/600",
+    153
+   ],
+   [
+    "13px/400",
+    99
+   ],
+   [
+    "18px/400",
+    71
+   ],
+   [
+    "48px/600",
+    45
+   ],
+   [
+    "32px/600",
+    44
+   ],
+   [
+    "24px/600",
+    21
+   ],
+   [
+    "10px/400",
+    21
+   ],
+   [
+    "14px/600",
+    12
+   ],
+   [
+    "13px/500",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    92
+   ],
+   [
+    "8px",
+    22
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "4px",
+    19
+   ],
+   [
+    "6px",
+    11
+   ],
+   [
+    "16px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px ",
+    80
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 4px 8px -4px, rgba(0, 0, 0, 0.06) 0px 16px 24px -8px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.573 0.2146 258.2) 0px 0px 0px 0px, rgba(0, 0, 0, 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1264px",
+    4
+   ],
+   [
+    "1448px",
+    1
+   ],
+   [
+    "690px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ]
+  ],
+  "sections": [
+   "192px/0px",
+   "0px/64px",
+   "0px/0px",
+   "0px/80px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What do you want to create?",
+    "size": "32px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 208
+   },
+   {
+    "tag": "h2",
+    "text": "Start with a template",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.96px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 558
+   },
+   {
+    "tag": "h3",
+    "text": "Prompt.Build. Publish.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-2.88px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1490
+   },
+   {
+    "tag": "h3",
+    "text": "Sync with a repo",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1405
+   },
+   {
+    "tag": "h3",
+    "text": "Integrate with apps",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1405
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy to Vercel",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1833
+   },
+   {
+    "tag": "h3",
+    "text": "Edit with design mode",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1833
+   },
+   {
+    "tag": "h3",
+    "text": "Start with templates",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1833
+   },
+   {
+    "tag": "h3",
+    "text": "Create design systems",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2201
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic by default",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2201
+   },
+   {
+    "tag": "h3",
+    "text": "Create from your phone",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2201
+   },
+   {
+    "tag": "h2",
+    "text": "Ship mobile sites",
+    "size": "32px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3084
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with v0",
+    "size": "48px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-2.88px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4173
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4561
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4561
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4561
+   },
+   {
+    "tag": "h2",
+    "text": "Social",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4561
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Generate working applications in minutes with AI. Publish as live webs",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1618
+   },
+   {
+    "tag": "p",
+    "text": "Build with your favorite tools and APIs. Automatic integration, no acc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1439
+   },
+   {
+    "tag": "p",
+    "text": "Go live instantly with one-click deployment to production in seconds.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1867
+   },
+   {
+    "tag": "p",
+    "text": "Fine-tune every detail with visual controls and live preview.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1867
+   },
+   {
+    "tag": "p",
+    "text": "Launch faster with ready-made components and full-page designs.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1867
+   },
+   {
+    "tag": "p",
+    "text": "Define colors, typography, and styles that you can use across projects",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2235
+   },
+   {
+    "tag": "p",
+    "text": "v0 plans, creates tasks, and connects to databases as it builds.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2235
+   },
+   {
+    "tag": "p",
+    "text": "Go from idea to production in seconds with smart, secure infrastructur",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4237
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log In",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e4e4e7",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Use your ChatGPT plan in v0",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 152
+   },
+   {
+    "text": "v0 Max",
+    "bg": null,
+    "color": "#4d4d4d",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 4px",
+    "h": 28,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 332
+   },
+   {
+    "text": "Contact Form",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 390
+   },
+   {
+    "text": "Image Editor",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 390
+   },
+   {
+    "text": "Mini Game",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 390
+   },
+   {
+    "text": "Finance Calculator",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 390
+   },
+   {
+    "text": "Apps and Games",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "Landing Pages",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "Components",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "Dashboards",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "Browse all",
+    "bg": null,
+    "color": "#171717",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 707
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 707
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 708
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 994
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 994
+   },
+   {
+    "text": "View Details",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 995
+   },
+   {
+    "text": "Browse all",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e4e4e7",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1224
+   },
+   {
+    "text": "Browse all",
+    "bg": null,
+    "color": "#171717",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3088
+   },
+   {
+    "text": "Get Started",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4297
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "v0 by Vercel - Build Full-Stack Web Apps with AI",
+  "lang": "en",
+  "pageHeight": 844,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--geist-space",
+    "4px"
+   ],
+   [
+    "--geist-space-2x",
+    "8px"
+   ],
+   [
+    "--geist-space-3x",
+    "12px"
+   ],
+   [
+    "--geist-space-4x",
+    "16px"
+   ],
+   [
+    "--geist-space-6x",
+    "24px"
+   ],
+   [
+    "--geist-space-8x",
+    "32px"
+   ],
+   [
+    "--geist-space-10x",
+    "40px"
+   ],
+   [
+    "--geist-space-16x",
+    "64px"
+   ],
+   [
+    "--geist-space-24x",
+    "96px"
+   ],
+   [
+    "--geist-space-32x",
+    "128px"
+   ],
+   [
+    "--geist-space-48x",
+    "192px"
+   ],
+   [
+    "--geist-space-64x",
+    "256px"
+   ],
+   [
+    "--geist-space-small",
+    "32px"
+   ],
+   [
+    "--geist-space-medium",
+    "36px"
+   ],
+   [
+    "--geist-space-large",
+    "40px"
+   ],
+   [
+    "--geist-space-gap",
+    "24px"
+   ],
+   [
+    "--geist-space-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-space-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap",
+    "24px"
+   ],
+   [
+    "--geist-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap-double",
+    "40px"
+   ],
+   [
+    "--geist-gap-section",
+    "32px"
+   ],
+   [
+    "--geist-space-negative",
+    "-4px"
+   ],
+   [
+    "--geist-space-2x-negative",
+    "-8px"
+   ],
+   [
+    "--geist-space-4x-negative",
+    "-16px"
+   ],
+   [
+    "--geist-space-8x-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-16x-negative",
+    "-64px"
+   ],
+   [
+    "--geist-space-24x-negative",
+    "-96px"
+   ],
+   [
+    "--geist-space-32x-negative",
+    "-128px"
+   ],
+   [
+    "--geist-space-48x-negative",
+    "-192px"
+   ],
+   [
+    "--geist-space-64x-negative",
+    "-256px"
+   ],
+   [
+    "--geist-space-small-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-medium-negative",
+    "-36px"
+   ],
+   [
+    "--geist-space-large-negative",
+    "-40px"
+   ],
+   [
+    "--geist-space-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-space-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-space-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-double-negative",
+    "-40px"
+   ],
+   [
+    "--geist-page-margin",
+    "24px"
+   ],
+   [
+    "--geist-page-width",
+    "1200px"
+   ],
+   [
+    "--geist-page-width-with-margin",
+    "calc(1200px + calc(2 * 24px))"
+   ],
+   [
+    "--ds-page-width",
+    "1400px"
+   ],
+   [
+    "--ds-page-width-with-margin",
+    "calc(1400px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-radius",
+    "6px"
+   ],
+   [
+    "--geist-marketing-radius",
+    "8px"
+   ],
+   [
+    "--geist-text-gradient",
+    "linear-gradient(180deg, #000c 0%, #000 100%)"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-border-bottom",
+    "0 1px 0 0 #0000001a"
+   ],
+   [
+    "--header-sub-menu-height",
+    "46px"
+   ],
+   [
+    "--header-import-flow-background",
+    "#fafafacc"
+   ],
+   [
+    "--footer-height",
+    "79px"
+   ],
+   [
+    "--geist-form-large-font",
+    "1rem"
+   ],
+   [
+    "--geist-form-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--geist-form-large-height",
+    "40px"
+   ],
+   [
+    "--geist-form-small-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-line-height",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-height",
+    "32px"
+   ],
+   [
+    "--geist-form-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-line-height",
+    "1.25rem"
+   ],
+   [
+    "--geist-form-height",
+    "36px"
+   ],
+   [
+    "--ds-shadow-background-border",
+    "0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-border-base",
+    "0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border-inset",
+    "inset 0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border",
+    "0 0 0 1px #00000014, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-2xs",
+    "0px 1px 1px #0000000a"
+   ],
+   [
+    "--ds-shadow-xs",
+    "0px 1px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-small",
+    "0px 2px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-border-small",
+    "0 0 0 1px #00000014, 0px 2px 2px #0000000a, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-medium",
+    "0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a"
+   ],
+   [
+    "--ds-shadow-large",
+    "0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a"
+   ],
+   [
+    "--ds-shadow-xl",
+    "0px 1px 1px #00000005, 0px 4px 8px -4px #0000000a, 0px 16px 24px -8px #0000000f"
+   ],
+   [
+    "--ds-focus-ring",
+    "0 0 0 2px hsla(0, 0%, 100%, 1), 0 0 0 4px hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-focus-ring-outline",
+    "2px solid hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-overlay-backdrop-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--ds-size-small",
+    "32px"
+   ],
+   [
+    "--ds-size-medium",
+    "36px"
+   ],
+   [
+    "--ds-size-large",
+    "40px"
+   ],
+   [
+    "--ds-control-decoration-size",
+    "14px"
+   ],
+   [
+    "--ds-popover-padding",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-height",
+    "36px"
+   ],
+   [
+    "--ds-popover-row-radius",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-padding",
+    "0 8px"
+   ],
+   [
+    "--geist-success-lighter",
+    "#d3e5ff"
+   ],
+   [
+    "--geist-success-light",
+    "#3291ff"
+   ],
+   [
+    "--geist-success",
+    "#0070f3"
+   ],
+   [
+    "--geist-success-dark",
+    "#0761d1"
+   ],
+   [
+    "--geist-error-lighter",
+    "#f7d4d6"
+   ],
+   [
+    "--geist-error-light",
+    "#ff1a1a"
+   ],
+   [
+    "--geist-error",
+    "#e00"
+   ],
+   [
+    "--geist-error-dark",
+    "#c50000"
+   ],
+   [
+    "--geist-warning-lighter",
+    "#ffefcf"
+   ],
+   [
+    "--geist-warning-light",
+    "#f7b955"
+   ],
+   [
+    "--geist-warning",
+    "#f5a623"
+   ],
+   [
+    "--geist-warning-dark",
+    "#ab570a"
+   ],
+   [
+    "--geist-violet-lighter",
+    "#d8ccf1"
+   ],
+   [
+    "--geist-violet-light",
+    "#8a63d2"
+   ],
+   [
+    "--geist-violet",
+    "#7928ca"
+   ],
+   [
+    "--geist-violet-dark",
+    "#4c2889"
+   ],
+   [
+    "--geist-violet-background",
+    "#fff"
+   ],
+   [
+    "--geist-violet-background-secondary",
+    "#291c3a"
+   ],
+   [
+    "--geist-violet-background-tertiary",
+    "#eae5f4"
+   ],
+   [
+    "--geist-background-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--geist-foreground-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--geist-console-header",
+    "#efe7ed"
+   ],
+   [
+    "--geist-console-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-console-text-color-default",
+    "#000"
+   ],
+   [
+    "--geist-console-text-color-blue",
+    "#0070f3"
+   ],
+   [
+    "--geist-console-text-color-pink",
+    "#eb367f"
+   ],
+   [
+    "--geist-console-text-color-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-cyan-lighter",
+    "#aaffec"
+   ],
+   [
+    "--geist-cyan-light",
+    "#79ffe1"
+   ],
+   [
+    "--geist-cyan",
+    "#50e3c2"
+   ],
+   [
+    "--geist-cyan-dark",
+    "#29bc9b"
+   ],
+   [
+    "--geist-highlight-purple",
+    "#f81ce5"
+   ],
+   [
+    "--geist-highlight-magenta",
+    "#eb367f"
+   ],
+   [
+    "--geist-highlight-pink",
+    "#ff0080"
+   ],
+   [
+    "--geist-highlight-yellow",
+    "#fff500"
+   ],
+   [
+    "--geist-foreground",
+    "#000"
+   ],
+   [
+    "--geist-background",
+    "#fff"
+   ],
+   [
+    "--geist-selection",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--geist-selection-text-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--accents-1",
+    "#fafafa"
+   ],
+   [
+    "--accents-2",
+    "#eaeaea"
+   ],
+   [
+    "--accents-3",
+    "#999"
+   ],
+   [
+    "--accents-4",
+    "#888"
+   ],
+   [
+    "--accents-5",
+    "#666"
+   ],
+   [
+    "--accents-6",
+    "#444"
+   ],
+   [
+    "--accents-7",
+    "#333"
+   ],
+   [
+    "--accents-8",
+    "#111"
+   ],
+   [
+    "--geist-link-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--geist-marketing-gray",
+    "#fafbfc"
+   ],
+   [
+    "--geist-code",
+    "#000"
+   ],
+   [
+    "--geist-secondary-lighter",
+    "#eaeaea"
+   ],
+   [
+    "--geist-secondary-light",
+    "#999"
+   ],
+   [
+    "--geist-secondary",
+    "#666"
+   ],
+   [
+    "--geist-secondary-dark",
+    "#333"
+   ],
+   [
+    "--dropdown-box-shadow",
+    "0 4px 4px 0 #00000005"
+   ],
+   [
+    "--dropdown-triangle-stroke",
+    "#fff"
+   ],
+   [
+    "--scroller-start",
+    "#fff"
+   ],
+   [
+    "--scroller-end",
+    "#fff0"
+   ],
+   [
+    "--shadow-smallest",
+    "0px 2px 4px #0000001a"
+   ],
+   [
+    "--shadow-extra-small",
+    "0px 4px 8px #0000001f"
+   ],
+   [
+    "--shadow-small",
+    "0 5px 10px #0000001f"
+   ],
+   [
+    "--shadow-medium",
+    "0 8px 30px #0000001f"
+   ],
+   [
+    "--shadow-large",
+    "0 30px 60px #0000001f"
+   ],
+   [
+    "--shadow-hover",
+    "0 30px 60px #0000001f"
+   ],
+   [
+    "--shadow-sticky",
+    "0 12px 10px -10px #0000001f"
+   ],
+   [
+    "--wv-green",
+    "#0cce6b"
+   ],
+   [
+    "--wv-orange",
+    "#ffa400"
+   ],
+   [
+    "--wv-red",
+    "#ff4e42"
+   ],
+   [
+    "--develop-start-gradient",
+    "#007cf0"
+   ],
+   [
+    "--develop-end-gradient",
+    "#00dfd8"
+   ],
+   [
+    "--develop-line-end",
+    "#019ae9"
+   ],
+   [
+    "--develop-text",
+    "#0a72ef"
+   ],
+   [
+    "--preview-start-gradient",
+    "#7928ca"
+   ],
+   [
+    "--preview-end-gradient",
+    "#ff0080"
+   ],
+   [
+    "--preview-line-end",
+    "#9a1fb8"
+   ],
+   [
+    "--preview-text",
+    "#de1d8d"
+   ],
+   [
+    "--ship-start-gradient",
+    "#ff4d4d"
+   ],
+   [
+    "--ship-end-gradient",
+    "#f9cb28"
+   ],
+   [
+    "--ship-line-end",
+    "#f9cb28"
+   ],
+   [
+    "--ship-text",
+    "#ff5b4f"
+   ],
+   [
+    "--next-icon-border",
+    "#000"
+   ],
+   [
+    "--banner-height",
+    "0px"
+   ],
+   [
+    "--vh100-offset",
+    "calc(64px + 0px)"
+   ],
+   [
+    "--ds-gray-alpha-100",
+    "#0000000d"
+   ],
+   [
+    "--ds-gray-alpha-200",
+    "#00000014"
+   ],
+   [
+    "--ds-gray-alpha-300",
+    "#0000001a"
+   ],
+   [
+    "--ds-gray-alpha-400",
+    "#00000014"
+   ],
+   [
+    "--ds-gray-alpha-500",
+    "#00000036"
+   ],
+   [
+    "--ds-gray-alpha-600",
+    "#00000057"
+   ],
+   [
+    "--ds-gray-alpha-700",
+    "#00000070"
+   ],
+   [
+    "--ds-gray-alpha-800",
+    "#00000082"
+   ],
+   [
+    "--ds-gray-alpha-900",
+    "#000000b3"
+   ],
+   [
+    "--ds-gray-alpha-1000",
+    "#000000e8"
+   ],
+   [
+    "--ds-gray-100",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--ds-gray-200",
+    "hsla(0, 0%, 92%, 1)"
+   ],
+   [
+    "--ds-gray-300",
+    "hsla(0, 0%, 90%, 1)"
+   ],
+   [
+    "--ds-gray-400",
+    "hsla(0, 0%, 92%, 1)"
+   ],
+   [
+    "--ds-gray-500",
+    "hsla(0, 0%, 79%, 1)"
+   ],
+   [
+    "--ds-gray-600",
+    "hsla(0, 0%, 66%, 1)"
+   ],
+   [
+    "--ds-gray-700",
+    "hsla(0, 0%, 56%, 1)"
+   ],
+   [
+    "--ds-gray-800",
+    "hsla(0, 0%, 49%, 1)"
+   ],
+   [
+    "--ds-gray-900",
+    "hsla(0, 0%, 30%, 1)"
+   ],
+   [
+    "--ds-gray-1000",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--ds-background-100",
+    "hsla(0, 0%, 100%, 1)"
+   ],
+   [
+    "--ds-background-200",
+    "hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-contrast-fg",
+    "#fff"
+   ],
+   [
+    "--ds-focus-border",
+    "0 0 0 1px #00000057, 0px 0px 0px 4px #00000029"
+   ],
+   [
+    "--ds-focus-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-100",
+    "hsla(212, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-blue-200",
+    "hsla(210, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-blue-300",
+    "hsla(210, 100%, 94%, 1)"
+   ],
+   [
+    "--ds-blue-400",
+    "hsla(209, 100%, 90%, 1)"
+   ],
+   [
+    "--ds-blue-500",
+    "hsla(209, 100%, 80%, 1)"
+   ],
+   [
+    "--ds-blue-600",
+    "hsla(208, 100%, 66%, 1)"
+   ],
+   [
+    "--ds-blue-700",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-800",
+    "hsla(212, 100%, 41%, 1)"
+   ],
+   [
+    "--ds-blue-900",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--ds-blue-1000",
+    "hsla(211, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-amber-100",
+    "hsla(39, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-amber-200",
+    "hsla(44, 100%, 92%, 1)"
+   ],
+   [
+    "--ds-amber-300",
+    "hsla(43, 96%, 90%, 1)"
+   ],
+   [
+    "--ds-amber-400",
+    "hsla(42, 100%, 78%, 1)"
+   ],
+   [
+    "--ds-amber-500",
+    "hsla(38, 100%, 71%, 1)"
+   ],
+   [
+    "--ds-amber-600",
+    "hsla(36, 90%, 62%, 1)"
+   ],
+   [
+    "--ds-amber-700",
+    "hsla(39, 100%, 57%, 1)"
+   ],
+   [
+    "--ds-amber-800",
+    "hsla(35, 100%, 52%, 1)"
+   ],
+   [
+    "--ds-amber-900",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--ds-amber-1000",
+    "hsla(20, 79%, 17%, 1)"
+   ],
+   [
+    "--ds-red-100",
+    "hsla(0, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-red-200",
+    "hsla(0, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-red-300",
+    "hsla(0, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-red-400",
+    "hsla(0, 90%, 92%, 1)"
+   ],
+   [
+    "--ds-red-500",
+    "hsla(0, 82%, 85%, 1)"
+   ],
+   [
+    "--ds-red-600",
+    "hsla(359, 90%, 71%, 1)"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    934
+   ],
+   [
+    "#171717",
+    781
+   ],
+   [
+    "#ffffff",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    7475
+   ],
+   [
+    "#ffffff",
+    4389
+   ],
+   [
+    "#ebebeb",
+    94
+   ],
+   [
+    "#000000@0.08",
+    24
+   ],
+   [
+    "#171717",
+    19
+   ],
+   [
+    "#f2f2f2",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    82
+   ],
+   [
+    "1px #000000@0.08",
+    8
+   ],
+   [
+    "1px #e6e6e6",
+    6
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #e4e4e7",
+    1
+   ],
+   [
+    "1px #171717",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans, \"GeistSans Fallback\", ui-sans-serif",
+    1705
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    21
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    611
+   ],
+   [
+    "14px/500",
+    294
+   ],
+   [
+    "16px/500",
+    239
+   ],
+   [
+    "20px/600",
+    153
+   ],
+   [
+    "14px/400",
+    116
+   ],
+   [
+    "13px/400",
+    99
+   ],
+   [
+    "18px/400",
+    71
+   ],
+   [
+    "24px/600",
+    48
+   ],
+   [
+    "40px/600",
+    23
+   ],
+   [
+    "48px/600",
+    22
+   ],
+   [
+    "10px/400",
+    21
+   ],
+   [
+    "32px/600",
+    17
+   ],
+   [
+    "14px/600",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    88
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "4px",
+    19
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "6px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px ",
+    80
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 4px 8px -4px, rgba(0, 0, 0, 0.06) 0px 16px 24px -8px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.573 0.2146 258.2) 0px 0px 0px 0px, rgba(0, 0, 0, 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1264px",
+    4
+   ],
+   [
+    "672px",
+    2
+   ],
+   [
+    "1448px",
+    1
+   ],
+   [
+    "690px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ]
+  ],
+  "sections": [
+   "128px/0px",
+   "0px/64px",
+   "0px/0px",
+   "0px/48px",
+   "48px/48px",
+   "48px/48px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "What do you want to create?",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.96px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h2",
+    "text": "Start with a template",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.96px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 478
+   },
+   {
+    "tag": "h3",
+    "text": "Prompt.Build. Publish.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-2.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2254
+   },
+   {
+    "tag": "h3",
+    "text": "Sync with a repo",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2520
+   },
+   {
+    "tag": "h3",
+    "text": "Integrate with apps",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2824
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy to Vercel",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3276
+   },
+   {
+    "tag": "h3",
+    "text": "Edit with design mode",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3668
+   },
+   {
+    "tag": "h3",
+    "text": "Start with templates",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4036
+   },
+   {
+    "tag": "h3",
+    "text": "Create design systems",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4404
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic by default",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4856
+   },
+   {
+    "tag": "h3",
+    "text": "Create from your phone",
+    "size": "20px",
+    "weight": "600",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5284
+   },
+   {
+    "tag": "h2",
+    "text": "Ship mobile sites",
+    "size": "32px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5959
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with v0",
+    "size": "48px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-2.88px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 6755
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7327
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7327
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7505
+   },
+   {
+    "tag": "h2",
+    "text": "Social",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7505
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Generate working applications in minutes with AI. Publish as live webs",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2366
+   },
+   {
+    "tag": "p",
+    "text": "Build with your favorite tools and APIs. Automatic integration, no acc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2858
+   },
+   {
+    "tag": "p",
+    "text": "Go live instantly with one-click deployment to production in seconds.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3310
+   },
+   {
+    "tag": "p",
+    "text": "Fine-tune every detail with visual controls and live preview.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3702
+   },
+   {
+    "tag": "p",
+    "text": "Launch faster with ready-made components and full-page designs.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4070
+   },
+   {
+    "tag": "p",
+    "text": "Define colors, typography, and styles that you can use across projects",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4438
+   },
+   {
+    "tag": "p",
+    "text": "v0 plans, creates tasks, and connects to databases as it builds.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4890
+   },
+   {
+    "tag": "p",
+    "text": "Go from idea to production in seconds with smart, secure infrastructur",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 6875
+   }
+  ],
+  "btns": [
+   {
+    "text": "Use your ChatGPT plan in v0",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 104
+   },
+   {
+    "text": "v0 Max",
+    "bg": null,
+    "color": "#4d4d4d",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 4px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 276
+   },
+   {
+    "text": "Contact Form",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 334
+   },
+   {
+    "text": "Image Editor",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 334
+   },
+   {
+    "text": "Mini Game",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 374
+   },
+   {
+    "text": "Finance Calculator",
+    "bg": "#ffffff",
+    "color": "#4d4d4d",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 374
+   },
+   {
+    "text": "Browse all",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e4e4e7",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2113
+   },
+   {
+    "text": "Get Started",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "1px #171717",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6991
+   }
+  ]
+ }
+}

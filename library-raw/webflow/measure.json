@@ -1,0 +1,2255 @@
+{
+ "url": "https://webflow.com",
+ "slug": "webflow",
+ "measuredAt": "2026-12-20T17:30:17.782Z",
+ "desktop": {
+  "title": "Webflow: The agentic web platform for modern businesses",
+  "lang": "en",
+  "pageHeight": 8477,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_typography---paragraph-body--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--colors--text",
+    "#080808"
+   ],
+   [
+    "--_typography---paragraph-body--font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---paragraph-body--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-body--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h1--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h1--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h1--letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_typography---h2--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h2--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h2--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h3--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h3--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h3--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h4--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h4--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h4--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h5--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h5--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h5--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h6--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h6--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h6--letter-spacing",
+    "0em"
+   ],
+   [
+    "--colors--primary-accent",
+    "#146ef5"
+   ],
+   [
+    "--colors--border",
+    "#d8d8d8"
+   ],
+   [
+    "--colors--secondary-background",
+    "#f0f0f0"
+   ],
+   [
+    "--_components---nav--height",
+    "4.25rem"
+   ],
+   [
+    "--_layout---container--max-width",
+    "calc(90*1rem)"
+   ],
+   [
+    "--_color---secondary--purple",
+    "#7a3dff"
+   ],
+   [
+    "--_color---secondary--pink",
+    "#ed52cb"
+   ],
+   [
+    "--_components---button--vertical-padding",
+    "1em"
+   ],
+   [
+    "--_components---button--horizontal-padding",
+    "1.5em"
+   ],
+   [
+    "--_components---button--border-radius",
+    ".25rem"
+   ],
+   [
+    "--_components---button--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---button--font-size",
+    "1rem"
+   ],
+   [
+    "--_components---button--line-height",
+    "1.2em"
+   ],
+   [
+    "--_components---button--font-weight",
+    "500"
+   ],
+   [
+    "--_components---button--letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_color---primary--webflow-blue",
+    "#146ef5"
+   ],
+   [
+    "--colors--text-secondary",
+    "#5a5a5a"
+   ],
+   [
+    "--_components---card--border-radius",
+    ".5rem"
+   ],
+   [
+    "--_color---neutral--gray-900",
+    "#171717"
+   ],
+   [
+    "--_size---0-5rem<deleted|variable-70a8c3ac-c656-f79e-479c-716ec38165c2>",
+    ".5rem"
+   ],
+   [
+    "--_color---neutral--gray-400",
+    "#898989"
+   ],
+   [
+    "--_components---input--border-radius",
+    ".25rem"
+   ],
+   [
+    "--_components---input--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input--font-size",
+    "1rem"
+   ],
+   [
+    "--_components---input--line-height",
+    "1.5em"
+   ],
+   [
+    "--_components---input--font-weight",
+    "400"
+   ],
+   [
+    "--_components---input--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_components---input-label--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input-label--font-size",
+    ".9rem"
+   ],
+   [
+    "--_components---input-label--line-height",
+    "1.4em"
+   ],
+   [
+    "--_components---input-label--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---caption--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---neutral--black",
+    "#080808"
+   ],
+   [
+    "--_color---neutral--gray-700",
+    "#363636"
+   ],
+   [
+    "--_typography---eyebrow--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---eyebrow--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---eyebrow--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-sm--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-sm--font-size",
+    ".875rem"
+   ],
+   [
+    "--_typography---paragraph-sm--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-sm--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-lg--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-lg--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-lg--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-xl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xl--font-weight",
+    "400"
+   ],
+   [
+    "--_color---neutral--gray-100",
+    "#f0f0f0"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-md<deleted|variable-cdbe9950-9272-2284-ccf6-60cab96acd5f>",
+    "1.25rem"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-sm<deleted|variable-841c9cf1-74b8-7850-db1d-b82cdc8d3013>",
+    "1.1rem"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-xs<deleted|variable-dab72a89-1875-a2f7-1d85-bd05f81dd817>",
+    "1.1rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-md<deleted|variable-94c5336e-6e13-9026-329b-a7b4ba64e183>",
+    ".9rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-sm<deleted|variable-dce65071-f183-75c5-98aa-d8afc83560a0>",
+    ".9rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-xs<deleted|variable-5ffbcc90-83d8-60d2-b7ba-601684d03f16>",
+    ".9rem"
+   ],
+   [
+    "--colors--primary-accent-text",
+    "color-mix(in hsl, #146ef5 92%, #080808 8%)"
+   ],
+   [
+    "--colors--primary-accent-background",
+    "color-mix(in hsl, #146ef5 10%, transparent 90%)"
+   ],
+   [
+    "--_size---0-25rem<deleted|variable-2d47388d-3251-c56b-03c9-35dfc0a59c39>",
+    ".25rem"
+   ],
+   [
+    "--_size---1rem<deleted|variable-461c7c57-ec3c-d23c-768b-c6de52a540e5>",
+    "1rem"
+   ],
+   [
+    "--_color---neutral--gray-600",
+    "#5a5a5a"
+   ],
+   [
+    "--_size---0-75rem<deleted|variable-51df6ead-a71c-263d-332f-348c569f6d5f>",
+    ".75rem"
+   ],
+   [
+    "--_size---5rem<deleted|variable-ff14b77f-fe78-09a6-d1f0-e9e7c84aae7c>",
+    "5rem"
+   ],
+   [
+    "--_typography---caption--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---caption--font-size",
+    ".8rem"
+   ],
+   [
+    "--_typography---caption--font-weight",
+    "550"
+   ],
+   [
+    "--_typography---paragraph-xxl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xxl--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-xxl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---neutral--gray-800",
+    "#222"
+   ],
+   [
+    "--_color---neutral--gray-500",
+    "#757575"
+   ],
+   [
+    "--_color---neutral--gray-300",
+    "#ababab"
+   ],
+   [
+    "--_color---neutral--gray-200",
+    "#d8d8d8"
+   ],
+   [
+    "--_typography---h0--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h0--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h0--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading-xxl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-xxl--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-xxl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading-lg--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-lg--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-lg--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading--letter-spacing",
+    "0px"
+   ],
+   [
+    "--_typography---paragraph-xs--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xs--font-size",
+    ".75rem"
+   ],
+   [
+    "--_typography---paragraph-xs--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-xs--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---secondary--orange",
+    "#ff6b00"
+   ],
+   [
+    "--_typography---subheading-xl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-xl--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-xl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---secondary--green",
+    "#00d722"
+   ],
+   [
+    "--_color---primary--blue-600",
+    "#0055d4"
+   ],
+   [
+    "--_components---image--float-size",
+    "max(-2vw,-3.5rem)"
+   ],
+   [
+    "--_color---secondary--red",
+    "#ee1d36"
+   ],
+   [
+    "--_typography---fonts--primary-font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input-label--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---primary--blue-400",
+    "#3b89ff"
+   ],
+   [
+    "--_color---secondary--yellow",
+    "#ffae13"
+   ],
+   [
+    "--_color---blue-300",
+    "#006acc"
+   ],
+   [
+    "--_typography---paragraph-xl--letter-spacing",
+    "0em"
+   ]
+  ],
+  "text": [
+   [
+    "#080808",
+    1971
+   ],
+   [
+    "#ffffff",
+    1892
+   ],
+   [
+    "#5a5a5a",
+    995
+   ],
+   [
+    "#1366e2",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1208
+   ],
+   [
+    "#f0f0f0",
+    98
+   ],
+   [
+    "#146ef5",
+    32
+   ],
+   [
+    "#d8d8d8",
+    27
+   ],
+   [
+    "#080808",
+    2
+   ],
+   [
+    "#ffffff@0.40",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #d8d8d8",
+    18
+   ],
+   [
+    "1px #e0e0e0",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "\"WF Visual Sans Variable\", Arial, sans-serif",
+    4731
+   ],
+   [
+    "\"WF Visual Sans Variable\", sans-serif",
+    150
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2009
+   ],
+   [
+    "20px/400",
+    1227
+   ],
+   [
+    "20px/500",
+    530
+   ],
+   [
+    "14px/400",
+    416
+   ],
+   [
+    "16px/500",
+    133
+   ],
+   [
+    "14px/500",
+    87
+   ],
+   [
+    "56px/600",
+    83
+   ],
+   [
+    "32px/600",
+    81
+   ],
+   [
+    "14.4px/400",
+    80
+   ],
+   [
+    "15.9808px/500",
+    68
+   ],
+   [
+    "14.4px/550",
+    57
+   ],
+   [
+    "80px/600",
+    50
+   ],
+   [
+    "40px/600",
+    37
+   ],
+   [
+    "10px/500",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    70
+   ],
+   [
+    "4px",
+    64
+   ],
+   [
+    "1440px",
+    11
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "2.08px",
+    1
+   ],
+   [
+    "26%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 0px 100px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.29) 0px 6px 13px 0px, rgba(0, 0, 0, 0.26) 0px 24px 24px 0px, rgba(0, 0, 0, 0.15) 0px 53px 32px 0px, rgba(0, 0, 0, 0.04) 0px 95px 38px 0px, rgba(",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 61px 18px 0px, rgba(0, 0, 0, 0.02) 0px 39px 16px 0px, rgba(0, 0, 0, 0.06) 0px 22px 13px 0px, rgba(0, 0, 0, 0.12) 0px 2px 5px 0px, rgba(0, 0",
+    1
+   ],
+   [
+    "rgba(8, 8, 8, 0.08) 0px 4px 4px 0px, rgba(8, 8, 8, 0.2) 0px 1px 2px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 9px 4px 0px, rgba(0, 0, 0, 0.1) 0px 17px 17px 0px, rgba(0, 0, 0, 0.06) 0px 38px 23px 0px, rgba(0, 0, 0, 0.02) 0px 67px 27px 0px, rgba(0,",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "960px",
+    1
+   ],
+   [
+    "1920px",
+    1
+   ],
+   [
+    "660px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "80px/80px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 67,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #080808"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build for what’s next",
+    "size": "80px",
+    "weight": "600",
+    "lh": "83.2px",
+    "ls": "-0.8px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 194
+   },
+   {
+    "tag": "h3",
+    "text": "Where modern teams and agents run the web",
+    "size": "32px",
+    "weight": "600",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 2243
+   },
+   {
+    "tag": "h2",
+    "text": "300,000+ brands move the needle with Webflow",
+    "size": "56px",
+    "weight": "600",
+    "lh": "58.24px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 2606
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your website into a growth engine",
+    "size": "56px",
+    "weight": "600",
+    "lh": "58.24px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 3768
+   },
+   {
+    "tag": "h2",
+    "text": "Recent updates",
+    "size": "40px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4820
+   },
+   {
+    "tag": "h3",
+    "text": "The biggest announcements from Webflow Conf '26",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4927
+   },
+   {
+    "tag": "h3",
+    "text": "For the builders: canvas, CMS, and quality-of-life improvements",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4927
+   },
+   {
+    "tag": "h3",
+    "text": "Watch a replay of the opening keynote",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4927
+   },
+   {
+    "tag": "h1",
+    "text": "#MadeinWebflow",
+    "size": "80px",
+    "weight": "600",
+    "lh": "83.2px",
+    "ls": "-0.8px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 5322
+   },
+   {
+    "tag": "h1",
+    "text": "Ask AI about us",
+    "size": "80px",
+    "weight": "600",
+    "lh": "83.2px",
+    "ls": "-0.8px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6399
+   },
+   {
+    "tag": "h2",
+    "text": "Source by Webflow",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6948
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7072
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6948
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7192
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6948
+   },
+   {
+    "tag": "h2",
+    "text": "Compare",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7392
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6948
+   },
+   {
+    "tag": "h2",
+    "text": "Get help",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7312
+   },
+   {
+    "tag": "h2",
+    "text": "Ask AI about us",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 8132
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Webflow gives every team the tools to build, manage, and grow a websit",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 302
+   },
+   {
+    "tag": "p",
+    "text": "“With Webflow, we’re not just keeping up, we’re setting the pace. It’s",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3300
+   },
+   {
+    "tag": "p",
+    "text": "“With Webflow, we’ve significantly improved organic traffic, SEO, and ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3270
+   },
+   {
+    "tag": "p",
+    "text": "“We’re saving upwards of $6 million a year with Webflow, and we’ve rei",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3270
+   },
+   {
+    "tag": "p",
+    "text": "“With Webflow Enterprise, we're able to move with trust and confidence",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3270
+   },
+   {
+    "tag": "p",
+    "text": "“Webflow empowers us to do what we do best as marketers, designers, an",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3240
+   },
+   {
+    "tag": "p",
+    "text": "“Webflow doesn’t just allow you to work faster and easier, but differe",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3240
+   },
+   {
+    "tag": "p",
+    "text": "“Webflow allows our customers to focus their marketing dollars on cust",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3270
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#146ef5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 54
+   },
+   {
+    "text": "Get started",
+    "bg": "#146ef5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 385
+   },
+   {
+    "text": "→↗►↓←↑",
+    "bg": "#080808",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2686
+   },
+   {
+    "text": "→↗►↓←↑",
+    "bg": "#080808",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2686
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Play",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2782
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#146ef5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(8, 8, 8, 0.08) 0px 4px 4px 0px, rgba(8, 8, 8, 0.2) 0px 1px 2px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inse",
+    "y": 4505
+   },
+   {
+    "text": "Made in Webflow",
+    "bg": "#ffffff",
+    "color": "#080808",
+    "border": "1px #d8d8d8",
+    "radius": "1440px",
+    "pad": "6px 10px",
+    "h": 34,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 854
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(8, 8, 8)",
+ "mobile": {
+  "title": "Webflow: The agentic web platform for modern businesses",
+  "lang": "en",
+  "pageHeight": 10304,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_typography---paragraph-body--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--colors--text",
+    "#080808"
+   ],
+   [
+    "--_typography---paragraph-body--font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---paragraph-body--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-body--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h1--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h1--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h1--letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_typography---h2--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h2--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h2--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h3--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h3--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h3--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h4--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h4--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h4--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h5--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h5--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h5--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---h6--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h6--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h6--letter-spacing",
+    "0em"
+   ],
+   [
+    "--colors--primary-accent",
+    "#146ef5"
+   ],
+   [
+    "--colors--border",
+    "#d8d8d8"
+   ],
+   [
+    "--colors--secondary-background",
+    "#f0f0f0"
+   ],
+   [
+    "--_components---nav--height",
+    "4.25rem"
+   ],
+   [
+    "--_layout---container--max-width",
+    "calc(90*1rem)"
+   ],
+   [
+    "--_color---secondary--purple",
+    "#7a3dff"
+   ],
+   [
+    "--_color---secondary--pink",
+    "#ed52cb"
+   ],
+   [
+    "--_components---button--vertical-padding",
+    "1em"
+   ],
+   [
+    "--_components---button--horizontal-padding",
+    "1.5em"
+   ],
+   [
+    "--_components---button--border-radius",
+    ".25rem"
+   ],
+   [
+    "--_components---button--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---button--font-size",
+    "1rem"
+   ],
+   [
+    "--_components---button--line-height",
+    "1.2em"
+   ],
+   [
+    "--_components---button--font-weight",
+    "500"
+   ],
+   [
+    "--_components---button--letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_color---primary--webflow-blue",
+    "#146ef5"
+   ],
+   [
+    "--colors--text-secondary",
+    "#5a5a5a"
+   ],
+   [
+    "--_components---card--border-radius",
+    ".5rem"
+   ],
+   [
+    "--_color---neutral--gray-900",
+    "#171717"
+   ],
+   [
+    "--_size---0-5rem<deleted|variable-70a8c3ac-c656-f79e-479c-716ec38165c2>",
+    ".5rem"
+   ],
+   [
+    "--_color---neutral--gray-400",
+    "#898989"
+   ],
+   [
+    "--_components---input--border-radius",
+    ".25rem"
+   ],
+   [
+    "--_components---input--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input--font-size",
+    "1rem"
+   ],
+   [
+    "--_components---input--line-height",
+    "1.5em"
+   ],
+   [
+    "--_components---input--font-weight",
+    "400"
+   ],
+   [
+    "--_components---input--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_components---input-label--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input-label--font-size",
+    ".9rem"
+   ],
+   [
+    "--_components---input-label--line-height",
+    "1.4em"
+   ],
+   [
+    "--_components---input-label--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---caption--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---neutral--black",
+    "#080808"
+   ],
+   [
+    "--_color---neutral--gray-700",
+    "#363636"
+   ],
+   [
+    "--_typography---eyebrow--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---eyebrow--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---eyebrow--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-sm--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-sm--font-size",
+    ".875rem"
+   ],
+   [
+    "--_typography---paragraph-sm--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-sm--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-lg--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-lg--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-lg--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---paragraph-xl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xl--font-weight",
+    "400"
+   ],
+   [
+    "--_color---neutral--gray-100",
+    "#f0f0f0"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-md<deleted|variable-cdbe9950-9272-2284-ccf6-60cab96acd5f>",
+    "1.25rem"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-sm<deleted|variable-841c9cf1-74b8-7850-db1d-b82cdc8d3013>",
+    "1.1rem"
+   ],
+   [
+    "--_typography---type-paragraph-lg--font-size-xs<deleted|variable-dab72a89-1875-a2f7-1d85-bd05f81dd817>",
+    "1.1rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-md<deleted|variable-94c5336e-6e13-9026-329b-a7b4ba64e183>",
+    ".9rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-sm<deleted|variable-dce65071-f183-75c5-98aa-d8afc83560a0>",
+    ".9rem"
+   ],
+   [
+    "--_typography---type-paragraph-sm--font-size-xs<deleted|variable-5ffbcc90-83d8-60d2-b7ba-601684d03f16>",
+    ".9rem"
+   ],
+   [
+    "--colors--primary-accent-text",
+    "color-mix(in hsl, #146ef5 92%, #080808 8%)"
+   ],
+   [
+    "--colors--primary-accent-background",
+    "color-mix(in hsl, #146ef5 10%, transparent 90%)"
+   ],
+   [
+    "--_size---0-25rem<deleted|variable-2d47388d-3251-c56b-03c9-35dfc0a59c39>",
+    ".25rem"
+   ],
+   [
+    "--_size---1rem<deleted|variable-461c7c57-ec3c-d23c-768b-c6de52a540e5>",
+    "1rem"
+   ],
+   [
+    "--_color---neutral--gray-600",
+    "#5a5a5a"
+   ],
+   [
+    "--_size---0-75rem<deleted|variable-51df6ead-a71c-263d-332f-348c569f6d5f>",
+    ".75rem"
+   ],
+   [
+    "--_size---5rem<deleted|variable-ff14b77f-fe78-09a6-d1f0-e9e7c84aae7c>",
+    "5rem"
+   ],
+   [
+    "--_typography---caption--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---caption--font-size",
+    ".8rem"
+   ],
+   [
+    "--_typography---caption--font-weight",
+    "550"
+   ],
+   [
+    "--_typography---paragraph-xxl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xxl--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-xxl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---neutral--gray-800",
+    "#222"
+   ],
+   [
+    "--_color---neutral--gray-500",
+    "#757575"
+   ],
+   [
+    "--_color---neutral--gray-300",
+    "#ababab"
+   ],
+   [
+    "--_color---neutral--gray-200",
+    "#d8d8d8"
+   ],
+   [
+    "--_typography---h0--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---h0--font-weight",
+    "600"
+   ],
+   [
+    "--_typography---h0--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading-xxl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-xxl--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-xxl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading-lg--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-lg--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-lg--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_typography---subheading--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading--letter-spacing",
+    "0px"
+   ],
+   [
+    "--_typography---paragraph-xs--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---paragraph-xs--font-size",
+    ".75rem"
+   ],
+   [
+    "--_typography---paragraph-xs--font-weight",
+    "400"
+   ],
+   [
+    "--_typography---paragraph-xs--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---secondary--orange",
+    "#ff6b00"
+   ],
+   [
+    "--_typography---subheading-xl--font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---subheading-xl--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---subheading-xl--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---secondary--green",
+    "#00d722"
+   ],
+   [
+    "--_color---primary--blue-600",
+    "#0055d4"
+   ],
+   [
+    "--_components---image--float-size",
+    "max(-2vw,-3.5rem)"
+   ],
+   [
+    "--_color---secondary--red",
+    "#ee1d36"
+   ],
+   [
+    "--_typography---fonts--primary-font",
+    "\"WF Visual Sans Variable\", Arial, sans-serif"
+   ],
+   [
+    "--_components---input-label--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_color---primary--blue-400",
+    "#3b89ff"
+   ],
+   [
+    "--_color---secondary--yellow",
+    "#ffae13"
+   ],
+   [
+    "--_color---blue-300",
+    "#006acc"
+   ],
+   [
+    "--_typography---paragraph-xl--letter-spacing",
+    "0em"
+   ]
+  ],
+  "text": [
+   [
+    "#080808",
+    1901
+   ],
+   [
+    "#5a5a5a",
+    995
+   ],
+   [
+    "#ffffff",
+    411
+   ],
+   [
+    "#1366e2",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1407
+   ],
+   [
+    "#d8d8d8",
+    81
+   ],
+   [
+    "#f0f0f0",
+    59
+   ],
+   [
+    "#146ef5",
+    34
+   ],
+   [
+    "#080808",
+    5
+   ],
+   [
+    "#ffffff@0.40",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #d8d8d8",
+    17
+   ],
+   [
+    "1px #e0e0e0",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "\"WF Visual Sans Variable\", Arial, sans-serif",
+    3180
+   ],
+   [
+    "\"WF Visual Sans Variable\", sans-serif",
+    150
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1986
+   ],
+   [
+    "14px/400",
+    289
+   ],
+   [
+    "18.125px/500",
+    256
+   ],
+   [
+    "16.25px/500",
+    184
+   ],
+   [
+    "16px/500",
+    132
+   ],
+   [
+    "33.5px/600",
+    83
+   ],
+   [
+    "22.625px/600",
+    81
+   ],
+   [
+    "14.4px/400",
+    80
+   ],
+   [
+    "14px/500",
+    72
+   ],
+   [
+    "14.4px/550",
+    57
+   ],
+   [
+    "46.25px/600",
+    50
+   ],
+   [
+    "28.75px/600",
+    37
+   ],
+   [
+    "10px/500",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    63
+   ],
+   [
+    "4px",
+    57
+   ],
+   [
+    "390px",
+    10
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "2.08px",
+    1
+   ],
+   [
+    "26%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 0px 100px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.29) 0px 6px 13px 0px, rgba(0, 0, 0, 0.26) 0px 24px 24px 0px, rgba(0, 0, 0, 0.15) 0px 53px 32px 0px, rgba(0, 0, 0, 0.04) 0px 95px 38px 0px, rgba(",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 61px 18px 0px, rgba(0, 0, 0, 0.02) 0px 39px 16px 0px, rgba(0, 0, 0, 0.06) 0px 22px 13px 0px, rgba(0, 0, 0, 0.12) 0px 2px 5px 0px, rgba(0, 0",
+    1
+   ],
+   [
+    "rgba(8, 8, 8, 0.08) 0px 4px 4px 0px, rgba(8, 8, 8, 0.2) 0px 1px 2px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 9px 4px 0px, rgba(0, 0, 0, 0.1) 0px 17px 17px 0px, rgba(0, 0, 0, 0.06) 0px 38px 23px 0px, rgba(0, 0, 0, 0.02) 0px 67px 27px 0px, rgba(0,",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "960px",
+    1
+   ],
+   [
+    "1920px",
+    1
+   ]
+  ],
+  "sections": [
+   "50px/28.25px",
+   "0px/0px",
+   "50px/50px",
+   "50px/50px",
+   "50px/50px",
+   "50px/50px",
+   "0px/0px",
+   "50px/50px",
+   "50px/50px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "absolute",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #080808"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build for what’s next",
+    "size": "46.25px",
+    "weight": "600",
+    "lh": "48.1px",
+    "ls": "-0.4625px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 187
+   },
+   {
+    "tag": "h3",
+    "text": "Where modern teams and agents run the web",
+    "size": "22.625px",
+    "weight": "600",
+    "lh": "27.15px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 1728
+   },
+   {
+    "tag": "h2",
+    "text": "300,000+ brands move the needle with Webflow",
+    "size": "33.5px",
+    "weight": "600",
+    "lh": "34.84px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 2236
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your website into a growth engine",
+    "size": "33.5px",
+    "weight": "600",
+    "lh": "34.84px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 3083
+   },
+   {
+    "tag": "h2",
+    "text": "Recent updates",
+    "size": "28.75px",
+    "weight": "600",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4549
+   },
+   {
+    "tag": "h3",
+    "text": "The biggest announcements from Webflow Conf '26",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 4630
+   },
+   {
+    "tag": "h3",
+    "text": "For the builders: canvas, CMS, and quality-of-life improvements",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 5001
+   },
+   {
+    "tag": "h3",
+    "text": "Watch a replay of the opening keynote",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 5373
+   },
+   {
+    "tag": "h1",
+    "text": "#MadeinWebflow",
+    "size": "46.25px",
+    "weight": "600",
+    "lh": "48.1px",
+    "ls": "-0.4625px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 5878
+   },
+   {
+    "tag": "h1",
+    "text": "Ask AI about us",
+    "size": "46.25px",
+    "weight": "600",
+    "lh": "48.1px",
+    "ls": "-0.4625px",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6686
+   },
+   {
+    "tag": "h2",
+    "text": "Source by Webflow",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7112
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7234
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7828
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 7974
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 8592
+   },
+   {
+    "tag": "h2",
+    "text": "Compare",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 9018
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 9212
+   },
+   {
+    "tag": "h2",
+    "text": "Get help",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 9559
+   },
+   {
+    "tag": "h2",
+    "text": "Ask AI about us",
+    "size": "18.125px",
+    "weight": "500",
+    "lh": "25.375px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 9761
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Webflow gives every team the tools to build, manage, and grow a websit",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 303
+   },
+   {
+    "tag": "p",
+    "text": "Let's talk about what your website could be doing for your business. T",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 2921
+   },
+   {
+    "tag": "p",
+    "text": "Talk to our team about building brand and pipeline on one intuitive pl",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#5a5a5a",
+    "transform": "none",
+    "y": 3173
+   },
+   {
+    "tag": "p",
+    "text": "Ask AI for a summary of Webflow with these prompts, to evaluate based ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "\"WF Visual Sans Variable\", Arial",
+    "color": "#080808",
+    "transform": "none",
+    "y": 6754
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#146ef5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 408
+   },
+   {
+    "text": "→↗►↓←↑",
+    "bg": "#080808",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2368
+   },
+   {
+    "text": "→↗►↓←↑",
+    "bg": "#080808",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2368
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#146ef5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(8, 8, 8, 0.08) 0px 4px 4px 0px, rgba(8, 8, 8, 0.2) 0px 1px 2px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inse",
+    "y": 4001
+   }
+  ]
+ }
+}

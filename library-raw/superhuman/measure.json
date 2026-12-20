@@ -1,0 +1,1271 @@
+{
+ "url": "https://superhuman.com",
+ "slug": "superhuman",
+ "measuredAt": "2026-12-20T17:41:41.333Z",
+ "desktop": {
+  "title": "Superhuman: Docs, Mail, and AI That Work Everywhere",
+  "lang": "en",
+  "pageHeight": 7845,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    942
+   ],
+   [
+    "#141412@0.65",
+    919
+   ],
+   [
+    "#292827",
+    880
+   ],
+   [
+    "#ffffff@0.80",
+    522
+   ],
+   [
+    "#714cb6",
+    55
+   ],
+   [
+    "#d4c7ff",
+    21
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f5f2",
+    831
+   ],
+   [
+    "#421d24",
+    142
+   ],
+   [
+    "#281647",
+    121
+   ],
+   [
+    "#e8e0ff",
+    83
+   ],
+   [
+    "#dedbd5",
+    81
+   ],
+   [
+    "#714cb6",
+    50
+   ],
+   [
+    "#0c4243",
+    43
+   ],
+   [
+    "#f2f0eb",
+    31
+   ],
+   [
+    "#ffffff",
+    9
+   ],
+   [
+    "#d4c7ff",
+    1
+   ],
+   [
+    "#ffffff@0.13",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.20",
+    4
+   ],
+   [
+    "1px #ffffff@0.12",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #736e6e@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Super Sans VF\", system-ui, -apple-system",
+    3339
+   ]
+  ],
+  "sizes": [
+   [
+    "25px/360",
+    821
+   ],
+   [
+    "18px/440",
+    643
+   ],
+   [
+    "16px/360",
+    454
+   ],
+   [
+    "16px/440",
+    328
+   ],
+   [
+    "14px/360",
+    275
+   ],
+   [
+    "49px/360",
+    204
+   ],
+   [
+    "16px/500",
+    112
+   ],
+   [
+    "39px/360",
+    112
+   ],
+   [
+    "14px/440",
+    101
+   ],
+   [
+    "25px/600",
+    76
+   ],
+   [
+    "26px/360",
+    50
+   ],
+   [
+    "28px/440",
+    36
+   ],
+   [
+    "64px/440",
+    32
+   ],
+   [
+    "18.72px/600",
+    27
+   ],
+   [
+    "20px/440",
+    25
+   ],
+   [
+    "39px/600",
+    22
+   ],
+   [
+    "16px/600",
+    14
+   ],
+   [
+    "14px/500",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    22
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0.278431 0.270588 0.262745 / 0.04) 0px 0px 0px 1px, color(srgb 0.278431 0.270588 0.262745 / 0.06) 0px 4px 8px -2px, color(srgb 0.278431 0.270588 0.26",
+    3
+   ],
+   [
+    "color(srgb 0.45098 0.443137 0.427451 / 0.2) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "color(srgb 0.0784314 0.0784314 0.0745098 / 0.24) 0px 1px 2px 0px, rgb(53, 48, 136) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "color(srgb 0.0784314 0.0784314 0.0745098 / 0.08) 0px 1px 2px 0px",
+    1
+   ],
+   [
+    "color(srgb 0.45098 0.443137 0.427451 / 0.2) 0px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(212, 199, 255) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "900px",
+    63
+   ],
+   [
+    "825.6px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "32px/0px",
+   "16px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 67,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #736e6e@0.20"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Superpowers, everywhere you work",
+    "size": "64px",
+    "weight": "440",
+    "lh": "61.44px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 171
+   },
+   {
+    "tag": "h2",
+    "text": "Mail, Docs, and AI that works in every app and tab",
+    "size": "26px",
+    "weight": "360",
+    "lh": "33.8px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 318
+   },
+   {
+    "tag": "h2",
+    "text": "Get help from agents right where you work",
+    "size": "49px",
+    "weight": "360",
+    "lh": "58.8px",
+    "ls": "-1.3475px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 1593
+   },
+   {
+    "tag": "h3",
+    "text": "Perfect your writing with Grammarly",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 2837
+   },
+   {
+    "tag": "h3",
+    "text": "Put your inbox on autopilot with Email Assistant",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 2837
+   },
+   {
+    "tag": "h3",
+    "text": "Start every day fully briefed with Daily Briefs",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 2837
+   },
+   {
+    "tag": "h2",
+    "text": "“Go helps me stay in one tab and actually finish things. Before, I was",
+    "size": "39px",
+    "weight": "360",
+    "lh": "46.8px",
+    "ls": "-1.0725px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 3177
+   },
+   {
+    "tag": "h2",
+    "text": "Save 4+ hours every week on email and scheduling",
+    "size": "49px",
+    "weight": "360",
+    "lh": "58.8px",
+    "ls": "-1.3475px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 3692
+   },
+   {
+    "tag": "h3",
+    "text": "Emails write themselves. Get automatic drafts based on context from yo",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4644
+   },
+   {
+    "tag": "h3",
+    "text": "Avoid double booking and back-and-forth. Booking links always stay up-",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4197
+   },
+   {
+    "tag": "h3",
+    "text": "Focus on what matters most. Your inbox surfaces important messages and",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 4614
+   },
+   {
+    "tag": "h2",
+    "text": "Align your team with collaborative AI documents",
+    "size": "49px",
+    "weight": "360",
+    "lh": "58.8px",
+    "ls": "-1.3475px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 4977
+   },
+   {
+    "tag": "h2",
+    "text": "Designed for humans, built for enterprise",
+    "size": "49px",
+    "weight": "360",
+    "lh": "58.8px",
+    "ls": "-1.3475px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6320
+   },
+   {
+    "tag": "h2",
+    "text": "Make it your best workday yet",
+    "size": "49px",
+    "weight": "360",
+    "lh": "58.8px",
+    "ls": "-1.3475px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6838
+   },
+   {
+    "tag": "h3",
+    "text": "Builders of Superhuman Platform apps",
+    "size": "28px",
+    "weight": "440",
+    "lh": "32px",
+    "ls": "-0.63px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7105
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7057
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7057
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7057
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7057
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Go is the AI assistant that brings your agents into the tools you alre",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 1676
+   },
+   {
+    "tag": "p",
+    "text": "As you type, your agents underline what needs your attention. Mid-sent",
+    "size": "25px",
+    "weight": "360",
+    "lh": "30px",
+    "ls": "-0.6875px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2130
+   },
+   {
+    "tag": "p",
+    "text": "Tell Grammarly what edits you find useful, and it’ll only show you the",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "p",
+    "text": "From the team at Superhuman Mail. Auto-draft replies, clear out noise,",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "p",
+    "text": "Go pulls your deadlines, commitments, and meetings into one view so no",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "p",
+    "text": "Jonathan LinkeMarketing Manager, Digital Media, Enterprise Retail Comp",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 3341
+   },
+   {
+    "tag": "p",
+    "text": "Collaborate better and spend less time in your inbox with the most pro",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 3834
+   },
+   {
+    "tag": "p",
+    "text": "Superhuman Docs does way more than hold text. It’s your home base for ",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 5119
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Superhuman",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.12",
+    "radius": "12px",
+    "pad": "6px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "360",
+    "shadow": "color(srgb 0.0784314 0.0784314 0.0745098 / 0.24) 0px 1px 2px 0px, rgb(53, 48, 136) 0px 0px 0px 1px",
+    "y": 400
+   },
+   {
+    "text": "Try Go",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1751
+   },
+   {
+    "text": "Get Mail",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3909
+   },
+   {
+    "text": "Try Docs",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5221
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#d4c7ff",
+    "color": "#292827",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6564
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Superhuman: Docs, Mail, and AI That Work Everywhere",
+  "lang": "en",
+  "pageHeight": 10232,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#141412@0.65",
+    919
+   ],
+   [
+    "#292827",
+    821
+   ],
+   [
+    "#ffffff",
+    685
+   ],
+   [
+    "#ffffff@0.80",
+    522
+   ],
+   [
+    "#714cb6",
+    55
+   ],
+   [
+    "#d4c7ff",
+    21
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f5f2",
+    971
+   ],
+   [
+    "#421d24",
+    248
+   ],
+   [
+    "#dedbd5",
+    111
+   ],
+   [
+    "#281647",
+    110
+   ],
+   [
+    "#e8e0ff",
+    80
+   ],
+   [
+    "#f2f0eb",
+    75
+   ],
+   [
+    "#714cb6",
+    40
+   ],
+   [
+    "#0c4243",
+    38
+   ],
+   [
+    "#ffffff",
+    7
+   ],
+   [
+    "#d4c7ff",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.12",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #736e6e@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Super Sans VF\", system-ui, -apple-system",
+    3023
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/360",
+    821
+   ],
+   [
+    "18px/440",
+    704
+   ],
+   [
+    "16px/360",
+    414
+   ],
+   [
+    "16px/440",
+    328
+   ],
+   [
+    "32px/360",
+    204
+   ],
+   [
+    "16px/500",
+    112
+   ],
+   [
+    "28px/360",
+    112
+   ],
+   [
+    "14px/440",
+    101
+   ],
+   [
+    "20px/600",
+    76
+   ],
+   [
+    "14px/360",
+    38
+   ],
+   [
+    "32px/440",
+    32
+   ],
+   [
+    "18.72px/600",
+    27
+   ],
+   [
+    "28px/600",
+    22
+   ],
+   [
+    "14px/500",
+    18
+   ],
+   [
+    "16px/600",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    22
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0.278431 0.270588 0.262745 / 0.04) 0px 0px 0px 1px, color(srgb 0.278431 0.270588 0.262745 / 0.06) 0px 4px 8px -2px, color(srgb 0.278431 0.270588 0.26",
+    3
+   ],
+   [
+    "color(srgb 0.0784314 0.0784314 0.0745098 / 0.24) 0px 1px 2px 0px, rgb(53, 48, 136) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "color(srgb 0.0784314 0.0784314 0.0745098 / 0.08) 0px 1px 2px 0px",
+    1
+   ],
+   [
+    "color(srgb 0.45098 0.443137 0.427451 / 0.2) 0px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(212, 199, 255) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "32px/0px",
+   "16px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 67,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #736e6e@0.20"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Superpowers, everywhere you work",
+    "size": "32px",
+    "weight": "440",
+    "lh": "30.72px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 193
+   },
+   {
+    "tag": "h2",
+    "text": "Mail, Docs, and AI that works in every app and tab",
+    "size": "16px",
+    "weight": "360",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 270
+   },
+   {
+    "tag": "h2",
+    "text": "Get help from agents right where you work",
+    "size": "32px",
+    "weight": "360",
+    "lh": "38.4px",
+    "ls": "-0.88px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 1126
+   },
+   {
+    "tag": "h3",
+    "text": "Perfect your writing with Grammarly",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 2924
+   },
+   {
+    "tag": "h3",
+    "text": "Put your inbox on autopilot with Email Assistant",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 3218
+   },
+   {
+    "tag": "h3",
+    "text": "Start every day fully briefed with Daily Briefs",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 3512
+   },
+   {
+    "tag": "h2",
+    "text": "“Go helps me stay in one tab and actually finish things. Before, I was",
+    "size": "28px",
+    "weight": "360",
+    "lh": "33.6px",
+    "ls": "-0.77px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 3752
+   },
+   {
+    "tag": "h2",
+    "text": "Save 4+ hours every week on email and scheduling",
+    "size": "32px",
+    "weight": "360",
+    "lh": "38.4px",
+    "ls": "-0.88px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 4210
+   },
+   {
+    "tag": "h3",
+    "text": "Emails write themselves. Get automatic drafts based on context from yo",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4851
+   },
+   {
+    "tag": "h3",
+    "text": "Avoid double booking and back-and-forth. Booking links always stay up-",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5130
+   },
+   {
+    "tag": "h3",
+    "text": "Focus on what matters most. Your inbox surfaces important messages and",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 5550
+   },
+   {
+    "tag": "h2",
+    "text": "Align your team with collaborative AI documents",
+    "size": "32px",
+    "weight": "360",
+    "lh": "38.4px",
+    "ls": "-0.88px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#292827",
+    "transform": "none",
+    "y": 5807
+   },
+   {
+    "tag": "h2",
+    "text": "Designed for humans, built for enterprise",
+    "size": "32px",
+    "weight": "360",
+    "lh": "38.4px",
+    "ls": "-0.88px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7596
+   },
+   {
+    "tag": "h2",
+    "text": "Make it your best workday yet",
+    "size": "32px",
+    "weight": "360",
+    "lh": "38.4px",
+    "ls": "-0.88px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8229
+   },
+   {
+    "tag": "h3",
+    "text": "Builders of Superhuman Platform apps",
+    "size": "18px",
+    "weight": "440",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8493
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8597
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8950
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9582
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "18.72px",
+    "weight": "600",
+    "lh": "28.08px",
+    "ls": "normal",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9894
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Go is the AI assistant that brings your agents into the tools you alre",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 1226
+   },
+   {
+    "tag": "p",
+    "text": "As you type, your agents underline what needs your attention. Mid-sent",
+    "size": "20px",
+    "weight": "360",
+    "lh": "24px",
+    "ls": "-0.55px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1508
+   },
+   {
+    "tag": "p",
+    "text": "Tell Grammarly what edits you find useful, and it’ll only show you the",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 2980
+   },
+   {
+    "tag": "p",
+    "text": "From the team at Superhuman Mail. Auto-draft replies, clear out noise,",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 3274
+   },
+   {
+    "tag": "p",
+    "text": "Go pulls your deadlines, commitments, and meetings into one view so no",
+    "size": "16px",
+    "weight": "440",
+    "lh": "24px",
+    "ls": "-0.12px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 3568
+   },
+   {
+    "tag": "p",
+    "text": "Jonathan LinkeMarketing Manager, Digital Media, Enterprise Retail Comp",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 3944
+   },
+   {
+    "tag": "p",
+    "text": "Collaborate better and spend less time in your inbox with the most pro",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 4311
+   },
+   {
+    "tag": "p",
+    "text": "Superhuman Docs does way more than hold text. It’s your home base for ",
+    "size": "18px",
+    "weight": "440",
+    "lh": "27px",
+    "ls": "-0.135px",
+    "family": "\"Super Sans VF\", system-ui",
+    "color": "#141412@0.65",
+    "transform": "none",
+    "y": 5946
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Superhuman",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.12",
+    "radius": "12px",
+    "pad": "6px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "360",
+    "shadow": "color(srgb 0.0784314 0.0784314 0.0745098 / 0.24) 0px 1px 2px 0px, rgb(53, 48, 136) 0px 0px 0px 1px",
+    "y": 352
+   },
+   {
+    "text": "Try Go",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1355
+   },
+   {
+    "text": "Get Mail",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4440
+   },
+   {
+    "text": "Try Docs",
+    "bg": "#714cb6",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6129
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#d4c7ff",
+    "color": "#292827",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 20px",
+    "h": 52,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7826
+   }
+  ]
+ }
+}

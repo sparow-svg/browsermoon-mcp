@@ -1,0 +1,597 @@
+{
+ "url": "https://www.duolingo.com",
+ "slug": "duolingo",
+ "measuredAt": "2026-12-20T17:39:28.553Z",
+ "desktop": {
+  "title": "Duolingo - The world’s most popular way to learn",
+  "lang": "en",
+  "pageHeight": 7803,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#777777",
+    653
+   ],
+   [
+    "#4b4b4b",
+    53
+   ],
+   [
+    "#1cb0f6",
+    53
+   ],
+   [
+    "#58cc02",
+    38
+   ],
+   [
+    "#ffffff",
+    22
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    9
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    1
+   ],
+   [
+    "2px #e5e5e5",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "duolingo-sans, sans-serif",
+    781
+   ],
+   [
+    "feather, sans-serif",
+    38
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/700",
+    374
+   ],
+   [
+    "17px/400",
+    326
+   ],
+   [
+    "32px/700",
+    53
+   ],
+   [
+    "48px/700",
+    38
+   ],
+   [
+    "17px/700",
+    28
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "988px",
+    1
+   ],
+   [
+    "1090px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 900,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #3c3c3c"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The most fun way to learn languages, chess, and more!",
+    "size": "32px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#4b4b4b",
+    "transform": "none",
+    "y": 325
+   },
+   {
+    "tag": "h2",
+    "text": "free. fun. effective.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 1183
+   },
+   {
+    "tag": "h2",
+    "text": "backed by science",
+    "size": "48px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 1713
+   },
+   {
+    "tag": "h2",
+    "text": "stay motivated",
+    "size": "48px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 2243
+   },
+   {
+    "tag": "h2",
+    "text": "personalized learning",
+    "size": "48px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 2755
+   },
+   {
+    "tag": "h1",
+    "text": "learn anytime, anywhere",
+    "size": "64px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "-1.28px",
+    "family": "feather, sans-serif",
+    "color": "#042c60",
+    "transform": "none",
+    "y": 3352
+   },
+   {
+    "tag": "h2",
+    "text": "duolingo english test",
+    "size": "48px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 5635
+   },
+   {
+    "tag": "h1",
+    "text": "learn a language with duolingo",
+    "size": "64px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "-1.28px",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 6163
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Learning with Duolingo is fun, and research shows that it works! With ",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 1267
+   },
+   {
+    "tag": "p",
+    "text": "We use a combination of research-backed teaching methods and delightfu",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 1797
+   },
+   {
+    "tag": "p",
+    "text": "We make it easy to form a habit of language learning with game-like fe",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 2327
+   },
+   {
+    "tag": "p",
+    "text": "Combining the best of AI and language science, lessons are tailored to",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 2899
+   },
+   {
+    "tag": "p",
+    "text": "Our convenient, fast, and affordable English test integrates the lates",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 5719
+   }
+  ],
+  "btns": [
+   {
+    "text": "I ALREADY HAVE AN ACCOUNT",
+    "bg": null,
+    "color": "#1cb0f6",
+    "border": "2px null",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 50,
+    "size": "15px",
+    "weight": "700",
+    "shadow": null,
+    "y": 515
+   },
+   {
+    "text": "Certify your English",
+    "bg": null,
+    "color": "#1cb0f6",
+    "border": "2px null",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 50,
+    "size": "15px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5839
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Duolingo - The world’s most popular way to learn",
+  "lang": "en",
+  "pageHeight": 8888,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#777777",
+    326
+   ],
+   [
+    "#4b4b4b",
+    53
+   ],
+   [
+    "#1cb0f6",
+    53
+   ],
+   [
+    "#58cc02",
+    38
+   ],
+   [
+    "#ffffff",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    8
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "duolingo-sans, sans-serif",
+    443
+   ],
+   [
+    "feather, sans-serif",
+    38
+   ]
+  ],
+  "sizes": [
+   [
+    "17px/400",
+    326
+   ],
+   [
+    "32px/700",
+    53
+   ],
+   [
+    "36px/700",
+    38
+   ],
+   [
+    "15px/700",
+    36
+   ],
+   [
+    "17px/700",
+    28
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 844,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #3c3c3c"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The most fun way to learn languages, chess, and more!",
+    "size": "32px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#4b4b4b",
+    "transform": "none",
+    "y": 462
+   },
+   {
+    "tag": "h2",
+    "text": "free. fun. effective.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 940
+   },
+   {
+    "tag": "h2",
+    "text": "backed by science",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 1647
+   },
+   {
+    "tag": "h2",
+    "text": "stay motivated",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 2309
+   },
+   {
+    "tag": "h2",
+    "text": "personalized learning",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 2947
+   },
+   {
+    "tag": "h1",
+    "text": "learn anytime, anywhere",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "-0.72px",
+    "family": "feather, sans-serif",
+    "color": "#042c60",
+    "transform": "none",
+    "y": 3702
+   },
+   {
+    "tag": "h2",
+    "text": "duolingo english test",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 5489
+   },
+   {
+    "tag": "h1",
+    "text": "learn a language with duolingo",
+    "size": "36px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "-0.72px",
+    "family": "feather, sans-serif",
+    "color": "#58cc02",
+    "transform": "none",
+    "y": 6310
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Learning with Duolingo is fun, and research shows that it works! With ",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 1054
+   },
+   {
+    "tag": "p",
+    "text": "We use a combination of research-backed teaching methods and delightfu",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 1716
+   },
+   {
+    "tag": "p",
+    "text": "We make it easy to form a habit of language learning with game-like fe",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 2378
+   },
+   {
+    "tag": "p",
+    "text": "Combining the best of AI and language science, lessons are tailored to",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 3061
+   },
+   {
+    "tag": "p",
+    "text": "Our convenient, fast, and affordable English test integrates the lates",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "duolingo-sans, sans-serif",
+    "color": "#777777",
+    "transform": "none",
+    "y": 5603
+   }
+  ],
+  "btns": [
+   {
+    "text": "I ALREADY HAVE AN ACCOUNT",
+    "bg": null,
+    "color": "#1cb0f6",
+    "border": "2px null",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 50,
+    "size": "15px",
+    "weight": "700",
+    "shadow": null,
+    "y": 774
+   },
+   {
+    "text": "Certify your English",
+    "bg": null,
+    "color": "#1cb0f6",
+    "border": "2px null",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 50,
+    "size": "15px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5747
+   }
+  ]
+ }
+}

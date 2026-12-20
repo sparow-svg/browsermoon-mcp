@@ -1,0 +1,3726 @@
+{
+ "url": "https://wise.com",
+ "slug": "wise",
+ "measuredAt": "2026-12-20T17:32:40.576Z",
+ "desktop": {
+  "title": "Wise: The international account | Money without borders | Wise United States",
+  "lang": "en-US",
+  "pageHeight": 11246,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--color-content-primary",
+    "#0e0f0c"
+   ],
+   [
+    "--color-content-secondary",
+    "#454745"
+   ],
+   [
+    "--color-content-tertiary",
+    "#6a6c6a"
+   ],
+   [
+    "--color-content-accent",
+    "#0097c7"
+   ],
+   [
+    "--color-content-accent-hover",
+    "#0084b3"
+   ],
+   [
+    "--color-content-accent-active",
+    "#0077a5"
+   ],
+   [
+    "--color-content-positive",
+    "#008026"
+   ],
+   [
+    "--color-content-positive-hover",
+    "#006d13"
+   ],
+   [
+    "--color-content-positive-active",
+    "#006002"
+   ],
+   [
+    "--color-content-negative",
+    "#cf2929"
+   ],
+   [
+    "--color-content-negative-hover",
+    "#b80419"
+   ],
+   [
+    "--color-content-negative-active",
+    "#a7000d"
+   ],
+   [
+    "--color-content-warning",
+    "#9a6500"
+   ],
+   [
+    "--color-content-warning-hover",
+    "#855400"
+   ],
+   [
+    "--color-content-warning-active",
+    "#764700"
+   ],
+   [
+    "--color-interactive-accent",
+    "#9fe870"
+   ],
+   [
+    "--color-interactive-accent-hover",
+    "#80e142"
+   ],
+   [
+    "--color-interactive-accent-active",
+    "#65cf21"
+   ],
+   [
+    "--color-interactive-positive",
+    "#2ead4b"
+   ],
+   [
+    "--color-interactive-positive-hover",
+    "#069939"
+   ],
+   [
+    "--color-interactive-positive-active",
+    "#008b2b"
+   ],
+   [
+    "--color-interactive-negative",
+    "#e74848"
+   ],
+   [
+    "--color-interactive-negative-hover",
+    "#d03238"
+   ],
+   [
+    "--color-interactive-negative-active",
+    "#bf1e2c"
+   ],
+   [
+    "--color-interactive-warning",
+    "#df8700"
+   ],
+   [
+    "--color-interactive-warning-hover",
+    "#c97500"
+   ],
+   [
+    "--color-interactive-warning-active",
+    "#b86700"
+   ],
+   [
+    "--color-interactive-secondary",
+    "#868685"
+   ],
+   [
+    "--color-interactive-secondary-hover",
+    "#6c6c6b"
+   ],
+   [
+    "--color-interactive-secondary-active",
+    "#525251"
+   ],
+   [
+    "--color-background-screen",
+    "#ffffff"
+   ],
+   [
+    "--color-background-elevated",
+    "#ffffff"
+   ],
+   [
+    "--color-background-neutral",
+    "rgba(22,51,0,0.07843)"
+   ],
+   [
+    "--color-background-accent",
+    "rgba(56,200,255,0.10196)"
+   ],
+   [
+    "--color-background-positive",
+    "rgba(54,199,151,0.10196)"
+   ],
+   [
+    "--color-background-negative",
+    "rgba(255,135,135,0.10196)"
+   ],
+   [
+    "--color-background-warning",
+    "rgba(255,172,0,0.10196)"
+   ],
+   [
+    "--color-background-overlay",
+    "rgba(22,51,0,0.07843)"
+   ],
+   [
+    "--color-border-neutral",
+    "rgba(14,15,12,0.12157)"
+   ],
+   [
+    "--color-border-overlay",
+    "rgba(14,15,12,0.12157)"
+   ],
+   [
+    "--color-core-contrast",
+    "#000000"
+   ],
+   [
+    "--padding-x-small",
+    "8px"
+   ],
+   [
+    "--padding-small",
+    "16px"
+   ],
+   [
+    "--padding-medium",
+    "24px"
+   ],
+   [
+    "--padding-large",
+    "32px"
+   ],
+   [
+    "--radius-full",
+    "9999px"
+   ],
+   [
+    "--radius-small",
+    "10px"
+   ],
+   [
+    "--radius-medium",
+    "16px"
+   ],
+   [
+    "--radius-large",
+    "24px"
+   ],
+   [
+    "--radius-xlarge",
+    "32px"
+   ],
+   [
+    "--size-4",
+    "4px"
+   ],
+   [
+    "--size-5",
+    "5px"
+   ],
+   [
+    "--size-8",
+    "8px"
+   ],
+   [
+    "--size-10",
+    "10px"
+   ],
+   [
+    "--size-12",
+    "12px"
+   ],
+   [
+    "--size-14",
+    "14px"
+   ],
+   [
+    "--size-16",
+    "16px"
+   ],
+   [
+    "--size-24",
+    "24px"
+   ],
+   [
+    "--size-32",
+    "32px"
+   ],
+   [
+    "--size-40",
+    "40px"
+   ],
+   [
+    "--size-48",
+    "48px"
+   ],
+   [
+    "--size-52",
+    "52px"
+   ],
+   [
+    "--size-56",
+    "56px"
+   ],
+   [
+    "--size-60",
+    "60px"
+   ],
+   [
+    "--size-64",
+    "64px"
+   ],
+   [
+    "--size-72",
+    "72px"
+   ],
+   [
+    "--size-80",
+    "80px"
+   ],
+   [
+    "--size-88",
+    "88px"
+   ],
+   [
+    "--size-96",
+    "96px"
+   ],
+   [
+    "--size-104",
+    "104px"
+   ],
+   [
+    "--size-112",
+    "112px"
+   ],
+   [
+    "--size-120",
+    "120px"
+   ],
+   [
+    "--size-126",
+    "126px"
+   ],
+   [
+    "--size-128",
+    "128px"
+   ],
+   [
+    "--size-146",
+    "146px"
+   ],
+   [
+    "--size-154",
+    "154px"
+   ],
+   [
+    "--size-160",
+    "160px"
+   ],
+   [
+    "--size-x-small",
+    "24px"
+   ],
+   [
+    "--size-small",
+    "32px"
+   ],
+   [
+    "--size-medium",
+    "40px"
+   ],
+   [
+    "--size-large",
+    "48px"
+   ],
+   [
+    "--size-x-large",
+    "56px"
+   ],
+   [
+    "--size-2x-large",
+    "72px"
+   ],
+   [
+    "--space-content-horizontal",
+    "16px"
+   ],
+   [
+    "--space-small",
+    "16px"
+   ],
+   [
+    "--space-medium",
+    "32px"
+   ],
+   [
+    "--space-large",
+    "40px"
+   ],
+   [
+    "--space-x-large",
+    "56px"
+   ],
+   [
+    "--font-size-12",
+    "0.75rem"
+   ],
+   [
+    "--font-size-14",
+    "0.875rem"
+   ],
+   [
+    "--font-size-16",
+    "1rem"
+   ],
+   [
+    "--font-size-18",
+    "1.125rem"
+   ],
+   [
+    "--font-size-20",
+    "1.25rem"
+   ],
+   [
+    "--font-size-22",
+    "1.375rem"
+   ],
+   [
+    "--font-size-24",
+    "1.5rem"
+   ],
+   [
+    "--font-size-26",
+    "1.625rem"
+   ],
+   [
+    "--font-size-28",
+    "1.75rem"
+   ],
+   [
+    "--font-size-30",
+    "1.875rem"
+   ],
+   [
+    "--font-size-32",
+    "2rem"
+   ],
+   [
+    "--font-size-40",
+    "2.5rem"
+   ],
+   [
+    "--font-size-48",
+    "3rem"
+   ],
+   [
+    "--font-size-52",
+    "3.25rem"
+   ],
+   [
+    "--font-size-56",
+    "3.5rem"
+   ],
+   [
+    "--font-size-60",
+    "3.75rem"
+   ],
+   [
+    "--font-size-64",
+    "4rem"
+   ],
+   [
+    "--font-size-100",
+    "6.25rem"
+   ],
+   [
+    "--letter-spacing-xxs",
+    "0.005em"
+   ],
+   [
+    "--letter-spacing-xs",
+    "0.01em"
+   ],
+   [
+    "--letter-spacing-sm",
+    "0.0125em"
+   ],
+   [
+    "--letter-spacing-md",
+    "0.015em"
+   ],
+   [
+    "--letter-spacing-lg",
+    "0.02em"
+   ],
+   [
+    "--letter-spacing-xl",
+    "0.025em"
+   ],
+   [
+    "--letter-spacing-negative-xxs",
+    "-0.005em"
+   ],
+   [
+    "--letter-spacing-negative-xs",
+    "-0.01em"
+   ],
+   [
+    "--letter-spacing-negative-sm",
+    "-0.0125em"
+   ],
+   [
+    "--letter-spacing-negative-md",
+    "-0.015em"
+   ],
+   [
+    "--letter-spacing-negative-lg",
+    "-0.02em"
+   ],
+   [
+    "--letter-spacing-negative-xl",
+    "-0.025em"
+   ],
+   [
+    "--letter-spacing-negative-xxl",
+    "-0.03em"
+   ],
+   [
+    "--letter-spacing-negative-xxxl",
+    "-0.04em"
+   ],
+   [
+    "--letter-spacing-negative-xxxxl",
+    "-0.05em"
+   ],
+   [
+    "--line-height-18",
+    "1.125rem"
+   ],
+   [
+    "--line-height-20",
+    "1.25rem"
+   ],
+   [
+    "--line-height-22",
+    "1.375rem"
+   ],
+   [
+    "--line-height-24",
+    "1.5rem"
+   ],
+   [
+    "--line-height-28",
+    "1.75rem"
+   ],
+   [
+    "--line-height-30",
+    "1.875rem"
+   ],
+   [
+    "--line-height-32",
+    "2rem"
+   ],
+   [
+    "--line-height-34",
+    "2.125rem"
+   ],
+   [
+    "--line-height-36",
+    "2.25rem"
+   ],
+   [
+    "--line-height-42",
+    "2.625rem"
+   ],
+   [
+    "--line-height-48",
+    "3rem"
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-heavy",
+    "800"
+   ],
+   [
+    "--font-weight-black",
+    "900"
+   ],
+   [
+    "--font-family-regular",
+    "Inter,Helvetica,Arial,sans-serif"
+   ],
+   [
+    "--font-family-display",
+    "\"Wise Sans\",Inter,sans-serif"
+   ],
+   [
+    "--wds-font-family-display-number",
+    "\"Wise Sans\",Inter,sans-serif"
+   ],
+   [
+    "--wds-font-weight-display-large",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-large",
+    "4rem"
+   ],
+   [
+    "--wds-font-weight-display-medium",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-medium",
+    "3.25rem"
+   ],
+   [
+    "--wds-font-weight-display-small",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-small",
+    "2.5rem"
+   ],
+   [
+    "--wds-font-weight-display-number-small",
+    "600"
+   ],
+   [
+    "--wds-font-size-display-number-small",
+    "2.5rem"
+   ],
+   [
+    "--wds-letter-spacing-display-number-small",
+    "-0.022em"
+   ],
+   [
+    "--wds-font-weight-display-number-medium",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-number-medium",
+    "3.25rem"
+   ],
+   [
+    "--wds-font-weight-display-number-large",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-number-large",
+    "6.25rem"
+   ],
+   [
+    "--wds-font-weight-title-screen",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-screen",
+    "1.875rem"
+   ],
+   [
+    "--wds-letter-spacing-title-screen",
+    "-0.021em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-screen",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-section",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-section",
+    "1.625rem"
+   ],
+   [
+    "--wds-letter-spacing-title-section",
+    "-0.02em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-section",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-subsection",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-subsection",
+    "1.375rem"
+   ],
+   [
+    "--wds-letter-spacing-title-subsection",
+    "-0.018em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-subsection",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-body",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-body",
+    "1.125rem"
+   ],
+   [
+    "--wds-letter-spacing-title-body",
+    "-0.014em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-body",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-group",
+    "500"
+   ],
+   [
+    "--wds-font-size-title-group",
+    "0.875rem"
+   ],
+   [
+    "--wds-letter-spacing-title-group",
+    "-0.018em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-group",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-body-large-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-body-large-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-body-large",
+    "1rem"
+   ],
+   [
+    "--wds-letter-spacing-body-large",
+    "-0.011em"
+   ],
+   [
+    "--wds-paragraph-spacing-body-large",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-body-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-body-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-body",
+    "0.875rem"
+   ],
+   [
+    "--wds-letter-spacing-body",
+    "-0.006em"
+   ],
+   [
+    "--wds-paragraph-spacing-body",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-nav-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-nav-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-nav",
+    "0.75rem"
+   ],
+   [
+    "--base-font-size",
+    "16px"
+   ],
+   [
+    "--input-group-addon-padding",
+    "12px 16px"
+   ],
+   [
+    "--btn-padding",
+    "calc(12px - 1px) 24px"
+   ],
+   [
+    "--btn-xs-padding",
+    "calc(2px - 1px) 8px"
+   ],
+   [
+    "--btn-sm-padding",
+    "calc(4px - 1px) 16px"
+   ],
+   [
+    "--btn-lg-padding",
+    "calc(20px - 1px) 24px"
+   ],
+   [
+    "--input-padding",
+    "12px 16px"
+   ],
+   [
+    "--input-padding-small",
+    "4px 12px"
+   ],
+   [
+    "--input-padding-large",
+    "12px 16px"
+   ],
+   [
+    "--input-group-addon-sm-padding",
+    "4px 12px"
+   ],
+   [
+    "--input-group-addon-lg-padding",
+    "12px 16px"
+   ],
+   [
+    "--dropdown-link-padding",
+    "12px 16px"
+   ],
+   [
+    "--btn-radius-base",
+    "9999px"
+   ],
+   [
+    "--btn-sm-radius-base",
+    "9999px"
+   ],
+   [
+    "--btn-lg-radius-base",
+    "9999px"
+   ],
+   [
+    "--ring-outline-width",
+    "2px"
+   ],
+   [
+    "--ring-outline-offset",
+    "2px"
+   ],
+   [
+    "--ring-outline-color",
+    "#163300"
+   ],
+   [
+    "--coin-colour",
+    "#1c3108"
+   ],
+   [
+    "--coin-size",
+    "4.5rem"
+   ],
+   [
+    "--navigation-mobile-tertiary-height",
+    "66px"
+   ],
+   [
+    "--navigation-mobile-item-height",
+    "48px"
+   ],
+   [
+    "--navigation-container",
+    "1440px"
+   ],
+   [
+    "--navigation-mobile-horizontal-space",
+    "clamp(2rem,calc(1.88462rem + 0.51282vw),2.5rem)"
+   ],
+   [
+    "--navigation-mobile-dialog-margin",
+    "clamp(1rem,calc(0.94231rem + 0.25641vw),1.25rem)"
+   ],
+   [
+    "--color-background-neutral-solid",
+    "#edeeec"
+   ],
+   [
+    "--navigation-box-shadow",
+    "0px 4px 16px rgba(0,0,0,0.16)"
+   ],
+   [
+    "--navigation-color-background-interactive-hover",
+    "rgba(211,242,192,0.4)"
+   ],
+   [
+    "--navigation-desktop-primary-height",
+    "76px"
+   ],
+   [
+    "--navigation-desktop-secondary-height",
+    "58px"
+   ],
+   [
+    "--navigation-desktop-primary-button-height",
+    "32px"
+   ],
+   [
+    "--navigation-desktop-primary-vertical-padding",
+    "22px"
+   ]
+  ],
+  "text": [
+   [
+    "#454745",
+    3436
+   ],
+   [
+    "#163300",
+    2577
+   ],
+   [
+    "#0e0f0c",
+    1459
+   ],
+   [
+    "#9fe870",
+    757
+   ],
+   [
+    "#cf2929",
+    66
+   ],
+   [
+    "#054d28",
+    35
+   ],
+   [
+    "#ffffff",
+    27
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2521
+   ],
+   [
+    "#9fe870",
+    1147
+   ],
+   [
+    "#163300@0.08",
+    482
+   ],
+   [
+    "#163300",
+    88
+   ],
+   [
+    "#3e3b07@0.07",
+    6
+   ],
+   [
+    "#e0f7f7",
+    1
+   ],
+   [
+    "#e2f6d5",
+    1
+   ],
+   [
+    "#163300@0.20",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #0e0f0c@0.12",
+    6
+   ],
+   [
+    "1px #163300@0.12",
+    3
+   ],
+   [
+    "1px #868685",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #9fe870",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, Vazirmatn, \"Noto Sans SC\"",
+    8075
+   ],
+   [
+    "\"Wise Sans\", Inter, Rubik",
+    251
+   ],
+   [
+    "Inter, sans-serif, helvetica",
+    28
+   ],
+   [
+    "\"Wise Sans\", Inter, sans-serif",
+    3
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3165
+   ],
+   [
+    "16px/600",
+    1602
+   ],
+   [
+    "18px/400",
+    1066
+   ],
+   [
+    "20px/600",
+    944
+   ],
+   [
+    "20px/400",
+    578
+   ],
+   [
+    "14px/400",
+    340
+   ],
+   [
+    "14px/600",
+    196
+   ],
+   [
+    "18px/600",
+    98
+   ],
+   [
+    "58px/800",
+    87
+   ],
+   [
+    "40px/800",
+    84
+   ],
+   [
+    "88.5px/800",
+    80
+   ],
+   [
+    "24.5px/600",
+    58
+   ],
+   [
+    "44.75px/600",
+    28
+   ],
+   [
+    "300px/400",
+    28
+   ],
+   [
+    "52px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    95
+   ],
+   [
+    "2px",
+    73
+   ],
+   [
+    "50%",
+    58
+   ],
+   [
+    "18.7693px",
+    32
+   ],
+   [
+    "28.1539px",
+    12
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "37.5385px",
+    6
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px",
+    12
+   ],
+   [
+    "rgba(22, 51, 0, 0.12) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 6px 20px 0px",
+    1
+   ],
+   [
+    "rgb(134, 134, 133) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(14, 15, 12, 0.12) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    24
+   ],
+   [
+    "604px",
+    5
+   ],
+   [
+    "1092px",
+    2
+   ],
+   [
+    "816px",
+    1
+   ]
+  ],
+  "sections": [
+   "56.3076px/56.3076px",
+   "0px/0px",
+   "0px/0px",
+   "56.3076px/56.3076px",
+   "0px/0px",
+   "0px/0px",
+   "56.3076px/0px",
+   "56.3076px/56.3076px",
+   "0px/0px",
+   "56.3076px/56.3076px",
+   "56.3076px/56.3076px"
+  ],
+  "nav": {
+   "h": 76,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #163300"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The fast way to send money abroad",
+    "size": "88.5px",
+    "weight": "800",
+    "lh": "77.4375px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#163300",
+    "transform": "none",
+    "y": 170
+   },
+   {
+    "tag": "h3",
+    "text": "Send securely to 140+ countries",
+    "size": "40px",
+    "weight": "800",
+    "lh": "34px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 597
+   },
+   {
+    "tag": "h2",
+    "text": "100% transparent pricing",
+    "size": "58px",
+    "weight": "800",
+    "lh": "54.404px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 2690
+   },
+   {
+    "tag": "h2",
+    "text": "Make your money do more",
+    "size": "58px",
+    "weight": "800",
+    "lh": "54.404px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 3811
+   },
+   {
+    "tag": "h3",
+    "text": "Receive money fast",
+    "size": "24.5px",
+    "weight": "600",
+    "lh": "30.1595px",
+    "ls": "-0.3675px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4343
+   },
+   {
+    "tag": "h3",
+    "text": "Save on spending abroad",
+    "size": "24.5px",
+    "weight": "600",
+    "lh": "30.1595px",
+    "ls": "-0.3675px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4343
+   },
+   {
+    "tag": "h3",
+    "text": "Receive interest*",
+    "size": "24.5px",
+    "weight": "600",
+    "lh": "30.1595px",
+    "ls": "-0.3675px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4343
+   },
+   {
+    "tag": "h2",
+    "text": "Safe at every step",
+    "size": "58px",
+    "weight": "800",
+    "lh": "54.404px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4879
+   },
+   {
+    "tag": "h3",
+    "text": "Federally regulated",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5094
+   },
+   {
+    "tag": "h3",
+    "text": "Safeguarded funds",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5217
+   },
+   {
+    "tag": "h3",
+    "text": "Specialized anti-fraud tech",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5340
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent everywhere",
+    "size": "88.5px",
+    "weight": "800",
+    "lh": "77.4375px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5741
+   },
+   {
+    "tag": "h2",
+    "text": "See the stories of people worldwide choosing Wise.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5914
+   },
+   {
+    "tag": "h4",
+    "text": "\"It is so quick. It took only 16 seconds to send money to India from U",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h4",
+    "text": "\"I have been using Wise for over 5 years to transfer funds monthly fro",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h4",
+    "text": "\"Fast and reliable as usual. I used Wise to transfer money from USA to",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h4",
+    "text": "\"Much lower cost than with regular bank transfers, and also faster and",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h4",
+    "text": "\"Easy transfer processes to family across continents (USA, PH) with ve",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h4",
+    "text": "\"Exchange rates are very competitive and moving money from USA to UK i",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 5818
+   },
+   {
+    "tag": "h2",
+    "text": "Built for business too",
+    "size": "58px",
+    "weight": "800",
+    "lh": "54.404px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 6570
+   },
+   {
+    "tag": "h2",
+    "text": "Take Wise everywhere you go",
+    "size": "88.5px",
+    "weight": "800",
+    "lh": "77.4375px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 7457
+   },
+   {
+    "tag": "h2",
+    "text": "Wise works nearly everywhere",
+    "size": "44.75px",
+    "weight": "600",
+    "lh": "48.1063px",
+    "ls": "-1.3425px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 8173
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "18px",
+    "weight": "600",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 9907
+   },
+   {
+    "tag": "h2",
+    "text": "Wise Personal",
+    "size": "18px",
+    "weight": "600",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 10140
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "18px",
+    "weight": "600",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 9907
+   },
+   {
+    "tag": "h2",
+    "text": "Company and team",
+    "size": "18px",
+    "weight": "600",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 9907
+   },
+   {
+    "tag": "h2",
+    "text": "Help",
+    "size": "18px",
+    "weight": "600",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 10409
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The international account for sending, spending and converting money l",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, Vazirmatn",
+    "color": "#163300",
+    "transform": "none",
+    "y": 394
+   },
+   {
+    "tag": "p",
+    "text": "The only account your start-up or scale-up needs to thrive internation",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, Vazirmatn",
+    "color": "#163300",
+    "transform": "none",
+    "y": 394
+   },
+   {
+    "tag": "p",
+    "text": "Where banks, financial institutions and enterprises can plug into our ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, Vazirmatn",
+    "color": "#163300",
+    "transform": "none",
+    "y": 394
+   },
+   {
+    "tag": "p",
+    "text": "Send money to family and friends. Make transfers with more certainty. ",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#163300",
+    "transform": "none",
+    "y": 343
+   },
+   {
+    "tag": "p",
+    "text": "Banks and other providers inflate the mid-market exchange rate to hide",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 2763
+   },
+   {
+    "tag": "p",
+    "text": "* The save up to amount is the difference between other providers' tot",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "-0.084px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 3676
+   },
+   {
+    "tag": "p",
+    "text": "Spend, receive and manage money internationally, as easily as you do a",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 3938
+   },
+   {
+    "tag": "p",
+    "text": "Get paid easily in other currencies with global account details.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.992px",
+    "ls": "0.18px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 4392
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#163300",
+    "color": "#9fe870",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 22
+   },
+   {
+    "text": "Sign up",
+    "bg": "#163300",
+    "color": "#9fe870",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 465
+   },
+   {
+    "text": "Change",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "5px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 723
+   },
+   {
+    "text": "USDUSD",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 897
+   },
+   {
+    "text": "EUREUR",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1046
+   },
+   {
+    "text": "Send money",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1304
+   },
+   {
+    "text": "View popular destinations",
+    "bg": null,
+    "color": "#163300",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1368
+   },
+   {
+    "text": "Send money now",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2884
+   },
+   {
+    "text": "USD",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 16px",
+    "h": 72,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3028
+   },
+   {
+    "text": "EUR",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 16px",
+    "h": 72,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3028
+   },
+   {
+    "text": "Get Wise",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4027
+   },
+   {
+    "text": "Explore getting paid",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4569
+   },
+   {
+    "text": "Learn about Wise cards",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4569
+   },
+   {
+    "text": "See our interest feature",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4569
+   },
+   {
+    "text": "See our security",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5481
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6156
+   },
+   {
+    "text": "Try demo",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6819
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Wise: The international account | Money without borders | Wise United States",
+  "lang": "en-US",
+  "pageHeight": 13980,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--color-content-primary",
+    "#0e0f0c"
+   ],
+   [
+    "--color-content-secondary",
+    "#454745"
+   ],
+   [
+    "--color-content-tertiary",
+    "#6a6c6a"
+   ],
+   [
+    "--color-content-accent",
+    "#0097c7"
+   ],
+   [
+    "--color-content-accent-hover",
+    "#0084b3"
+   ],
+   [
+    "--color-content-accent-active",
+    "#0077a5"
+   ],
+   [
+    "--color-content-positive",
+    "#008026"
+   ],
+   [
+    "--color-content-positive-hover",
+    "#006d13"
+   ],
+   [
+    "--color-content-positive-active",
+    "#006002"
+   ],
+   [
+    "--color-content-negative",
+    "#cf2929"
+   ],
+   [
+    "--color-content-negative-hover",
+    "#b80419"
+   ],
+   [
+    "--color-content-negative-active",
+    "#a7000d"
+   ],
+   [
+    "--color-content-warning",
+    "#9a6500"
+   ],
+   [
+    "--color-content-warning-hover",
+    "#855400"
+   ],
+   [
+    "--color-content-warning-active",
+    "#764700"
+   ],
+   [
+    "--color-interactive-accent",
+    "#9fe870"
+   ],
+   [
+    "--color-interactive-accent-hover",
+    "#80e142"
+   ],
+   [
+    "--color-interactive-accent-active",
+    "#65cf21"
+   ],
+   [
+    "--color-interactive-positive",
+    "#2ead4b"
+   ],
+   [
+    "--color-interactive-positive-hover",
+    "#069939"
+   ],
+   [
+    "--color-interactive-positive-active",
+    "#008b2b"
+   ],
+   [
+    "--color-interactive-negative",
+    "#e74848"
+   ],
+   [
+    "--color-interactive-negative-hover",
+    "#d03238"
+   ],
+   [
+    "--color-interactive-negative-active",
+    "#bf1e2c"
+   ],
+   [
+    "--color-interactive-warning",
+    "#df8700"
+   ],
+   [
+    "--color-interactive-warning-hover",
+    "#c97500"
+   ],
+   [
+    "--color-interactive-warning-active",
+    "#b86700"
+   ],
+   [
+    "--color-interactive-secondary",
+    "#868685"
+   ],
+   [
+    "--color-interactive-secondary-hover",
+    "#6c6c6b"
+   ],
+   [
+    "--color-interactive-secondary-active",
+    "#525251"
+   ],
+   [
+    "--color-background-screen",
+    "#ffffff"
+   ],
+   [
+    "--color-background-elevated",
+    "#ffffff"
+   ],
+   [
+    "--color-background-neutral",
+    "rgba(22,51,0,0.07843)"
+   ],
+   [
+    "--color-background-accent",
+    "rgba(56,200,255,0.10196)"
+   ],
+   [
+    "--color-background-positive",
+    "rgba(54,199,151,0.10196)"
+   ],
+   [
+    "--color-background-negative",
+    "rgba(255,135,135,0.10196)"
+   ],
+   [
+    "--color-background-warning",
+    "rgba(255,172,0,0.10196)"
+   ],
+   [
+    "--color-background-overlay",
+    "rgba(22,51,0,0.07843)"
+   ],
+   [
+    "--color-border-neutral",
+    "rgba(14,15,12,0.12157)"
+   ],
+   [
+    "--color-border-overlay",
+    "rgba(14,15,12,0.12157)"
+   ],
+   [
+    "--color-core-contrast",
+    "#000000"
+   ],
+   [
+    "--padding-x-small",
+    "8px"
+   ],
+   [
+    "--padding-small",
+    "16px"
+   ],
+   [
+    "--padding-medium",
+    "24px"
+   ],
+   [
+    "--padding-large",
+    "32px"
+   ],
+   [
+    "--radius-full",
+    "9999px"
+   ],
+   [
+    "--radius-small",
+    "10px"
+   ],
+   [
+    "--radius-medium",
+    "16px"
+   ],
+   [
+    "--radius-large",
+    "24px"
+   ],
+   [
+    "--radius-xlarge",
+    "32px"
+   ],
+   [
+    "--size-4",
+    "4px"
+   ],
+   [
+    "--size-5",
+    "5px"
+   ],
+   [
+    "--size-8",
+    "8px"
+   ],
+   [
+    "--size-10",
+    "10px"
+   ],
+   [
+    "--size-12",
+    "12px"
+   ],
+   [
+    "--size-14",
+    "14px"
+   ],
+   [
+    "--size-16",
+    "16px"
+   ],
+   [
+    "--size-24",
+    "24px"
+   ],
+   [
+    "--size-32",
+    "32px"
+   ],
+   [
+    "--size-40",
+    "40px"
+   ],
+   [
+    "--size-48",
+    "48px"
+   ],
+   [
+    "--size-52",
+    "52px"
+   ],
+   [
+    "--size-56",
+    "56px"
+   ],
+   [
+    "--size-60",
+    "60px"
+   ],
+   [
+    "--size-64",
+    "64px"
+   ],
+   [
+    "--size-72",
+    "72px"
+   ],
+   [
+    "--size-80",
+    "80px"
+   ],
+   [
+    "--size-88",
+    "88px"
+   ],
+   [
+    "--size-96",
+    "96px"
+   ],
+   [
+    "--size-104",
+    "104px"
+   ],
+   [
+    "--size-112",
+    "112px"
+   ],
+   [
+    "--size-120",
+    "120px"
+   ],
+   [
+    "--size-126",
+    "126px"
+   ],
+   [
+    "--size-128",
+    "128px"
+   ],
+   [
+    "--size-146",
+    "146px"
+   ],
+   [
+    "--size-154",
+    "154px"
+   ],
+   [
+    "--size-160",
+    "160px"
+   ],
+   [
+    "--size-x-small",
+    "24px"
+   ],
+   [
+    "--size-small",
+    "32px"
+   ],
+   [
+    "--size-medium",
+    "40px"
+   ],
+   [
+    "--size-large",
+    "48px"
+   ],
+   [
+    "--size-x-large",
+    "56px"
+   ],
+   [
+    "--size-2x-large",
+    "72px"
+   ],
+   [
+    "--space-content-horizontal",
+    "16px"
+   ],
+   [
+    "--space-small",
+    "16px"
+   ],
+   [
+    "--space-medium",
+    "32px"
+   ],
+   [
+    "--space-large",
+    "40px"
+   ],
+   [
+    "--space-x-large",
+    "56px"
+   ],
+   [
+    "--font-size-12",
+    "0.75rem"
+   ],
+   [
+    "--font-size-14",
+    "0.875rem"
+   ],
+   [
+    "--font-size-16",
+    "1rem"
+   ],
+   [
+    "--font-size-18",
+    "1.125rem"
+   ],
+   [
+    "--font-size-20",
+    "1.25rem"
+   ],
+   [
+    "--font-size-22",
+    "1.375rem"
+   ],
+   [
+    "--font-size-24",
+    "1.5rem"
+   ],
+   [
+    "--font-size-26",
+    "1.625rem"
+   ],
+   [
+    "--font-size-28",
+    "1.75rem"
+   ],
+   [
+    "--font-size-30",
+    "1.875rem"
+   ],
+   [
+    "--font-size-32",
+    "2rem"
+   ],
+   [
+    "--font-size-40",
+    "2.5rem"
+   ],
+   [
+    "--font-size-48",
+    "3rem"
+   ],
+   [
+    "--font-size-52",
+    "3.25rem"
+   ],
+   [
+    "--font-size-56",
+    "3.5rem"
+   ],
+   [
+    "--font-size-60",
+    "3.75rem"
+   ],
+   [
+    "--font-size-64",
+    "4rem"
+   ],
+   [
+    "--font-size-100",
+    "6.25rem"
+   ],
+   [
+    "--letter-spacing-xxs",
+    "0.005em"
+   ],
+   [
+    "--letter-spacing-xs",
+    "0.01em"
+   ],
+   [
+    "--letter-spacing-sm",
+    "0.0125em"
+   ],
+   [
+    "--letter-spacing-md",
+    "0.015em"
+   ],
+   [
+    "--letter-spacing-lg",
+    "0.02em"
+   ],
+   [
+    "--letter-spacing-xl",
+    "0.025em"
+   ],
+   [
+    "--letter-spacing-negative-xxs",
+    "-0.005em"
+   ],
+   [
+    "--letter-spacing-negative-xs",
+    "-0.01em"
+   ],
+   [
+    "--letter-spacing-negative-sm",
+    "-0.0125em"
+   ],
+   [
+    "--letter-spacing-negative-md",
+    "-0.015em"
+   ],
+   [
+    "--letter-spacing-negative-lg",
+    "-0.02em"
+   ],
+   [
+    "--letter-spacing-negative-xl",
+    "-0.025em"
+   ],
+   [
+    "--letter-spacing-negative-xxl",
+    "-0.03em"
+   ],
+   [
+    "--letter-spacing-negative-xxxl",
+    "-0.04em"
+   ],
+   [
+    "--letter-spacing-negative-xxxxl",
+    "-0.05em"
+   ],
+   [
+    "--line-height-18",
+    "1.125rem"
+   ],
+   [
+    "--line-height-20",
+    "1.25rem"
+   ],
+   [
+    "--line-height-22",
+    "1.375rem"
+   ],
+   [
+    "--line-height-24",
+    "1.5rem"
+   ],
+   [
+    "--line-height-28",
+    "1.75rem"
+   ],
+   [
+    "--line-height-30",
+    "1.875rem"
+   ],
+   [
+    "--line-height-32",
+    "2rem"
+   ],
+   [
+    "--line-height-34",
+    "2.125rem"
+   ],
+   [
+    "--line-height-36",
+    "2.25rem"
+   ],
+   [
+    "--line-height-42",
+    "2.625rem"
+   ],
+   [
+    "--line-height-48",
+    "3rem"
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-heavy",
+    "800"
+   ],
+   [
+    "--font-weight-black",
+    "900"
+   ],
+   [
+    "--font-family-regular",
+    "Inter,Helvetica,Arial,sans-serif"
+   ],
+   [
+    "--font-family-display",
+    "\"Wise Sans\",Inter,sans-serif"
+   ],
+   [
+    "--wds-font-family-display-number",
+    "\"Wise Sans\",Inter,sans-serif"
+   ],
+   [
+    "--wds-font-weight-display-large",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-large",
+    "4rem"
+   ],
+   [
+    "--wds-font-weight-display-medium",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-medium",
+    "3.25rem"
+   ],
+   [
+    "--wds-font-weight-display-small",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-small",
+    "2.5rem"
+   ],
+   [
+    "--wds-font-weight-display-number-small",
+    "600"
+   ],
+   [
+    "--wds-font-size-display-number-small",
+    "2.5rem"
+   ],
+   [
+    "--wds-letter-spacing-display-number-small",
+    "-0.022em"
+   ],
+   [
+    "--wds-font-weight-display-number-medium",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-number-medium",
+    "3.25rem"
+   ],
+   [
+    "--wds-font-weight-display-number-large",
+    "800"
+   ],
+   [
+    "--wds-font-size-display-number-large",
+    "6.25rem"
+   ],
+   [
+    "--wds-font-weight-title-screen",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-screen",
+    "1.875rem"
+   ],
+   [
+    "--wds-letter-spacing-title-screen",
+    "-0.021em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-screen",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-section",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-section",
+    "1.625rem"
+   ],
+   [
+    "--wds-letter-spacing-title-section",
+    "-0.02em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-section",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-subsection",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-subsection",
+    "1.375rem"
+   ],
+   [
+    "--wds-letter-spacing-title-subsection",
+    "-0.018em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-subsection",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-body",
+    "600"
+   ],
+   [
+    "--wds-font-size-title-body",
+    "1.125rem"
+   ],
+   [
+    "--wds-letter-spacing-title-body",
+    "-0.014em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-body",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-title-group",
+    "500"
+   ],
+   [
+    "--wds-font-size-title-group",
+    "0.875rem"
+   ],
+   [
+    "--wds-letter-spacing-title-group",
+    "-0.018em"
+   ],
+   [
+    "--wds-paragraph-spacing-title-group",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-body-large-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-body-large-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-body-large",
+    "1rem"
+   ],
+   [
+    "--wds-letter-spacing-body-large",
+    "-0.011em"
+   ],
+   [
+    "--wds-paragraph-spacing-body-large",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-body-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-body-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-body",
+    "0.875rem"
+   ],
+   [
+    "--wds-letter-spacing-body",
+    "-0.006em"
+   ],
+   [
+    "--wds-paragraph-spacing-body",
+    "0.5rem"
+   ],
+   [
+    "--wds-font-weight-nav-regular",
+    "400"
+   ],
+   [
+    "--wds-font-weight-nav-bold",
+    "600"
+   ],
+   [
+    "--wds-font-size-nav",
+    "0.75rem"
+   ],
+   [
+    "--base-font-size",
+    "16px"
+   ],
+   [
+    "--input-group-addon-padding",
+    "12px 16px"
+   ],
+   [
+    "--btn-padding",
+    "calc(12px - 1px) 24px"
+   ],
+   [
+    "--btn-xs-padding",
+    "calc(2px - 1px) 8px"
+   ],
+   [
+    "--btn-sm-padding",
+    "calc(4px - 1px) 16px"
+   ],
+   [
+    "--btn-lg-padding",
+    "calc(20px - 1px) 24px"
+   ],
+   [
+    "--input-padding",
+    "12px 16px"
+   ],
+   [
+    "--input-padding-small",
+    "4px 12px"
+   ],
+   [
+    "--input-padding-large",
+    "12px 16px"
+   ],
+   [
+    "--input-group-addon-sm-padding",
+    "4px 12px"
+   ],
+   [
+    "--input-group-addon-lg-padding",
+    "12px 16px"
+   ],
+   [
+    "--dropdown-link-padding",
+    "12px 16px"
+   ],
+   [
+    "--btn-radius-base",
+    "9999px"
+   ],
+   [
+    "--btn-sm-radius-base",
+    "9999px"
+   ],
+   [
+    "--btn-lg-radius-base",
+    "9999px"
+   ],
+   [
+    "--ring-outline-width",
+    "2px"
+   ],
+   [
+    "--ring-outline-offset",
+    "2px"
+   ],
+   [
+    "--ring-outline-color",
+    "#163300"
+   ],
+   [
+    "--coin-colour",
+    "#1c3108"
+   ],
+   [
+    "--coin-size",
+    "4.5rem"
+   ],
+   [
+    "--navigation-mobile-tertiary-height",
+    "66px"
+   ],
+   [
+    "--navigation-mobile-item-height",
+    "48px"
+   ],
+   [
+    "--navigation-container",
+    "1440px"
+   ],
+   [
+    "--navigation-mobile-horizontal-space",
+    "clamp(2rem,calc(1.88462rem + 0.51282vw),2.5rem)"
+   ],
+   [
+    "--navigation-mobile-dialog-margin",
+    "clamp(1rem,calc(0.94231rem + 0.25641vw),1.25rem)"
+   ],
+   [
+    "--color-background-neutral-solid",
+    "#edeeec"
+   ],
+   [
+    "--navigation-box-shadow",
+    "0px 4px 16px rgba(0,0,0,0.16)"
+   ],
+   [
+    "--navigation-color-background-interactive-hover",
+    "rgba(211,242,192,0.4)"
+   ],
+   [
+    "--navigation-desktop-primary-height",
+    "76px"
+   ],
+   [
+    "--navigation-desktop-secondary-height",
+    "58px"
+   ],
+   [
+    "--navigation-desktop-primary-button-height",
+    "32px"
+   ],
+   [
+    "--navigation-desktop-primary-vertical-padding",
+    "22px"
+   ]
+  ],
+  "text": [
+   [
+    "#454745",
+    3420
+   ],
+   [
+    "#0e0f0c",
+    1459
+   ],
+   [
+    "#163300",
+    1280
+   ],
+   [
+    "#9fe870",
+    757
+   ],
+   [
+    "#ffffff",
+    27
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2750
+   ],
+   [
+    "#9fe870",
+    1135
+   ],
+   [
+    "#163300@0.08",
+    583
+   ],
+   [
+    "#163300",
+    153
+   ],
+   [
+    "#3e3b07@0.07",
+    16
+   ],
+   [
+    "#e0f7f7",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #0e0f0c@0.12",
+    5
+   ],
+   [
+    "1px #868685",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #9fe870",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, Vazirmatn, \"Noto Sans SC\"",
+    6699
+   ],
+   [
+    "\"Wise Sans\", Inter, Rubik",
+    213
+   ],
+   [
+    "Inter, sans-serif, helvetica",
+    28
+   ],
+   [
+    "\"Wise Sans\", Inter, sans-serif",
+    3
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    3121
+   ],
+   [
+    "15.2727px/400",
+    1066
+   ],
+   [
+    "17.2727px/600",
+    877
+   ],
+   [
+    "17.2727px/400",
+    578
+   ],
+   [
+    "14px/600",
+    429
+   ],
+   [
+    "16px/600",
+    383
+   ],
+   [
+    "40.9092px/800",
+    87
+   ],
+   [
+    "44.9092px/800",
+    80
+   ],
+   [
+    "15.2727px/600",
+    61
+   ],
+   [
+    "19.2727px/600",
+    58
+   ],
+   [
+    "18px/600",
+    55
+   ],
+   [
+    "16px/400",
+    37
+   ],
+   [
+    "40px/800",
+    31
+   ],
+   [
+    "34.4545px/600",
+    28
+   ],
+   [
+    "300px/400",
+    28
+   ],
+   [
+    "24px/800",
+    10
+   ],
+   [
+    "20px/600",
+    6
+   ],
+   [
+    "33.2727px/800",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    72
+   ],
+   [
+    "2px",
+    56
+   ],
+   [
+    "50%",
+    26
+   ],
+   [
+    "24.1154px",
+    12
+   ],
+   [
+    "32.1539px",
+    6
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 6px 20px 0px",
+    1
+   ],
+   [
+    "rgb(134, 134, 133) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(14, 15, 12, 0.12) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    13
+   ],
+   [
+    "1092px",
+    2
+   ],
+   [
+    "604px",
+    1
+   ]
+  ],
+  "sections": [
+   "48.2307px/48.2307px",
+   "0px/0px",
+   "0px/0px",
+   "48.2307px/48.2307px",
+   "0px/0px",
+   "0px/0px",
+   "48.2307px/0px",
+   "48.2307px/48.2307px",
+   "0px/0px",
+   "48.2307px/48.2307px",
+   "48.2307px/48.2307px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #163300"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The fast way to send money abroad",
+    "size": "44.9092px",
+    "weight": "800",
+    "lh": "39.5201px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#163300",
+    "transform": "none",
+    "y": 147
+   },
+   {
+    "tag": "h3",
+    "text": "Send securely to 140+ countries",
+    "size": "40px",
+    "weight": "800",
+    "lh": "34px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 526
+   },
+   {
+    "tag": "h2",
+    "text": "100% transparent pricing",
+    "size": "40.9092px",
+    "weight": "800",
+    "lh": "35.591px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 2593
+   },
+   {
+    "tag": "h2",
+    "text": "Make your money do more",
+    "size": "40.9092px",
+    "weight": "800",
+    "lh": "35.591px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 3843
+   },
+   {
+    "tag": "h3",
+    "text": "Receive money fast",
+    "size": "19.2727px",
+    "weight": "600",
+    "lh": "26.9817px",
+    "ls": "-0.192727px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4295
+   },
+   {
+    "tag": "h3",
+    "text": "Save on spending abroad",
+    "size": "19.2727px",
+    "weight": "600",
+    "lh": "26.9817px",
+    "ls": "-0.192727px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 4786
+   },
+   {
+    "tag": "h3",
+    "text": "Receive interest*",
+    "size": "19.2727px",
+    "weight": "600",
+    "lh": "26.9817px",
+    "ls": "-0.192727px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5278
+   },
+   {
+    "tag": "h2",
+    "text": "Safe at every step",
+    "size": "40.9092px",
+    "weight": "800",
+    "lh": "35.591px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5736
+   },
+   {
+    "tag": "h3",
+    "text": "Federally regulated",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 5937
+   },
+   {
+    "tag": "h3",
+    "text": "Safeguarded funds",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 6044
+   },
+   {
+    "tag": "h3",
+    "text": "Specialized anti-fraud tech",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 6175
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent everywhere",
+    "size": "44.9092px",
+    "weight": "800",
+    "lh": "39.5201px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 6990
+   },
+   {
+    "tag": "h2",
+    "text": "See the stories of people worldwide choosing Wise.",
+    "size": "17.2727px",
+    "weight": "400",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 7086
+   },
+   {
+    "tag": "h4",
+    "text": "\"It is so quick. It took only 16 seconds to send money to India from U",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h4",
+    "text": "\"I have been using Wise for over 5 years to transfer funds monthly fro",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h4",
+    "text": "\"Fast and reliable as usual. I used Wise to transfer money from USA to",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h4",
+    "text": "\"Much lower cost than with regular bank transfers, and also faster and",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h4",
+    "text": "\"Easy transfer processes to family across continents (USA, PH) with ve",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h4",
+    "text": "\"Exchange rates are very competitive and moving money from USA to UK i",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#9fe870",
+    "transform": "none",
+    "y": 7360
+   },
+   {
+    "tag": "h2",
+    "text": "Built for business too",
+    "size": "40.9092px",
+    "weight": "800",
+    "lh": "35.591px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 7789
+   },
+   {
+    "tag": "h2",
+    "text": "Take Wise everywhere you go",
+    "size": "44.9092px",
+    "weight": "800",
+    "lh": "39.5201px",
+    "ls": "normal",
+    "family": "\"Wise Sans\", Inter",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 8842
+   },
+   {
+    "tag": "h2",
+    "text": "Wise works nearly everywhere",
+    "size": "34.4545px",
+    "weight": "600",
+    "lh": "38.1756px",
+    "ls": "-1.03364px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 9234
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "15.2727px",
+    "weight": "600",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 11423
+   },
+   {
+    "tag": "h2",
+    "text": "Wise Personal",
+    "size": "15.2727px",
+    "weight": "600",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 11627
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "15.2727px",
+    "weight": "600",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 11948
+   },
+   {
+    "tag": "h2",
+    "text": "Company and team",
+    "size": "15.2727px",
+    "weight": "600",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 12308
+   },
+   {
+    "tag": "h2",
+    "text": "Help",
+    "size": "15.2727px",
+    "weight": "600",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#0e0f0c",
+    "transform": "none",
+    "y": 12745
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Send money to family and friends. Make transfers with more certainty. ",
+    "size": "17.2727px",
+    "weight": "600",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#163300",
+    "transform": "none",
+    "y": 282
+   },
+   {
+    "tag": "p",
+    "text": "Banks and other providers inflate the mid-market exchange rate to hide",
+    "size": "17.2727px",
+    "weight": "400",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 2681
+   },
+   {
+    "tag": "p",
+    "text": "* The save up to amount is the difference between other providers' tot",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "-0.084px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 3681
+   },
+   {
+    "tag": "p",
+    "text": "Spend, receive and manage money internationally, as easily as you do a",
+    "size": "17.2727px",
+    "weight": "400",
+    "lh": "24.9417px",
+    "ls": "-0.0863633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 3930
+   },
+   {
+    "tag": "p",
+    "text": "Get paid easily in other currencies with global account details.",
+    "size": "15.2727px",
+    "weight": "400",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 4338
+   },
+   {
+    "tag": "p",
+    "text": "Pay and withdraw cash worldwide without any hidden fees or markups.",
+    "size": "15.2727px",
+    "weight": "400",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 4829
+   },
+   {
+    "tag": "p",
+    "text": "Opt in and get passthrough FDIC insurance up to $250,000 through our P",
+    "size": "15.2727px",
+    "weight": "400",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 5321
+   },
+   {
+    "tag": "p",
+    "text": "*Basic Interest is not available to residents of New York and Alaska a",
+    "size": "15.2727px",
+    "weight": "400",
+    "lh": "22.909px",
+    "ls": "-0.0763633px",
+    "family": "Inter, Vazirmatn",
+    "color": "#454745",
+    "transform": "none",
+    "y": 5594
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#163300",
+    "color": "#9fe870",
+    "border": null,
+    "radius": "9999px",
+    "pad": "5px 12px",
+    "h": 32,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Sign up",
+    "bg": "#163300",
+    "color": "#9fe870",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 414
+   },
+   {
+    "text": "Change",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "5px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 652
+   },
+   {
+    "text": "USDUSD",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 802
+   },
+   {
+    "text": "EUREUR",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 971
+   },
+   {
+    "text": "Send money",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1250
+   },
+   {
+    "text": "View popular destinations",
+    "bg": null,
+    "color": "#163300",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1314
+   },
+   {
+    "text": "Send money now",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2837
+   },
+   {
+    "text": "USD",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 16px",
+    "h": 72,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3065
+   },
+   {
+    "text": "EUR",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "8px 16px",
+    "h": 72,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3065
+   },
+   {
+    "text": "Get Wise",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4008
+   },
+   {
+    "text": "Explore getting paid",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4476
+   },
+   {
+    "text": "Learn about Wise cards",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4967
+   },
+   {
+    "text": "See our interest feature",
+    "bg": "#3e3b07@0.07",
+    "color": "#0e0f0c",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5482
+   },
+   {
+    "text": "See our security",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6321
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "View on Trustpilot",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7621
+   },
+   {
+    "text": "Try demo",
+    "bg": "#9fe870",
+    "color": "#163300",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8008
+   }
+  ]
+ }
+}

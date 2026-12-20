@@ -1,0 +1,3677 @@
+{
+ "url": "https://resend.com",
+ "slug": "resend",
+ "measuredAt": "2026-12-20T17:33:52.599Z",
+ "desktop": {
+  "title": "Resend · Email for developers",
+  "lang": "en",
+  "pageHeight": 13385,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--black-a1",
+    "#0000000d"
+   ],
+   [
+    "--black-a2",
+    "#0000001a"
+   ],
+   [
+    "--black-a3",
+    "#00000026"
+   ],
+   [
+    "--black-a4",
+    "#0003"
+   ],
+   [
+    "--black-a5",
+    "#0000004d"
+   ],
+   [
+    "--black-a6",
+    "#0006"
+   ],
+   [
+    "--black-a7",
+    "#00000080"
+   ],
+   [
+    "--black-a8",
+    "#0009"
+   ],
+   [
+    "--black-a9",
+    "#000000b3"
+   ],
+   [
+    "--black-a10",
+    "#000c"
+   ],
+   [
+    "--black-a11",
+    "#000000e6"
+   ],
+   [
+    "--black-a12",
+    "#000000f2"
+   ],
+   [
+    "--mauve-a1",
+    "#0000"
+   ],
+   [
+    "--mauve-a2",
+    "#f5f4f609"
+   ],
+   [
+    "--mauve-a3",
+    "#ebeaf814"
+   ],
+   [
+    "--mauve-a4",
+    "#eee5f81d"
+   ],
+   [
+    "--mauve-a5",
+    "#efe6fe25"
+   ],
+   [
+    "--mauve-a6",
+    "#f1e6fd30"
+   ],
+   [
+    "--mauve-a7",
+    "#eee9ff40"
+   ],
+   [
+    "--mauve-a8",
+    "#eee7ff5d"
+   ],
+   [
+    "--mauve-a9",
+    "#eae6fd6e"
+   ],
+   [
+    "--mauve-a10",
+    "#ece9fd7c"
+   ],
+   [
+    "--mauve-a11",
+    "#f5f1ffb7"
+   ],
+   [
+    "--mauve-a12",
+    "#fdfdffef"
+   ],
+   [
+    "--slate-a1",
+    "#0000"
+   ],
+   [
+    "--slate-a2",
+    "#d8f4f609"
+   ],
+   [
+    "--slate-a3",
+    "#ddeaf814"
+   ],
+   [
+    "--slate-a4",
+    "#d3edf81d"
+   ],
+   [
+    "--slate-a5",
+    "#d9edfe25"
+   ],
+   [
+    "--slate-a6",
+    "#d6ebfd30"
+   ],
+   [
+    "--slate-a7",
+    "#d9edff40"
+   ],
+   [
+    "--slate-a8",
+    "#d9edff5d"
+   ],
+   [
+    "--slate-a9",
+    "#dfebfd6d"
+   ],
+   [
+    "--slate-a10",
+    "#e5edfd7b"
+   ],
+   [
+    "--slate-a11",
+    "#f1f7feb5"
+   ],
+   [
+    "--slate-a12",
+    "#fcfdffef"
+   ],
+   [
+    "--sand-a1",
+    "#0000"
+   ],
+   [
+    "--sand-a2",
+    "#f4f4f309"
+   ],
+   [
+    "--sand-a3",
+    "#f6f6f513"
+   ],
+   [
+    "--sand-a4",
+    "#fefef31b"
+   ],
+   [
+    "--sand-a5",
+    "#fbfbeb23"
+   ],
+   [
+    "--sand-a6",
+    "#fffaed2d"
+   ],
+   [
+    "--sand-a7",
+    "#fffbed3c"
+   ],
+   [
+    "--sand-a8",
+    "#fff9eb57"
+   ],
+   [
+    "--sand-a9",
+    "#fffae965"
+   ],
+   [
+    "--sand-a10",
+    "#fffdee73"
+   ],
+   [
+    "--sand-a11",
+    "#fffcf4b0"
+   ],
+   [
+    "--sand-a12",
+    "#fffffded"
+   ],
+   [
+    "--violet-a1",
+    "#4422ff0f"
+   ],
+   [
+    "--violet-a2",
+    "#853ff916"
+   ],
+   [
+    "--violet-a3",
+    "#8354fe36"
+   ],
+   [
+    "--violet-a4",
+    "#7d51fd50"
+   ],
+   [
+    "--violet-a5",
+    "#845ffd5f"
+   ],
+   [
+    "--violet-a6",
+    "#8f6cfd6d"
+   ],
+   [
+    "--violet-a7",
+    "#9879ff83"
+   ],
+   [
+    "--violet-a8",
+    "#977dfea8"
+   ],
+   [
+    "--violet-a9",
+    "#8668ffcc"
+   ],
+   [
+    "--violet-a10",
+    "#9176fed7"
+   ],
+   [
+    "--violet-a11",
+    "#baa7ff"
+   ],
+   [
+    "--violet-a12",
+    "#e3defffe"
+   ],
+   [
+    "--red-a1",
+    "#f4121209"
+   ],
+   [
+    "--red-a2",
+    "#f22f3e11"
+   ],
+   [
+    "--red-a3",
+    "#ff173f2d"
+   ],
+   [
+    "--red-a4",
+    "#fe0a3b44"
+   ],
+   [
+    "--red-a5",
+    "#ff204756"
+   ],
+   [
+    "--red-a6",
+    "#ff3e5668"
+   ],
+   [
+    "--red-a7",
+    "#ff536184"
+   ],
+   [
+    "--red-a8",
+    "#ff5d61b0"
+   ],
+   [
+    "--red-a9",
+    "#fe4e54e4"
+   ],
+   [
+    "--red-a10",
+    "#ff6465eb"
+   ],
+   [
+    "--red-a11",
+    "#ff9592"
+   ],
+   [
+    "--red-a12",
+    "#ffd1d9"
+   ],
+   [
+    "--amber-a1",
+    "#e63c0006"
+   ],
+   [
+    "--amber-a2",
+    "#fd9b000d"
+   ],
+   [
+    "--amber-a3",
+    "#fa820022"
+   ],
+   [
+    "--amber-a4",
+    "#fc820032"
+   ],
+   [
+    "--amber-a5",
+    "#fd8b0041"
+   ],
+   [
+    "--amber-a6",
+    "#fd9b0051"
+   ],
+   [
+    "--amber-a7",
+    "#ffab2567"
+   ],
+   [
+    "--amber-a8",
+    "#ffae3587"
+   ],
+   [
+    "--amber-a9",
+    "#ffc53d"
+   ],
+   [
+    "--amber-a10",
+    "#ffd60a"
+   ],
+   [
+    "--amber-a11",
+    "#ffca16"
+   ],
+   [
+    "--amber-a12",
+    "#ffe7b3"
+   ],
+   [
+    "--blue-a1",
+    "#004df211"
+   ],
+   [
+    "--blue-a2",
+    "#1166fb18"
+   ],
+   [
+    "--blue-a3",
+    "#0077ff3a"
+   ],
+   [
+    "--blue-a4",
+    "#0075ff57"
+   ],
+   [
+    "--blue-a5",
+    "#0081fd6b"
+   ],
+   [
+    "--blue-a6",
+    "#0f89fd7f"
+   ],
+   [
+    "--blue-a7",
+    "#2a91fe98"
+   ],
+   [
+    "--blue-a8",
+    "#3094feb9"
+   ],
+   [
+    "--blue-a9",
+    "#0090ff"
+   ],
+   [
+    "--blue-a10",
+    "#3b9eff"
+   ],
+   [
+    "--blue-a11",
+    "#70b8ff"
+   ],
+   [
+    "--blue-a12",
+    "#c2e6ff"
+   ],
+   [
+    "--orange-a1",
+    "#ec360007"
+   ],
+   [
+    "--orange-a2",
+    "#fe6d000e"
+   ],
+   [
+    "--orange-a3",
+    "#fb6a0025"
+   ],
+   [
+    "--orange-a4",
+    "#ff590039"
+   ],
+   [
+    "--orange-a5",
+    "#ff61004a"
+   ],
+   [
+    "--orange-a6",
+    "#fd75045c"
+   ],
+   [
+    "--orange-a7",
+    "#ff832c75"
+   ],
+   [
+    "--orange-a8",
+    "#fe84389d"
+   ],
+   [
+    "--orange-a9",
+    "#fe6d15f7"
+   ],
+   [
+    "--orange-a10",
+    "#ff801f"
+   ],
+   [
+    "--orange-a11",
+    "#ffa057"
+   ],
+   [
+    "--orange-a12",
+    "#ffe0c2"
+   ],
+   [
+    "--cyan-a1",
+    "#0091f70a"
+   ],
+   [
+    "--cyan-a2",
+    "#02a7f211"
+   ],
+   [
+    "--cyan-a3",
+    "#00befd28"
+   ],
+   [
+    "--cyan-a4",
+    "#00baff3b"
+   ],
+   [
+    "--cyan-a5",
+    "#00befd4d"
+   ],
+   [
+    "--cyan-a6",
+    "#00c7fd5e"
+   ],
+   [
+    "--cyan-a7",
+    "#14cdff75"
+   ],
+   [
+    "--cyan-a8",
+    "#11cfff95"
+   ],
+   [
+    "--cyan-a9",
+    "#00cfffc3"
+   ],
+   [
+    "--cyan-a10",
+    "#28d6ffcd"
+   ],
+   [
+    "--cyan-a11",
+    "#52e1fee5"
+   ],
+   [
+    "--cyan-a12",
+    "#bbf3fef7"
+   ],
+   [
+    "--teal-a1",
+    "#00deab05"
+   ],
+   [
+    "--teal-a2",
+    "#12fbe60c"
+   ],
+   [
+    "--teal-a3",
+    "#00ffe61e"
+   ],
+   [
+    "--teal-a4",
+    "#00ffe92d"
+   ],
+   [
+    "--teal-a5",
+    "#00ffea3b"
+   ],
+   [
+    "--teal-a6",
+    "#1cffe84b"
+   ],
+   [
+    "--teal-a7",
+    "#2efde85f"
+   ],
+   [
+    "--teal-a8",
+    "#32ffe775"
+   ],
+   [
+    "--teal-a9",
+    "#13ffe49f"
+   ],
+   [
+    "--teal-a10",
+    "#0dffe0ae"
+   ],
+   [
+    "--teal-a11",
+    "#0afed5d6"
+   ],
+   [
+    "--teal-a12",
+    "#b8ffebef"
+   ],
+   [
+    "--grass-a1",
+    "#00de1205"
+   ],
+   [
+    "--grass-a2",
+    "#5ef7780a"
+   ],
+   [
+    "--grass-a3",
+    "#70fe8c1b"
+   ],
+   [
+    "--grass-a4",
+    "#57ff802c"
+   ],
+   [
+    "--grass-a5",
+    "#68ff8b3b"
+   ],
+   [
+    "--grass-a6",
+    "#71ff8f4b"
+   ],
+   [
+    "--grass-a7",
+    "#77fd925d"
+   ],
+   [
+    "--grass-a8",
+    "#77fd9070"
+   ],
+   [
+    "--grass-a9",
+    "#65ff82a1"
+   ],
+   [
+    "--grass-a10",
+    "#72ff8dae"
+   ],
+   [
+    "--grass-a11",
+    "#89ff9fcd"
+   ],
+   [
+    "--grass-a12",
+    "#ceffceef"
+   ],
+   [
+    "--lime-a1",
+    "#11bb0003"
+   ],
+   [
+    "--lime-a2",
+    "#78f7000a"
+   ],
+   [
+    "--lime-a3",
+    "#9bfd4c1a"
+   ],
+   [
+    "--lime-a4",
+    "#a7fe5c29"
+   ],
+   [
+    "--lime-a5",
+    "#affe6537"
+   ],
+   [
+    "--lime-a6",
+    "#b2fe6d46"
+   ],
+   [
+    "--lime-a7",
+    "#b6ff6f57"
+   ],
+   [
+    "--lime-a8",
+    "#b6fd6d6c"
+   ],
+   [
+    "--lime-a9",
+    "#caff69ed"
+   ],
+   [
+    "--lime-a10",
+    "#d4ff70"
+   ],
+   [
+    "--lime-a11",
+    "#d1fe77e4"
+   ],
+   [
+    "--lime-a12",
+    "#e9febff7"
+   ],
+   [
+    "--yellow-a1",
+    "#d1510004"
+   ],
+   [
+    "--yellow-a2",
+    "#f9b4000b"
+   ],
+   [
+    "--yellow-a3",
+    "#ffaa001e"
+   ],
+   [
+    "--yellow-a4",
+    "#fdb70028"
+   ],
+   [
+    "--yellow-a5",
+    "#febb0036"
+   ],
+   [
+    "--yellow-a6",
+    "#fec40046"
+   ],
+   [
+    "--yellow-a7",
+    "#fdcb225c"
+   ],
+   [
+    "--yellow-a8",
+    "#fdca327b"
+   ],
+   [
+    "--yellow-a9",
+    "#ffe629"
+   ],
+   [
+    "--yellow-a10",
+    "#ffff57"
+   ],
+   [
+    "--yellow-a11",
+    "#fee949f5"
+   ],
+   [
+    "--yellow-a12",
+    "#fef6baf6"
+   ],
+   [
+    "--iris-a1",
+    "#3636fe0e"
+   ],
+   [
+    "--iris-a2",
+    "#564bf916"
+   ],
+   [
+    "--iris-a3",
+    "#525bff3b"
+   ],
+   [
+    "--iris-a4",
+    "#4d58ff5a"
+   ],
+   [
+    "--iris-a5",
+    "#5b62fd6b"
+   ],
+   [
+    "--iris-a6",
+    "#6d6ffd7a"
+   ],
+   [
+    "--iris-a7",
+    "#7777fe8e"
+   ],
+   [
+    "--iris-a8",
+    "#7b7afeac"
+   ],
+   [
+    "--iris-a9",
+    "#6a6afed4"
+   ],
+   [
+    "--iris-a10",
+    "#7d79ffdc"
+   ],
+   [
+    "--iris-a11",
+    "#b1a9ff"
+   ],
+   [
+    "--iris-a12",
+    "#e1e0fffe"
+   ],
+   [
+    "--plum-a1",
+    "#f112f108"
+   ],
+   [
+    "--plum-a2",
+    "#f22ff211"
+   ],
+   [
+    "--plum-a3",
+    "#fd4cfd27"
+   ],
+   [
+    "--plum-a4",
+    "#f646ff3a"
+   ],
+   [
+    "--plum-a5",
+    "#f455ff48"
+   ],
+   [
+    "--plum-a6",
+    "#f66dff56"
+   ],
+   [
+    "--plum-a7",
+    "#f07cfd70"
+   ],
+   [
+    "--plum-a8",
+    "#ee84ff95"
+   ],
+   [
+    "--plum-a9",
+    "#e961feb6"
+   ],
+   [
+    "--plum-a10",
+    "#ed70ffc0"
+   ],
+   [
+    "--plum-a11",
+    "#f19cfef3"
+   ],
+   [
+    "--plum-a12",
+    "#feddfef4"
+   ],
+   [
+    "--crimson-a1",
+    "#f4126709"
+   ],
+   [
+    "--crimson-a2",
+    "#f22f7a11"
+   ],
+   [
+    "--crimson-a3",
+    "#fe2a8b2a"
+   ],
+   [
+    "--crimson-a4",
+    "#fd158741"
+   ],
+   [
+    "--crimson-a5",
+    "#fd278f51"
+   ],
+   [
+    "--crimson-a6",
+    "#fe459763"
+   ],
+   [
+    "--crimson-a7",
+    "#fd559b7f"
+   ],
+   [
+    "--crimson-a8",
+    "#fe5b9bab"
+   ],
+   [
+    "--crimson-a9",
+    "#fe418de8"
+   ],
+   [
+    "--crimson-a10",
+    "#ff5693ed"
+   ],
+   [
+    "--crimson-a11",
+    "#ff92ad"
+   ],
+   [
+    "--crimson-a12",
+    "#ffd5eafd"
+   ],
+   [
+    "--bronze-a1",
+    "#d1110004"
+   ],
+   [
+    "--bronze-a2",
+    "#fbbc910c"
+   ],
+   [
+    "--bronze-a3",
+    "#faceb817"
+   ],
+   [
+    "--bronze-a4",
+    "#facdb622"
+   ],
+   [
+    "--bronze-a5",
+    "#ffd2c12d"
+   ],
+   [
+    "--bronze-a6",
+    "#ffd1c03c"
+   ],
+   [
+    "--bronze-a7",
+    "#fdd0c04f"
+   ],
+   [
+    "--bronze-a8",
+    "#ffd6c565"
+   ],
+   [
+    "--bronze-a9",
+    "#fec7b09b"
+   ],
+   [
+    "--bronze-a10",
+    "#fecab5a9"
+   ],
+   [
+    "--bronze-a11",
+    "#ffd7c6d1"
+   ],
+   [
+    "--bronze-a12",
+    "#fff1e9ec"
+   ],
+   [
+    "--bg-base",
+    "#000"
+   ],
+   [
+    "--bg-brand",
+    "#fff"
+   ],
+   [
+    "--bg-brand-hover",
+    "#f0f0f0"
+   ],
+   [
+    "--bg-overlay",
+    "#000000f2"
+   ]
+  ],
+  "text": [
+   [
+    "#a1a4a5",
+    9225
+   ],
+   [
+    "#f0f0f0",
+    1143
+   ],
+   [
+    "#f1f7fe@0.71",
+    761
+   ],
+   [
+    "#fcfdff@0.94",
+    605
+   ],
+   [
+    "#ebeced",
+    544
+   ],
+   [
+    "#ababab",
+    523
+   ],
+   [
+    "#ffffff",
+    313
+   ],
+   [
+    "#e5edfd@0.48",
+    304
+   ],
+   [
+    "#6c6c6c",
+    294
+   ],
+   [
+    "#434a4d",
+    174
+   ],
+   [
+    "#a1fcea",
+    108
+   ],
+   [
+    "#a0a0a0",
+    44
+   ],
+   [
+    "#46fea5@0.83",
+    36
+   ],
+   [
+    "#ffffff@0.70",
+    26
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1141
+   ],
+   [
+    "#ffffff",
+    21
+   ],
+   [
+    "#d6ebfd@0.19",
+    5
+   ],
+   [
+    "#ffffff@0.05",
+    2
+   ],
+   [
+    "#18191c@0.88",
+    1
+   ],
+   [
+    "#22ff99@0.12",
+    0
+   ],
+   [
+    "#d9edfe@0.14",
+    0
+   ],
+   [
+    "#0077ff@0.23",
+    0
+   ],
+   [
+    "#00a3ff",
+    0
+   ],
+   [
+    "#ff173f@0.18",
+    0
+   ],
+   [
+    "#8354fe@0.21",
+    0
+   ],
+   [
+    "#fa8200@0.13",
+    0
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    76
+   ],
+   [
+    "1px #d6ebfd@0.19",
+    67
+   ],
+   [
+    "1px #d9edfe@0.14",
+    31
+   ],
+   [
+    "4px null",
+    30
+   ],
+   [
+    "1px #ffffff@0.20",
+    6
+   ],
+   [
+    "2px #ffffff@0.05",
+    5
+   ],
+   [
+    "1px #212629",
+    3
+   ],
+   [
+    "1px #ffffff@0.05",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Inter Website\", ui-sans-serif, system-ui",
+    11174
+   ],
+   [
+    "\"Commit Mono Website\", ui-monospace, SFMono-Regular",
+    2182
+   ],
+   [
+    "aBCFavorit, ui-sans-serif, system-ui",
+    588
+   ],
+   [
+    "Helvetica",
+    218
+   ],
+   [
+    "domaine, ui-sans-serif, system-ui",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    9773
+   ],
+   [
+    "12px/400",
+    1599
+   ],
+   [
+    "18px/400",
+    1321
+   ],
+   [
+    "16px/400",
+    503
+   ],
+   [
+    "20px/400",
+    278
+   ],
+   [
+    "56px/400",
+    232
+   ],
+   [
+    "24px/500",
+    132
+   ],
+   [
+    "16px/600",
+    100
+   ],
+   [
+    "12px/500",
+    92
+   ],
+   [
+    "14px/500",
+    59
+   ],
+   [
+    "76.8px/400",
+    34
+   ],
+   [
+    "14px/600",
+    28
+   ],
+   [
+    "96px/400",
+    20
+   ],
+   [
+    "12px/600",
+    19
+   ],
+   [
+    "24px/400",
+    18
+   ],
+   [
+    "24px/700",
+    4
+   ],
+   [
+    "14px/700",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    189
+   ],
+   [
+    "16px",
+    64
+   ],
+   [
+    "6px",
+    59
+   ],
+   [
+    "8px",
+    43
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "12px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(24, 25, 28, 0.88) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0",
+    60
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 8px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    5
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    13
+   ],
+   [
+    "1024px",
+    2
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/32px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/0px"
+  ],
+  "nav": {
+   "h": 58,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f0f0f0"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Email fordevelopers",
+    "size": "96px",
+    "weight": "400",
+    "lh": "96px",
+    "ls": "-0.96px",
+    "family": "domaine, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 295
+   },
+   {
+    "tag": "h2",
+    "text": "Integrate this weekend",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 1887
+   },
+   {
+    "tag": "h2",
+    "text": "First-class developer experience",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 2997
+   },
+   {
+    "tag": "h2",
+    "text": "Test mode",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 3626
+   },
+   {
+    "tag": "h2",
+    "text": "Modular webhooks",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 3626
+   },
+   {
+    "tag": "h2",
+    "text": "Full email control through MCP",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 3963
+   },
+   {
+    "tag": "h2",
+    "text": "Write using a delightful editor",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 5175
+   },
+   {
+    "tag": "h2",
+    "text": "Go beyond editing",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 6347
+   },
+   {
+    "tag": "h2",
+    "text": "Contact management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 6909
+   },
+   {
+    "tag": "h2",
+    "text": "Broadcast analytics",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 6909
+   },
+   {
+    "tag": "h2",
+    "text": "Develop emails using React",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 7432
+   },
+   {
+    "tag": "h2",
+    "text": "Welcome to ACME, user!",
+    "size": "24px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "Helvetica",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 7946
+   },
+   {
+    "tag": "h2",
+    "text": "Reach humans, not spam folders",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 8614
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive blocklist tracking",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 8837
+   },
+   {
+    "tag": "h3",
+    "text": "Faster time to inbox",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 8837
+   },
+   {
+    "tag": "h3",
+    "text": "Build confidence with BIMI",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 8837
+   },
+   {
+    "tag": "h3",
+    "text": "Managed dedicated IPs",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9052
+   },
+   {
+    "tag": "h3",
+    "text": "Dynamic suppression list",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9052
+   },
+   {
+    "tag": "h3",
+    "text": "IP and domain monitoring",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9052
+   },
+   {
+    "tag": "h3",
+    "text": "Verify DNS records",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9267
+   },
+   {
+    "tag": "h3",
+    "text": "Battle-tested infrastructure",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9267
+   },
+   {
+    "tag": "h3",
+    "text": "Prevent spoofing with DMARC",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9267
+   },
+   {
+    "tag": "h2",
+    "text": "Everything in your control",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 10372
+   },
+   {
+    "tag": "h3",
+    "text": "Intuitive analytics",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10598
+   },
+   {
+    "tag": "h3",
+    "text": "Full visibility",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10598
+   },
+   {
+    "tag": "h3",
+    "text": "Domain authentication",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10598
+   },
+   {
+    "tag": "h2",
+    "text": "Beyond expectations",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 11538
+   },
+   {
+    "tag": "h2",
+    "text": "Email reimagined.Available today.",
+    "size": "76.8px",
+    "weight": "400",
+    "lh": "76.8px",
+    "ls": "-0.768px",
+    "family": "domaine, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 12223
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The best way to reach humans instead of spam folders. Deliver transact",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 507
+   },
+   {
+    "tag": "p",
+    "text": "Companies of all sizes trust Resend to deliver their most important em",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 1135
+   },
+   {
+    "tag": "p",
+    "text": "A simple, elegant interface so you can start sending emails in minutes",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 1962
+   },
+   {
+    "tag": "p",
+    "text": "We are a team of engineers who love building tools for other engineers",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 3143
+   },
+   {
+    "tag": "p",
+    "text": "Simulate events and experiment with our API without the risk of accide",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 3668
+   },
+   {
+    "tag": "p",
+    "text": "Receive real-time notifications directly to your server. Every time an",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 3668
+   },
+   {
+    "tag": "p",
+    "text": "Connect any MCP client to Resend and let your agents manage your accou",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 4110
+   },
+   {
+    "tag": "p",
+    "text": "A modern editor that makes it easy for anyone to write, format, and se",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 5250
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 9
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 593
+   },
+   {
+    "text": "Copy agent prompt",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 593
+   },
+   {
+    "text": "Explore Enterprise",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1461
+   },
+   {
+    "text": "Send",
+    "bg": null,
+    "color": "#f0f0f0",
+    "border": "1px #d6ebfd@0.19",
+    "radius": "3.35544e+07px",
+    "pad": "5px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3359
+   },
+   {
+    "text": "Connect your agent",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4169
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7593
+   },
+   {
+    "text": "Check the docs",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7593
+   },
+   {
+    "text": "Get Started",
+    "bg": "#00a3ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 20px",
+    "h": 41,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8154
+   },
+   {
+    "text": "Intuitive analytics",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 90,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10565
+   },
+   {
+    "text": "Full visibility",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 90,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10565
+   },
+   {
+    "text": "Domain authentication",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 90,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10565
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 12421
+   },
+   {
+    "text": "All systems operational",
+    "bg": null,
+    "color": "#f0f0f0",
+    "border": "1px #ffffff@0.05",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13021
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Resend · Email for developers",
+  "lang": "en",
+  "pageHeight": 15481,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--black-a1",
+    "#0000000d"
+   ],
+   [
+    "--black-a2",
+    "#0000001a"
+   ],
+   [
+    "--black-a3",
+    "#00000026"
+   ],
+   [
+    "--black-a4",
+    "#0003"
+   ],
+   [
+    "--black-a5",
+    "#0000004d"
+   ],
+   [
+    "--black-a6",
+    "#0006"
+   ],
+   [
+    "--black-a7",
+    "#00000080"
+   ],
+   [
+    "--black-a8",
+    "#0009"
+   ],
+   [
+    "--black-a9",
+    "#000000b3"
+   ],
+   [
+    "--black-a10",
+    "#000c"
+   ],
+   [
+    "--black-a11",
+    "#000000e6"
+   ],
+   [
+    "--black-a12",
+    "#000000f2"
+   ],
+   [
+    "--mauve-a1",
+    "#0000"
+   ],
+   [
+    "--mauve-a2",
+    "#f5f4f609"
+   ],
+   [
+    "--mauve-a3",
+    "#ebeaf814"
+   ],
+   [
+    "--mauve-a4",
+    "#eee5f81d"
+   ],
+   [
+    "--mauve-a5",
+    "#efe6fe25"
+   ],
+   [
+    "--mauve-a6",
+    "#f1e6fd30"
+   ],
+   [
+    "--mauve-a7",
+    "#eee9ff40"
+   ],
+   [
+    "--mauve-a8",
+    "#eee7ff5d"
+   ],
+   [
+    "--mauve-a9",
+    "#eae6fd6e"
+   ],
+   [
+    "--mauve-a10",
+    "#ece9fd7c"
+   ],
+   [
+    "--mauve-a11",
+    "#f5f1ffb7"
+   ],
+   [
+    "--mauve-a12",
+    "#fdfdffef"
+   ],
+   [
+    "--slate-a1",
+    "#0000"
+   ],
+   [
+    "--slate-a2",
+    "#d8f4f609"
+   ],
+   [
+    "--slate-a3",
+    "#ddeaf814"
+   ],
+   [
+    "--slate-a4",
+    "#d3edf81d"
+   ],
+   [
+    "--slate-a5",
+    "#d9edfe25"
+   ],
+   [
+    "--slate-a6",
+    "#d6ebfd30"
+   ],
+   [
+    "--slate-a7",
+    "#d9edff40"
+   ],
+   [
+    "--slate-a8",
+    "#d9edff5d"
+   ],
+   [
+    "--slate-a9",
+    "#dfebfd6d"
+   ],
+   [
+    "--slate-a10",
+    "#e5edfd7b"
+   ],
+   [
+    "--slate-a11",
+    "#f1f7feb5"
+   ],
+   [
+    "--slate-a12",
+    "#fcfdffef"
+   ],
+   [
+    "--sand-a1",
+    "#0000"
+   ],
+   [
+    "--sand-a2",
+    "#f4f4f309"
+   ],
+   [
+    "--sand-a3",
+    "#f6f6f513"
+   ],
+   [
+    "--sand-a4",
+    "#fefef31b"
+   ],
+   [
+    "--sand-a5",
+    "#fbfbeb23"
+   ],
+   [
+    "--sand-a6",
+    "#fffaed2d"
+   ],
+   [
+    "--sand-a7",
+    "#fffbed3c"
+   ],
+   [
+    "--sand-a8",
+    "#fff9eb57"
+   ],
+   [
+    "--sand-a9",
+    "#fffae965"
+   ],
+   [
+    "--sand-a10",
+    "#fffdee73"
+   ],
+   [
+    "--sand-a11",
+    "#fffcf4b0"
+   ],
+   [
+    "--sand-a12",
+    "#fffffded"
+   ],
+   [
+    "--violet-a1",
+    "#4422ff0f"
+   ],
+   [
+    "--violet-a2",
+    "#853ff916"
+   ],
+   [
+    "--violet-a3",
+    "#8354fe36"
+   ],
+   [
+    "--violet-a4",
+    "#7d51fd50"
+   ],
+   [
+    "--violet-a5",
+    "#845ffd5f"
+   ],
+   [
+    "--violet-a6",
+    "#8f6cfd6d"
+   ],
+   [
+    "--violet-a7",
+    "#9879ff83"
+   ],
+   [
+    "--violet-a8",
+    "#977dfea8"
+   ],
+   [
+    "--violet-a9",
+    "#8668ffcc"
+   ],
+   [
+    "--violet-a10",
+    "#9176fed7"
+   ],
+   [
+    "--violet-a11",
+    "#baa7ff"
+   ],
+   [
+    "--violet-a12",
+    "#e3defffe"
+   ],
+   [
+    "--red-a1",
+    "#f4121209"
+   ],
+   [
+    "--red-a2",
+    "#f22f3e11"
+   ],
+   [
+    "--red-a3",
+    "#ff173f2d"
+   ],
+   [
+    "--red-a4",
+    "#fe0a3b44"
+   ],
+   [
+    "--red-a5",
+    "#ff204756"
+   ],
+   [
+    "--red-a6",
+    "#ff3e5668"
+   ],
+   [
+    "--red-a7",
+    "#ff536184"
+   ],
+   [
+    "--red-a8",
+    "#ff5d61b0"
+   ],
+   [
+    "--red-a9",
+    "#fe4e54e4"
+   ],
+   [
+    "--red-a10",
+    "#ff6465eb"
+   ],
+   [
+    "--red-a11",
+    "#ff9592"
+   ],
+   [
+    "--red-a12",
+    "#ffd1d9"
+   ],
+   [
+    "--amber-a1",
+    "#e63c0006"
+   ],
+   [
+    "--amber-a2",
+    "#fd9b000d"
+   ],
+   [
+    "--amber-a3",
+    "#fa820022"
+   ],
+   [
+    "--amber-a4",
+    "#fc820032"
+   ],
+   [
+    "--amber-a5",
+    "#fd8b0041"
+   ],
+   [
+    "--amber-a6",
+    "#fd9b0051"
+   ],
+   [
+    "--amber-a7",
+    "#ffab2567"
+   ],
+   [
+    "--amber-a8",
+    "#ffae3587"
+   ],
+   [
+    "--amber-a9",
+    "#ffc53d"
+   ],
+   [
+    "--amber-a10",
+    "#ffd60a"
+   ],
+   [
+    "--amber-a11",
+    "#ffca16"
+   ],
+   [
+    "--amber-a12",
+    "#ffe7b3"
+   ],
+   [
+    "--blue-a1",
+    "#004df211"
+   ],
+   [
+    "--blue-a2",
+    "#1166fb18"
+   ],
+   [
+    "--blue-a3",
+    "#0077ff3a"
+   ],
+   [
+    "--blue-a4",
+    "#0075ff57"
+   ],
+   [
+    "--blue-a5",
+    "#0081fd6b"
+   ],
+   [
+    "--blue-a6",
+    "#0f89fd7f"
+   ],
+   [
+    "--blue-a7",
+    "#2a91fe98"
+   ],
+   [
+    "--blue-a8",
+    "#3094feb9"
+   ],
+   [
+    "--blue-a9",
+    "#0090ff"
+   ],
+   [
+    "--blue-a10",
+    "#3b9eff"
+   ],
+   [
+    "--blue-a11",
+    "#70b8ff"
+   ],
+   [
+    "--blue-a12",
+    "#c2e6ff"
+   ],
+   [
+    "--orange-a1",
+    "#ec360007"
+   ],
+   [
+    "--orange-a2",
+    "#fe6d000e"
+   ],
+   [
+    "--orange-a3",
+    "#fb6a0025"
+   ],
+   [
+    "--orange-a4",
+    "#ff590039"
+   ],
+   [
+    "--orange-a5",
+    "#ff61004a"
+   ],
+   [
+    "--orange-a6",
+    "#fd75045c"
+   ],
+   [
+    "--orange-a7",
+    "#ff832c75"
+   ],
+   [
+    "--orange-a8",
+    "#fe84389d"
+   ],
+   [
+    "--orange-a9",
+    "#fe6d15f7"
+   ],
+   [
+    "--orange-a10",
+    "#ff801f"
+   ],
+   [
+    "--orange-a11",
+    "#ffa057"
+   ],
+   [
+    "--orange-a12",
+    "#ffe0c2"
+   ],
+   [
+    "--cyan-a1",
+    "#0091f70a"
+   ],
+   [
+    "--cyan-a2",
+    "#02a7f211"
+   ],
+   [
+    "--cyan-a3",
+    "#00befd28"
+   ],
+   [
+    "--cyan-a4",
+    "#00baff3b"
+   ],
+   [
+    "--cyan-a5",
+    "#00befd4d"
+   ],
+   [
+    "--cyan-a6",
+    "#00c7fd5e"
+   ],
+   [
+    "--cyan-a7",
+    "#14cdff75"
+   ],
+   [
+    "--cyan-a8",
+    "#11cfff95"
+   ],
+   [
+    "--cyan-a9",
+    "#00cfffc3"
+   ],
+   [
+    "--cyan-a10",
+    "#28d6ffcd"
+   ],
+   [
+    "--cyan-a11",
+    "#52e1fee5"
+   ],
+   [
+    "--cyan-a12",
+    "#bbf3fef7"
+   ],
+   [
+    "--teal-a1",
+    "#00deab05"
+   ],
+   [
+    "--teal-a2",
+    "#12fbe60c"
+   ],
+   [
+    "--teal-a3",
+    "#00ffe61e"
+   ],
+   [
+    "--teal-a4",
+    "#00ffe92d"
+   ],
+   [
+    "--teal-a5",
+    "#00ffea3b"
+   ],
+   [
+    "--teal-a6",
+    "#1cffe84b"
+   ],
+   [
+    "--teal-a7",
+    "#2efde85f"
+   ],
+   [
+    "--teal-a8",
+    "#32ffe775"
+   ],
+   [
+    "--teal-a9",
+    "#13ffe49f"
+   ],
+   [
+    "--teal-a10",
+    "#0dffe0ae"
+   ],
+   [
+    "--teal-a11",
+    "#0afed5d6"
+   ],
+   [
+    "--teal-a12",
+    "#b8ffebef"
+   ],
+   [
+    "--grass-a1",
+    "#00de1205"
+   ],
+   [
+    "--grass-a2",
+    "#5ef7780a"
+   ],
+   [
+    "--grass-a3",
+    "#70fe8c1b"
+   ],
+   [
+    "--grass-a4",
+    "#57ff802c"
+   ],
+   [
+    "--grass-a5",
+    "#68ff8b3b"
+   ],
+   [
+    "--grass-a6",
+    "#71ff8f4b"
+   ],
+   [
+    "--grass-a7",
+    "#77fd925d"
+   ],
+   [
+    "--grass-a8",
+    "#77fd9070"
+   ],
+   [
+    "--grass-a9",
+    "#65ff82a1"
+   ],
+   [
+    "--grass-a10",
+    "#72ff8dae"
+   ],
+   [
+    "--grass-a11",
+    "#89ff9fcd"
+   ],
+   [
+    "--grass-a12",
+    "#ceffceef"
+   ],
+   [
+    "--lime-a1",
+    "#11bb0003"
+   ],
+   [
+    "--lime-a2",
+    "#78f7000a"
+   ],
+   [
+    "--lime-a3",
+    "#9bfd4c1a"
+   ],
+   [
+    "--lime-a4",
+    "#a7fe5c29"
+   ],
+   [
+    "--lime-a5",
+    "#affe6537"
+   ],
+   [
+    "--lime-a6",
+    "#b2fe6d46"
+   ],
+   [
+    "--lime-a7",
+    "#b6ff6f57"
+   ],
+   [
+    "--lime-a8",
+    "#b6fd6d6c"
+   ],
+   [
+    "--lime-a9",
+    "#caff69ed"
+   ],
+   [
+    "--lime-a10",
+    "#d4ff70"
+   ],
+   [
+    "--lime-a11",
+    "#d1fe77e4"
+   ],
+   [
+    "--lime-a12",
+    "#e9febff7"
+   ],
+   [
+    "--yellow-a1",
+    "#d1510004"
+   ],
+   [
+    "--yellow-a2",
+    "#f9b4000b"
+   ],
+   [
+    "--yellow-a3",
+    "#ffaa001e"
+   ],
+   [
+    "--yellow-a4",
+    "#fdb70028"
+   ],
+   [
+    "--yellow-a5",
+    "#febb0036"
+   ],
+   [
+    "--yellow-a6",
+    "#fec40046"
+   ],
+   [
+    "--yellow-a7",
+    "#fdcb225c"
+   ],
+   [
+    "--yellow-a8",
+    "#fdca327b"
+   ],
+   [
+    "--yellow-a9",
+    "#ffe629"
+   ],
+   [
+    "--yellow-a10",
+    "#ffff57"
+   ],
+   [
+    "--yellow-a11",
+    "#fee949f5"
+   ],
+   [
+    "--yellow-a12",
+    "#fef6baf6"
+   ],
+   [
+    "--iris-a1",
+    "#3636fe0e"
+   ],
+   [
+    "--iris-a2",
+    "#564bf916"
+   ],
+   [
+    "--iris-a3",
+    "#525bff3b"
+   ],
+   [
+    "--iris-a4",
+    "#4d58ff5a"
+   ],
+   [
+    "--iris-a5",
+    "#5b62fd6b"
+   ],
+   [
+    "--iris-a6",
+    "#6d6ffd7a"
+   ],
+   [
+    "--iris-a7",
+    "#7777fe8e"
+   ],
+   [
+    "--iris-a8",
+    "#7b7afeac"
+   ],
+   [
+    "--iris-a9",
+    "#6a6afed4"
+   ],
+   [
+    "--iris-a10",
+    "#7d79ffdc"
+   ],
+   [
+    "--iris-a11",
+    "#b1a9ff"
+   ],
+   [
+    "--iris-a12",
+    "#e1e0fffe"
+   ],
+   [
+    "--plum-a1",
+    "#f112f108"
+   ],
+   [
+    "--plum-a2",
+    "#f22ff211"
+   ],
+   [
+    "--plum-a3",
+    "#fd4cfd27"
+   ],
+   [
+    "--plum-a4",
+    "#f646ff3a"
+   ],
+   [
+    "--plum-a5",
+    "#f455ff48"
+   ],
+   [
+    "--plum-a6",
+    "#f66dff56"
+   ],
+   [
+    "--plum-a7",
+    "#f07cfd70"
+   ],
+   [
+    "--plum-a8",
+    "#ee84ff95"
+   ],
+   [
+    "--plum-a9",
+    "#e961feb6"
+   ],
+   [
+    "--plum-a10",
+    "#ed70ffc0"
+   ],
+   [
+    "--plum-a11",
+    "#f19cfef3"
+   ],
+   [
+    "--plum-a12",
+    "#feddfef4"
+   ],
+   [
+    "--crimson-a1",
+    "#f4126709"
+   ],
+   [
+    "--crimson-a2",
+    "#f22f7a11"
+   ],
+   [
+    "--crimson-a3",
+    "#fe2a8b2a"
+   ],
+   [
+    "--crimson-a4",
+    "#fd158741"
+   ],
+   [
+    "--crimson-a5",
+    "#fd278f51"
+   ],
+   [
+    "--crimson-a6",
+    "#fe459763"
+   ],
+   [
+    "--crimson-a7",
+    "#fd559b7f"
+   ],
+   [
+    "--crimson-a8",
+    "#fe5b9bab"
+   ],
+   [
+    "--crimson-a9",
+    "#fe418de8"
+   ],
+   [
+    "--crimson-a10",
+    "#ff5693ed"
+   ],
+   [
+    "--crimson-a11",
+    "#ff92ad"
+   ],
+   [
+    "--crimson-a12",
+    "#ffd5eafd"
+   ],
+   [
+    "--bronze-a1",
+    "#d1110004"
+   ],
+   [
+    "--bronze-a2",
+    "#fbbc910c"
+   ],
+   [
+    "--bronze-a3",
+    "#faceb817"
+   ],
+   [
+    "--bronze-a4",
+    "#facdb622"
+   ],
+   [
+    "--bronze-a5",
+    "#ffd2c12d"
+   ],
+   [
+    "--bronze-a6",
+    "#ffd1c03c"
+   ],
+   [
+    "--bronze-a7",
+    "#fdd0c04f"
+   ],
+   [
+    "--bronze-a8",
+    "#ffd6c565"
+   ],
+   [
+    "--bronze-a9",
+    "#fec7b09b"
+   ],
+   [
+    "--bronze-a10",
+    "#fecab5a9"
+   ],
+   [
+    "--bronze-a11",
+    "#ffd7c6d1"
+   ],
+   [
+    "--bronze-a12",
+    "#fff1e9ec"
+   ],
+   [
+    "--bg-base",
+    "#000"
+   ],
+   [
+    "--bg-brand",
+    "#fff"
+   ],
+   [
+    "--bg-brand-hover",
+    "#f0f0f0"
+   ],
+   [
+    "--bg-overlay",
+    "#000000f2"
+   ]
+  ],
+  "text": [
+   [
+    "#a1a4a5",
+    9089
+   ],
+   [
+    "#f0f0f0",
+    1041
+   ],
+   [
+    "#f1f7fe@0.71",
+    625
+   ],
+   [
+    "#fcfdff@0.94",
+    605
+   ],
+   [
+    "#e5edfd@0.48",
+    304
+   ],
+   [
+    "#ffffff",
+    290
+   ],
+   [
+    "#a1fcea",
+    108
+   ],
+   [
+    "#ebeced",
+    88
+   ],
+   [
+    "#6c6c6c",
+    55
+   ],
+   [
+    "#46fea5@0.83",
+    27
+   ],
+   [
+    "#ffffff@0.70",
+    26
+   ],
+   [
+    "#baa7ff",
+    21
+   ],
+   [
+    "#434a4d",
+    18
+   ],
+   [
+    "#ffffff@0.80",
+    17
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1212
+   ],
+   [
+    "#ffffff",
+    32
+   ],
+   [
+    "#d6ebfd@0.19",
+    10
+   ],
+   [
+    "#ffffff@0.05",
+    5
+   ],
+   [
+    "#18191c@0.88",
+    2
+   ],
+   [
+    "#d3edf8@0.11",
+    1
+   ],
+   [
+    "#22ff99@0.12",
+    1
+   ],
+   [
+    "#8354fe@0.21",
+    1
+   ],
+   [
+    "#00a3ff",
+    1
+   ],
+   [
+    "#ff173f@0.18",
+    1
+   ],
+   [
+    "#0077ff@0.23",
+    1
+   ],
+   [
+    "#d9edfe@0.14",
+    1
+   ],
+   [
+    "#fa8200@0.13",
+    0
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    74
+   ],
+   [
+    "1px #d6ebfd@0.19",
+    62
+   ],
+   [
+    "1px #d9edfe@0.14",
+    31
+   ],
+   [
+    "4px null",
+    30
+   ],
+   [
+    "1px #ffffff@0.20",
+    6
+   ],
+   [
+    "2px #ffffff@0.05",
+    4
+   ],
+   [
+    "1px #ffffff@0.05",
+    4
+   ],
+   [
+    "1px #ffffff@0.10",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Inter Website\", ui-sans-serif, system-ui",
+    10776
+   ],
+   [
+    "\"Commit Mono Website\", ui-monospace, SFMono-Regular",
+    757
+   ],
+   [
+    "aBCFavorit, ui-sans-serif, system-ui",
+    588
+   ],
+   [
+    "Helvetica",
+    218
+   ],
+   [
+    "domaine, ui-sans-serif, system-ui",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    9494
+   ],
+   [
+    "16px/400",
+    1824
+   ],
+   [
+    "20px/400",
+    278
+   ],
+   [
+    "48px/400",
+    232
+   ],
+   [
+    "12px/400",
+    133
+   ],
+   [
+    "24px/500",
+    132
+   ],
+   [
+    "16px/600",
+    100
+   ],
+   [
+    "12px/500",
+    84
+   ],
+   [
+    "64px/400",
+    54
+   ],
+   [
+    "24px/400",
+    18
+   ],
+   [
+    "14px/500",
+    17
+   ],
+   [
+    "14px/600",
+    11
+   ],
+   [
+    "12px/600",
+    8
+   ],
+   [
+    "24px/700",
+    4
+   ],
+   [
+    "14px/700",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    191
+   ],
+   [
+    "16px",
+    62
+   ],
+   [
+    "6px",
+    60
+   ],
+   [
+    "8px",
+    38
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "10px",
+    6
+   ],
+   [
+    "12px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(24, 25, 28, 0.88) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0",
+    60
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 8px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    4
+   ]
+  ],
+  "widths": [
+   [
+    "1024px",
+    14
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/32px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "80px/80px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f0f0f0"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Email fordevelopers",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.64px",
+    "family": "domaine, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 285
+   },
+   {
+    "tag": "h2",
+    "text": "Integrate this weekend",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 1568
+   },
+   {
+    "tag": "h2",
+    "text": "First-class developer experience",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 2688
+   },
+   {
+    "tag": "h2",
+    "text": "Test mode",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 3397
+   },
+   {
+    "tag": "h2",
+    "text": "Modular webhooks",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 3972
+   },
+   {
+    "tag": "h2",
+    "text": "Full email control through MCP",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 4213
+   },
+   {
+    "tag": "h2",
+    "text": "Write using a delightful editor",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 5782
+   },
+   {
+    "tag": "h2",
+    "text": "Go beyond editing",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 6906
+   },
+   {
+    "tag": "h2",
+    "text": "Contact management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 7558
+   },
+   {
+    "tag": "h2",
+    "text": "Broadcast analytics",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 8132
+   },
+   {
+    "tag": "h2",
+    "text": "Develop emails using React",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 8560
+   },
+   {
+    "tag": "h2",
+    "text": "Welcome to ACME, user!",
+    "size": "24px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "Helvetica",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9233
+   },
+   {
+    "tag": "h2",
+    "text": "Reach humans, not spam folders",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 9755
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive blocklist tracking",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 9918
+   },
+   {
+    "tag": "h3",
+    "text": "Faster time to inbox",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10077
+   },
+   {
+    "tag": "h3",
+    "text": "Build confidence with BIMI",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10236
+   },
+   {
+    "tag": "h3",
+    "text": "Managed dedicated IPs",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10396
+   },
+   {
+    "tag": "h3",
+    "text": "Dynamic suppression list",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10555
+   },
+   {
+    "tag": "h3",
+    "text": "IP and domain monitoring",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10714
+   },
+   {
+    "tag": "h3",
+    "text": "Verify DNS records",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 10873
+   },
+   {
+    "tag": "h3",
+    "text": "Battle-tested infrastructure",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 11032
+   },
+   {
+    "tag": "h3",
+    "text": "Prevent spoofing with DMARC",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 11191
+   },
+   {
+    "tag": "h2",
+    "text": "Everything in your control",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 12185
+   },
+   {
+    "tag": "h3",
+    "text": "Intuitive analytics",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 12454
+   },
+   {
+    "tag": "h3",
+    "text": "Full visibility",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 12526
+   },
+   {
+    "tag": "h3",
+    "text": "Domain authentication",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.8px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#fcfdff@0.94",
+    "transform": "none",
+    "y": 12598
+   },
+   {
+    "tag": "h2",
+    "text": "Beyond expectations",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-2.4px",
+    "family": "aBCFavorit, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 12932
+   },
+   {
+    "tag": "h2",
+    "text": "Email reimagined.Available today.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-0.64px",
+    "family": "domaine, ui-sans-serif",
+    "color": "#f0f0f0",
+    "transform": "none",
+    "y": 13658
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The best way to reach humans instead of spam folders. Deliver transact",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 433
+   },
+   {
+    "tag": "p",
+    "text": "Companies of all sizes trust Resend to deliver their most important em",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 822
+   },
+   {
+    "tag": "p",
+    "text": "A simple, elegant interface so you can start sending emails in minutes",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 1691
+   },
+   {
+    "tag": "p",
+    "text": "We are a team of engineers who love building tools for other engineers",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 2872
+   },
+   {
+    "tag": "p",
+    "text": "Simulate events and experiment with our API without the risk of accide",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 3439
+   },
+   {
+    "tag": "p",
+    "text": "Receive real-time notifications directly to your server. Every time an",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 4014
+   },
+   {
+    "tag": "p",
+    "text": "Connect any MCP client to Resend and let your agents manage your accou",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 4340
+   },
+   {
+    "tag": "p",
+    "text": "A modern editor that makes it easy for anyone to write, format, and se",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Website\", ui-sans-serif",
+    "color": "#a1a4a5",
+    "transform": "none",
+    "y": 5905
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 549
+   },
+   {
+    "text": "Copy agent prompt",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 613
+   },
+   {
+    "text": "Explore Enterprise",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1238
+   },
+   {
+    "text": "Send",
+    "bg": null,
+    "color": "#f0f0f0",
+    "border": "1px #d6ebfd@0.19",
+    "radius": "3.35544e+07px",
+    "pad": "5px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3062
+   },
+   {
+    "text": "Connect your agent",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4420
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 8811
+   },
+   {
+    "text": "Check the docs",
+    "bg": null,
+    "color": "#a1a4a5",
+    "border": "1px null",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8875
+   },
+   {
+    "text": "Get Started",
+    "bg": "#00a3ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 20px",
+    "h": 41,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9498
+   },
+   {
+    "text": "Send with Next.js",
+    "bg": "#d3edf8@0.11",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.05",
+    "radius": "3.35544e+07px",
+    "pad": "8px 6px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11913
+   },
+   {
+    "text": "Intuitive analytics",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 60,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12436
+   },
+   {
+    "text": "Full visibility",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 60,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12508
+   },
+   {
+    "text": "Domain authentication",
+    "bg": "#d6ebfd@0.19",
+    "color": "#f0f0f0",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 60,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12580
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff@0.05",
+    "radius": "16px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 13958
+   },
+   {
+    "text": "All systems operational",
+    "bg": null,
+    "color": "#f0f0f0",
+    "border": "1px #ffffff@0.05",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14347
+   }
+  ]
+ }
+}

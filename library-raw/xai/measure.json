@@ -1,0 +1,342 @@
+{
+ "url": "https://x.ai",
+ "slug": "xai",
+ "measuredAt": "2026-12-20T17:28:11.494Z",
+ "desktop": {
+  "title": "Attention Required! | Cloudflare",
+  "lang": "en-US",
+  "pageHeight": 1021,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#404040",
+    631
+   ],
+   [
+    "#595959",
+    28
+   ],
+   [
+    "#0051c3",
+    25
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1296
+   ],
+   [
+    "#ebebeb",
+    502
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system, BlinkMacSystemFont, \"Segoe UI\"",
+    684
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    475
+   ],
+   [
+    "13px/400",
+    83
+   ],
+   [
+    "30px/400",
+    54
+   ],
+   [
+    "60px/300",
+    28
+   ],
+   [
+    "30px/300",
+    28
+   ],
+   [
+    "13px/600",
+    16
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Sorry, you have been blocked",
+    "size": "60px",
+    "weight": "300",
+    "lh": "72px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 35
+   },
+   {
+    "tag": "h2",
+    "text": "You are unable to access x.ai",
+    "size": "30px",
+    "weight": "300",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#595959",
+    "transform": "none",
+    "y": 107
+   },
+   {
+    "tag": "h2",
+    "text": "Why have I been blocked?",
+    "size": "30px",
+    "weight": "400",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 719
+   },
+   {
+    "tag": "h2",
+    "text": "What can I do to resolve this?",
+    "size": "30px",
+    "weight": "400",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 719
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website is using a security service to protect itself from online",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 773
+   },
+   {
+    "tag": "p",
+    "text": "You can email the site owner to let them know you were blocked. Please",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 773
+   },
+   {
+    "tag": "p",
+    "text": "Cloudflare Ray ID: a6d05cb05ea49100 • Your IP: Click to reveal 40.65.5",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 956
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Attention Required! | Cloudflare",
+  "lang": "en-US",
+  "pageHeight": 1104,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#404040",
+    631
+   ],
+   [
+    "#595959",
+    28
+   ],
+   [
+    "#0051c3",
+    25
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1121
+   ],
+   [
+    "#ebebeb",
+    189
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system, BlinkMacSystemFont, \"Segoe UI\"",
+    684
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    475
+   ],
+   [
+    "13px/400",
+    83
+   ],
+   [
+    "30px/400",
+    54
+   ],
+   [
+    "36px/300",
+    28
+   ],
+   [
+    "30px/300",
+    28
+   ],
+   [
+    "13px/600",
+    16
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Sorry, you have been blocked",
+    "size": "36px",
+    "weight": "300",
+    "lh": "43.2px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 25
+   },
+   {
+    "tag": "h2",
+    "text": "You are unable to access x.ai",
+    "size": "30px",
+    "weight": "300",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#595959",
+    "transform": "none",
+    "y": 111
+   },
+   {
+    "tag": "h2",
+    "text": "Why have I been blocked?",
+    "size": "30px",
+    "weight": "400",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 458
+   },
+   {
+    "tag": "h2",
+    "text": "What can I do to resolve this?",
+    "size": "30px",
+    "weight": "400",
+    "lh": "39px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 731
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website is using a security service to protect itself from online",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 551
+   },
+   {
+    "tag": "p",
+    "text": "You can email the site owner to let them know you were blocked. Please",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 824
+   },
+   {
+    "tag": "p",
+    "text": "Cloudflare Ray ID: a6d05cc40c2d15ba • Your IP: Click to reveal 40.65.5",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "-apple-system, BlinkMacSystemFont",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1010
+   }
+  ],
+  "btns": []
+ }
+}

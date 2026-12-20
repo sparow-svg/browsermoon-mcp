@@ -1,0 +1,110 @@
+{
+ "url": "https://www.tesla.com",
+ "slug": "tesla",
+ "measuredAt": "2026-12-20T17:39:22.722Z",
+ "desktop": {
+  "title": "Access Denied",
+  "lang": "",
+  "pageHeight": 900,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    115
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "\"Times New Roman\"",
+    115
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    102
+   ],
+   [
+    "32px/700",
+    13
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Access Denied",
+    "size": "32px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Times New Roman\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8
+   }
+  ],
+  "bodyP": [],
+  "btns": []
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Access Denied",
+  "lang": "",
+  "pageHeight": 2120,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    115
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "\"Times New Roman\"",
+    115
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    102
+   ],
+   [
+    "32px/700",
+    13
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Access Denied",
+    "size": "32px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Times New Roman\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8
+   }
+  ],
+  "bodyP": [],
+  "btns": []
+ }
+}

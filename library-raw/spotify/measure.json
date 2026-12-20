@@ -1,0 +1,598 @@
+{
+ "url": "https://www.spotify.com",
+ "slug": "spotify",
+ "measuredAt": "2026-12-20T17:38:46.340Z",
+ "desktop": {
+  "title": "Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",
+  "lang": "en",
+  "pageHeight": 900,
+  "bodyBg": "#121212",
+  "tokenVars": [],
+  "text": [
+   [
+    "#b3b3b3",
+    1871
+   ],
+   [
+    "#ffffff",
+    1021
+   ],
+   [
+    "#000000",
+    54
+   ]
+  ],
+  "bg": [
+   [
+    "#121212",
+    2128
+   ],
+   [
+    "#000000",
+    1355
+   ],
+   [
+    "#333333",
+    227
+   ],
+   [
+    "#535353",
+    206
+   ],
+   [
+    "#1ed760",
+    96
+   ],
+   [
+    "#1f1f1f",
+    85
+   ],
+   [
+    "#a16387",
+    45
+   ],
+   [
+    "#a3694f",
+    45
+   ],
+   [
+    "#4f7f77",
+    45
+   ],
+   [
+    "#303828",
+    23
+   ],
+   [
+    "#68778e",
+    23
+   ],
+   [
+    "#b02818",
+    23
+   ],
+   [
+    "#777777",
+    23
+   ],
+   [
+    "#d02020",
+    23
+   ]
+  ],
+  "border": [
+   [
+    "1px #7c7c7c",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl",
+    2841
+   ],
+   [
+    "SpotifyMixUITitle, SpotifyMixUITitle-Arab, SpotifyMixUITitle-Cyrl",
+    105
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1477
+   ],
+   [
+    "16px/400",
+    964
+   ],
+   [
+    "16px/700",
+    155
+   ],
+   [
+    "12px/400",
+    126
+   ],
+   [
+    "14px/700",
+    119
+   ],
+   [
+    "24px/700",
+    105
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    133
+   ],
+   [
+    "6px",
+    123
+   ],
+   [
+    "50%",
+    25
+   ],
+   [
+    "2px",
+    10
+   ],
+   [
+    "4px",
+    9
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "500px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.5) 0px 8px 24px 0px",
+    53
+   ],
+   [
+    "rgb(18, 18, 18) 0px 1px 0px 0px, rgb(124, 124, 124) 0px 0px 0px 1px inset",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "722px",
+    1
+   ],
+   [
+    "1955px",
+    1
+   ]
+  ],
+  "sections": [
+   "16px/16px",
+   "16px/16px",
+   "0px/0px",
+   "4px/32px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "40px/0px"
+  ],
+  "nav": {
+   "h": 754,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #b3b3b3"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your Library",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 87
+   },
+   {
+    "tag": "h2",
+    "text": "Trending songs",
+    "size": "24px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 87
+   },
+   {
+    "tag": "h2",
+    "text": "Popular artists",
+    "size": "24px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 462
+   },
+   {
+    "tag": "h2",
+    "text": "Popular albums and singles",
+    "size": "24px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 791
+   },
+   {
+    "tag": "h2",
+    "text": "Popular radio",
+    "size": "24px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1143
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Charts",
+    "size": "24px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1435
+   },
+   {
+    "tag": "h4",
+    "text": "Company",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1845
+   },
+   {
+    "tag": "h4",
+    "text": "Communities",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1845
+   },
+   {
+    "tag": "h4",
+    "text": "Useful links",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1845
+   },
+   {
+    "tag": "h4",
+    "text": "Spotify Plans",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1845
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Sign up to get unlimited songs and podcasts with occasional ads. No cr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 858
+   }
+  ],
+  "btns": [
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #7c7c7c",
+    "radius": "9999px",
+    "pad": "4px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 754
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",
+  "lang": "en",
+  "pageHeight": 2998,
+  "bodyBg": "#121212",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    1499
+   ],
+   [
+    "#b3b3b3",
+    406
+   ],
+   [
+    "#939393",
+    210
+   ],
+   [
+    "#000000",
+    27
+   ]
+  ],
+  "bg": [
+   [
+    "#121212",
+    404
+   ],
+   [
+    "#2a2a2a",
+    81
+   ],
+   [
+    "#000000",
+    19
+   ],
+   [
+    "#1ed760",
+    4
+   ],
+   [
+    "#ffffff",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #7c7c7c",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SpotifyMixUI, SpotifyMixUI-Arab, SpotifyMixUI-Cyrl",
+    1994
+   ],
+   [
+    "SpotifyMixUITitle, SpotifyMixUITitle-Arab, SpotifyMixUITitle-Cyrl",
+    148
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1536
+   ],
+   [
+    "11px/400",
+    199
+   ],
+   [
+    "20px/700",
+    148
+   ],
+   [
+    "13px/400",
+    148
+   ],
+   [
+    "13px/700",
+    48
+   ],
+   [
+    "16px/700",
+    43
+   ],
+   [
+    "12.8px/700",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    83
+   ],
+   [
+    "4px",
+    83
+   ],
+   [
+    "9999px",
+    13
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": {
+   "h": 1212,
+   "pos": "static",
+   "bg": "#121212",
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Trending songs",
+    "size": "20px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 362
+   },
+   {
+    "tag": "h2",
+    "text": "Popular artists",
+    "size": "20px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 642
+   },
+   {
+    "tag": "h2",
+    "text": "Popular albums and singles",
+    "size": "20px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 900
+   },
+   {
+    "tag": "h2",
+    "text": "Popular radio",
+    "size": "20px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1180
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Charts",
+    "size": "20px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUITitle, SpotifyMixUITitle-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1460
+   },
+   {
+    "tag": "h4",
+    "text": "Company",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1734
+   },
+   {
+    "tag": "h4",
+    "text": "Communities",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1878
+   },
+   {
+    "tag": "h4",
+    "text": "Useful links",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2142
+   },
+   {
+    "tag": "h4",
+    "text": "Spotify Plans",
+    "size": "16px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "SpotifyMixUI, SpotifyMixUI-Arab",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2346
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #7c7c7c",
+    "radius": "9999px",
+    "pad": "4px 16px",
+    "h": 32,
+    "size": "13px",
+    "weight": "700",
+    "shadow": null,
+    "y": 2834
+   }
+  ]
+ }
+}

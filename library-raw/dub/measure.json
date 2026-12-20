@@ -1,0 +1,2118 @@
+{
+ "url": "https://dub.co",
+ "slug": "dub",
+ "measuredAt": "2026-12-20T17:38:32.167Z",
+ "desktop": {
+  "title": "Dub - The Modern Link Attribution Platform",
+  "lang": "en",
+  "pageHeight": 12302,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#737373",
+    2913
+   ],
+   [
+    "#171717",
+    2845
+   ],
+   [
+    "#262626",
+    1365
+   ],
+   [
+    "#525252",
+    1197
+   ],
+   [
+    "#404040",
+    592
+   ],
+   [
+    "#a1a1a1",
+    480
+   ],
+   [
+    "#155dfc",
+    239
+   ],
+   [
+    "#22863a",
+    190
+   ],
+   [
+    "#016630",
+    161
+   ],
+   [
+    "#24292e",
+    160
+   ],
+   [
+    "#d32f2f",
+    140
+   ],
+   [
+    "#0a0a0a",
+    115
+   ],
+   [
+    "#1976d2",
+    100
+   ],
+   [
+    "#ffffff",
+    94
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1433
+   ],
+   [
+    "#fafafa",
+    320
+   ],
+   [
+    "#e5e5e5",
+    81
+   ],
+   [
+    "#f5f5f5",
+    56
+   ],
+   [
+    "#171717",
+    50
+   ],
+   [
+    "#262626",
+    10
+   ],
+   [
+    "#dbfce7",
+    3
+   ],
+   [
+    "#d4d4d4",
+    1
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#ffffff@0.20",
+    0
+   ],
+   [
+    "#dbeafe",
+    0
+   ],
+   [
+    "#404040",
+    0
+   ],
+   [
+    "#ffe2e2",
+    0
+   ],
+   [
+    "#ffffff@0.15",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e5e5",
+    269
+   ],
+   [
+    "1px #dbfce7",
+    120
+   ],
+   [
+    "1px #b9f8cf",
+    41
+   ],
+   [
+    "1px #000000@0.20",
+    23
+   ],
+   [
+    "1px #000000@0.05",
+    22
+   ],
+   [
+    "1px #d4d4d4",
+    17
+   ],
+   [
+    "1px #000000@0.70",
+    15
+   ],
+   [
+    "1px #000000@0.10",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    10495
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    759
+   ],
+   [
+    "satoshi, \"satoshi Fallback\", system-ui",
+    250
+   ],
+   [
+    "Inter",
+    101
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2494
+   ],
+   [
+    "10px/400",
+    1637
+   ],
+   [
+    "14px/500",
+    1103
+   ],
+   [
+    "18px/400",
+    874
+   ],
+   [
+    "10px/600",
+    776
+   ],
+   [
+    "24px/400",
+    700
+   ],
+   [
+    "11px/500",
+    604
+   ],
+   [
+    "16px/400",
+    578
+   ],
+   [
+    "12px/500",
+    574
+   ],
+   [
+    "12px/400",
+    501
+   ],
+   [
+    "30px/400",
+    323
+   ],
+   [
+    "10px/500",
+    243
+   ],
+   [
+    "48px/500",
+    192
+   ],
+   [
+    "16px/600",
+    165
+   ],
+   [
+    "12px/600",
+    157
+   ],
+   [
+    "14px/600",
+    123
+   ],
+   [
+    "16px/500",
+    113
+   ],
+   [
+    "20px/400",
+    105
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    175
+   ],
+   [
+    "12px",
+    117
+   ],
+   [
+    "8px",
+    94
+   ],
+   [
+    "6px",
+    46
+   ],
+   [
+    "4px",
+    31
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "11px",
+    7
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.2) 0px 2",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.1) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.09) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(2.75381 0 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    14
+   ],
+   [
+    "800px",
+    10
+   ],
+   [
+    "1024px",
+    3
+   ],
+   [
+    "700px",
+    3
+   ],
+   [
+    "672px",
+    2
+   ],
+   [
+    "940px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Turn clicks into revenue",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.2px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 170
+   },
+   {
+    "tag": "h2",
+    "text": "It starts with a link",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2328
+   },
+   {
+    "tag": "h3",
+    "text": "QR Code Design",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 2699
+   },
+   {
+    "tag": "h2",
+    "text": "Measure what matters",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3642
+   },
+   {
+    "tag": "h2",
+    "text": "Connect with your favorite tools",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4940
+   },
+   {
+    "tag": "h2",
+    "text": "Grow with partnerships",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5377
+   },
+   {
+    "tag": "h2",
+    "text": "Built to scale",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 6763
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade link infrastructure",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7486
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by startups and enterprises",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 8820
+   },
+   {
+    "tag": "h2",
+    "text": "We ship fast",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 10451
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge your marketing efforts",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 11324
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11836
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 12030
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11836
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11836
+   },
+   {
+    "tag": "h3",
+    "text": "Compare",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11836
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Dub is the modern link attribution platform for short links, conversio",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#525252",
+    "transform": "none",
+    "y": 245
+   },
+   {
+    "tag": "p",
+    "text": "All-in-one partner management platform for building profitable affilia",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "p",
+    "text": "Understand exactly how your marketing drives revenue with Dub's powerf",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "p",
+    "text": "Create and manage short links at scale, with advanced features, folder",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "p",
+    "text": "Powering partnerships for thousands of world-class companies. View all",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1128
+   },
+   {
+    "tag": "p",
+    "text": "Dub is the modern link attribution platform that unifies short links r",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1697
+   },
+   {
+    "tag": "p",
+    "text": "It's fast. It's reliable. It's beautiful. And it scales with you.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1894
+   },
+   {
+    "tag": "p",
+    "text": "Because you deserve more than vanity metrics. You deserve clarity.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2008
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 341
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#ffffff",
+    "color": "#262626",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 341
+   },
+   {
+    "text": "Affiliate Programs",
+    "bg": "#ffffff",
+    "color": "#262626",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 474
+   },
+   {
+    "text": "Conversion Analytics",
+    "bg": "#f5f5f5",
+    "color": "#525252",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 474
+   },
+   {
+    "text": "Short Links",
+    "bg": "#f5f5f5",
+    "color": "#525252",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 474
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1030
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 31,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1032
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 31,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1024
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1181
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1181
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1261
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1261
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Explore Links",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2476
+   },
+   {
+    "text": "Link expiration",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2615
+   },
+   {
+    "text": "Link cloaking",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2615
+   },
+   {
+    "text": "Deep links",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2703
+   },
+   {
+    "text": "Webhooks",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2703
+   },
+   {
+    "text": "Device targeting",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2791
+   },
+   {
+    "text": "Geo targeting",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2791
+   },
+   {
+    "text": "UTM Builder",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2879
+   },
+   {
+    "text": "Custom previews",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2879
+   },
+   {
+    "text": "Folders",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2967
+   },
+   {
+    "text": "Password protection",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2967
+   },
+   {
+    "text": "Explore Analytics",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3790
+   },
+   {
+    "text": "Explore integrations",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "10px 20px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5141
+   },
+   {
+    "text": "Explore Partners",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5525
+   },
+   {
+    "text": "Read the story",
+    "bg": "#ffffff",
+    "color": "#7f22fe",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6489
+   },
+   {
+    "text": "Explore API",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7682
+   }
+  ]
+ },
+ "darkBodyBg": "lab(98.26 0 0)",
+ "mobile": {
+  "title": "Dub - The Modern Link Attribution Platform",
+  "lang": "en",
+  "pageHeight": 14863,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#737373",
+    2824
+   ],
+   [
+    "#171717",
+    1913
+   ],
+   [
+    "#262626",
+    1314
+   ],
+   [
+    "#525252",
+    1108
+   ],
+   [
+    "#404040",
+    436
+   ],
+   [
+    "#a1a1a1",
+    391
+   ],
+   [
+    "#22863a",
+    190
+   ],
+   [
+    "#24292e",
+    160
+   ],
+   [
+    "#d32f2f",
+    140
+   ],
+   [
+    "#155dfc",
+    123
+   ],
+   [
+    "#0a0a0a",
+    115
+   ],
+   [
+    "#1976d2",
+    100
+   ],
+   [
+    "#ffffff",
+    86
+   ],
+   [
+    "#016630",
+    76
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1608
+   ],
+   [
+    "#fafafa",
+    334
+   ],
+   [
+    "#e5e5e5",
+    109
+   ],
+   [
+    "#f5f5f5",
+    48
+   ],
+   [
+    "#171717",
+    45
+   ],
+   [
+    "#262626",
+    23
+   ],
+   [
+    "#dbfce7",
+    5
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#ffffff@0.20",
+    1
+   ],
+   [
+    "#ffe2e2",
+    0
+   ],
+   [
+    "#dbeafe",
+    0
+   ],
+   [
+    "#ffffff@0.15",
+    0
+   ],
+   [
+    "#ff8904",
+    0
+   ],
+   [
+    "#05df72",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e5e5",
+    179
+   ],
+   [
+    "1px #dbfce7",
+    60
+   ],
+   [
+    "1px #000000@0.05",
+    22
+   ],
+   [
+    "1px #000000@0.20",
+    20
+   ],
+   [
+    "1px #b9f8cf",
+    20
+   ],
+   [
+    "1px #d4d4d4",
+    13
+   ],
+   [
+    "1px #000000@0.10",
+    5
+   ],
+   [
+    "1px #000000",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    8889
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    743
+   ],
+   [
+    "satoshi, \"satoshi Fallback\", system-ui",
+    250
+   ],
+   [
+    "Inter",
+    101
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2465
+   ],
+   [
+    "16px/400",
+    1357
+   ],
+   [
+    "14px/500",
+    1054
+   ],
+   [
+    "10px/400",
+    945
+   ],
+   [
+    "18px/400",
+    900
+   ],
+   [
+    "11px/500",
+    553
+   ],
+   [
+    "12px/500",
+    461
+   ],
+   [
+    "12px/400",
+    428
+   ],
+   [
+    "10px/600",
+    388
+   ],
+   [
+    "30px/400",
+    323
+   ],
+   [
+    "30px/500",
+    192
+   ],
+   [
+    "16px/600",
+    165
+   ],
+   [
+    "12px/600",
+    157
+   ],
+   [
+    "14px/600",
+    123
+   ],
+   [
+    "16px/500",
+    113
+   ],
+   [
+    "18px/500",
+    82
+   ],
+   [
+    "10px/500",
+    76
+   ],
+   [
+    "36px/500",
+    58
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    105
+   ],
+   [
+    "8px",
+    76
+   ],
+   [
+    "12px",
+    76
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "4px",
+    31
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "11px",
+    7
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.2) 0px 2",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.1) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.09) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(2.75381 0 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    14
+   ],
+   [
+    "800px",
+    10
+   ],
+   [
+    "1024px",
+    3
+   ],
+   [
+    "672px",
+    2
+   ],
+   [
+    "940px",
+    1
+   ],
+   [
+    "650px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Turn clicks into revenue",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 170
+   },
+   {
+    "tag": "h2",
+    "text": "It starts with a link",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2416
+   },
+   {
+    "tag": "h3",
+    "text": "QR Code Design",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 2722
+   },
+   {
+    "tag": "h2",
+    "text": "Measure what matters",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3930
+   },
+   {
+    "tag": "h2",
+    "text": "Connect with your favorite tools",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5544
+   },
+   {
+    "tag": "h2",
+    "text": "Grow with partnerships",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 6217
+   },
+   {
+    "tag": "h2",
+    "text": "Built to scale",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7851
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade link infrastructure",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 8484
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by startups and enterprises",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 10226
+   },
+   {
+    "tag": "h2",
+    "text": "We ship fast",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 12237
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge your marketing efforts",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "satoshi, \"satoshi Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 13239
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 13963
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 14147
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 14305
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 13963
+   },
+   {
+    "tag": "h3",
+    "text": "Compare",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 14321
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Dub is the modern link attribution platform for short links, conversio",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#525252",
+    "transform": "none",
+    "y": 270
+   },
+   {
+    "tag": "p",
+    "text": "All-in-one partner management platform for building profitable affilia",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 905
+   },
+   {
+    "tag": "p",
+    "text": "Understand exactly how your marketing drives revenue with Dub's powerf",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 908
+   },
+   {
+    "tag": "p",
+    "text": "Create and manage short links at scale, with advanced features, folder",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 892
+   },
+   {
+    "tag": "p",
+    "text": "Powering partnerships for thousands of world-class companies. View all",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1044
+   },
+   {
+    "tag": "p",
+    "text": "Dub is the modern link attribution platform that unifies short links r",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1642
+   },
+   {
+    "tag": "p",
+    "text": "It's fast. It's reliable. It's beautiful. And it scales with you.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1963
+   },
+   {
+    "tag": "p",
+    "text": "Because you deserve more than vanity metrics. You deserve clarity.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2118
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 382
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#ffffff",
+    "color": "#262626",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 382
+   },
+   {
+    "text": "Affiliate Programs",
+    "bg": "#ffffff",
+    "color": "#262626",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 516
+   },
+   {
+    "text": "Conversion Analytics",
+    "bg": "#f5f5f5",
+    "color": "#525252",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 560
+   },
+   {
+    "text": "Short Links",
+    "bg": "#f5f5f5",
+    "color": "#525252",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 604
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 953
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 31,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 951
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "6px 12px",
+    "h": 31,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1117
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1117
+   },
+   {
+    "text": "Case study",
+    "bg": "#ffffff",
+    "color": "#0a0a0a",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1277
+   },
+   {
+    "text": "Explore Links",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2592
+   },
+   {
+    "text": "Link expiration",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2591
+   },
+   {
+    "text": "Link cloaking",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2591
+   },
+   {
+    "text": "Deep links",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2679
+   },
+   {
+    "text": "Webhooks",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2679
+   },
+   {
+    "text": "Device targeting",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2767
+   },
+   {
+    "text": "Geo targeting",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2767
+   },
+   {
+    "text": "UTM Builder",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2855
+   },
+   {
+    "text": "Custom previews",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2855
+   },
+   {
+    "text": "Folders",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2943
+   },
+   {
+    "text": "Password protection",
+    "bg": null,
+    "color": "#0a0a0a",
+    "border": "1px #e5e5e5",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2943
+   },
+   {
+    "text": "Explore Analytics",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4106
+   },
+   {
+    "text": "Explore integrations",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "10px 20px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5725
+   },
+   {
+    "text": "Explore Partners",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 6369
+   },
+   {
+    "text": "Read the story",
+    "bg": "#ffffff",
+    "color": "#7f22fe",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7481
+   },
+   {
+    "text": "Explore API",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 8672
+   },
+   {
+    "text": "View all customers",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #e5e5e5",
+    "radius": "8px",
+    "pad": "8px 20px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 10414
+   },
+   {
+    "text": "Full changelog",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #d4d4d4",
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12373
+   }
+  ]
+ }
+}

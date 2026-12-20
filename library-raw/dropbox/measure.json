@@ -1,0 +1,2563 @@
+{
+ "url": "https://www.dropbox.com",
+ "slug": "dropbox",
+ "measuredAt": "2026-12-20T17:30:58.657Z",
+ "desktop": {
+  "title": "Dropbox: Secure cloud storage, file sharing, and more",
+  "lang": "en",
+  "pageHeight": 10448,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--dwg-select__height",
+    "48px"
+   ],
+   [
+    "--dwg-tooltip__arrow_height",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-tooltip__arrow_width",
+    "8px"
+   ],
+   [
+    "--dwg-tooltip__max_width",
+    "256px"
+   ],
+   [
+    "--dwg-tooltip__background",
+    "#faf9f7"
+   ],
+   [
+    "--dwg-tooltip__background--inverse",
+    "#2b2929"
+   ],
+   [
+    "--dwg-nav__height--universal",
+    "48px"
+   ],
+   [
+    "--dwg-nav__height--secondary",
+    "48px"
+   ],
+   [
+    "--dwg-nav__height--redesign",
+    "72px"
+   ],
+   [
+    "--dwg-nav__vertical-padding--redesign",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-nav__content-height--redesign",
+    "calc(72px - calc(8px*2)*2)"
+   ],
+   [
+    "--dwg-nav__top-offset",
+    "0px"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken1",
+    "hsla(36,23%,55%,.14)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken2",
+    "hsla(36,23%,55%,.24)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken3",
+    "hsla(36,23%,55%,.32)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken4",
+    "rgba(0,0,0,.08)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--lighten1",
+    "hsla(0,0%,100%,.16)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--lighten2",
+    "hsla(0,0%,100%,.32)"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_200",
+    "#fff"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_300",
+    "#faf9f7"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut",
+    "#f7f5f2"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_500",
+    "#f2eee8"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_600",
+    "#eee9e2"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_200",
+    "#2b2929"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_300",
+    "#242121"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite",
+    "#1e1919"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_500",
+    "#161313"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_600",
+    "#000"
+   ],
+   [
+    "--DWG__TEMP__color__utility__overlay",
+    "rgba(84,74,68,.5)"
+   ],
+   [
+    "--dwg-spacing__unit--0_5",
+    "calc(8px/2)"
+   ],
+   [
+    "--dwg-spacing__unit--1",
+    "8px"
+   ],
+   [
+    "--dwg-spacing__unit--1_5",
+    "calc(8px*1.5)"
+   ],
+   [
+    "--dwg-spacing__unit--2",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-spacing__unit--3",
+    "calc(8px*3)"
+   ],
+   [
+    "--dwg-spacing__unit--4",
+    "calc(8px*4)"
+   ],
+   [
+    "--dwg-spacing__unit--5",
+    "calc(8px*5)"
+   ],
+   [
+    "--dwg-spacing__unit--6",
+    "calc(8px*6)"
+   ],
+   [
+    "--dwg-spacing__unit--8",
+    "calc(8px*8)"
+   ],
+   [
+    "--dwg-spacing__unit--9",
+    "calc(8px*9)"
+   ],
+   [
+    "--dwg-spacing__unit--12",
+    "calc(8px*12)"
+   ],
+   [
+    "--dwg-spacing__unit--15",
+    "calc(8px*15)"
+   ],
+   [
+    "--dwg-spacing__unit--19",
+    "calc(8px*19)"
+   ],
+   [
+    "--dwg-spacing__unit--30",
+    "calc(8px*30)"
+   ],
+   [
+    "--dwg-theme__color__core__primary",
+    "#1e1919"
+   ],
+   [
+    "--dwg-theme__color__core__secondary",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__core__accent",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__standard__text",
+    "#1e1919"
+   ],
+   [
+    "--dwg-theme__color__faint__text",
+    "rgba(82,74,62,.82)"
+   ],
+   [
+    "--dwg-theme__color__disabled__text",
+    "rgba(82,74,62,.4)"
+   ],
+   [
+    "--dwg-theme__color__standard__border",
+    "#a69e9299"
+   ],
+   [
+    "--dwg-theme__color__faint__border",
+    "#a6917133"
+   ],
+   [
+    "--dwg-theme__color__disabled__border",
+    "#c0bbb4"
+   ],
+   [
+    "--dwg-theme__color__standard__background",
+    "#fff"
+   ],
+   [
+    "--dwg-theme__color__faint__background",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__disabled__background",
+    "#c0bbb4"
+   ],
+   [
+    "--dwg-theme__color__attention__text",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__success__text",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-theme__color__alert__text",
+    "#9b0032"
+   ],
+   [
+    "--dwg-theme__color__warning__text",
+    "#9b6400"
+   ],
+   [
+    "--dwg-theme__color__attention__background",
+    "rgba(0,97,254,.16)"
+   ],
+   [
+    "--dwg-theme__color__success__background",
+    "rgba(45,122,2,.12)"
+   ],
+   [
+    "--dwg-theme__color__alert__background",
+    "rgba(155,0,50,.1)"
+   ],
+   [
+    "--dwg-theme__color__warning__background",
+    "rgba(250,210,75,.24)"
+   ],
+   [
+    "--dwg-theme__color__attention__background--faint",
+    "rgba(0,97,254,.08)"
+   ],
+   [
+    "--dwg-theme__color__success__border",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-theme__color__alert__border",
+    "#9b0032"
+   ],
+   [
+    "--dwg-theme__color__attention__border",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__warning__border",
+    "#9b6400"
+   ],
+   [
+    "--dwg-theme__color__success__border--faint",
+    "rgba(45,122,2,.32)"
+   ],
+   [
+    "--dwg-theme__color__alert__border--faint",
+    "rgba(155,0,50,.32)"
+   ],
+   [
+    "--dwg-theme__color__attention__border--faint",
+    "rgba(0,97,254,.32)"
+   ],
+   [
+    "--dwg-theme__color__warning__border--faint",
+    "rgba(155,100,0,.32)"
+   ],
+   [
+    "--dwg-theme__color__opacity--1",
+    "hsla(36,23%,55%,.14)"
+   ],
+   [
+    "--dwg-theme__color__opacity--2",
+    "hsla(36,23%,55%,.24)"
+   ],
+   [
+    "--dwg-theme__color__opacity--3",
+    "hsla(36,23%,55%,.32)"
+   ],
+   [
+    "--dwg-theme__color__opacity--4",
+    "rgba(0,0,0,.08)"
+   ],
+   [
+    "--dwg-theme__color__opacity--5",
+    "hsla(0,0%,100%,.16)"
+   ],
+   [
+    "--dwg-theme__filter--1",
+    "none"
+   ],
+   [
+    "--dwg-theme__filter--0_5",
+    "none"
+   ],
+   [
+    "--dwg-theme__color__utility__focusring",
+    "#428bff"
+   ],
+   [
+    "--dwg-theme__color__utility__overlay",
+    "rgba(84,74,68,.5)"
+   ],
+   [
+    "--dwg-theme__color__primary__button--hover",
+    "#0057e5"
+   ],
+   [
+    "--dwg-theme__color__primary__button--active",
+    "#0050d0"
+   ],
+   [
+    "--dwg-theme__color__inverse__standard__text",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__inverse__faint__text",
+    "hsla(36,24%,96%,.6)"
+   ],
+   [
+    "--dwg-theme__color__inverse__disabled__text",
+    "hsla(36,24%,96%,.3)"
+   ],
+   [
+    "--dwg-theme__color__inverse__attention__text",
+    "#3984ff"
+   ],
+   [
+    "--dwg-theme__color__inverse__success__text",
+    "#b4dc19"
+   ],
+   [
+    "--dwg-theme__color__inverse__alert__text",
+    "#fa551e"
+   ],
+   [
+    "--dwg-theme__color__inverse__warning__text",
+    "#fad24b"
+   ],
+   [
+    "--dwg-theme__color__banner__background",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-color__secondary__base",
+    "#050505"
+   ],
+   [
+    "--dwg-color__secondary__base--state-2",
+    "#363739"
+   ],
+   [
+    "--dwg-color__secondary__on-base",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-boxshadow__focusring",
+    "0 0 0 3px #428bff"
+   ],
+   [
+    "--dwg-nav-v2-height--universal",
+    "72px"
+   ],
+   [
+    "--dwg-nav-v2-height--secondary",
+    "42px"
+   ],
+   [
+    "--dwg-nav-v2-top-offset",
+    "0px"
+   ],
+   [
+    "--privacy-consent-banner-height",
+    "216px"
+   ],
+   [
+    "--google-one-tap-container-height",
+    "0px"
+   ],
+   [
+    "--google-one-tap-mobile-container-height",
+    "0px"
+   ]
+  ],
+  "text": [
+   [
+    "#f7f5f2",
+    2399
+   ],
+   [
+    "#524a3e@0.82",
+    1534
+   ],
+   [
+    "#1e1919",
+    791
+   ],
+   [
+    "#f7f5f2@0.60",
+    433
+   ],
+   [
+    "#ffffff",
+    228
+   ],
+   [
+    "#0044af",
+    110
+   ],
+   [
+    "#cd2f7b",
+    29
+   ],
+   [
+    "#0061fe",
+    19
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    380
+   ],
+   [
+    "#0b2c9e",
+    216
+   ],
+   [
+    "#1e1919",
+    188
+   ],
+   [
+    "#f7f5f2",
+    140
+   ],
+   [
+    "#0077c0",
+    97
+   ],
+   [
+    "#283750",
+    82
+   ],
+   [
+    "#000000",
+    80
+   ],
+   [
+    "#0a4fd8",
+    76
+   ],
+   [
+    "#0061fe",
+    51
+   ],
+   [
+    "#1c1d21",
+    42
+   ],
+   [
+    "#b4c8e1",
+    37
+   ],
+   [
+    "#eee9e2",
+    32
+   ],
+   [
+    "#dff29f",
+    5
+   ],
+   [
+    "#ffffff@0.06",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "2px #1e1919",
+    3
+   ],
+   [
+    "2px #f7f5f2",
+    2
+   ],
+   [
+    "2px #0061fe",
+    1
+   ],
+   [
+    "1px #ffffff@0.80",
+    1
+   ],
+   [
+    "2px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk",
+    4889
+   ],
+   [
+    "\"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\"",
+    600
+   ],
+   [
+    "\"Sharp Grotesk\", SharpGrotesk, \"Atlas Grotesk Web\"",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3059
+   ],
+   [
+    "14px/400",
+    942
+   ],
+   [
+    "18px/500",
+    420
+   ],
+   [
+    "16px/500",
+    405
+   ],
+   [
+    "20px/500",
+    165
+   ],
+   [
+    "20px/400",
+    142
+   ],
+   [
+    "32px/500",
+    119
+   ],
+   [
+    "14px/500",
+    110
+   ],
+   [
+    "66.24px/500",
+    54
+   ],
+   [
+    "12px/700",
+    50
+   ],
+   [
+    "24px/500",
+    34
+   ],
+   [
+    "26px/500",
+    27
+   ],
+   [
+    "15px/500",
+    16
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    9
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "47.0351% 40.0543%",
+    1
+   ],
+   [
+    "53.9514% 47.4987%",
+    1
+   ],
+   [
+    "47.4106% 54.9484%",
+    1
+   ],
+   [
+    "50.645% 48.9033%",
+    1
+   ],
+   [
+    "59.3287% 42.537%",
+    1
+   ],
+   [
+    "48.1268% 51.1074%",
+    1
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 16px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1344px",
+    9
+   ],
+   [
+    "1440px",
+    4
+   ],
+   [
+    "1120px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "776px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "120px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "72px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #1e1919"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Store, share, and get more done with a smarter Dropbox",
+    "size": "66.24px",
+    "weight": "500",
+    "lh": "71.5392px",
+    "ls": "-0.9936px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 305
+   },
+   {
+    "tag": "h2",
+    "text": "Join the over 700 million registered users who trust Dropbox",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 995
+   },
+   {
+    "tag": "h2",
+    "text": "Do more with your files in Dropbox",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 1575
+   },
+   {
+    "tag": "h2",
+    "text": "Bring Dropbox content into your favorite AI tools",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2140
+   },
+   {
+    "tag": "h3",
+    "text": "OpenAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2423
+   },
+   {
+    "tag": "h3",
+    "text": "Anthropic",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2423
+   },
+   {
+    "tag": "h3",
+    "text": "Google Gemini",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2423
+   },
+   {
+    "tag": "h3",
+    "text": "SpaceXAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2423
+   },
+   {
+    "tag": "h3",
+    "text": "Meta Muse",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Microsoft",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Slack",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h2",
+    "text": "Security never comes second",
+    "size": "26px",
+    "weight": "500",
+    "lh": "33.8px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 6373
+   },
+   {
+    "tag": "h3",
+    "text": "\"The security of knowing our information is safe.\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 7310
+   },
+   {
+    "tag": "h3",
+    "text": "\"Seriously impressive security features\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 7310
+   },
+   {
+    "tag": "h3",
+    "text": "\"How do you enhance security and keep productivity reasonable?\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 7310
+   },
+   {
+    "tag": "h2",
+    "text": "Dropbox empowers across industries",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7783
+   },
+   {
+    "tag": "h3",
+    "text": "Construction",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7911
+   },
+   {
+    "tag": "h3",
+    "text": "Media",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7911
+   },
+   {
+    "tag": "h3",
+    "text": "Technology",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8131
+   },
+   {
+    "tag": "h3",
+    "text": "Professional services",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8131
+   },
+   {
+    "tag": "h3",
+    "text": "Manufacturing",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8352
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8352
+   },
+   {
+    "tag": "h2",
+    "text": "Discover, learn, thrive with Dropbox",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8669
+   },
+   {
+    "tag": "h3",
+    "text": "Working Smarter: A podcast about AI and modern work",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 9038
+   },
+   {
+    "tag": "h3",
+    "text": "Dropbox teams up with McLaren Racing as an Official Technology Partner",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 9038
+   },
+   {
+    "tag": "h3",
+    "text": "The best way to send videos without losing quality",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 9038
+   },
+   {
+    "tag": "h3",
+    "text": "Dropbox",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 9612
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "With AI in Dropbox, you stay in control. Find the answers you need, re",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 476
+   },
+   {
+    "tag": "p",
+    "text": "Go beyond storage. Find answers, organize content, and build on your e",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 1620
+   },
+   {
+    "tag": "p",
+    "text": "Connect Dropbox with leading AI platforms to summarize content, create",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2188
+   },
+   {
+    "tag": "p",
+    "text": "Dropbox files are now easier to find and work with across ChatGPT. Bri",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2463
+   },
+   {
+    "tag": "p",
+    "text": "Ground Claude in your Dropbox knowledge to search, analyze, and review",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2463
+   },
+   {
+    "tag": "p",
+    "text": "Pair Dropbox with Gemini chat and Gemini Spark to build on your ideas ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2463
+   },
+   {
+    "tag": "p",
+    "text": "Use the Dropbox integration for SpaceXAI to reference files and other ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2463
+   },
+   {
+    "tag": "p",
+    "text": "Lean on your Muse agent to find Dropbox content, put files in the righ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2818
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#1e1919",
+    "color": "#f7f5f2",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -40
+   },
+   {
+    "text": "Get started",
+    "bg": "#0061fe",
+    "color": "#f7f5f2",
+    "border": "2px #0061fe",
+    "radius": "8px",
+    "pad": "8px 24px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 73
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "16px",
+    "pad": "24px 24px",
+    "h": 71,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 576
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#f7f5f2",
+    "border": "2px #f7f5f2",
+    "radius": "16px",
+    "pad": "24px 24px",
+    "h": 71,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1700
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3423
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4424
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5425
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": null,
+    "color": "#f7f5f2",
+    "border": "2px #f7f5f2",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6502
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Dropbox: Secure cloud storage, file sharing, and more",
+  "lang": "en",
+  "pageHeight": 12190,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--dwg-select__height",
+    "48px"
+   ],
+   [
+    "--dwg-tooltip__arrow_height",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-tooltip__arrow_width",
+    "8px"
+   ],
+   [
+    "--dwg-tooltip__max_width",
+    "256px"
+   ],
+   [
+    "--dwg-tooltip__background",
+    "#faf9f7"
+   ],
+   [
+    "--dwg-tooltip__background--inverse",
+    "#2b2929"
+   ],
+   [
+    "--dwg-nav__height--universal",
+    "48px"
+   ],
+   [
+    "--dwg-nav__height--secondary",
+    "48px"
+   ],
+   [
+    "--dwg-nav__height--redesign",
+    "72px"
+   ],
+   [
+    "--dwg-nav__vertical-padding--redesign",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-nav__content-height--redesign",
+    "calc(72px - calc(8px*2)*2)"
+   ],
+   [
+    "--dwg-nav__top-offset",
+    "0px"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken1",
+    "hsla(36,23%,55%,.14)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken2",
+    "hsla(36,23%,55%,.24)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken3",
+    "hsla(36,23%,55%,.32)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--darken4",
+    "rgba(0,0,0,.08)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--lighten1",
+    "hsla(0,0%,100%,.16)"
+   ],
+   [
+    "--DWG__TEMP__color__opacity--lighten2",
+    "hsla(0,0%,100%,.32)"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_200",
+    "#fff"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_300",
+    "#faf9f7"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut",
+    "#f7f5f2"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_500",
+    "#f2eee8"
+   ],
+   [
+    "--DWG__TEMP__color__brand__coconut_600",
+    "#eee9e2"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_200",
+    "#2b2929"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_300",
+    "#242121"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite",
+    "#1e1919"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_500",
+    "#161313"
+   ],
+   [
+    "--DWG__TEMP__color__brand__graphite_600",
+    "#000"
+   ],
+   [
+    "--DWG__TEMP__color__utility__overlay",
+    "rgba(84,74,68,.5)"
+   ],
+   [
+    "--dwg-spacing__unit--0_5",
+    "calc(8px/2)"
+   ],
+   [
+    "--dwg-spacing__unit--1",
+    "8px"
+   ],
+   [
+    "--dwg-spacing__unit--1_5",
+    "calc(8px*1.5)"
+   ],
+   [
+    "--dwg-spacing__unit--2",
+    "calc(8px*2)"
+   ],
+   [
+    "--dwg-spacing__unit--3",
+    "calc(8px*3)"
+   ],
+   [
+    "--dwg-spacing__unit--4",
+    "calc(8px*4)"
+   ],
+   [
+    "--dwg-spacing__unit--5",
+    "calc(8px*5)"
+   ],
+   [
+    "--dwg-spacing__unit--6",
+    "calc(8px*6)"
+   ],
+   [
+    "--dwg-spacing__unit--8",
+    "calc(8px*8)"
+   ],
+   [
+    "--dwg-spacing__unit--9",
+    "calc(8px*9)"
+   ],
+   [
+    "--dwg-spacing__unit--12",
+    "calc(8px*12)"
+   ],
+   [
+    "--dwg-spacing__unit--15",
+    "calc(8px*15)"
+   ],
+   [
+    "--dwg-spacing__unit--19",
+    "calc(8px*19)"
+   ],
+   [
+    "--dwg-spacing__unit--30",
+    "calc(8px*30)"
+   ],
+   [
+    "--dwg-theme__color__core__primary",
+    "#1e1919"
+   ],
+   [
+    "--dwg-theme__color__core__secondary",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__core__accent",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__standard__text",
+    "#1e1919"
+   ],
+   [
+    "--dwg-theme__color__faint__text",
+    "rgba(82,74,62,.82)"
+   ],
+   [
+    "--dwg-theme__color__disabled__text",
+    "rgba(82,74,62,.4)"
+   ],
+   [
+    "--dwg-theme__color__standard__border",
+    "#a69e9299"
+   ],
+   [
+    "--dwg-theme__color__faint__border",
+    "#a6917133"
+   ],
+   [
+    "--dwg-theme__color__disabled__border",
+    "#c0bbb4"
+   ],
+   [
+    "--dwg-theme__color__standard__background",
+    "#fff"
+   ],
+   [
+    "--dwg-theme__color__faint__background",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__disabled__background",
+    "#c0bbb4"
+   ],
+   [
+    "--dwg-theme__color__attention__text",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__success__text",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-theme__color__alert__text",
+    "#9b0032"
+   ],
+   [
+    "--dwg-theme__color__warning__text",
+    "#9b6400"
+   ],
+   [
+    "--dwg-theme__color__attention__background",
+    "rgba(0,97,254,.16)"
+   ],
+   [
+    "--dwg-theme__color__success__background",
+    "rgba(45,122,2,.12)"
+   ],
+   [
+    "--dwg-theme__color__alert__background",
+    "rgba(155,0,50,.1)"
+   ],
+   [
+    "--dwg-theme__color__warning__background",
+    "rgba(250,210,75,.24)"
+   ],
+   [
+    "--dwg-theme__color__attention__background--faint",
+    "rgba(0,97,254,.08)"
+   ],
+   [
+    "--dwg-theme__color__success__border",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-theme__color__alert__border",
+    "#9b0032"
+   ],
+   [
+    "--dwg-theme__color__attention__border",
+    "#0061fe"
+   ],
+   [
+    "--dwg-theme__color__warning__border",
+    "#9b6400"
+   ],
+   [
+    "--dwg-theme__color__success__border--faint",
+    "rgba(45,122,2,.32)"
+   ],
+   [
+    "--dwg-theme__color__alert__border--faint",
+    "rgba(155,0,50,.32)"
+   ],
+   [
+    "--dwg-theme__color__attention__border--faint",
+    "rgba(0,97,254,.32)"
+   ],
+   [
+    "--dwg-theme__color__warning__border--faint",
+    "rgba(155,100,0,.32)"
+   ],
+   [
+    "--dwg-theme__color__opacity--1",
+    "hsla(36,23%,55%,.14)"
+   ],
+   [
+    "--dwg-theme__color__opacity--2",
+    "hsla(36,23%,55%,.24)"
+   ],
+   [
+    "--dwg-theme__color__opacity--3",
+    "hsla(36,23%,55%,.32)"
+   ],
+   [
+    "--dwg-theme__color__opacity--4",
+    "rgba(0,0,0,.08)"
+   ],
+   [
+    "--dwg-theme__color__opacity--5",
+    "hsla(0,0%,100%,.16)"
+   ],
+   [
+    "--dwg-theme__filter--1",
+    "none"
+   ],
+   [
+    "--dwg-theme__filter--0_5",
+    "none"
+   ],
+   [
+    "--dwg-theme__color__utility__focusring",
+    "#428bff"
+   ],
+   [
+    "--dwg-theme__color__utility__overlay",
+    "rgba(84,74,68,.5)"
+   ],
+   [
+    "--dwg-theme__color__primary__button--hover",
+    "#0057e5"
+   ],
+   [
+    "--dwg-theme__color__primary__button--active",
+    "#0050d0"
+   ],
+   [
+    "--dwg-theme__color__inverse__standard__text",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-theme__color__inverse__faint__text",
+    "hsla(36,24%,96%,.6)"
+   ],
+   [
+    "--dwg-theme__color__inverse__disabled__text",
+    "hsla(36,24%,96%,.3)"
+   ],
+   [
+    "--dwg-theme__color__inverse__attention__text",
+    "#3984ff"
+   ],
+   [
+    "--dwg-theme__color__inverse__success__text",
+    "#b4dc19"
+   ],
+   [
+    "--dwg-theme__color__inverse__alert__text",
+    "#fa551e"
+   ],
+   [
+    "--dwg-theme__color__inverse__warning__text",
+    "#fad24b"
+   ],
+   [
+    "--dwg-theme__color__banner__background",
+    "#2d7a02"
+   ],
+   [
+    "--dwg-color__secondary__base",
+    "#050505"
+   ],
+   [
+    "--dwg-color__secondary__base--state-2",
+    "#363739"
+   ],
+   [
+    "--dwg-color__secondary__on-base",
+    "#f7f5f2"
+   ],
+   [
+    "--dwg-boxshadow__focusring",
+    "0 0 0 3px #428bff"
+   ],
+   [
+    "--dwg-nav-v2-height--universal",
+    "48px"
+   ],
+   [
+    "--dwg-nav-v2-height--secondary",
+    "42px"
+   ],
+   [
+    "--dwg-nav-v2-top-offset",
+    "0px"
+   ],
+   [
+    "--google-one-tap-container-height",
+    "144px"
+   ],
+   [
+    "--google-one-tap-mobile-container-height",
+    "144px"
+   ],
+   [
+    "--privacy-consent-banner-height",
+    "168px"
+   ]
+  ],
+  "text": [
+   [
+    "#f7f5f2",
+    4586
+   ],
+   [
+    "#524a3e@0.82",
+    1674
+   ],
+   [
+    "#1e1919",
+    840
+   ],
+   [
+    "#f7f5f2@0.60",
+    433
+   ],
+   [
+    "#0044af",
+    110
+   ],
+   [
+    "#cd2f7b",
+    29
+   ],
+   [
+    "#0061fe",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    388
+   ],
+   [
+    "#f7f5f2",
+    352
+   ],
+   [
+    "#1e1919",
+    194
+   ],
+   [
+    "#000000",
+    126
+   ],
+   [
+    "#1c1d21",
+    116
+   ],
+   [
+    "#eee9e2",
+    34
+   ],
+   [
+    "#b4c8e1",
+    32
+   ],
+   [
+    "#dff29f",
+    8
+   ],
+   [
+    "#0061fe",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "2px #1e1919",
+    3
+   ],
+   [
+    "2px #f7f5f2",
+    2
+   ],
+   [
+    "1px #8e8b87@0.20",
+    2
+   ],
+   [
+    "2px #0061fe",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Atlas Grotesk Web\", \"Atlas Grotesk\", AtlasGrotesk",
+    7051
+   ],
+   [
+    "\"Sharp Grotesk\", SharpGrotesk, \"Sharp Grotesk KR\"",
+    644
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5170
+   ],
+   [
+    "14px/400",
+    890
+   ],
+   [
+    "16px/500",
+    590
+   ],
+   [
+    "18px/500",
+    420
+   ],
+   [
+    "20px/500",
+    271
+   ],
+   [
+    "24px/500",
+    119
+   ],
+   [
+    "14px/500",
+    114
+   ],
+   [
+    "12px/700",
+    50
+   ],
+   [
+    "32px/500",
+    44
+   ],
+   [
+    "26px/500",
+    27
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    9
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 16px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "776px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "72px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "72px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 48,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #1e1919"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Less uploading. Less explaining. More doing.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 188
+   },
+   {
+    "tag": "h2",
+    "text": "Join the over 700 million registered users who trust Dropbox",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 990
+   },
+   {
+    "tag": "h2",
+    "text": "Do more with your files in Dropbox",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 1428
+   },
+   {
+    "tag": "h2",
+    "text": "Bring Dropbox content into your favorite AI tools",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2213
+   },
+   {
+    "tag": "h3",
+    "text": "OpenAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Anthropic",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Google Gemini",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "SpaceXAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Meta Muse",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Microsoft",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Slack",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "OpenAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Anthropic",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Google Gemini",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "SpaceXAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Meta Muse",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Microsoft",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Slack",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "OpenAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Anthropic",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Google Gemini",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "SpaceXAI",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Meta Muse",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Microsoft",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h3",
+    "text": "Slack",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h2",
+    "text": "Security never comes second",
+    "size": "26px",
+    "weight": "500",
+    "lh": "33.8px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 5411
+   },
+   {
+    "tag": "h3",
+    "text": "\"The security of knowing our information is safe.\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 6513
+   },
+   {
+    "tag": "h3",
+    "text": "\"Seriously impressive security features\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 6513
+   },
+   {
+    "tag": "h3",
+    "text": "\"How do you enhance security and keep productivity reasonable?\"",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 6513
+   },
+   {
+    "tag": "h2",
+    "text": "Dropbox empowers across industries",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 6950
+   },
+   {
+    "tag": "h3",
+    "text": "Construction",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7094
+   },
+   {
+    "tag": "h3",
+    "text": "Media",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7339
+   },
+   {
+    "tag": "h3",
+    "text": "Technology",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7561
+   },
+   {
+    "tag": "h3",
+    "text": "Professional services",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 7806
+   },
+   {
+    "tag": "h3",
+    "text": "Manufacturing",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8052
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8298
+   },
+   {
+    "tag": "h2",
+    "text": "Discover, learn, thrive with Dropbox",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8639
+   },
+   {
+    "tag": "h3",
+    "text": "Working Smarter: A podcast about AI and modern work",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 8980
+   },
+   {
+    "tag": "h3",
+    "text": "Dropbox teams up with McLaren Racing as an Official Technology Partner",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 9485
+   },
+   {
+    "tag": "h3",
+    "text": "The best way to send videos without losing quality",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Sharp Grotesk\", SharpGrotesk",
+    "color": "#1e1919",
+    "transform": "none",
+    "y": 9988
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Put your Dropbox content to work across supported AI tools, so you can",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#524a3e@0.82",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "Put your Dropbox content to work across supported AI tools, so you can",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#524a3e@0.82",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "Go beyond storage. Find answers, organize content, and build on your e",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 1492
+   },
+   {
+    "tag": "p",
+    "text": "Connect Dropbox with leading AI platforms to summarize content, create",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "p",
+    "text": "Dropbox files are now easier to find and work with across ChatGPT. Bri",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2601
+   },
+   {
+    "tag": "p",
+    "text": "Ground Claude in your Dropbox knowledge to search, analyze, and review",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2601
+   },
+   {
+    "tag": "p",
+    "text": "Pair Dropbox with Gemini chat and Gemini Spark to build on your ideas ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2601
+   },
+   {
+    "tag": "p",
+    "text": "Use the Dropbox integration for SpaceXAI to reference files and other ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Atlas Grotesk Web\", \"Atlas Grotesk\"",
+    "color": "#f7f5f2",
+    "transform": "none",
+    "y": 2601
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#1e1919",
+    "color": "#f7f5f2",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -40
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": "#0061fe",
+    "color": "#f7f5f2",
+    "border": "2px #0061fe",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 448
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#f7f5f2",
+    "border": "2px #f7f5f2",
+    "radius": "16px",
+    "pad": "24px 24px",
+    "h": 72,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1596
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3402
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4135
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": null,
+    "color": "#1e1919",
+    "border": "2px #1e1919",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4862
+   },
+   {
+    "text": "Try Dropbox free",
+    "bg": null,
+    "color": "#f7f5f2",
+    "border": "2px #f7f5f2",
+    "radius": "16px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5623
+   }
+  ]
+ }
+}

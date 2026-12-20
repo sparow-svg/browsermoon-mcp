@@ -1,0 +1,1513 @@
+{
+ "url": "https://arc.net",
+ "slug": "arc",
+ "measuredAt": "2026-12-20T17:29:34.652Z",
+ "desktop": {
+  "title": "A farewell to Arc",
+  "lang": "en",
+  "pageHeight": 6131,
+  "bodyBg": "#0b0b0b",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    4703
+   ],
+   [
+    "#7f7f7f",
+    1781
+   ],
+   [
+    "#000000@0.68",
+    1759
+   ],
+   [
+    "#1a1a1a",
+    443
+   ],
+   [
+    "#000000@0.85",
+    396
+   ],
+   [
+    "#ffffff@0.55",
+    142
+   ],
+   [
+    "#9f9f9f",
+    98
+   ],
+   [
+    "#ffffff",
+    82
+   ],
+   [
+    "#000000@0.40",
+    64
+   ],
+   [
+    "#000000@0.55",
+    58
+   ],
+   [
+    "#727272",
+    49
+   ],
+   [
+    "#000000@0.50",
+    49
+   ],
+   [
+    "#c86b00",
+    42
+   ],
+   [
+    "#5b45e0",
+    33
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2158
+   ],
+   [
+    "#0b0b0b",
+    1093
+   ],
+   [
+    "#f5f5f5@0.84",
+    280
+   ],
+   [
+    "#e6e6e6",
+    149
+   ],
+   [
+    "#f5f5f5@0.45",
+    45
+   ],
+   [
+    "#ffa832@0.16",
+    11
+   ],
+   [
+    "#8f7cff@0.16",
+    7
+   ],
+   [
+    "#ffffff@0.80",
+    5
+   ],
+   [
+    "#19f3bb@0.16",
+    4
+   ],
+   [
+    "#f6f6f6",
+    4
+   ],
+   [
+    "#f5f5f5@0.82",
+    4
+   ],
+   [
+    "#f4f4f4",
+    2
+   ],
+   [
+    "#000000@0.08",
+    2
+   ],
+   [
+    "#ffffff@0.12",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.05",
+    32
+   ],
+   [
+    "1px #3c3c43@0.29",
+    7
+   ],
+   [
+    "1px #d2d2d2",
+    6
+   ],
+   [
+    "1px #000000@0.10",
+    2
+   ],
+   [
+    "1px #e7e7e7",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC Oracle\", -apple-system, system-ui",
+    6773
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"SF Pro Text\"",
+    2546
+   ],
+   [
+    "\"Exposure VAR\", \"Iowan Old Style\", Georgia",
+    302
+   ],
+   [
+    "\"ABC Favorit Mono\", ui-monospace, \"SF Mono\"",
+    98
+   ],
+   [
+    "-apple-system, system-ui, sans-serif",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "17px/350",
+    4614
+   ],
+   [
+    "13px/350",
+    1967
+   ],
+   [
+    "20px/350",
+    1191
+   ],
+   [
+    "22px/350",
+    476
+   ],
+   [
+    "17px/400",
+    335
+   ],
+   [
+    "13px/500",
+    260
+   ],
+   [
+    "48px/600",
+    241
+   ],
+   [
+    "11px/350",
+    101
+   ],
+   [
+    "13px/400",
+    98
+   ],
+   [
+    "13px/600",
+    83
+   ],
+   [
+    "15px/350",
+    72
+   ],
+   [
+    "14px/350",
+    50
+   ],
+   [
+    "64px/600",
+    44
+   ],
+   [
+    "18px/350",
+    38
+   ],
+   [
+    "15px/600",
+    33
+   ],
+   [
+    "28px/350",
+    30
+   ],
+   [
+    "11px/500",
+    28
+   ],
+   [
+    "24px/700",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    104
+   ],
+   [
+    "10px",
+    50
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "50%",
+    13
+   ],
+   [
+    "999px",
+    11
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "32px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0.5px 1px 4px 0px inset",
+    32
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px inset",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.4) 0px 20px 70px 0px, rgba(255, 255, 255, 0.5) 0px 1.5px 0px 0px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 2px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.05) 0.35px 0.7px 2.8px 0px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0.4px 19.3px 0px",
+    6
+   ],
+   [
+    "rgb(255, 255, 255) 0px 4px 4px 0px inset, rgb(210, 210, 210) 0px 2px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.14) 0px 0px 0px 0.5px",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "660px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "115.92px/0px",
+   "115.92px/24px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "149.88px/57.96px"
+  ],
+  "nav": {
+   "h": 198,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A farewell to Arc",
+    "size": "76px",
+    "weight": "600",
+    "lh": "86.64px",
+    "ls": "-4.332px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 118
+   },
+   {
+    "tag": "h2",
+    "text": "Timeline",
+    "size": "64px",
+    "weight": "600",
+    "lh": "72.96px",
+    "ls": "-3.648px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 683
+   },
+   {
+    "tag": "h2",
+    "text": "Bring your Arc setup to Dia",
+    "size": "64px",
+    "weight": "600",
+    "lh": "72.96px",
+    "ls": "-3.648px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 1296
+   },
+   {
+    "tag": "h3",
+    "text": "Your Spaces are now Profiles",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 2094
+   },
+   {
+    "tag": "h3",
+    "text": "Give every Profile its own color",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 2094
+   },
+   {
+    "tag": "h3",
+    "text": "Your Folders are now nestable Tab Groups",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 2585
+   },
+   {
+    "tag": "h3",
+    "text": "Keep your tabs in the Sidebar",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3401
+   },
+   {
+    "tag": "h3",
+    "text": "Bring your Pinned Tabs and Favorites",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3401
+   },
+   {
+    "tag": "h3",
+    "text": "Send every link to the right Profile",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3779
+   },
+   {
+    "tag": "h3",
+    "text": "Peek at a link without losing your place",
+    "size": "48px",
+    "weight": "600",
+    "lh": "55.2px",
+    "ls": "-1.92px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 4261
+   },
+   {
+    "tag": "h2",
+    "text": "Questions",
+    "size": "64px",
+    "weight": "600",
+    "lh": "72.96px",
+    "ls": "-3.648px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 4890
+   },
+   {
+    "tag": "h3",
+    "text": "When will I no longer be able to use Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5035
+   },
+   {
+    "tag": "h3",
+    "text": "What is replacing Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5111
+   },
+   {
+    "tag": "h3",
+    "text": "Can I import Arc data into Dia?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5186
+   },
+   {
+    "tag": "h3",
+    "text": "Can I export my tabs out of Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5261
+   },
+   {
+    "tag": "h4",
+    "text": "On macOS",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 5535
+   },
+   {
+    "tag": "h4",
+    "text": "On Windows",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 5673
+   },
+   {
+    "tag": "h4",
+    "text": "On iOS (Arc Search)",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 6042
+   },
+   {
+    "tag": "h4",
+    "text": "On Android (Arc Search)",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 6137
+   },
+   {
+    "tag": "h3",
+    "text": "What happens to my Arc data?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5337
+   },
+   {
+    "tag": "h3",
+    "text": "What about Arc Search on mobile?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5412
+   },
+   {
+    "tag": "h4",
+    "text": "Arc Search on iOS",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 5590
+   },
+   {
+    "tag": "h4",
+    "text": "Arc Search on Android",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 5743
+   },
+   {
+    "tag": "h3",
+    "text": "I have a more specific question, where can I get help?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5487
+   },
+   {
+    "tag": "h3",
+    "text": "What is Dia and why is it a good replacement for Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5563
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Arc, the original browser by The Browser Company, is being shut down o",
+    "size": "20px",
+    "weight": "350",
+    "lh": "28.4px",
+    "ls": "-0.6px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#ffffff@0.55",
+    "transform": "none",
+    "y": 275
+   },
+   {
+    "tag": "p",
+    "text": "New Arc accounts can no longer be created. For existing Arc members, n",
+    "size": "17px",
+    "weight": "350",
+    "lh": "26.18px",
+    "ls": "-0.255px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 722
+   },
+   {
+    "tag": "p",
+    "text": "On iOS and Android, Browse for Me and other AI features will be disabl",
+    "size": "17px",
+    "weight": "350",
+    "lh": "26.18px",
+    "ls": "-0.255px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 912
+   },
+   {
+    "tag": "p",
+    "text": "You will no longer be able to access or use Arc on macOS or Windows. A",
+    "size": "17px",
+    "weight": "350",
+    "lh": "26.18px",
+    "ls": "-0.255px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 1076
+   },
+   {
+    "tag": "p",
+    "text": "Dia is the browser we built to replace Arc. Dia has the features you l",
+    "size": "22px",
+    "weight": "350",
+    "lh": "31.02px",
+    "ls": "-0.88px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 1401
+   },
+   {
+    "tag": "p",
+    "text": "They come over to Dia with all your info. Use Profiles for work, perso",
+    "size": "20px",
+    "weight": "350",
+    "lh": "29px",
+    "ls": "-0.4px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 2305
+   },
+   {
+    "tag": "p",
+    "text": "Pick a theme for each Profile, so work and personal look different at ",
+    "size": "20px",
+    "weight": "350",
+    "lh": "29px",
+    "ls": "-0.4px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 2235
+   },
+   {
+    "tag": "p",
+    "text": "They import from Arc with their tabs inside. Drag one Tab Group into a",
+    "size": "20px",
+    "weight": "350",
+    "lh": "29px",
+    "ls": "-0.4px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 2727
+   }
+  ],
+  "btns": [
+   {
+    "text": "Read announcement",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "14px 24px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 398
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(11, 11, 11)",
+ "mobile": {
+  "title": "A farewell to Arc",
+  "lang": "en",
+  "pageHeight": 7252,
+  "bodyBg": "#0b0b0b",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    4659
+   ],
+   [
+    "#7f7f7f",
+    1781
+   ],
+   [
+    "#000000@0.68",
+    1759
+   ],
+   [
+    "#1a1a1a",
+    443
+   ],
+   [
+    "#000000@0.85",
+    396
+   ],
+   [
+    "#ffffff@0.55",
+    142
+   ],
+   [
+    "#9f9f9f",
+    98
+   ],
+   [
+    "#ffffff",
+    82
+   ],
+   [
+    "#000000@0.55",
+    58
+   ],
+   [
+    "#727272",
+    49
+   ],
+   [
+    "#000000@0.50",
+    49
+   ],
+   [
+    "#c86b00",
+    42
+   ],
+   [
+    "#5b45e0",
+    33
+   ],
+   [
+    "#000000@0.40",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2254
+   ],
+   [
+    "#0b0b0b",
+    1088
+   ],
+   [
+    "#f5f5f5@0.84",
+    413
+   ],
+   [
+    "#e6e6e6",
+    220
+   ],
+   [
+    "#f5f5f5@0.45",
+    66
+   ],
+   [
+    "#ffa832@0.16",
+    16
+   ],
+   [
+    "#8f7cff@0.16",
+    11
+   ],
+   [
+    "#ffffff@0.80",
+    7
+   ],
+   [
+    "#19f3bb@0.16",
+    6
+   ],
+   [
+    "#f6f6f6",
+    6
+   ],
+   [
+    "#f5f5f5@0.82",
+    6
+   ],
+   [
+    "#f4f4f4",
+    5
+   ],
+   [
+    "#ffffff@0.12",
+    4
+   ],
+   [
+    "#000000@0.08",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.05",
+    32
+   ],
+   [
+    "1px #3c3c43@0.29",
+    7
+   ],
+   [
+    "1px #d2d2d2",
+    6
+   ],
+   [
+    "1px #000000@0.10",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC Oracle\", -apple-system, system-ui",
+    6685
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, \"SF Pro Text\"",
+    2546
+   ],
+   [
+    "\"Exposure VAR\", \"Iowan Old Style\", Georgia",
+    302
+   ],
+   [
+    "\"ABC Favorit Mono\", ui-monospace, \"SF Mono\"",
+    98
+   ],
+   [
+    "-apple-system, system-ui, sans-serif",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/350",
+    4146
+   ],
+   [
+    "13px/350",
+    1967
+   ],
+   [
+    "17px/350",
+    1131
+   ],
+   [
+    "16px/350",
+    629
+   ],
+   [
+    "18px/400",
+    335
+   ],
+   [
+    "20px/350",
+    293
+   ],
+   [
+    "13px/500",
+    260
+   ],
+   [
+    "36px/600",
+    241
+   ],
+   [
+    "11px/350",
+    101
+   ],
+   [
+    "13px/400",
+    98
+   ],
+   [
+    "13px/600",
+    83
+   ],
+   [
+    "15px/350",
+    72
+   ],
+   [
+    "14px/350",
+    50
+   ],
+   [
+    "48px/600",
+    44
+   ],
+   [
+    "15px/600",
+    33
+   ],
+   [
+    "19px/350",
+    32
+   ],
+   [
+    "22px/350",
+    30
+   ],
+   [
+    "11px/500",
+    28
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    104
+   ],
+   [
+    "10px",
+    50
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "999px",
+    11
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0.5px 1px 4px 0px inset",
+    32
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px inset",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.4) 0px 20px 70px 0px, rgba(255, 255, 255, 0.5) 0px 1.5px 0px 0px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 2px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.05) 0.35px 0.7px 2.8px 0px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0.4px 19.3px 0px",
+    6
+   ],
+   [
+    "rgb(255, 255, 255) 0px 4px 4px 0px inset, rgb(210, 210, 210) 0px 2px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.14) 0px 0px 0px 0.5px",
+    3
+   ]
+  ],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "72px/0px",
+   "96px/24px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "120px/48px"
+  ],
+  "nav": {
+   "h": 255,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A farewell to Arc",
+    "size": "52px",
+    "weight": "600",
+    "lh": "52.52px",
+    "ls": "-2.444px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 153
+   },
+   {
+    "tag": "h2",
+    "text": "Timeline",
+    "size": "48px",
+    "weight": "600",
+    "lh": "54.72px",
+    "ls": "-2.736px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 712
+   },
+   {
+    "tag": "h2",
+    "text": "Bring your Arc setup to Dia",
+    "size": "48px",
+    "weight": "600",
+    "lh": "54.72px",
+    "ls": "-2.736px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 1516
+   },
+   {
+    "tag": "h3",
+    "text": "Your Spaces are now Profiles",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 2195
+   },
+   {
+    "tag": "h3",
+    "text": "Give every Profile its own color",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 2826
+   },
+   {
+    "tag": "h3",
+    "text": "Your Folders are now nestable Tab Groups",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3391
+   },
+   {
+    "tag": "h3",
+    "text": "Keep your tabs in the Sidebar",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h3",
+    "text": "Bring your Pinned Tabs and Favorites",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 4493
+   },
+   {
+    "tag": "h3",
+    "text": "Send every link to the right Profile",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 5030
+   },
+   {
+    "tag": "h3",
+    "text": "Peek at a link without losing your place",
+    "size": "36px",
+    "weight": "600",
+    "lh": "41.4px",
+    "ls": "-1.44px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h2",
+    "text": "Questions",
+    "size": "48px",
+    "weight": "600",
+    "lh": "54.72px",
+    "ls": "-2.736px",
+    "family": "\"Exposure VAR\", \"Iowan Old Style\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 6129
+   },
+   {
+    "tag": "h3",
+    "text": "When will I no longer be able to use Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6211
+   },
+   {
+    "tag": "h3",
+    "text": "What is replacing Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6308
+   },
+   {
+    "tag": "h3",
+    "text": "Can I import Arc data into Dia?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6381
+   },
+   {
+    "tag": "h3",
+    "text": "Can I export my tabs out of Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6454
+   },
+   {
+    "tag": "h4",
+    "text": "On macOS",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 6810
+   },
+   {
+    "tag": "h4",
+    "text": "On Windows",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 7005
+   },
+   {
+    "tag": "h4",
+    "text": "On iOS (Arc Search)",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 7492
+   },
+   {
+    "tag": "h4",
+    "text": "On Android (Arc Search)",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 7616
+   },
+   {
+    "tag": "h3",
+    "text": "What happens to my Arc data?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6527
+   },
+   {
+    "tag": "h3",
+    "text": "What about Arc Search on mobile?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6600
+   },
+   {
+    "tag": "h4",
+    "text": "Arc Search on iOS",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 6828
+   },
+   {
+    "tag": "h4",
+    "text": "Arc Search on Android",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.59px",
+    "ls": "1.82px",
+    "family": "\"ABC Favorit Mono\", ui-monospace",
+    "color": "#9f9f9f",
+    "transform": "uppercase",
+    "y": 7063
+   },
+   {
+    "tag": "h3",
+    "text": "I have a more specific question, where can I get help?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6697
+   },
+   {
+    "tag": "h3",
+    "text": "What is Dia and why is it a good replacement for Arc?",
+    "size": "16px",
+    "weight": "350",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6794
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Arc, the original browser by The Browser Company, is being shut down o",
+    "size": "17px",
+    "weight": "350",
+    "lh": "23.8px",
+    "ls": "-0.51px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#ffffff@0.55",
+    "transform": "none",
+    "y": 317
+   },
+   {
+    "tag": "p",
+    "text": "New Arc accounts can no longer be created. For existing Arc members, n",
+    "size": "16px",
+    "weight": "350",
+    "lh": "24.64px",
+    "ls": "-0.24px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 852
+   },
+   {
+    "tag": "p",
+    "text": "On iOS and Android, Browse for Me and other AI features will be disabl",
+    "size": "16px",
+    "weight": "350",
+    "lh": "24.64px",
+    "ls": "-0.24px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 1074
+   },
+   {
+    "tag": "p",
+    "text": "You will no longer be able to access or use Arc on macOS or Windows. A",
+    "size": "16px",
+    "weight": "350",
+    "lh": "24.64px",
+    "ls": "-0.24px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 1272
+   },
+   {
+    "tag": "p",
+    "text": "Dia is the browser we built to replace Arc. Dia has the features you l",
+    "size": "18px",
+    "weight": "350",
+    "lh": "25.2px",
+    "ls": "-0.72px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 1645
+   },
+   {
+    "tag": "p",
+    "text": "They come over to Dia with all your info. Use Profiles for work, perso",
+    "size": "17px",
+    "weight": "350",
+    "lh": "24.65px",
+    "ls": "-0.34px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 2368
+   },
+   {
+    "tag": "p",
+    "text": "Pick a theme for each Profile, so work and personal look different at ",
+    "size": "17px",
+    "weight": "350",
+    "lh": "24.65px",
+    "ls": "-0.34px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 2929
+   },
+   {
+    "tag": "p",
+    "text": "They import from Arc with their tabs inside. Drag one Tab Group into a",
+    "size": "17px",
+    "weight": "350",
+    "lh": "24.65px",
+    "ls": "-0.34px",
+    "family": "\"ABC Oracle\", -apple-system",
+    "color": "#7f7f7f",
+    "transform": "none",
+    "y": 3494
+   }
+  ],
+  "btns": [
+   {
+    "text": "Read announcement",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "14px 24px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 436
+   }
+  ]
+ }
+}
