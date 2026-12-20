@@ -1,0 +1,33 @@
+name: Measure brand sites
+on:
+  push:
+    branches: [library-build]
+    paths: [tools/library/**, .github/workflows/library-measure.yml]
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: library-build }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Measure every site in brands.txt
+        run: |
+          while read url slug; do
+            [ -z "$url" ] && continue
+            timeout 180 node tools/library/extract.js "$url" "$slug" library-raw || echo "$slug failed"
+          done < tools/library/brands.txt
+      - name: Save results to the library-build branch only
+        run: |
+          git config user.name "browsermoon-bot"
+          git config user.email "bot@browsermoon.com"
+          git add library-raw
+          git commit -m "Measured brand sites [skip ci]" || echo "nothing new"
+          git push origin HEAD:library-build
