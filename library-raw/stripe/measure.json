@@ -1,7 +1,7 @@
 {
  "url": "https://stripe.com",
  "slug": "stripe",
- "measuredAt": "2026-12-20T17:00:01.769Z",
+ "measuredAt": "2026-12-20T17:14:51.556Z",
  "desktop": {
   "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
   "lang": "en-US",
@@ -11,11 +11,11 @@
   "text": [
    [
     "#50617a",
-    4648
+    4340
    ],
    [
     "#061b31",
-    4380
+    4335
    ],
    [
     "#64748d",
@@ -39,7 +39,7 @@
    ],
    [
     "#000000",
-    270
+    277
    ],
    [
     "#1a2c44",
@@ -50,16 +50,16 @@
     171
    ],
    [
+    "#7d8ba4",
+    135
+   ],
+   [
     "#81b81a",
     124
    ],
    [
     "#000eff@0.50",
     124
-   ],
-   [
-    "#7d8ba4",
-    118
    ],
    [
     "#273951",
@@ -69,7 +69,7 @@
   "bg": [
    [
     "#ffffff",
-    930
+    931
    ],
    [
     "#f8fafd",
@@ -161,7 +161,7 @@
   "fonts": [
    [
     "sohne-var, \"SF Pro Display\", sans-serif",
-    15698
+    15321
    ],
    [
     "SourceCodePro, SFMono-Regular, monospace",
@@ -171,7 +171,7 @@
   "sizes": [
    [
     "16px/300",
-    3929
+    3621
    ],
    [
     "26px/300",
@@ -182,12 +182,12 @@
     1861
    ],
    [
-    "16px/400",
-    1475
-   ],
-   [
     "10px/300",
     1418
+   ],
+   [
+    "16px/400",
+    1399
    ],
    [
     "10px/400",
@@ -245,11 +245,11 @@
   "radii": [
    [
     "4px",
-    107
+    108
    ],
    [
     "6px",
-    72
+    71
    ],
    [
     "5px",
@@ -314,7 +314,7 @@
     1
    ],
    [
-    "rgba(55, 39, 37, 0.15) 0px 10px 50px -7.79776px",
+    "rgba(50, 50, 93, 0.12) 0px 15.931px 31.863px -8px",
     1
    ]
   ],
@@ -484,7 +484,7 @@
     "lh": "57.68px",
     "ls": "-1.4px",
     "family": "sohne-var, \"SF Pro Display\"",
-    "color": "#edeff0",
+    "color": "#061b31",
     "transform": "none",
     "y": 3597
    },
@@ -1041,7 +1041,7 @@
    },
    {
     "text": "Read the story",
-    "bg": "#e2e4ff@0.96",
+    "bg": "#e2e4ff",
     "color": "#533afd",
     "border": "1px #e2e4ff",
     "radius": "4px",
@@ -1054,7 +1054,7 @@
    },
    {
     "text": "Read the story",
-    "bg": "#e2e4ff@0.96",
+    "bg": "#e2e4ff",
     "color": "#533afd",
     "border": "1px #e2e4ff",
     "radius": "4px",
@@ -1067,7 +1067,7 @@
    },
    {
     "text": "Read the story",
-    "bg": "#e2e4ff@0.96",
+    "bg": "#e2e4ff",
     "color": "#533afd",
     "border": "1px #e2e4ff",
     "radius": "4px",

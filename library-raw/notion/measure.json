@@ -1,7 +1,7 @@
 {
  "url": "https://www.notion.com",
  "slug": "notion",
- "measuredAt": "2026-12-20T17:03:39.378Z",
+ "measuredAt": "2026-12-20T17:18:24.830Z",
  "desktop": {
   "title": "A shared brain for your team and agents | Notion",
   "lang": "en-us",
@@ -978,7 +978,7 @@
   "fonts": [
    [
     "system-ui, ui-sans-serif, -apple-system",
-    2434
+    2463
    ],
    [
     "\"Die Grotesk\", Inter, -apple-system",
@@ -1055,6 +1055,10 @@
     30
    ],
    [
+    "16px/450",
+    29
+   ],
+   [
     "14px/500",
     22
    ],
@@ -1065,10 +1069,6 @@
    [
     "50px/650",
     10
-   ],
-   [
-    "32px/700",
-    7
    ]
   ],
   "radii": [
@@ -1504,7 +1504,7 @@
  "mobile": {
   "title": "A shared brain for your team and agents | Notion",
   "lang": "en-us",
-  "pageHeight": 4545,
+  "pageHeight": 4753,
   "bodyBg": "#ffffff",
   "tokenVars": [
    [
@@ -2391,7 +2391,7 @@
   "text": [
    [
     "#000000@0.54",
-    683
+    635
    ],
    [
     "#000000@0.90",
@@ -2399,15 +2399,15 @@
    ],
    [
     "#000000@0.95",
-    241
+    198
+   ],
+   [
+    "#ffffff",
+    85
    ],
    [
     "#000000",
     44
-   ],
-   [
-    "#ffffff",
-    43
    ],
    [
     "#78736f",
@@ -2433,27 +2433,23 @@
   "bg": [
    [
     "#f6f5f4",
-    980
+    946
    ],
    [
     "#ffffff",
-    279
-   ],
-   [
-    "#ffffff@0.75",
-    14
+    255
    ],
    [
     "#000000",
-    12
+    38
+   ],
+   [
+    "#ffffff@0.75",
+    13
    ],
    [
     "#f5f4f2",
     10
-   ],
-   [
-    "#ffcb00@0.12",
-    5
    ],
    [
     "#000000@0.05",
@@ -2463,29 +2459,21 @@
   "border": [
    [
     "1px null",
-    18
+    13
    ],
    [
     "1px #000000@0.10",
     7
-   ],
-   [
-    "1px #ffffff",
-    2
-   ],
-   [
-    "1px #000000@0.54",
-    2
    ]
   ],
   "fonts": [
    [
     "system-ui, ui-sans-serif, -apple-system",
-    1609
+    1529
    ],
    [
     "\"Die Grotesk\", Inter, -apple-system",
-    1480
+    1431
    ],
    [
     "-apple-system, BlinkMacSystemFont, sans-serif",
@@ -2499,7 +2487,7 @@
   "sizes": [
    [
     "14px/450",
-    1247
+    1328
    ],
    [
     "16px/400",
@@ -2511,11 +2499,7 @@
    ],
    [
     "16px/500",
-    212
-   ],
-   [
-    "16px/450",
-    154
+    254
    ],
    [
     "26px/600",
@@ -2523,11 +2507,7 @@
    ],
    [
     "12px/550",
-    98
-   ],
-   [
-    "14px/550",
-    79
+    101
    ],
    [
     "40px/600",
@@ -2538,12 +2518,8 @@
     66
    ],
    [
-    "14px/400",
-    48
-   ],
-   [
-    "13px/500",
-    43
+    "14px/550",
+    60
    ],
    [
     "14px/500",
@@ -2566,6 +2542,14 @@
     7
    ],
    [
+    "10px/550",
+    6
+   ],
+   [
+    "12px/450",
+    3
+   ],
+   [
     "12px/650",
     2
    ]
@@ -2573,27 +2557,27 @@
   "radii": [
    [
     "8px",
-    156
+    155
    ],
    [
     "12px",
-    56
+    50
    ],
    [
     "6px",
-    40
+    39
    ],
    [
     "9999.01px",
-    21
-   ],
-   [
-    "9999px",
-    17
+    23
    ],
    [
     "4px",
-    13
+    15
+   ],
+   [
+    "9999px",
+    8
    ],
    [
     "16px",
@@ -2601,11 +2585,11 @@
    ],
    [
     "10px",
-    7
+    5
    ],
    [
     "50%",
-    4
+    3
    ],
    [
     "27.5%",
@@ -2615,22 +2599,22 @@
   "shadows": [
    [
     "rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.027) 0px 2.025px 7.847px 0px, rgba(0, 0, 0, 0.04) 0px 4p",
-    30
-   ],
-   [
-    "oklch(0.1898 0.0388 86.43 / 0.11) 0px 0px 0px 1px inset",
-    6
+    27
    ],
    [
     "rgba(0, 0, 0, 0.016) 0px 0.7px 1.462px 0px, rgba(0, 0, 0, 0.03) 0px 3px 9px 0px",
     5
    ],
    [
-    "oklch(1 0.0001 263.28) 0px 0px 0px 2px",
-    4
+    "oklch(0.1898 0.0388 86.43 / 0.11) 0px 0px 0px 1px inset",
+    5
    ],
    [
     "rgba(0, 0, 0, 0) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(66, 35, 3, 0.03) 0p",
     1
    ],
    [
@@ -2657,11 +2641,7 @@
    ],
    [
     "1152px",
-    1
-   ],
-   [
-    "912px",
-    1
+    2
    ]
   ],
   "sections": [
@@ -2701,7 +2681,7 @@
     "family": "system-ui, ui-sans-serif",
     "color": null,
     "transform": "none",
-    "y": 715
+    "y": 649
    },
    {
     "tag": "h2",
@@ -2713,7 +2693,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.95",
     "transform": "none",
-    "y": 941
+    "y": 1045
    },
    {
     "tag": "h3",
@@ -2725,7 +2705,7 @@
     "family": "system-ui, ui-sans-serif",
     "color": null,
     "transform": "none",
-    "y": 1151
+    "y": 1255
    },
    {
     "tag": "h3",
@@ -2737,7 +2717,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 1461
+    "y": 1565
    },
    {
     "tag": "h3",
@@ -2749,7 +2729,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 1561
+    "y": 1665
    },
    {
     "tag": "h3",
@@ -2761,7 +2741,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 1661
+    "y": 1765
    },
    {
     "tag": "h2",
@@ -2773,7 +2753,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.95",
     "transform": "none",
-    "y": 1869
+    "y": 1973
    },
    {
     "tag": "h3",
@@ -2785,7 +2765,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 2440
+    "y": 2544
    },
    {
     "tag": "h3",
@@ -2797,7 +2777,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 2540
+    "y": 2644
    },
    {
     "tag": "h3",
@@ -2809,7 +2789,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.90",
     "transform": "none",
-    "y": 2640
+    "y": 2744
    },
    {
     "tag": "h2",
@@ -2821,7 +2801,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.95",
     "transform": "none",
-    "y": 2848
+    "y": 2952
    },
    {
     "tag": "h2",
@@ -2833,7 +2813,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.95",
     "transform": "none",
-    "y": 3560
+    "y": 3664
    }
   ],
   "bodyP": [
@@ -2859,7 +2839,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 1501
+    "y": 1605
    },
    {
     "tag": "p",
@@ -2871,7 +2851,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 1601
+    "y": 1705
    },
    {
     "tag": "p",
@@ -2883,7 +2863,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 1701
+    "y": 1805
    },
    {
     "tag": "p",
@@ -2895,7 +2875,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 2480
+    "y": 2584
    },
    {
     "tag": "p",
@@ -2907,7 +2887,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 2580
+    "y": 2684
    },
    {
     "tag": "p",
@@ -2919,7 +2899,7 @@
     "family": "\"Die Grotesk\", Inter",
     "color": "#000000@0.54",
     "transform": "none",
-    "y": 2680
+    "y": 2784
    }
   ],
   "btns": [
@@ -2942,7 +2922,7 @@
     "color": "#ffffff",
     "border": "1px null",
     "radius": "9999.01px",
-    "pad": "6px 23px",
+    "pad": "6px 20px",
     "h": 44,
     "size": "16px",
     "weight": "500",
@@ -2950,17 +2930,30 @@
     "y": 336
    },
    {
+    "text": "Start with your agent",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "6px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 388
+   },
+   {
     "text": "Request a demo",
     "bg": "#f6f5f4",
     "color": "#000000",
     "border": "1px null",
     "radius": "9999.01px",
-    "pad": "6px 23px",
+    "pad": "6px 20px",
     "h": 44,
     "size": "16px",
     "weight": "500",
     "shadow": null,
-    "y": 336
+    "y": 440
    },
    {
     "text": "How they work",
@@ -2973,7 +2966,7 @@
     "size": "16px",
     "weight": "500",
     "shadow": null,
-    "y": 2936
+    "y": 3040
    },
    {
     "text": "Get Notion freeRequest a demo",
@@ -2981,12 +2974,25 @@
     "color": "#ffffff",
     "border": "1px null",
     "radius": "9999.01px",
-    "pad": "6px 23px",
+    "pad": "6px 20px",
     "h": 44,
     "size": "16px",
     "weight": "500",
     "shadow": null,
-    "y": 3672
+    "y": 3776
+   },
+   {
+    "text": "Start with your agent",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "6px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3828
    },
    {
     "text": "Request a demo",
@@ -2994,12 +3000,12 @@
     "color": "#000000",
     "border": "1px null",
     "radius": "9999.01px",
-    "pad": "6px 23px",
+    "pad": "6px 20px",
     "h": 44,
     "size": "16px",
     "weight": "500",
     "shadow": null,
-    "y": 3672
+    "y": 3880
    },
    {
     "text": "English (US)",
@@ -3012,7 +3018,7 @@
     "size": "14px",
     "weight": "500",
     "shadow": null,
-    "y": 4395
+    "y": 4603
    }
   ]
  }

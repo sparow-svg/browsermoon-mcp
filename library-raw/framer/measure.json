@@ -1,185 +1,310 @@
 {
  "url": "https://www.framer.com",
  "slug": "framer",
- "measuredAt": "2026-12-20T17:04:50.269Z",
+ "measuredAt": "2026-12-20T17:19:23.823Z",
  "desktop": {
   "title": "Framer: Free website builder and AI design agent",
   "lang": "en",
-  "pageHeight": 13290,
+  "pageHeight": 12439,
   "bodyBg": "#000000",
   "tokenVars": [],
   "text": [
    [
-    "#ffffff@0.60",
-    2084
-   ],
-   [
     "#ffffff",
-    903
+    2200
    ],
    [
-    "#000000",
-    62
+    "#ffffff@0.60",
+    2044
    ],
    [
     "#999999",
+    1847
+   ],
+   [
+    "#d67a5c",
+    260
+   ],
+   [
+    "#666666",
+    66
+   ],
+   [
+    "#0099ff",
+    49
+   ],
+   [
+    "#ffffff@0.50",
+    45
+   ],
+   [
+    "#ffffff@0.80",
+    43
+   ],
+   [
+    "#000000",
+    42
+   ],
+   [
+    "#00bb88",
+    40
+   ],
+   [
+    "#cccccc",
+    39
+   ],
+   [
+    "#cbcbcb",
+    24
+   ],
+   [
+    "#8856ff",
     10
    ],
    [
-    "#050505",
-    6
+    "#ffffff@0.40",
+    9
    ]
   ],
   "bg": [
    [
     "#000000",
-    1690
+    1878
+   ],
+   [
+    "#111111",
+    334
+   ],
+   [
+    "#171717",
+    78
+   ],
+   [
+    "#0099ff@0.22",
+    33
+   ],
+   [
+    "#ffffff@0.15",
+    23
+   ],
+   [
+    "#1f1f1f",
+    9
+   ],
+   [
+    "#1a1a1a",
+    6
+   ],
+   [
+    "#000000@0.90",
+    3
+   ],
+   [
+    "#242424",
+    3
    ],
    [
     "#ffffff@0.10",
+    2
+   ],
+   [
+    "#0099ff@0.10",
     1
    ],
    [
-    "#ffffff",
+    "#ffffff@0.05",
+    1
+   ],
+   [
+    "#1e1e1e",
     1
    ],
    [
     "#121212",
-    0
-   ],
-   [
-    "#0099ff@0.10",
-    0
-   ],
-   [
-    "#000000@0.70",
-    0
+    1
    ]
   ],
-  "border": [],
+  "border": [
+   [
+    "1px #ffffff@0.06",
+    8
+   ],
+   [
+    "1px #0099ff@0.42",
+    4
+   ],
+   [
+    "1px #0099ff",
+    4
+   ],
+   [
+    "1px #212121",
+    3
+   ],
+   [
+    "1px #0099ff@0.20",
+    1
+   ],
+   [
+    "1px #ffffff@0.07",
+    1
+   ]
+  ],
   "fonts": [
    [
     "\"Inter Variable\", \"Inter Variable Placeholder\", sans-serif",
-    2677
+    3140
+   ],
+   [
+    "Inter, \"Inter Placeholder\", sans-serif",
+    2261
    ],
    [
     "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\", sans-serif",
     291
    ],
    [
-    "Inter, \"Inter Placeholder\", sans-serif",
-    69
+    "\"Input Mono Regular\", \"Input Mono Regular Placeholder\", monospace",
+    291
    ],
    [
-    "sans-serif",
-    15
+    "\"Stageshow Inter\", Inter, \"Inter Placeholder\"",
+    263
    ],
    [
-    "\"Inter Variable\"",
-    7
-   ],
-   [
-    "\"GT Walsheim Medium\"",
-    6
+    "\"Input Mono Regular\"",
+    240
    ]
   ],
   "sizes": [
    [
     "14px/400",
-    1044
+    1141
    ],
    [
     "18px/400",
-    1004
+    1090
+   ],
+   [
+    "12px/400",
+    1072
+   ],
+   [
+    "12px/500",
+    759
+   ],
+   [
+    "13px/400",
+    670
+   ],
+   [
+    "13px/500",
+    641
    ],
    [
     "15px/400",
-    470
+    507
    ],
    [
     "44px/500",
     194
    ],
    [
+    "12px/700",
+    158
+   ],
+   [
+    "12px/450",
+    126
+   ],
+   [
+    "12px/600",
+    120
+   ],
+   [
     "54px/500",
     103
    ],
    [
-    "13px/400",
-    87
+    "16px/400",
+    55
    ],
    [
-    "12px/400",
-    63
-   ],
-   [
-    "12px/500",
-    30
+    "10px/500",
+    41
    ],
    [
     "7px/400",
     27
    ],
    [
-    "16px/400",
-    23
+    "30px/500",
+    9
    ],
    [
-    "10px/500",
-    10
+    "17px/400",
+    7
    ],
    [
     "9px/700",
     6
-   ],
-   [
-    "6px/400",
-    4
    ]
   ],
   "radii": [
    [
     "8px",
-    121
+    213
+   ],
+   [
+    "15px",
+    73
+   ],
+   [
+    "20px",
+    31
    ],
    [
     "6px",
-    38
+    30
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "5px",
+    15
+   ],
+   [
+    "4px",
+    12
    ],
    [
     "3px",
     12
    ],
    [
-    "18px",
+    "10px",
     9
    ],
    [
     "25px",
-    6
-   ],
-   [
-    "11.28px",
-    6
-   ],
-   [
-    "15.04px",
-    6
-   ],
-   [
-    "7px",
-    2
-   ],
-   [
-    "20px",
-    2
-   ],
-   [
-    "9.024px",
-    1
+    7
    ]
   ],
   "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0.3px 0.78px -1.33px, rgba(0, 0, 0, 0.13) 0px 1.14px 2.98px -2.67px, rgba(0, 0, 0, 0.04) 0px 5px 13px -4px",
+    4
+   ],
+   [
+    "rgb(17, 17, 17) 0px 0px 0px 1.5px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.35) 0px 1px 1px 0px inset, rgba(255, 255, 255, 0.35) 0px -1px 1px 0px inset",
+    3
+   ],
    [
     "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px",
     3
@@ -189,21 +314,29 @@
     1
    ],
    [
-    "rgba(0, 0, 0, 0.25) 0px 2px 4px 0px",
+    "rgb(17, 17, 17) 0px 0px 0px 2px",
+    1
+   ],
+   [
+    "rgba(0, 153, 255, 0.15) 0px 1px 2px 0px, rgba(0, 153, 255, 0.2) 0px 2px 4px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 27.8512px 44.5619px 0px",
     1
    ]
   ],
   "widths": [
    [
     "1200px",
-    15
-   ],
-   [
-    "1500px",
-    1
+    19
    ],
    [
     "1240px",
+    2
+   ],
+   [
+    "660px",
     1
    ]
   ],
@@ -247,7 +380,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 1454
+    "y": 1560
    },
    {
     "tag": "h3",
@@ -259,7 +392,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 1839
+    "y": 2680
    },
    {
     "tag": "h3",
@@ -271,7 +404,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 1839
+    "y": 2680
    },
    {
     "tag": "h3",
@@ -283,7 +416,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 1839
+    "y": 2680
    },
    {
     "tag": "h2",
@@ -295,7 +428,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 2190
+    "y": 3031
    },
    {
     "tag": "h3",
@@ -307,7 +440,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 3117
+    "y": 3681
    },
    {
     "tag": "h3",
@@ -319,7 +452,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 3817
+    "y": 4381
    },
    {
     "tag": "h3",
@@ -331,7 +464,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 4517
+    "y": 5081
    },
    {
     "tag": "h2",
@@ -343,7 +476,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 5614
+    "y": 6148
    },
    {
     "tag": "h3",
@@ -355,7 +488,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6240
+    "y": 6774
    },
    {
     "tag": "h3",
@@ -367,7 +500,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6240
+    "y": 6774
    },
    {
     "tag": "h3",
@@ -379,7 +512,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6720
+    "y": 7254
    },
    {
     "tag": "h3",
@@ -391,7 +524,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6480
+    "y": 7014
    },
    {
     "tag": "h3",
@@ -403,7 +536,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6720
+    "y": 7254
    },
    {
     "tag": "h4",
@@ -415,7 +548,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6384
+    "y": 6919
    },
    {
     "tag": "h3",
@@ -427,7 +560,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6480
+    "y": 7014
    },
    {
     "tag": "h3",
@@ -439,7 +572,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 6720
+    "y": 7254
    },
    {
     "tag": "h3",
@@ -451,7 +584,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 7200
+    "y": 7734
    },
    {
     "tag": "h3",
@@ -463,7 +596,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 7200
+    "y": 7734
    },
    {
     "tag": "h2",
@@ -475,7 +608,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 7489
+    "y": 8023
    },
    {
     "tag": "h2",
@@ -487,7 +620,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 8347
+    "y": 9262
    },
    {
     "tag": "h2",
@@ -499,7 +632,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 9166
+    "y": 10080
    },
    {
     "tag": "h2",
@@ -511,7 +644,7 @@
     "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
     "color": "#ffffff",
     "transform": "none",
-    "y": 10512
+    "y": 11252
    }
   ],
   "bodyP": [
@@ -529,6 +662,18 @@
    },
    {
     "tag": "p",
+    "text": "Add a 3D image ticker to the hero section and write a short introducti",
+    "size": "12px",
+    "weight": "500",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "\"Stageshow Inter\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1867
+   },
+   {
+    "tag": "p",
     "text": "Describe what you need, and the design agent builds layouts, sections,",
     "size": "15px",
     "weight": "400",
@@ -537,7 +682,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 1859
+    "y": 2700
    },
    {
     "tag": "p",
@@ -549,7 +694,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 1859
+    "y": 2700
    },
    {
     "tag": "p",
@@ -561,7 +706,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 1859
+    "y": 2700
    },
    {
     "tag": "p",
@@ -573,7 +718,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 3141
+    "y": 3705
    },
    {
     "tag": "p",
@@ -585,7 +730,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 3841
+    "y": 4405
    },
    {
     "tag": "p",
@@ -597,19 +742,7 @@
     "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
     "color": "#ffffff@0.60",
     "transform": "none",
-    "y": 4541
-   },
-   {
-    "tag": "p",
-    "text": "Take action on your site from anywhere. Update copy from Slack. Trigge",
-    "size": "18px",
-    "weight": "400",
-    "lh": "24.3px",
-    "ls": "-0.2px",
-    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
-    "color": "#ffffff@0.60",
-    "transform": "none",
-    "y": 5246
+    "y": 5105
    }
   ],
   "btns": [
@@ -624,176 +757,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 18
-   },
-   {
-    "text": "Get started for free",
-    "bg": "#ffffff",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "8px",
-    "pad": "8px 12px",
-    "h": 29,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 336
-   },
-   {
-    "text": "Start with agents",
-    "bg": "#ffffff@0.10",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "8px",
-    "pad": "8px 12px",
-    "h": 29,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 2250
-   },
-   {
-    "text": "See Framer sites",
-    "bg": "#ffffff@0.10",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "8px",
-    "pad": "8px 12px",
-    "h": 29,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 7500
-   },
-   {
-    "text": "Read stories",
-    "bg": "#ffffff@0.10",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "8px",
-    "pad": "8px 12px",
-    "h": 29,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8407
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Read story",
-    "bg": "#000000",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "18px",
-    "pad": "40px 40px",
-    "h": 319,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 8554
-   },
-   {
-    "text": "Browse the marketplace",
-    "bg": "#ffffff@0.10",
-    "color": "#0000ee",
-    "border": null,
-    "radius": "8px",
-    "pad": "8px 12px",
-    "h": 29,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 9177
+    "y": 17
    },
    {
     "text": "Get started for free",
@@ -806,7 +770,176 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 10581
+    "y": 336
+   },
+   {
+    "text": "Start with agents",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3086
+   },
+   {
+    "text": "Connect your AI",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5854
+   },
+   {
+    "text": "See Framer sites",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8030
+   },
+   {
+    "text": "Read stories",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9316
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 460,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9398
+   },
+   {
+    "text": "Browse the marketplace",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10087
    },
    {
     "text": "Product",
@@ -819,20 +952,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 11457
-   },
-   {
-    "text": "Solutions",
-    "bg": "#000000",
-    "color": "#000000",
-    "border": null,
-    "radius": "8px",
-    "pad": "0px 0px",
-    "h": 22,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 11985
+    "y": 11813
    },
    {
     "text": "Marketplace",
@@ -845,20 +965,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 12459
-   },
-   {
-    "text": "Tools",
-    "bg": "#000000",
-    "color": "#000000",
-    "border": null,
-    "radius": "8px",
-    "pad": "0px 0px",
-    "h": 22,
-    "size": "12px",
-    "weight": "400",
-    "shadow": null,
-    "y": 12663
+    "y": 11813
    },
    {
     "text": "Business",
@@ -871,7 +978,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 12867
+    "y": 12029
    },
    {
     "text": "Resources",
@@ -884,7 +991,20 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 11457
+    "y": 11813
+   },
+   {
+    "text": "Solutions",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11813
    },
    {
     "text": "Compare",
@@ -897,7 +1017,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 11904
+    "y": 11813
    },
    {
     "text": "Company",
@@ -910,7 +1030,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 12458
+    "y": 11813
    },
    {
     "text": "By Framer",
@@ -923,7 +1043,7 @@
     "size": "12px",
     "weight": "400",
     "shadow": null,
-    "y": 12689
+    "y": 12056
    }
   ]
  },

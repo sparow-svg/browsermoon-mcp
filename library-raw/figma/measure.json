@@ -1,7 +1,7 @@
 {
  "url": "https://www.figma.com",
  "slug": "figma",
- "measuredAt": "2026-12-20T17:04:12.702Z",
+ "measuredAt": "2026-12-20T17:18:46.262Z",
  "desktop": {
   "title": "Figma: The collaborative canvas for design, code, and AI",
   "lang": "en",
@@ -331,12 +331,12 @@
   ],
   "text": [
    [
-    "#000000",
-    1165
+    "#ffffff",
+    1292
    ],
    [
-    "#ffffff",
-    827
+    "#000000",
+    1164
    ],
    [
     "#ffffff@0.60",
@@ -350,7 +350,7 @@
    ],
    [
     "#000000",
-    159
+    171
    ],
    [
     "#e6e6e6",
@@ -378,7 +378,7 @@
   "fonts": [
    [
     "figmaSans, \"figmaSans Fallback\", \"SF Pro Display\"",
-    2620
+    3084
    ],
    [
     "figmaMono, \"figmaMono Fallback\", \"SF Mono\"",
@@ -388,15 +388,19 @@
   "sizes": [
    [
     "16px/400",
-    883
+    890
    ],
    [
     "16px/320",
-    751
+    795
    ],
    [
     "30px/400",
     526
+   ],
+   [
+    "18px/330",
+    426
    ],
    [
     "44px/400",
@@ -404,15 +408,15 @@
    ],
    [
     "72px/400",
-    56
+    55
    ],
    [
     "14px/400",
     50
    ],
    [
-    "18px/330",
-    33
+    "18px/540",
+    21
    ],
    [
     "12px/400",
@@ -430,27 +434,27 @@
   "radii": [
    [
     "2px",
-    16
+    17
    ],
    [
     "9999px",
     15
    ],
    [
+    "24px",
+    9
+   ],
+   [
     "50%",
     7
    ],
    [
-    "24px",
+    "8px",
     4
    ],
    [
     "4px",
     4
-   ],
-   [
-    "8px",
-    3
    ],
    [
     "18px",
@@ -485,11 +489,11 @@
     6
    ],
    [
-    "640px",
-    3
+    "2200px",
+    1
    ],
    [
-    "2200px",
+    "640px",
     1
    ],
    [
@@ -586,7 +590,7 @@
     "family": "figmaSans, \"figmaSans Fallback\"",
     "color": "#000000",
     "transform": "none",
-    "y": 2609
+    "y": 2641
    },
    {
     "tag": "h3",
@@ -598,7 +602,7 @@
     "family": "figmaSans, \"figmaSans Fallback\"",
     "color": "#000000",
     "transform": "none",
-    "y": 2609
+    "y": 2641
    },
    {
     "tag": "h2",
@@ -610,7 +614,7 @@
     "family": "figmaSans, \"figmaSans Fallback\"",
     "color": "#000000",
     "transform": "none",
-    "y": 2854
+    "y": 2886
    },
    {
     "tag": "h2",
@@ -856,6 +860,18 @@
   "bodyP": [
    {
     "tag": "p",
+    "text": "This website uses cookies, pixel tags, and local storage for performan",
+    "size": "18px",
+    "weight": "330",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 560
+   },
+   {
+    "tag": "p",
     "text": "Teammates and AI agents work in the same space with shared context. Ge",
     "size": "30px",
     "weight": "400",
@@ -915,7 +931,7 @@
     "size": "18px",
     "weight": "330",
     "shadow": null,
-    "y": 3209
+    "y": 16
    },
    {
     "text": "Get started",
@@ -949,7 +965,7 @@
  "mobile": {
   "title": "Figma: The collaborative canvas for design, code, and AI",
   "lang": "en",
-  "pageHeight": 9673,
+  "pageHeight": 9720,
   "bodyBg": null,
   "tokenVars": [
    [
@@ -1275,12 +1291,12 @@
   ],
   "text": [
    [
-    "#000000",
-    1099
+    "#ffffff",
+    1292
    ],
    [
-    "#ffffff",
-    827
+    "#000000",
+    1101
    ],
    [
     "#ffffff@0.60",
@@ -1290,11 +1306,11 @@
   "bg": [
    [
     "#ffffff",
-    1623
+    1620
    ],
    [
     "#000000",
-    347
+    381
    ],
    [
     "#e6e6e6",
@@ -1322,7 +1338,7 @@
   "fonts": [
    [
     "figmaSans, \"figmaSans Fallback\", \"SF Pro Display\"",
-    2554
+    3021
    ],
    [
     "figmaMono, \"figmaMono Fallback\", \"SF Mono\"",
@@ -1332,7 +1348,7 @@
   "sizes": [
    [
     "16px/400",
-    822
+    829
    ],
    [
     "22px/320",
@@ -1343,12 +1359,20 @@
     526
    ],
    [
+    "14px/340",
+    393
+   ],
+   [
     "32px/400",
     358
    ],
    [
     "14px/400",
     50
+   ],
+   [
+    "16px/330",
+    44
    ],
    [
     "44px/400",
@@ -1360,6 +1384,10 @@
    ],
    [
     "36px/400",
+    23
+   ],
+   [
+    "14px/580",
     21
    ],
    [
@@ -1374,19 +1402,19 @@
   "radii": [
    [
     "2px",
-    16
+    17
    ],
    [
     "9999px",
     15
    ],
    [
-    "50%",
-    7
+    "24px",
+    9
    ],
    [
-    "24px",
-    5
+    "50%",
+    7
    ],
    [
     "4px",
@@ -1394,7 +1422,7 @@
    ],
    [
     "8px",
-    2
+    3
    ],
    [
     "18px",
@@ -1792,6 +1820,18 @@
   "bodyP": [
    {
     "tag": "p",
+    "text": "This website uses cookies, pixel tags, and local storage for performan",
+    "size": "14px",
+    "weight": "340",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 542
+   },
+   {
+    "tag": "p",
     "text": "Teammates and AI agents work in the same space with shared context. Ge",
     "size": "24px",
     "weight": "400",
@@ -1851,7 +1891,7 @@
     "size": "18px",
     "weight": "330",
     "shadow": null,
-    "y": 2562
+    "y": 23
    },
    {
     "text": "Get started",

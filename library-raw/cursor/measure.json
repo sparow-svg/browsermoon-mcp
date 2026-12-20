@@ -1,7 +1,7 @@
 {
  "url": "https://www.cursor.com",
  "slug": "cursor",
- "measuredAt": "2026-12-20T17:07:00.518Z",
+ "measuredAt": "2026-12-20T17:21:14.807Z",
  "desktop": {
   "title": "AI Coding Agent for Building Ambitious Software | Cursor",
   "lang": "en-US",
@@ -1088,7 +1088,7 @@
     "y": 4186
    },
    {
-    "text": "New agent5:07 PM",
+    "text": "New agent5:21 PM",
     "bg": "#0a0a0a@0.06",
     "color": "#141414",
     "border": null,
@@ -2172,7 +2172,7 @@
     "y": 4600
    },
    {
-    "text": "Sales Outbound5:06 PMDone.",
+    "text": "Sales Outbound5:20 PMDone.",
     "bg": "#0a0a0a@0.06",
     "color": "#141414",
     "border": null,

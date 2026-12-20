@@ -1,11 +1,11 @@
 {
  "url": "https://www.airbnb.com",
  "slug": "airbnb",
- "measuredAt": "2026-12-20T17:04:01.381Z",
+ "measuredAt": "2026-12-20T17:18:37.455Z",
  "desktop": {
   "title": "Airbnb | Vacation rentals, cabins, beach houses, & more",
   "lang": "en",
-  "pageHeight": 2245,
+  "pageHeight": 2635,
   "bodyBg": "#ffffff",
   "tokenVars": [
    [
@@ -891,20 +891,20 @@
   ],
   "text": [
    [
-    "#6c6c6c",
-    1605
+    "#222222",
+    2591
    ],
    [
-    "#222222",
-    1255
+    "#6c6c6c",
+    2577
    ],
    [
     "#c1c1c1",
-    72
+    96
    ],
    [
     "#ffffff",
-    55
+    24
    ],
    [
     "#ebebeb",
@@ -913,16 +913,20 @@
   ],
   "bg": [
    [
+    "#f7f7f7",
+    413
+   ],
+   [
     "#dddddd",
-    227
+    259
    ],
    [
     "#ffffff",
-    88
+    86
    ],
    [
     "#282828",
-    48
+    41
    ],
    [
     "#f2f2f2",
@@ -936,59 +940,67 @@
   "border": [
    [
     "1px null",
-    18
+    27
    ],
    [
     "1px #dddddd",
+    2
+   ],
+   [
+    "1px #ebebeb",
     1
    ]
   ],
   "fonts": [
    [
     "\"Airbnb Cereal VF\", Circular, -apple-system",
-    2990
+    6214
    ]
   ],
   "sizes": [
    [
     "12px/400",
-    1556
-   ],
-   [
-    "13px/500",
-    525
-   ],
-   [
-    "14px/600",
-    252
-   ],
-   [
-    "11px/600",
-    252
-   ],
-   [
-    "14px/400",
-    103
-   ],
-   [
-    "20px/600",
-    78
-   ],
-   [
-    "12px/700",
-    72
-   ],
-   [
-    "18px/600",
-    55
+    2058
    ],
    [
     "14px/500",
-    46
+    1294
+   ],
+   [
+    "14px/400",
+    1103
+   ],
+   [
+    "13px/500",
+    681
+   ],
+   [
+    "14px/600",
+    378
+   ],
+   [
+    "11px/600",
+    378
+   ],
+   [
+    "20px/600",
+    102
+   ],
+   [
+    "12px/700",
+    96
+   ],
+   [
+    "22px/500",
+    31
    ],
    [
     "13px/600",
-    21
+    28
+   ],
+   [
+    "18px/600",
+    24
    ],
    [
     "28px/700",
@@ -999,6 +1011,10 @@
     12
    ],
    [
+    "21px/700",
+    11
+   ],
+   [
     "14px/700",
     3
    ]
@@ -1006,15 +1022,23 @@
   "radii": [
    [
     "20px",
-    76
+    101
    ],
    [
     "50%",
+    45
+   ],
+   [
+    "4px",
     32
    ],
    [
     "14px",
-    21
+    31
+   ],
+   [
+    "8px",
+    13
    ],
    [
     "32px",
@@ -1025,7 +1049,7 @@
     4
    ],
    [
-    "8px",
+    "12px",
     3
    ],
    [
@@ -1036,7 +1060,11 @@
   "shadows": [
    [
     "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px 0px",
-    21
+    31
+   ],
+   [
+    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    2
    ],
    [
     "rgba(0, 0, 0, 0.5) 0px -6px 15px 0px, rgba(0, 0, 0, 0.08) 0px 4px 4px 0px, rgba(0, 0, 0, 0.18) 0px 12px 15px 0px",
@@ -1049,16 +1077,12 @@
    [
     "rgba(0, 0, 0, 0.16) 0px 2px 2px 0px, rgba(255, 255, 255, 0.04) 1px 1.5px 3px 0px inset, rgba(255, 255, 255, 0.04) -1px 1.25px 3px 0px inset, rgba(255, 56, 92, 0",
     1
-   ],
-   [
-    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    1
    ]
   ],
   "widths": [
    [
     "1920px",
-    1
+    3
    ],
    [
     "850px",
@@ -1066,6 +1090,10 @@
    ]
   ],
   "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
    "0px/0px"
   ],
   "nav": {
@@ -1090,7 +1118,7 @@
    },
    {
     "tag": "h2",
-    "text": "Check out homes in Leavenworth",
+    "text": "Check out homes in Outer Banks",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -1098,11 +1126,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 332
+    "y": 250
    },
    {
     "tag": "h2",
-    "text": "Popular homes in Spokane",
+    "text": "Popular homes in Ocean City",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -1110,11 +1138,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 645
+    "y": 566
    },
    {
     "tag": "h2",
-    "text": "Popular homes in Seattle",
+    "text": "Stay in Myrtle Beach",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -1122,7 +1150,79 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 941
+    "y": 883
+   },
+   {
+    "tag": "h2",
+    "text": "Weekend getaways near you",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1215
+   },
+   {
+    "tag": "h2",
+    "text": "Inspiration for future getaways",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.44px",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1583
+   },
+   {
+    "tag": "h2",
+    "text": "Site Footer",
+    "size": "21px",
+    "weight": "700",
+    "lh": "30.03px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1894
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1942
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1942
+   },
+   {
+    "tag": "h3",
+    "text": "Airbnb",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1942
    }
   ],
   "bodyP": [],
@@ -1138,7 +1238,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 330
+    "y": 248
    },
    {
     "text": "_",
@@ -1151,7 +1251,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 330
+    "y": 248
    },
    {
     "text": "See all",
@@ -1164,7 +1264,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
-    "y": 374
+    "y": 312
    },
    {
     "text": "_",
@@ -1177,7 +1277,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 643
+    "y": 564
    },
    {
     "text": "_",
@@ -1190,7 +1290,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 643
+    "y": 564
    },
    {
     "text": "See all",
@@ -1203,7 +1303,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
-    "y": 687
+    "y": 628
    },
    {
     "text": "_",
@@ -1216,7 +1316,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 939
+    "y": 881
    },
    {
     "text": "_",
@@ -1229,7 +1329,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": null,
-    "y": 939
+    "y": 881
    },
    {
     "text": "See all",
@@ -1242,7 +1342,46 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
-    "y": 983
+    "y": 945
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#c1c1c1",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1213
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#222222",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1213
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 171,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
+    "y": 1257
    }
   ]
  },
@@ -1250,7 +1389,7 @@
  "mobile": {
   "title": "Airbnb | Vacation rentals, cabins, beach houses, & more",
   "lang": "en",
-  "pageHeight": 4472,
+  "pageHeight": 4398,
   "bodyBg": "#ffffff",
   "tokenVars": [
    [
@@ -2137,15 +2276,15 @@
   "text": [
    [
     "#6c6c6c",
-    4613
+    4207
    ],
    [
     "#222222",
-    3984
+    3539
    ],
    [
     "#c1c1c1",
-    192
+    165
    ],
    [
     "#ffffff",
@@ -2159,19 +2298,19 @@
   "bg": [
    [
     "#dddddd",
-    949
+    844
    ],
    [
     "#f7f7f7",
-    429
+    436
    ],
    [
     "#ffffff",
-    220
+    209
    ],
    [
     "#f2f2f2",
-    4
+    3
    ],
    [
     "#0073e5",
@@ -2185,7 +2324,7 @@
   "border": [
    [
     "1px null",
-    49
+    30
    ],
    [
     "1px #ffffff",
@@ -2203,7 +2342,7 @@
   "fonts": [
    [
     "\"Airbnb Cereal VF\", Circular, -apple-system",
-    8796
+    7918
    ],
    [
     "-apple-system, BlinkMacSystemFont, Roboto",
@@ -2213,23 +2352,23 @@
   "sizes": [
    [
     "12px/400",
-    4389
+    3983
    ],
    [
     "13px/500",
-    1423
+    1530
    ],
    [
     "14px/400",
-    848
+    836
    ],
    [
     "14px/600",
-    672
+    406
    ],
    [
     "11px/600",
-    672
+    406
    ],
    [
     "14px/500",
@@ -2237,15 +2376,15 @@
    ],
    [
     "18px/600",
-    192
+    191
    ],
    [
     "12px/700",
-    192
+    165
    ],
    [
     "13px/600",
-    56
+    49
    ],
    [
     "22px/500",
@@ -2271,15 +2410,15 @@
   "radii": [
    [
     "20px",
-    200
+    232
    ],
    [
     "50%",
-    68
+    60
    ],
    [
     "14px",
-    56
+    36
    ],
    [
     "4px",
@@ -2287,7 +2426,7 @@
    ],
    [
     "8px",
-    17
+    16
    ],
    [
     "40px",
@@ -2313,11 +2452,11 @@
   "shadows": [
    [
     "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    72
+    63
    ],
    [
     "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px 0px",
-    48
+    29
    ],
    [
     "color(srgb 0 0 0 / 0.1) 0px 3px 2.5px 0px, color(srgb 0 0 0 / 0.15) 0px 1px 1px 0px, color(srgb 0 0 0 / 0.15) 0px 0.8px 0.4px 0px, rgb(255, 255, 255) 0px 1px 1.",
@@ -2371,7 +2510,7 @@
    },
    {
     "tag": "h2",
-    "text": "Check out homes in Leavenworth",
+    "text": "Destinations for you",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2379,11 +2518,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 221
+    "y": 235
    },
    {
     "tag": "h2",
-    "text": "Stay in Eugene",
+    "text": "Weekend getaways near you",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2391,11 +2530,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 520
+    "y": 478
    },
    {
     "tag": "h2",
-    "text": "Available next month in Anchorage",
+    "text": "Stay in Myrtle Beach",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2403,11 +2542,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 803
+    "y": 760
    },
    {
     "tag": "h2",
-    "text": "Popular homes in Seattle",
+    "text": "Capture memories nearby",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2415,11 +2554,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 1085
+    "y": 1043
    },
    {
     "tag": "h2",
-    "text": "Places to stay in Salt Lake City",
+    "text": "Places to stay in New York City",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2427,11 +2566,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 1368
+    "y": 1342
    },
    {
     "tag": "h2",
-    "text": "Stay in Las Vegas",
+    "text": "Popular homes in San Juan",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2439,11 +2578,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 1667
+    "y": 1625
    },
    {
     "tag": "h2",
-    "text": "Homes in Vancouver",
+    "text": "Check out homes in Outer Banks",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2451,11 +2590,11 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 1950
+    "y": 1891
    },
    {
     "tag": "h2",
-    "text": "Popular homes in Spokane",
+    "text": "Stay in Nashville",
     "size": "14px",
     "weight": "400",
     "lh": "20.02px",
@@ -2463,7 +2602,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 2248
+    "y": 2174
    },
    {
     "tag": "h2",
@@ -2475,7 +2614,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 2602
+    "y": 2528
    },
    {
     "tag": "h2",
@@ -2487,7 +2626,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 2973
+    "y": 2899
    },
    {
     "tag": "h3",
@@ -2499,7 +2638,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 2997
+    "y": 2923
    },
    {
     "tag": "h3",
@@ -2511,7 +2650,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 3352
+    "y": 3278
    },
    {
     "tag": "h3",
@@ -2523,7 +2662,7 @@
     "family": "\"Airbnb Cereal VF\", Circular",
     "color": "#222222",
     "transform": "none",
-    "y": 3887
+    "y": 3813
    }
   ],
   "bodyP": [],
@@ -2617,7 +2756,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 279
+    "y": 520
    },
    {
     "text": "See all",
@@ -2630,7 +2769,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 578
+    "y": 802
    },
    {
     "text": "See all",
@@ -2643,7 +2782,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 861
+    "y": 1085
    },
    {
     "text": "See all",
@@ -2656,7 +2795,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 1127
+    "y": 1384
    },
    {
     "text": "See all",
@@ -2669,7 +2808,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 1426
+    "y": 1667
    },
    {
     "text": "See all",
@@ -2682,7 +2821,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 1709
+    "y": 1933
    },
    {
     "text": "See all",
@@ -2695,20 +2834,7 @@
     "size": "14px",
     "weight": "400",
     "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 2008
-   },
-   {
-    "text": "See all",
-    "bg": "#ffffff",
-    "color": "#222222",
-    "border": null,
-    "radius": "20px",
-    "pad": "0px 0px",
-    "h": 157,
-    "size": "14px",
-    "weight": "400",
-    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
-    "y": 2306
+    "y": 2216
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "url": "https://github.com",
  "slug": "github",
- "measuredAt": "2026-12-20T17:07:38.480Z",
+ "measuredAt": "2026-12-20T17:21:52.392Z",
  "desktop": {
   "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
   "lang": "en",
@@ -748,7 +748,7 @@
   "text": [
    [
     "#000000",
-    2105
+    2034
    ],
    [
     "#58635b",
@@ -774,7 +774,7 @@
    ],
    [
     "#f2f5f3",
-    186
+    183
    ],
    [
     "#e4ebe6",
@@ -854,7 +854,7 @@
   "fonts": [
    [
     "\"Mona Sans\", MonaSansFallback, -apple-system",
-    3036
+    2965
    ],
    [
     "\"Mona Sans Mono\", monospace",
@@ -868,7 +868,7 @@
   "sizes": [
    [
     "14px/400",
-    1349
+    1278
    ],
    [
     "14px/500",
@@ -2431,11 +2431,11 @@
   "text": [
    [
     "#000000",
-    1999
+    1975
    ],
    [
     "#58635b",
-    1292
+    1294
    ],
    [
     "#ffffff",
@@ -2461,7 +2461,7 @@
    ],
    [
     "#f2f5f3",
-    339
+    333
    ],
    [
     "#000000@0.06",
@@ -2485,10 +2485,6 @@
    ],
    [
     "#ff80d2",
-    3
-   ],
-   [
-    "#c898fd",
     3
    ],
    [
@@ -2525,7 +2521,7 @@
   "fonts": [
    [
     "\"Mona Sans\", MonaSansFallback, -apple-system",
-    2974
+    2952
    ],
    [
     "\"Mona Sans Mono\", monospace",
@@ -2539,7 +2535,7 @@
   "sizes": [
    [
     "14px/400",
-    1243
+    1221
    ],
    [
     "14px/500",
