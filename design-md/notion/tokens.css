@@ -1,0 +1,22 @@
+/* Notion design tokens, measured 2026-12-20 from https://www.notion.com by BrowserMoon */
+:root {
+  --color-ink: #000000f2;
+  --color-ink-2: #0000008a;
+  --color-warm-grey: #78736f;
+  --color-canvas: #ffffff;
+  --color-warm: #f6f5f4;
+  --color-line: #0000001a;
+  --color-button: #000000;
+  --color-blue: #2383e2;
+  --font-sans: "Die Grotesk", Inter, -apple-system, "Segoe UI", sans-serif;
+  --text-display: 80px;
+  --text-h2: 54px;
+  --text-h3: 32px;
+  --text-lead: 18px;
+  --text-body: 16px;
+  --text-button: 16px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

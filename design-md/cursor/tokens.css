@@ -1,0 +1,21 @@
+/* Cursor (Grok Build) design tokens, measured 2026-12-20 from https://www.cursor.com by BrowserMoon */
+:root {
+  --color-paper: #f7f7f4;
+  --color-paper-2: #f2f1ed;
+  --color-paper-3: #e6e5e0;
+  --color-stone: #d9d5cf;
+  --color-ink: #26251e;
+  --color-ink-2: #26251e8c;
+  --color-orange: #f54e00;
+  --font-sans: CursorGothic, system-ui, -apple-system, sans-serif;
+  --text-display: 72px;
+  --text-h1: 36px;
+  --text-h2: 26px;
+  --text-h3: 22px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

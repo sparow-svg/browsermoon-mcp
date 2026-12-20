@@ -1,0 +1,25 @@
+/* GitHub design tokens, measured 2026-12-20 from https://github.com by BrowserMoon */
+:root {
+  --color-ink: #000000;
+  --color-ink-2: #58635b;
+  --color-canvas: #ffffff;
+  --color-tint: #f2f5f3;
+  --color-line: #d2d9d4;
+  --color-line-soft: #e4ebe6;
+  --color-green: #08872b;
+  --color-black-button: #000000;
+  --color-purple: #c898fd;
+  --color-pink: #ff80d2;
+  --font-sans: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --text-display: 56px;
+  --text-h2: 40px;
+  --text-h3: 28px;
+  --text-lead: 18px;
+  --text-body: 16px;
+  --text-label: 14px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}

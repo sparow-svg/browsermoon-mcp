@@ -1,0 +1,26 @@
+/* Linear design tokens, measured 2026-12-20 from https://linear.app by BrowserMoon */
+:root {
+  --color-bg: #08090a;
+  --color-panel: #0f1011;
+  --color-panel-2: #131415;
+  --color-line: #23252a;
+  --color-line-soft: #ffffff14;
+  --color-text-1: #f7f8f8;
+  --color-text-2: #d0d6e0;
+  --color-text-3: #8a8f98;
+  --color-text-4: #62666d;
+  --color-button: #e5e5e6;
+  --color-lavender: #828fff;
+  --font-sans: "Inter Variable", "SF Pro Display", -apple-system, sans-serif;
+  --text-display: 72px;
+  --text-h1: 44px;
+  --text-h2: 32px;
+  --text-h3: 24px;
+  --text-lead: 18px;
+  --text-body: 15px;
+  --text-small: 13px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}

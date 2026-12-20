@@ -1,0 +1,22 @@
+/* Apple design tokens, measured 2026-12-20 from https://www.apple.com by BrowserMoon */
+:root {
+  --color-ink: #1d1d1f;
+  --color-ink-2: #6e6e73;
+  --color-on-dark: #f5f5f7;
+  --color-canvas: #ffffff;
+  --color-tile: #f5f5f7;
+  --color-tile-dark: #000000;
+  --color-blue: #0071e3;
+  --color-link: #0066cc;
+  --color-link-on-dark: #2997ff;
+  --font-sans: "SF Pro Display", "SF Pro Text", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text-hero: 56px;
+  --text-tile: 40px;
+  --text-subtitle: 21px;
+  --text-body: 17px;
+  --text-button: 17px;
+  --text-small: 12px;
+  --radius-pill: 980px;
+  --radius-sm: 8px;
+  --radius-card: 18px;
+}

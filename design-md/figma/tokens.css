@@ -1,0 +1,19 @@
+/* Figma design tokens, measured 2026-12-20 from https://www.figma.com by BrowserMoon */
+:root {
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-grey: #e6e6e6;
+  --color-white-60: #ffffff99;
+  --color-line: #00000029;
+  --font-sans: figmaSans, "SF Pro Display", -apple-system, sans-serif;
+  --text-display: 72px;
+  --text-h2: 44px;
+  --text-h3: 30px;
+  --text-lead: 18px;
+  --text-body: 16px;
+  --text-label: 16px;
+  --radius-xs: 2px;
+  --radius-sm: 8px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+}
