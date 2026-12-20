@@ -1,0 +1,1884 @@
+{
+ "url": "https://www.figma.com",
+ "slug": "figma",
+ "measuredAt": "2026-12-20T17:04:12.702Z",
+ "desktop": {
+  "title": "Figma: The collaborative canvas for design, code, and AI",
+  "lang": "en",
+  "pageHeight": 8678,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--global-font-sans",
+    "\"figmaSans\",\"figmaSans Fallback\",SF Pro Display,system-ui,helvetica,sans-serif"
+   ],
+   [
+    "--global-font-mono",
+    "\"figmaMono\",\"figmaMono Fallback\",SF Mono,menlo,monospace"
+   ],
+   [
+    "--global-statsig-overlay",
+    "#FFFFFF"
+   ],
+   [
+    "--global-scrollbar-width",
+    "0rem"
+   ],
+   [
+    "--f-max-content-width",
+    "1440px"
+   ],
+   [
+    "--f-gutter",
+    "calc(calc(min(100vw, 1440px) / 48) * 2)"
+   ],
+   [
+    "--f-col-width",
+    "calc(min(100vw, 1440px) / 48)"
+   ],
+   [
+    "--f-lego-block-padding",
+    "7.5rem"
+   ],
+   [
+    "--fig-grid-max-content-width",
+    "95rem"
+   ],
+   [
+    "--fig-grid-margin",
+    "2.5rem"
+   ],
+   [
+    "--fig-grid-gutter",
+    "1rem"
+   ],
+   [
+    "--fig-grid-col-width",
+    "calc((min(100vw - (2.5rem * 2) - 0rem, 95rem) - (1rem * (12 - 1))) / 12)"
+   ],
+   [
+    "--fig-section-block-padding",
+    "5rem"
+   ],
+   [
+    "--fig-typography-ls-tight",
+    "-0.078125rem"
+   ],
+   [
+    "--fig-typography-ls-standard",
+    "-0.04125rem"
+   ],
+   [
+    "--fig-typography-ls-slight",
+    "0rem"
+   ],
+   [
+    "--fig-typography-ls-none",
+    "0rem"
+   ],
+   [
+    "--fig-typography-ls-wide",
+    "0.03125rem"
+   ],
+   [
+    "--fig-typography-size-display1",
+    "5.5rem"
+   ],
+   [
+    "--fig-typography-size-display2",
+    "4rem"
+   ],
+   [
+    "--fig-typography-size-title1",
+    "3.5rem"
+   ],
+   [
+    "--fig-typography-size-title2",
+    "2.75rem"
+   ],
+   [
+    "--fig-typography-size-title3",
+    "1.875rem"
+   ],
+   [
+    "--fig-typography-size-title4",
+    "1.5rem"
+   ],
+   [
+    "--fig-typography-size-bodyXL",
+    "1.5rem"
+   ],
+   [
+    "--fig-typography-size-bodyL",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-body",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-caption",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-button",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-buttonS",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-badge",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-formInput",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-formLabel",
+    "0.75rem"
+   ],
+   [
+    "--fig-space-4",
+    "0.25rem"
+   ],
+   [
+    "--fig-space-6",
+    "0.375rem"
+   ],
+   [
+    "--fig-space-8",
+    "0.5rem"
+   ],
+   [
+    "--fig-space-12",
+    "0.75rem"
+   ],
+   [
+    "--fig-space-16",
+    "1rem"
+   ],
+   [
+    "--fig-space-24",
+    "1.5rem"
+   ],
+   [
+    "--fig-space-32",
+    "2rem"
+   ],
+   [
+    "--fig-space-40",
+    "2.5rem"
+   ],
+   [
+    "--fig-space-48",
+    "3rem"
+   ],
+   [
+    "--fig-space-56",
+    "3.5rem"
+   ],
+   [
+    "--fig-space-64",
+    "4rem"
+   ],
+   [
+    "--fig-space-80",
+    "5rem"
+   ],
+   [
+    "--fig-space-120",
+    "7.5rem"
+   ],
+   [
+    "--fig-radius-2",
+    "0.125rem"
+   ],
+   [
+    "--fig-radius-4",
+    "0.25rem"
+   ],
+   [
+    "--fig-radius-8",
+    "0.5rem"
+   ],
+   [
+    "--fig-radius-12",
+    "0.75rem"
+   ],
+   [
+    "--fig-radius-16",
+    "1rem"
+   ],
+   [
+    "--fig-radius-24",
+    "1.5rem"
+   ],
+   [
+    "--fig-radius-28",
+    "1.75rem"
+   ],
+   [
+    "--fig-radius-full",
+    "9999px"
+   ],
+   [
+    "--fig-elevation-1",
+    "0 0.25rem 2rem 0 color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-1-shadow",
+    "0 0.25rem 2rem color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-2",
+    "0 1.5rem 4.375rem 0 color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-2-shadow",
+    "0 1.5rem 4.375rem color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-theme-bg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-fg-muted",
+    "color-mix(in oklch, #000000, transparent 46%)"
+   ],
+   [
+    "--fig-theme-card-bg",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-btn-primary-bg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-primary-bg-hover",
+    "color-mix(in oklch, #000000, transparent 15%)"
+   ],
+   [
+    "--fig-theme-btn-primary-fg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-btn-secondary-bg",
+    "color-mix(in oklch, #000000, transparent 100%)"
+   ],
+   [
+    "--fig-theme-btn-secondary-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-transparent-bg",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-btn-transparent-bg-hover",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-btn-transparent-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-ghost-bg",
+    "color-mix(in oklch, #000000, transparent 100%)"
+   ],
+   [
+    "--fig-theme-btn-ghost-bg-hover",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-form-placeholder",
+    "color-mix(in oklch, #000000, transparent 46%)"
+   ],
+   [
+    "--fig-theme-form-input-bg",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-form-error-bg",
+    "#972121"
+   ],
+   [
+    "--fig-theme-form-error-fg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-border",
+    "color-mix(in oklch, #000000, transparent 84%)"
+   ],
+   [
+    "--fig-theme-border-hover",
+    "color-mix(in oklch, #000000, transparent 60%)"
+   ],
+   [
+    "--fig-theme-badge-bg",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-badge-fg",
+    "#000000"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1165
+   ],
+   [
+    "#ffffff",
+    827
+   ],
+   [
+    "#ffffff@0.60",
+    37
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1800
+   ],
+   [
+    "#000000",
+    159
+   ],
+   [
+    "#e6e6e6",
+    15
+   ],
+   [
+    "#ffffff@0.24",
+    0
+   ],
+   [
+    "#ffffff@0.16",
+    0
+   ],
+   [
+    "#000000@0.08",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.16",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "figmaSans, \"figmaSans Fallback\", \"SF Pro Display\"",
+    2620
+   ],
+   [
+    "figmaMono, \"figmaMono Fallback\", \"SF Mono\"",
+    69
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    883
+   ],
+   [
+    "16px/320",
+    751
+   ],
+   [
+    "30px/400",
+    526
+   ],
+   [
+    "44px/400",
+    358
+   ],
+   [
+    "72px/400",
+    56
+   ],
+   [
+    "14px/400",
+    50
+   ],
+   [
+    "18px/330",
+    33
+   ],
+   [
+    "12px/400",
+    14
+   ],
+   [
+    "56px/400",
+    11
+   ],
+   [
+    "88px/400",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    16
+   ],
+   [
+    "9999px",
+    15
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "oklch(0 0 none / 0.16) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "oklch(0 0 none / 0.16) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 24px 70px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "650px",
+    10
+   ],
+   [
+    "901.333px",
+    6
+   ],
+   [
+    "640px",
+    3
+   ],
+   [
+    "2200px",
+    1
+   ],
+   [
+    "1130.67px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 78,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build with the full-stack creative canvas",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-1.44px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 117
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams at",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 794
+   },
+   {
+    "tag": "h2",
+    "text": "Move fast in the right direction on an AI-native canvas.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 974
+   },
+   {
+    "tag": "h3",
+    "text": "Your built-in creative collaborator",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1154
+   },
+   {
+    "tag": "h2",
+    "text": "One workspace for your entire product development process.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1789
+   },
+   {
+    "tag": "h3",
+    "text": "Design anything you can imagine",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2609
+   },
+   {
+    "tag": "h3",
+    "text": "Build with intention",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2609
+   },
+   {
+    "tag": "h2",
+    "text": "Powerfully expressive. Incredibly precise.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "h2",
+    "text": "Start with design context. Build with consistency.",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4495
+   },
+   {
+    "tag": "h2",
+    "text": "The products you love are designed in Figma",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5577
+   },
+   {
+    "tag": "h2",
+    "text": "Ideas no longer have to wait their turn",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6268
+   },
+   {
+    "tag": "h2",
+    "text": "Explore what you can do in Figma.",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6637
+   },
+   {
+    "tag": "h3",
+    "text": "UI kits",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Websites",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Social media",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Mobile apps",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Presentations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Wireframes",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Illustrations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Portfolios",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Web ads",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h3",
+    "text": "Icons",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6842
+   },
+   {
+    "tag": "h2",
+    "text": "Figma Socials",
+    "size": "18px",
+    "weight": "330",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7658
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.48px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7575
+   },
+   {
+    "tag": "h2",
+    "text": "Plans",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.48px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 8282
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.48px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7575
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.48px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7575
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.48px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7575
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Teammates and AI agents work in the same space with shared context. Ge",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1010
+   },
+   {
+    "tag": "p",
+    "text": "Ask Figma’s agent to add motion to designs, document your design syste",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1176
+   },
+   {
+    "tag": "p",
+    "text": "Your context, codebase, and agents stay connected so what you design i",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4531
+   },
+   {
+    "tag": "p",
+    "text": "Everyone is able to influence, inspire, and give input without ever le",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5689
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 22px",
+    "h": 46,
+    "size": "18px",
+    "weight": "330",
+    "shadow": null,
+    "y": 3209
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 20px",
+    "h": 46,
+    "size": "18px",
+    "weight": "480",
+    "shadow": null,
+    "y": 505
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "40px 80px",
+    "h": 136,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6373
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Figma: The collaborative canvas for design, code, and AI",
+  "lang": "en",
+  "pageHeight": 9673,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--global-font-sans",
+    "\"figmaSans\",\"figmaSans Fallback\",SF Pro Display,system-ui,helvetica,sans-serif"
+   ],
+   [
+    "--global-font-mono",
+    "\"figmaMono\",\"figmaMono Fallback\",SF Mono,menlo,monospace"
+   ],
+   [
+    "--global-statsig-overlay",
+    "#FFFFFF"
+   ],
+   [
+    "--global-scrollbar-width",
+    "0rem"
+   ],
+   [
+    "--f-max-content-width",
+    "1440px"
+   ],
+   [
+    "--f-gutter",
+    "24px"
+   ],
+   [
+    "--f-col-width",
+    "calc(100vw - 24px * 2)"
+   ],
+   [
+    "--f-lego-block-padding",
+    "5rem"
+   ],
+   [
+    "--fig-grid-max-content-width",
+    "95rem"
+   ],
+   [
+    "--fig-grid-margin",
+    "1rem"
+   ],
+   [
+    "--fig-grid-gutter",
+    "1rem"
+   ],
+   [
+    "--fig-grid-col-width",
+    "calc((min(100vw - (1rem * 2) - 0rem, 95rem) - (1rem * (4 - 1))) / 4)"
+   ],
+   [
+    "--fig-section-block-padding",
+    "2.5rem"
+   ],
+   [
+    "--fig-typography-ls-tight",
+    "-0.078125rem"
+   ],
+   [
+    "--fig-typography-ls-standard",
+    "-0.04125rem"
+   ],
+   [
+    "--fig-typography-ls-slight",
+    "0rem"
+   ],
+   [
+    "--fig-typography-ls-none",
+    "0rem"
+   ],
+   [
+    "--fig-typography-ls-wide",
+    "0.03125rem"
+   ],
+   [
+    "--fig-typography-size-display1",
+    "4.5rem"
+   ],
+   [
+    "--fig-typography-size-display2",
+    "2.75rem"
+   ],
+   [
+    "--fig-typography-size-title1",
+    "2.25rem"
+   ],
+   [
+    "--fig-typography-size-title2",
+    "2rem"
+   ],
+   [
+    "--fig-typography-size-title3",
+    "1.5rem"
+   ],
+   [
+    "--fig-typography-size-title4",
+    "1.375rem"
+   ],
+   [
+    "--fig-typography-size-bodyXL",
+    "1.125rem"
+   ],
+   [
+    "--fig-typography-size-bodyL",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-body",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-caption",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-button",
+    "1rem"
+   ],
+   [
+    "--fig-typography-size-buttonS",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-badge",
+    "0.75rem"
+   ],
+   [
+    "--fig-typography-size-formInput",
+    "0.875rem"
+   ],
+   [
+    "--fig-typography-size-formLabel",
+    "0.6875rem"
+   ],
+   [
+    "--fig-space-4",
+    "0.25rem"
+   ],
+   [
+    "--fig-space-6",
+    "0.375rem"
+   ],
+   [
+    "--fig-space-8",
+    "0.5rem"
+   ],
+   [
+    "--fig-space-12",
+    "0.75rem"
+   ],
+   [
+    "--fig-space-16",
+    "1rem"
+   ],
+   [
+    "--fig-space-24",
+    "1.5rem"
+   ],
+   [
+    "--fig-space-32",
+    "2rem"
+   ],
+   [
+    "--fig-space-40",
+    "2.5rem"
+   ],
+   [
+    "--fig-space-48",
+    "3rem"
+   ],
+   [
+    "--fig-space-56",
+    "3.5rem"
+   ],
+   [
+    "--fig-space-64",
+    "4rem"
+   ],
+   [
+    "--fig-space-80",
+    "5rem"
+   ],
+   [
+    "--fig-space-120",
+    "7.5rem"
+   ],
+   [
+    "--fig-radius-2",
+    "0.125rem"
+   ],
+   [
+    "--fig-radius-4",
+    "0.25rem"
+   ],
+   [
+    "--fig-radius-8",
+    "0.5rem"
+   ],
+   [
+    "--fig-radius-12",
+    "0.75rem"
+   ],
+   [
+    "--fig-radius-16",
+    "1rem"
+   ],
+   [
+    "--fig-radius-24",
+    "1.5rem"
+   ],
+   [
+    "--fig-radius-28",
+    "1.75rem"
+   ],
+   [
+    "--fig-radius-full",
+    "9999px"
+   ],
+   [
+    "--fig-elevation-1",
+    "0 0.25rem 2rem 0 color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-1-shadow",
+    "0 0.25rem 2rem color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-2",
+    "0 1.5rem 4.375rem 0 color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-elevation-2-shadow",
+    "0 1.5rem 4.375rem color-mix(in oklch, #000000, transparent 90%)"
+   ],
+   [
+    "--fig-theme-bg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-fg-muted",
+    "color-mix(in oklch, #000000, transparent 46%)"
+   ],
+   [
+    "--fig-theme-card-bg",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-btn-primary-bg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-primary-bg-hover",
+    "color-mix(in oklch, #000000, transparent 15%)"
+   ],
+   [
+    "--fig-theme-btn-primary-fg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-btn-secondary-bg",
+    "color-mix(in oklch, #000000, transparent 100%)"
+   ],
+   [
+    "--fig-theme-btn-secondary-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-transparent-bg",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-btn-transparent-bg-hover",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-btn-transparent-fg",
+    "#000000"
+   ],
+   [
+    "--fig-theme-btn-ghost-bg",
+    "color-mix(in oklch, #000000, transparent 100%)"
+   ],
+   [
+    "--fig-theme-btn-ghost-bg-hover",
+    "color-mix(in oklch, #000000, transparent 96%)"
+   ],
+   [
+    "--fig-theme-form-placeholder",
+    "color-mix(in oklch, #000000, transparent 46%)"
+   ],
+   [
+    "--fig-theme-form-input-bg",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-form-error-bg",
+    "#972121"
+   ],
+   [
+    "--fig-theme-form-error-fg",
+    "#FFFFFF"
+   ],
+   [
+    "--fig-theme-border",
+    "color-mix(in oklch, #000000, transparent 84%)"
+   ],
+   [
+    "--fig-theme-border-hover",
+    "color-mix(in oklch, #000000, transparent 60%)"
+   ],
+   [
+    "--fig-theme-badge-bg",
+    "color-mix(in oklch, #000000, transparent 92%)"
+   ],
+   [
+    "--fig-theme-badge-fg",
+    "#000000"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1099
+   ],
+   [
+    "#ffffff",
+    827
+   ],
+   [
+    "#ffffff@0.60",
+    37
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1623
+   ],
+   [
+    "#000000",
+    347
+   ],
+   [
+    "#e6e6e6",
+    15
+   ],
+   [
+    "#ffffff@0.24",
+    1
+   ],
+   [
+    "#ffffff@0.16",
+    1
+   ],
+   [
+    "#000000@0.08",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.16",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "figmaSans, \"figmaSans Fallback\", \"SF Pro Display\"",
+    2554
+   ],
+   [
+    "figmaMono, \"figmaMono Fallback\", \"SF Mono\"",
+    69
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    822
+   ],
+   [
+    "22px/320",
+    751
+   ],
+   [
+    "24px/400",
+    526
+   ],
+   [
+    "32px/400",
+    358
+   ],
+   [
+    "14px/400",
+    50
+   ],
+   [
+    "44px/400",
+    41
+   ],
+   [
+    "18px/330",
+    33
+   ],
+   [
+    "36px/400",
+    21
+   ],
+   [
+    "12px/400",
+    14
+   ],
+   [
+    "72px/400",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    16
+   ],
+   [
+    "9999px",
+    15
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "oklch(0 0 none / 0.16) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "oklch(0 0 none / 0.16) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 24px 70px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "650px",
+    10
+   ],
+   [
+    "640px",
+    3
+   ],
+   [
+    "2200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build with the full-stack creative canvas",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.44px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 118
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams at",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 727
+   },
+   {
+    "tag": "h2",
+    "text": "Move fast in the right direction on an AI-native canvas.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 843
+   },
+   {
+    "tag": "h3",
+    "text": "Your built-in creative collaborator",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1297
+   },
+   {
+    "tag": "h2",
+    "text": "One workspace for your entire product development process.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1507
+   },
+   {
+    "tag": "h3",
+    "text": "Design anything you can imagine",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1938
+   },
+   {
+    "tag": "h3",
+    "text": "Build with intention",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2117
+   },
+   {
+    "tag": "h2",
+    "text": "Powerfully expressive. Incredibly precise.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2305
+   },
+   {
+    "tag": "h2",
+    "text": "Start with design context. Build with consistency.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4094
+   },
+   {
+    "tag": "h2",
+    "text": "The products you love are designed in Figma",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4577
+   },
+   {
+    "tag": "h2",
+    "text": "Ideas no longer have to wait their turn",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5511
+   },
+   {
+    "tag": "h2",
+    "text": "Explore what you can do in Figma.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5787
+   },
+   {
+    "tag": "h3",
+    "text": "UI kits",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Websites",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Social media",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Mobile apps",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Presentations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Wireframes",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Illustrations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Portfolios",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Web ads",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Icons",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h2",
+    "text": "Figma Socials",
+    "size": "18px",
+    "weight": "330",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6700
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.64px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 6784
+   },
+   {
+    "tag": "h2",
+    "text": "Plans",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.64px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7550
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.64px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 7773
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.64px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 8455
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "0.64px",
+    "family": "figmaMono, \"figmaMono Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "uppercase",
+    "y": 9304
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Teammates and AI agents work in the same space with shared context. Ge",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 901
+   },
+   {
+    "tag": "p",
+    "text": "Ask Figma’s agent to add motion to designs, document your design syste",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1320
+   },
+   {
+    "tag": "p",
+    "text": "Your context, codebase, and agents stay connected so what you design i",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4151
+   },
+   {
+    "tag": "p",
+    "text": "Everyone is able to influence, inspire, and give input without ever le",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-0.66px",
+    "family": "figmaSans, \"figmaSans Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4688
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 22px",
+    "h": 46,
+    "size": "18px",
+    "weight": "330",
+    "shadow": null,
+    "y": 2562
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 20px",
+    "h": 46,
+    "size": "18px",
+    "weight": "480",
+    "shadow": null,
+    "y": 577
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "40px 80px",
+    "h": 117,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5622
+   }
+  ]
+ }
+}

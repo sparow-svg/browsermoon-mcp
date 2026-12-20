@@ -1,0 +1,2306 @@
+{
+ "url": "https://www.cursor.com",
+ "slug": "cursor",
+ "measuredAt": "2026-12-20T17:07:00.518Z",
+ "desktop": {
+  "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+  "lang": "en-US",
+  "pageHeight": 9047,
+  "bodyBg": "#f7f7f4",
+  "tokenVars": [
+   [
+    "--insights-prose-max-width",
+    "560px"
+   ]
+  ],
+  "text": [
+   [
+    "#26251e",
+    5366
+   ],
+   [
+    "#26251e@0.55",
+    533
+   ],
+   [
+    "#141414@0.60",
+    303
+   ],
+   [
+    "#f54e00",
+    194
+   ],
+   [
+    "#000000@0.82",
+    186
+   ],
+   [
+    "#000000@0.38",
+    117
+   ],
+   [
+    "#f7f7f4",
+    95
+   ],
+   [
+    "#141414",
+    94
+   ],
+   [
+    "#141414@0.40",
+    53
+   ],
+   [
+    "#0a0a0a",
+    44
+   ],
+   [
+    "#4ade80",
+    25
+   ],
+   [
+    "#ffffff",
+    23
+   ],
+   [
+    "#3a6a9f",
+    17
+   ],
+   [
+    "#000000@0.48",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f4",
+    1002
+   ],
+   [
+    "#f2f1ed",
+    853
+   ],
+   [
+    "#ffffff",
+    99
+   ],
+   [
+    "#d9d5cf",
+    44
+   ],
+   [
+    "#b6b9be",
+    44
+   ],
+   [
+    "#fcfcfc@0.65",
+    28
+   ],
+   [
+    "#3a3a3c",
+    15
+   ],
+   [
+    "#e6e5e0",
+    14
+   ],
+   [
+    "#ebeae5",
+    12
+   ],
+   [
+    "#cac6be",
+    11
+   ],
+   [
+    "#fbfbfb@0.35",
+    10
+   ],
+   [
+    "#26251e",
+    3
+   ],
+   [
+    "#3a6a9f@0.08",
+    3
+   ],
+   [
+    "#0a0a0a@0.06",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    36
+   ],
+   [
+    "1px #26251e",
+    9
+   ],
+   [
+    "1px #f2f1ed",
+    4
+   ],
+   [
+    "2px #3a6a9f@0.15",
+    1
+   ],
+   [
+    "1px #34785c",
+    1
+   ],
+   [
+    "1px #141414@0.15",
+    1
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "CursorGothic, \"CursorGothic Fallback\", system-ui",
+    4894
+   ],
+   [
+    "system-ui, -apple-system, BlinkMacSystemFont",
+    2536
+   ],
+   [
+    "\"EB Garamond\", \"Iowan Old Style\", \"Palatino Linotype\"",
+    551
+   ],
+   [
+    "berkeleyMono, ui-monospace, SFMono-Regular",
+    468
+   ],
+   [
+    "Lato, \"Lato Fallback\"",
+    333
+   ],
+   [
+    "system-ui",
+    310
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3160
+   ],
+   [
+    "12px/400",
+    1667
+   ],
+   [
+    "13px/400",
+    1197
+   ],
+   [
+    "14px/400",
+    1089
+   ],
+   [
+    "22px/400",
+    608
+   ],
+   [
+    "17.28px/400",
+    533
+   ],
+   [
+    "12px/500",
+    291
+   ],
+   [
+    "11px/400",
+    217
+   ],
+   [
+    "11px/500",
+    62
+   ],
+   [
+    "26px/400",
+    60
+   ],
+   [
+    "14px/600",
+    46
+   ],
+   [
+    "36px/400",
+    40
+   ],
+   [
+    "12px/600",
+    32
+   ],
+   [
+    "20px/700",
+    25
+   ],
+   [
+    "16px/600",
+    22
+   ],
+   [
+    "72px/400",
+    15
+   ],
+   [
+    "19.2px/500",
+    9
+   ],
+   [
+    "6px/500",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    84
+   ],
+   [
+    "3.35544e+07px",
+    56
+   ],
+   [
+    "8px",
+    24
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "2px",
+    5
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "44px",
+    2
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.14) 0px 28px 70px 0px, rgba(0, 0, 0, 0.1) 0px 14px 32px 0px, oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 1px",
+    6
+   ],
+   [
+    "rgb(252, 252, 252) 0px 0px 0px 2px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 22px 70px 4px, rgba(0, 0, 0, 0.15) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px, rgba(0, 0, 0, 0.15) 0px 12px 24px -8px, oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 8px 30px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.28) 0px 18px 36px -18px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1300px",
+    16
+   ],
+   [
+    "650px",
+    9
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "740px",
+    1
+   ]
+  ],
+  "sections": [
+   "112px/67.2px",
+   "0px/33.6px",
+   "67.2px/67.2px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "67.2px/67.2px",
+   "67.2px/67.2px",
+   "67.2px/67.2px",
+   "67.2px/67.2px",
+   "67.2px/67.2px",
+   "67.2px/134.4px"
+  ],
+  "nav": {
+   "h": 52,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #26251e"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Grok Build",
+    "size": "36px",
+    "weight": "400",
+    "lh": "54px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 381
+   },
+   {
+    "tag": "h2",
+    "text": "Cursor is your coding agent for building ambitious software.",
+    "size": "26px",
+    "weight": "400",
+    "lh": "32.5px",
+    "ls": "-0.325px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 1012
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted every day by teams that build world-class software",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 1986
+   },
+   {
+    "tag": "h3",
+    "text": "Agents turn ideas into code",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2511
+   },
+   {
+    "tag": "h2",
+    "text": "Mission Control Interface",
+    "size": "20px",
+    "weight": "700",
+    "lh": "31px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2399
+   },
+   {
+    "tag": "h2",
+    "text": "Trigger",
+    "size": "14px",
+    "weight": "600",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2494
+   },
+   {
+    "tag": "h2",
+    "text": "View Behavior",
+    "size": "14px",
+    "weight": "600",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2572
+   },
+   {
+    "tag": "h3",
+    "text": "Works autonomously, runs in parallel",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 3312
+   },
+   {
+    "tag": "h3",
+    "text": "In every tool, at every step",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 4076
+   },
+   {
+    "tag": "h2",
+    "text": "#feature-realtime-sync",
+    "size": "16px",
+    "weight": "600",
+    "lh": "21.3333px",
+    "ls": "normal",
+    "family": "Lato, \"Lato Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 3929
+   },
+   {
+    "tag": "h3",
+    "text": "Hand work to AI teammates",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 4876
+   },
+   {
+    "tag": "h2",
+    "text": "The new way to build software.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-0.72px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5433
+   },
+   {
+    "tag": "h2",
+    "text": "Stay on the frontier",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6133
+   },
+   {
+    "tag": "h3",
+    "text": "Use the best model for every task",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6200
+   },
+   {
+    "tag": "h3",
+    "text": "Build with autonomous agents",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6200
+   },
+   {
+    "tag": "h2",
+    "text": "All Repos",
+    "size": "19px",
+    "weight": "510",
+    "lh": "20.9px",
+    "ls": "-0.26px",
+    "family": "system-ui",
+    "color": "#000000@0.82",
+    "transform": "none",
+    "y": 6443
+   },
+   {
+    "tag": "h3",
+    "text": "Develop enduring software",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6200
+   },
+   {
+    "tag": "h2",
+    "text": "Changelog",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6872
+   },
+   {
+    "tag": "h3",
+    "text": "Cursor is an applied research team focused on building the future of s",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 7424
+   },
+   {
+    "tag": "h2",
+    "text": "Recent highlights",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "-0.11px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 7900
+   },
+   {
+    "tag": "h2",
+    "text": "Try Cursor now.",
+    "size": "72px",
+    "weight": "400",
+    "lh": "79.2px",
+    "ls": "-2.16px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 8242
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 8588
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 8588
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 8588
+   },
+   {
+    "tag": "h3",
+    "text": "Terms and Policies",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 8588
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 8588
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Software creation is changing. We are a group of researchers, engineer",
+    "size": "17.28px",
+    "weight": "400",
+    "lh": "23.328px",
+    "ls": "normal",
+    "family": "\"EB Garamond\", \"Iowan Old Style\"",
+    "color": "#26251e@0.55",
+    "transform": "none",
+    "y": 1401
+   },
+   {
+    "tag": "p",
+    "text": "A grid view of all open windows as scaled previews, allowing quick sel",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2440
+   },
+   {
+    "tag": "p",
+    "text": "Menu item in MenuBar.tsx (View > Mission Control), hotkey F3, or doubl",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2518
+   },
+   {
+    "tag": "p",
+    "text": "Overlay existing windows into a grid of live previews with spring-base",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2596
+   },
+   {
+    "tag": "p",
+    "text": "“It was night and day from one batch to another, adoption went from si",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5548
+   },
+   {
+    "tag": "p",
+    "text": "“My favorite enterprise AI service is Cursor. Every one of our enginee",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5548
+   },
+   {
+    "tag": "p",
+    "text": "“The best LLM applications have an autonomy slider: you control how mu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5548
+   },
+   {
+    "tag": "p",
+    "text": "“Cursor quickly grew from hundreds to thousands of extremely enthusias",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.08px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5774
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "5.6px 10.5px",
+    "h": 13,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13
+   },
+   {
+    "text": "Models",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "5.6px 15px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Product",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "5.6px 15px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Enterprise",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "5.6px 15px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "5.6px 15px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "5.6px 15px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "4px 4px",
+    "h": 31,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11
+   },
+   {
+    "text": "ContactContact sales",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "5.6px 10.5px",
+    "h": 27,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Download",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "5.6px 10.5px",
+    "h": 27,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Download",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "12.48px 21.6px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 528
+   },
+   {
+    "text": "View announcement",
+    "bg": "#e6e5e0",
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "12.48px 21.6px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 528
+   },
+   {
+    "text": "Download for macOS⤓",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "12.48px 21.6px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1099
+   },
+   {
+    "text": "Request a demo→",
+    "bg": "#e6e5e0",
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "12.48px 21.6px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1099
+   },
+   {
+    "text": "Build Landing PageReading docs",
+    "bg": "#ebeae5",
+    "color": "#26251e",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 12px",
+    "h": 51,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1304
+   },
+   {
+    "text": "See projects",
+    "bg": "#26251e@0.06",
+    "color": "#26251e@0.55",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 35,
+    "size": "17.28px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1531
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "3px 8px",
+    "h": 20,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1828
+   },
+   {
+    "text": "Build",
+    "bg": "#c08532",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "2px 8px",
+    "h": 20,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2352
+   },
+   {
+    "text": "Continue",
+    "bg": "#c08532",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "2px 6px",
+    "h": 20,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2774
+   },
+   {
+    "text": "Plan",
+    "bg": "#c08532@0.15",
+    "color": "#c08532",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "3px 8px",
+    "h": 20,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2847
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "3px 8px",
+    "h": 20,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3639
+   },
+   {
+    "text": "View PR",
+    "bg": "#34785c",
+    "color": "#ffffff",
+    "border": "1px #34785c",
+    "radius": "4px",
+    "pad": "6px 10px",
+    "h": 29,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4186
+   },
+   {
+    "text": "Open in Cursor",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "6px 10px",
+    "h": 29,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4186
+   },
+   {
+    "text": "Open in Web",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "6px 10px",
+    "h": 29,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4186
+   },
+   {
+    "text": "New agent5:07 PM",
+    "bg": "#0a0a0a@0.06",
+    "color": "#141414",
+    "border": null,
+    "radius": "10px",
+    "pad": "8px 8px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4873
+   },
+   {
+    "text": "",
+    "bg": "#111110",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5157
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "3px 8px",
+    "h": 20,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6422
+   },
+   {
+    "text": "AutoSuggested✓",
+    "bg": "#ebeae5",
+    "color": "#26251e",
+    "border": null,
+    "radius": "4px",
+    "pad": "5.6px 7.5px",
+    "h": 29,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6454
+   },
+   {
+    "text": "Oct 20, 2026Agent SDK",
+    "bg": "#f2f1ed",
+    "color": "#26251e",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.9px 17.5px",
+    "h": 108,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6923
+   },
+   {
+    "text": "Download for macOS⤓",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "12.48px 21.6px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8343
+   },
+   {
+    "text": "🌐English↓",
+    "bg": "#e6e5e0",
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "5.6px 10.5px",
+    "h": 27,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8989
+   },
+   {
+    "text": "Cookies Settings",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "5.6px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 835
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(20, 18, 11)",
+ "mobile": {
+  "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+  "lang": "en-US",
+  "pageHeight": 10918,
+  "bodyBg": "#f7f7f4",
+  "tokenVars": [
+   [
+    "--insights-prose-max-width",
+    "560px"
+   ]
+  ],
+  "text": [
+   [
+    "#26251e",
+    4607
+   ],
+   [
+    "#0a0a0a",
+    776
+   ],
+   [
+    "#26251e@0.55",
+    533
+   ],
+   [
+    "#ffffff",
+    309
+   ],
+   [
+    "#f54e00",
+    194
+   ],
+   [
+    "#000000@0.82",
+    186
+   ],
+   [
+    "#000000@0.38",
+    117
+   ],
+   [
+    "#f7f7f4",
+    73
+   ],
+   [
+    "#000000@0.55",
+    63
+   ],
+   [
+    "#4ade80",
+    25
+   ],
+   [
+    "#3a6a9f",
+    17
+   ],
+   [
+    "#1f8a65",
+    9
+   ],
+   [
+    "#000000@0.48",
+    7
+   ],
+   [
+    "#cf2d56",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#f2f1ed",
+    1616
+   ],
+   [
+    "#f7f7f4",
+    1423
+   ],
+   [
+    "#fcfcfc@0.65",
+    87
+   ],
+   [
+    "#ffffff",
+    77
+   ],
+   [
+    "#101000@0.04",
+    68
+   ],
+   [
+    "#d9d5cf",
+    51
+   ],
+   [
+    "#b6b9be",
+    51
+   ],
+   [
+    "#3a3a3c",
+    46
+   ],
+   [
+    "#ebeae5",
+    29
+   ],
+   [
+    "#cac6be",
+    28
+   ],
+   [
+    "#e6e5e0",
+    23
+   ],
+   [
+    "#111110",
+    16
+   ],
+   [
+    "#fbfbfb@0.35",
+    9
+   ],
+   [
+    "#3a6a9f@0.08",
+    7
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    33
+   ],
+   [
+    "1px #26251e",
+    8
+   ],
+   [
+    "1px #f2f1ed",
+    4
+   ],
+   [
+    "2px #3a6a9f@0.15",
+    1
+   ],
+   [
+    "1px #34785c",
+    1
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "CursorGothic, \"CursorGothic Fallback\", system-ui",
+    4065
+   ],
+   [
+    "system-ui, -apple-system, BlinkMacSystemFont",
+    3178
+   ],
+   [
+    "\"EB Garamond\", \"Iowan Old Style\", \"Palatino Linotype\"",
+    551
+   ],
+   [
+    "berkeleyMono, ui-monospace, SFMono-Regular",
+    468
+   ],
+   [
+    "Lato, \"Lato Fallback\"",
+    333
+   ],
+   [
+    "system-ui",
+    310
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    3397
+   ],
+   [
+    "13px/400",
+    1181
+   ],
+   [
+    "14px/400",
+    1173
+   ],
+   [
+    "11.25px/400",
+    807
+   ],
+   [
+    "16.2px/400",
+    533
+   ],
+   [
+    "12px/400",
+    386
+   ],
+   [
+    "13.125px/400",
+    233
+   ],
+   [
+    "10.3125px/400",
+    191
+   ],
+   [
+    "12px/500",
+    177
+   ],
+   [
+    "11.25px/500",
+    114
+   ],
+   [
+    "5px/400",
+    112
+   ],
+   [
+    "12.1875px/400",
+    102
+   ],
+   [
+    "33.75px/400",
+    69
+   ],
+   [
+    "14px/600",
+    65
+   ],
+   [
+    "24.375px/400",
+    60
+   ],
+   [
+    "20.625px/400",
+    46
+   ],
+   [
+    "11.25px/600",
+    32
+   ],
+   [
+    "10.3125px/500",
+    29
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    64
+   ],
+   [
+    "4px",
+    49
+   ],
+   [
+    "3.75px",
+    26
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "7.5px",
+    9
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "2px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.14) 0px 28px 70px 0px, rgba(0, 0, 0, 0.1) 0px 14px 32px 0px, oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 1px",
+    6
+   ],
+   [
+    "rgb(252, 252, 252) 0px 0px 0px 2px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.14) 0px 3px 12px 0px, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 22px 70px 4px, rgba(0, 0, 0, 0.15) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px, rgba(0, 0, 0, 0.15) 0px 12px 24px -8px, oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 8px 30px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "oklab(0.263078 -0.0023028 0.0124791 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.28) 0px 18px 36px -18px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1300px",
+    16
+   ],
+   [
+    "650px",
+    9
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "630px",
+    1
+   ]
+  ],
+  "sections": [
+   "105px/63px",
+   "0px/31.5px",
+   "63px/63px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "63px/63px",
+   "63px/63px",
+   "63px/63px",
+   "63px/63px",
+   "63px/63px",
+   "63px/126px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #26251e"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Grok Build",
+    "size": "30px",
+    "weight": "400",
+    "lh": "45px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 361
+   },
+   {
+    "tag": "h2",
+    "text": "Cursor is your coding agent for building ambitious software.",
+    "size": "24.375px",
+    "weight": "400",
+    "lh": "30.4688px",
+    "ls": "-0.304688px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 949
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted every day by teams that build world-class software",
+    "size": "13.125px",
+    "weight": "400",
+    "lh": "19.6875px",
+    "ls": "0.13125px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 1910
+   },
+   {
+    "tag": "h3",
+    "text": "Agents turn ideas into code",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2205
+   },
+   {
+    "tag": "h2",
+    "text": "Mission Control Interface",
+    "size": "20px",
+    "weight": "700",
+    "lh": "31px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2497
+   },
+   {
+    "tag": "h2",
+    "text": "Trigger",
+    "size": "14px",
+    "weight": "600",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2591
+   },
+   {
+    "tag": "h2",
+    "text": "View Behavior",
+    "size": "14px",
+    "weight": "600",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2668
+   },
+   {
+    "tag": "h3",
+    "text": "Works autonomously, runs in parallel",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 3145
+   },
+   {
+    "tag": "h3",
+    "text": "In every tool, at every step",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 4093
+   },
+   {
+    "tag": "h2",
+    "text": "#feature-realtime-sync",
+    "size": "15px",
+    "weight": "600",
+    "lh": "19.9999px",
+    "ls": "normal",
+    "family": "Lato, \"Lato Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 4346
+   },
+   {
+    "tag": "h3",
+    "text": "Hand work to AI teammates",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5039
+   },
+   {
+    "tag": "h2",
+    "text": "The new way to build software.",
+    "size": "33.75px",
+    "weight": "400",
+    "lh": "40.5px",
+    "ls": "-0.675px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 5963
+   },
+   {
+    "tag": "h2",
+    "text": "Stay on the frontier",
+    "size": "20.625px",
+    "weight": "400",
+    "lh": "26.8125px",
+    "ls": "-0.103125px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6850
+   },
+   {
+    "tag": "h3",
+    "text": "Use the best model for every task",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6912
+   },
+   {
+    "tag": "h3",
+    "text": "Build with autonomous agents",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 7336
+   },
+   {
+    "tag": "h2",
+    "text": "All Repos",
+    "size": "19px",
+    "weight": "510",
+    "lh": "20.9px",
+    "ls": "-0.26px",
+    "family": "system-ui",
+    "color": "#000000@0.82",
+    "transform": "none",
+    "y": 7554
+   },
+   {
+    "tag": "h3",
+    "text": "Develop enduring software",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 7875
+   },
+   {
+    "tag": "h2",
+    "text": "Changelog",
+    "size": "20.625px",
+    "weight": "400",
+    "lh": "26.8125px",
+    "ls": "-0.103125px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 8480
+   },
+   {
+    "tag": "h3",
+    "text": "Cursor is an applied research team focused on building the future of s",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 8806
+   },
+   {
+    "tag": "h2",
+    "text": "Recent highlights",
+    "size": "20.625px",
+    "weight": "400",
+    "lh": "26.8125px",
+    "ls": "-0.103125px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 9230
+   },
+   {
+    "tag": "h2",
+    "text": "Try Cursor now.",
+    "size": "48.75px",
+    "weight": "400",
+    "lh": "56.0625px",
+    "ls": "-1.21875px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 9573
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 9883
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 9883
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 10233
+   },
+   {
+    "tag": "h3",
+    "text": "Terms and Policies",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 10233
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 10521
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Software creation is changing. We are a group of researchers, engineer",
+    "size": "16.2px",
+    "weight": "400",
+    "lh": "21.87px",
+    "ls": "normal",
+    "family": "\"EB Garamond\", \"Iowan Old Style\"",
+    "color": "#26251e@0.55",
+    "transform": "none",
+    "y": 1321
+   },
+   {
+    "tag": "p",
+    "text": "A grid view of all open windows as scaled previews, allowing quick sel",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2537
+   },
+   {
+    "tag": "p",
+    "text": "Menu item in MenuBar.tsx (View > Mission Control), hotkey F3, or doubl",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2614
+   },
+   {
+    "tag": "p",
+    "text": "Overlay existing windows into a grid of live previews with spring-base",
+    "size": "13px",
+    "weight": "400",
+    "lh": "20.15px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 2691
+   },
+   {
+    "tag": "p",
+    "text": "“It was night and day from one batch to another, adoption went from si",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6112
+   },
+   {
+    "tag": "p",
+    "text": "“My favorite enterprise AI service is Cursor. Every one of our enginee",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6324
+   },
+   {
+    "tag": "p",
+    "text": "“The best LLM applications have an autonomy slider: you control how mu",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "0.075px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": "#26251e",
+    "transform": "none",
+    "y": 6536
+   },
+   {
+    "tag": "p",
+    "text": "Essential cookies keep the site working and stay on. Optional cookies ",
+    "size": "11.25px",
+    "weight": "400",
+    "lh": "16.875px",
+    "ls": "0.1125px",
+    "family": "CursorGothic, \"CursorGothic Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 685
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "5.90625px 10.5px",
+    "h": 14,
+    "size": "13.125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "3.75px 3.75px",
+    "h": 29,
+    "size": "13.125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13
+   },
+   {
+    "text": "Download",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "13.35px 21.75px",
+    "h": 44,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 495
+   },
+   {
+    "text": "View announcement",
+    "bg": "#e6e5e0",
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "13.35px 21.75px",
+    "h": 44,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 495
+   },
+   {
+    "text": "Get started→",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "13.35px 21.75px",
+    "h": 44,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1031
+   },
+   {
+    "text": "Build Landing PageReading docs",
+    "bg": "#ebeae5",
+    "color": "#26251e",
+    "border": null,
+    "radius": "0px",
+    "pad": "9.375px 11.25px",
+    "h": 48,
+    "size": "11.25px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1229
+   },
+   {
+    "text": "See projects",
+    "bg": "#26251e@0.06",
+    "color": "#26251e@0.55",
+    "border": null,
+    "radius": "0px",
+    "pad": "5.625px 11.25px",
+    "h": 33,
+    "size": "16.2px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1442
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "2.8125px 7.5px",
+    "h": 19,
+    "size": "10.3125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1759
+   },
+   {
+    "text": "Build",
+    "bg": "#c08532",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.75px",
+    "pad": "1.875px 7.5px",
+    "h": 19,
+    "size": "11.25px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2453
+   },
+   {
+    "text": "Continue",
+    "bg": "#c08532",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.75px",
+    "pad": "1.875px 5.625px",
+    "h": 19,
+    "size": "11.25px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2884
+   },
+   {
+    "text": "Plan",
+    "bg": "#c08532@0.15",
+    "color": "#c08532",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "2.8125px 7.5px",
+    "h": 19,
+    "size": "10.3125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2954
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "2.8125px 7.5px",
+    "h": 19,
+    "size": "10.3125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3914
+   },
+   {
+    "text": "View PR",
+    "bg": "#34785c",
+    "color": "#ffffff",
+    "border": "1px #34785c",
+    "radius": "3.75px",
+    "pad": "5.625px 9.375px",
+    "h": 28,
+    "size": "11.25px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4600
+   },
+   {
+    "text": "Open in Cursor",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.75px",
+    "pad": "5.625px 9.375px",
+    "h": 28,
+    "size": "11.25px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4600
+   },
+   {
+    "text": "Open in Web",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.75px",
+    "pad": "5.625px 9.375px",
+    "h": 28,
+    "size": "11.25px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4600
+   },
+   {
+    "text": "Sales Outbound5:06 PMDone.",
+    "bg": "#0a0a0a@0.06",
+    "color": "#141414",
+    "border": null,
+    "radius": "10px",
+    "pad": "6px 6px",
+    "h": 44,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5362
+   },
+   {
+    "text": "",
+    "bg": "#111110",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5700
+   },
+   {
+    "text": "Agent",
+    "bg": "#e6e5e0",
+    "color": null,
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "2.8125px 7.5px",
+    "h": 19,
+    "size": "10.3125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7137
+   },
+   {
+    "text": "AutoSuggested✓",
+    "bg": "#ebeae5",
+    "color": "#26251e",
+    "border": null,
+    "radius": "4px",
+    "pad": "5.25px 7.03125px",
+    "h": 27,
+    "size": "12.1875px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7168
+   },
+   {
+    "text": "Oct 20, 2026Agent SDK",
+    "bg": "#f2f1ed",
+    "color": "#26251e",
+    "border": null,
+    "radius": "4px",
+    "pad": "14.9062px 16.4062px",
+    "h": 101,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8528
+   },
+   {
+    "text": "Get started→",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "13.35px 21.75px",
+    "h": 44,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9650
+   },
+   {
+    "text": "🌐English↓",
+    "bg": "#e6e5e0",
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6.75px 12px",
+    "h": 31,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10824
+   },
+   {
+    "text": "Cookies Settings",
+    "bg": null,
+    "color": "#26251e",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "5.90625px 11.25px",
+    "h": 30,
+    "size": "13.125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 801
+   },
+   {
+    "text": "Reject All",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "5.90625px 11.25px",
+    "h": 30,
+    "size": "13.125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 764
+   },
+   {
+    "text": "Accept All Cookies",
+    "bg": "#26251e",
+    "color": "#f7f7f4",
+    "border": "1px #26251e",
+    "radius": "3.35544e+07px",
+    "pad": "5.90625px 11.25px",
+    "h": 30,
+    "size": "13.125px",
+    "weight": "400",
+    "shadow": null,
+    "y": 764
+   }
+  ]
+ }
+}

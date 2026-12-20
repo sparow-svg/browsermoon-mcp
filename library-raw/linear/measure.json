@@ -1,0 +1,3207 @@
+{
+ "url": "https://linear.app",
+ "slug": "linear",
+ "measuredAt": "2026-12-20T17:00:20.698Z",
+ "desktop": {
+  "title": "Linear – Plan, build, and review software",
+  "lang": "en",
+  "pageHeight": 8819,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--header-height",
+    "72px"
+   ],
+   [
+    "--header-blur",
+    "20px"
+   ],
+   [
+    "--page-padding-inline",
+    "24px"
+   ],
+   [
+    "--page-padding-block",
+    "64px"
+   ],
+   [
+    "--page-padding-left",
+    "max(0px, 24px)"
+   ],
+   [
+    "--page-padding-right",
+    "max(0px, 24px)"
+   ],
+   [
+    "--page-max-width",
+    "1024px"
+   ],
+   [
+    "--prose-max-width",
+    "624px"
+   ],
+   [
+    "--homepage-outer-padding",
+    "46px"
+   ],
+   [
+    "--homepage-max-width",
+    "calc(1344px + 46px * 2)"
+   ],
+   [
+    "--homepage-padding-inset",
+    "32px"
+   ],
+   [
+    "--page-inset",
+    "32px"
+   ],
+   [
+    "--radius-4",
+    "4px"
+   ],
+   [
+    "--radius-6",
+    "6px"
+   ],
+   [
+    "--radius-8",
+    "8px"
+   ],
+   [
+    "--radius-12",
+    "12px"
+   ],
+   [
+    "--radius-16",
+    "16px"
+   ],
+   [
+    "--radius-24",
+    "24px"
+   ],
+   [
+    "--radius-32",
+    "32px"
+   ],
+   [
+    "--radius-rounded",
+    "9999px"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-hairline",
+    "1px"
+   ],
+   [
+    "--font-serif-display",
+    "\"Tiempos Headline\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif"
+   ],
+   [
+    "--font-monospace",
+    "\"Berkeley Mono\", ui-monospace, \"SF Mono\", \"Menlo\", monospace"
+   ],
+   [
+    "--font-monospace-settings",
+    "\"cv01\", \"ss02\""
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-normal",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "510"
+   ],
+   [
+    "--font-weight-semibold",
+    "590"
+   ],
+   [
+    "--font-weight-bold",
+    "680"
+   ],
+   [
+    "--underline-thickness",
+    "from-font"
+   ],
+   [
+    "--underline-offset",
+    "clamp(2px, .175em, 4px)"
+   ],
+   [
+    "--mask-ease",
+    "#0003"
+   ],
+   [
+    "--shadow-none",
+    "0px 0px 0px transparent"
+   ],
+   [
+    "--shadow-tiny",
+    "0px 0px 0px transparent"
+   ],
+   [
+    "--shadow-low",
+    "0px 2px 4px #0000001a"
+   ],
+   [
+    "--shadow-medium",
+    "0px 4px 24px #0003"
+   ],
+   [
+    "--shadow-high",
+    "0px 7px 32px #00000059"
+   ],
+   [
+    "--transparent",
+    "#fff0"
+   ],
+   [
+    "--min-tap-size",
+    "44px"
+   ],
+   [
+    "--scrollbar-color",
+    "#ffffff1a"
+   ],
+   [
+    "--scrollbar-color-hover",
+    "#fff3"
+   ],
+   [
+    "--scrollbar-color-active",
+    "#fff6"
+   ],
+   [
+    "--scrollbar-size",
+    "6px"
+   ],
+   [
+    "--scrollbar-size-active",
+    "10px"
+   ],
+   [
+    "--scrollbar-gap",
+    "4px"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-blue",
+    "#4ea7fc"
+   ],
+   [
+    "--color-red",
+    "#eb5757"
+   ],
+   [
+    "--color-green",
+    "#27a644"
+   ],
+   [
+    "--color-orange",
+    "#fc7840"
+   ],
+   [
+    "--color-yellow",
+    "#f0bf00"
+   ],
+   [
+    "--color-indigo",
+    "#5e6ad2"
+   ],
+   [
+    "--color-teal",
+    "#00b8cc"
+   ],
+   [
+    "--color-linear-plan",
+    "#68cc58"
+   ],
+   [
+    "--color-linear-build",
+    "#d4b144"
+   ],
+   [
+    "--color-linear-security",
+    "#7a7fad"
+   ],
+   [
+    "--focus-ring-color",
+    "#5e69d1"
+   ],
+   [
+    "--focus-ring-width",
+    "1px"
+   ],
+   [
+    "--focus-ring-offset",
+    "2px"
+   ],
+   [
+    "--focus-ring-outline",
+    "1px solid #5e69d1"
+   ],
+   [
+    "--focus-ring-space",
+    "calc(1px + 2px)"
+   ],
+   [
+    "--font-size-micro",
+    ".6875rem"
+   ],
+   [
+    "--font-size-microPlus",
+    ".6875rem"
+   ],
+   [
+    "--font-size-mini",
+    ".75rem"
+   ],
+   [
+    "--font-size-miniPlus",
+    ".75rem"
+   ],
+   [
+    "--font-size-small",
+    ".8125rem"
+   ],
+   [
+    "--font-size-smallPlus",
+    ".8125rem"
+   ],
+   [
+    "--font-size-regular",
+    ".9375rem"
+   ],
+   [
+    "--font-size-regularPlus",
+    ".9375rem"
+   ],
+   [
+    "--font-size-large",
+    "1.125rem"
+   ],
+   [
+    "--font-size-largePlus",
+    "1.125rem"
+   ],
+   [
+    "--font-size-title1",
+    "2.25rem"
+   ],
+   [
+    "--font-size-title2",
+    "1.5rem"
+   ],
+   [
+    "--font-size-title3",
+    "1.25rem"
+   ],
+   [
+    "--title-1-size",
+    "1.0625rem"
+   ],
+   [
+    "--title-1-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-2-size",
+    "1.25rem"
+   ],
+   [
+    "--title-2-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-3-size",
+    "1.5rem"
+   ],
+   [
+    "--title-3-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-4-size",
+    "2rem"
+   ],
+   [
+    "--title-4-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-5-size",
+    "2.5rem"
+   ],
+   [
+    "--title-5-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-6-size",
+    "3rem"
+   ],
+   [
+    "--title-6-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-7-size",
+    "3.5rem"
+   ],
+   [
+    "--title-7-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-8-size",
+    "4rem"
+   ],
+   [
+    "--title-8-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-9-size",
+    "4.5rem"
+   ],
+   [
+    "--title-9-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--orbit-mobile-title-size",
+    "20px"
+   ],
+   [
+    "--orbit-mobile-title-line-height",
+    "28px"
+   ],
+   [
+    "--orbit-mobile-title-letter-spacing",
+    "-.1px"
+   ],
+   [
+    "--orbit-mobile-body-size",
+    "15px"
+   ],
+   [
+    "--orbit-mobile-body-line-height",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-link-size",
+    "13px"
+   ],
+   [
+    "--orbit-mobile-link-line-height",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-label-line-height",
+    "20px"
+   ],
+   [
+    "--orbit-mobile-label-letter-spacing",
+    "-.06px"
+   ],
+   [
+    "--orbit-mobile-gutter",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-section-top",
+    "96px"
+   ],
+   [
+    "--orbit-mobile-section-bottom",
+    "48px"
+   ],
+   [
+    "--orbit-mobile-card-bottom",
+    "32px"
+   ],
+   [
+    "--orbit-mobile-caption-width",
+    "305px"
+   ],
+   [
+    "--orbit-mobile-list-padding",
+    "24px"
+   ],
+   [
+    "--text-large-size",
+    "1.0625rem"
+   ],
+   [
+    "--text-regular-size",
+    ".9375rem"
+   ],
+   [
+    "--text-regular-letter-spacing",
+    "-.011em"
+   ],
+   [
+    "--text-small-size",
+    ".875rem"
+   ],
+   [
+    "--text-small-letter-spacing",
+    "-.013em"
+   ],
+   [
+    "--text-mini-size",
+    ".8125rem"
+   ],
+   [
+    "--text-mini-letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--text-micro-size",
+    ".75rem"
+   ],
+   [
+    "--text-tiny-size",
+    ".625rem"
+   ],
+   [
+    "--text-tiny-letter-spacing",
+    "-.015em"
+   ],
+   [
+    "--font-settings",
+    "\"cv01\", \"ss03\""
+   ],
+   [
+    "--font-variations",
+    "\"opsz\" auto"
+   ],
+   [
+    "--active-tab-left",
+    "0px"
+   ],
+   [
+    "--active-tab-top",
+    "0px"
+   ],
+   [
+    "--active-tab-width",
+    "0px"
+   ],
+   [
+    "--active-tab-height",
+    "0px"
+   ],
+   [
+    "--btn-overlay-shadow",
+    "none"
+   ],
+   [
+    "--btn-overlay-shadow-hover",
+    "none"
+   ],
+   [
+    "--sx-1a798ef",
+    "6px"
+   ],
+   [
+    "--sx-ds2y8i",
+    "5px"
+   ],
+   [
+    "--editor-hairline",
+    "1px"
+   ],
+   [
+    "--editor-bg-border-thin",
+    "#323439"
+   ],
+   [
+    "--editor-border-solid",
+    "#37393e"
+   ],
+   [
+    "--editor-border-solid-hover",
+    "#424449"
+   ],
+   [
+    "--editor-bg-shade",
+    "#222427"
+   ],
+   [
+    "--editor-bg-shade-hover",
+    "#24262a"
+   ],
+   [
+    "--editor-block-spacing",
+    "1rem"
+   ],
+   [
+    "--editor-block-spacing-large",
+    "calc(1.375 * 1rem)"
+   ],
+   [
+    "--editor-block-spacing-small",
+    "calc(.375 * 1rem)"
+   ],
+   [
+    "--editor-placeholder-height",
+    "0px"
+   ],
+   [
+    "--editor-image-max-height",
+    "600px"
+   ],
+   [
+    "--editor-block-radius",
+    "6px"
+   ],
+   [
+    "--editor-block-menu-size",
+    "20px"
+   ],
+   [
+    "--editor-block-menu-offset",
+    "28px"
+   ],
+   [
+    "--editor-last-invisible-paragraph-spacing",
+    "10px"
+   ],
+   [
+    "--editor-font-weight",
+    "400"
+   ],
+   [
+    "--editor-bold-font-weight",
+    "590"
+   ],
+   [
+    "--editor-letter-spacing",
+    "-.00666667em"
+   ],
+   [
+    "--editor-list-inset",
+    "round(1.5rem, 1px)"
+   ],
+   [
+    "--editor-bullet-disc-width",
+    ".5em"
+   ],
+   [
+    "--editor-bullet-disc-offset",
+    ".5em"
+   ],
+   [
+    "--editor-todolist-checkbox-width",
+    "14px"
+   ],
+   [
+    "--editor-font-size",
+    ".9375rem"
+   ],
+   [
+    "--editor-text-color",
+    "#e4e5e9"
+   ],
+   [
+    "--editor-surface-background",
+    "#1e2022"
+   ],
+   [
+    "--inline-chip-bg",
+    "rgba(255, 255, 255, 0.075)"
+   ],
+   [
+    "--inline-chip-border-color",
+    "#37393e"
+   ],
+   [
+    "--inline-chip-border-width",
+    "1px"
+   ],
+   [
+    "--inline-chip-radius",
+    ".35em"
+   ],
+   [
+    "--scrollbar-width",
+    "12px"
+   ],
+   [
+    "--selection-bg",
+    "color-mix(in srgb, #9c9da1 36%, transparent)"
+   ],
+   [
+    "--selection-bg-active",
+    "color-mix(in srgb, #5e69d1 40%, transparent)"
+   ],
+   [
+    "--sx-18pfyxa",
+    "6px 12px"
+   ],
+   [
+    "--sx-x8afrf",
+    "6px"
+   ],
+   [
+    "--sx-1uu732i",
+    "12px"
+   ],
+   [
+    "--sx-1mc3c6y",
+    "#1e2022"
+   ],
+   [
+    "--sx-6zt3z6",
+    "1px solid #323439"
+   ],
+   [
+    "--sx-ykavoc",
+    "8px"
+   ],
+   [
+    "--sx-11lpf43",
+    "0.8125rem"
+   ],
+   [
+    "--sx-19kmplp",
+    "0px"
+   ],
+   [
+    "--sx-98tf78",
+    "0px"
+   ],
+   [
+    "--sx-16kh7r6",
+    "0px"
+   ],
+   [
+    "--sx-v2l2es",
+    "0px"
+   ],
+   [
+    "--sx-1ele6il",
+    "1px"
+   ],
+   [
+    "--sx-1m4y240",
+    "#18191c"
+   ],
+   [
+    "--sx-g52i5g",
+    "#1b1e25"
+   ],
+   [
+    "--sx-1ubxoo9",
+    "#1e2022"
+   ],
+   [
+    "--sx-1gxylln",
+    "#27282c"
+   ],
+   [
+    "--sx-1gm0lru",
+    "#222427"
+   ],
+   [
+    "--sx-1gcjx5j",
+    "#24262a"
+   ],
+   [
+    "--sx-1gakdvt",
+    "#25283f"
+   ],
+   [
+    "--sx-1rsaf4u",
+    "#2a2d48"
+   ],
+   [
+    "--sx-7jk47a",
+    "#313336"
+   ],
+   [
+    "--sx-1qdowq0",
+    "#00000066"
+   ],
+   [
+    "--sx-142jeir",
+    "#323439"
+   ],
+   [
+    "--sx-k68kma",
+    "#37393e"
+   ],
+   [
+    "--sx-1o1lnwn",
+    "#323439"
+   ],
+   [
+    "--sx-d29rh7",
+    "#28292e"
+   ],
+   [
+    "--sx-1uv3w6h",
+    "#2c2d32"
+   ],
+   [
+    "--sx-15wwovl",
+    "#28292e"
+   ],
+   [
+    "--sx-cx2ark",
+    "#37393e"
+   ],
+   [
+    "--sx-138kmyo",
+    "#424449"
+   ],
+   [
+    "--sx-w1p5jj",
+    "#37393e"
+   ],
+   [
+    "--sx-1d2fpwc",
+    "#8f9197"
+   ],
+   [
+    "--sx-13epfux",
+    "#a8aab0"
+   ],
+   [
+    "--sx-9pdekr",
+    "#8f9197"
+   ],
+   [
+    "--sx-5igtf4",
+    "#ffffff1b"
+   ],
+   [
+    "--sx-1ospiv4",
+    "#ffffff22"
+   ],
+   [
+    "--sx-1jmjcvw",
+    "#ffffff1b"
+   ],
+   [
+    "--sx-1n1r1h9",
+    "#ffffff0d"
+   ],
+   [
+    "--sx-irmyh9",
+    "#ffffff13"
+   ],
+   [
+    "--sx-1urpf9d",
+    "#ffffff0d"
+   ],
+   [
+    "--sx-193njt9",
+    "#ffffff22"
+   ],
+   [
+    "--sx-1uztw8p",
+    "#ffffff30"
+   ],
+   [
+    "--sx-1ikf7kw",
+    "#ffffff22"
+   ],
+   [
+    "--sx-18yrgu8",
+    "#ffffff8b"
+   ],
+   [
+    "--sx-1ub7w50",
+    "#ffffffa7"
+   ],
+   [
+    "--sx-9jlh1t",
+    "#ffffff8b"
+   ],
+   [
+    "--sx-pqiwo2",
+    "#373a56"
+   ],
+   [
+    "--sx-35jz1e",
+    "#3c3f5c"
+   ],
+   [
+    "--sx-ys2i3t",
+    "#ffffff"
+   ],
+   [
+    "--sx-16143rj",
+    "#d9d9d9"
+   ],
+   [
+    "--sx-3zwjav",
+    "#e4e5e9"
+   ],
+   [
+    "--sx-1awr4hy",
+    "#c3c4c8"
+   ],
+   [
+    "--sx-1dd5bcf",
+    "#9c9da1"
+   ],
+   [
+    "--sx-f6abet",
+    "#b1b2b6"
+   ],
+   [
+    "--sx-1eapsa9",
+    "#626366"
+   ],
+   [
+    "--sx-1xaoi8i",
+    "#7a88ff"
+   ],
+   [
+    "--sx-n8xqcl",
+    "#5e69d1"
+   ],
+   [
+    "--sx-ickszr",
+    "#fefeff"
+   ],
+   [
+    "--sx-1jffjrl",
+    "#6a76e3"
+   ]
+  ],
+  "text": [
+   [
+    "#8a8f98",
+    1733
+   ],
+   [
+    "#f7f8f8",
+    864
+   ],
+   [
+    "#08090a",
+    539
+   ],
+   [
+    "#d0d6e0",
+    432
+   ],
+   [
+    "#62666d",
+    61
+   ],
+   [
+    "#282a30",
+    42
+   ],
+   [
+    "#3c4149",
+    33
+   ],
+   [
+    "#828fff",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2016
+   ],
+   [
+    "#08090a",
+    1574
+   ],
+   [
+    "#ffffff@0.08",
+    242
+   ],
+   [
+    "#090a0b",
+    75
+   ],
+   [
+    "#101112",
+    75
+   ],
+   [
+    "#0f1011",
+    57
+   ],
+   [
+    "#f7f8f8",
+    33
+   ],
+   [
+    "#e4f222",
+    16
+   ],
+   [
+    "#131415",
+    13
+   ],
+   [
+    "#1a1a1b",
+    9
+   ],
+   [
+    "#ffffff@0.05",
+    1
+   ],
+   [
+    "#e5e5e6",
+    1
+   ],
+   [
+    "#ffffff@0.07",
+    0
+   ],
+   [
+    "#000000",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.08",
+    8
+   ],
+   [
+    "1px #23252a",
+    8
+   ],
+   [
+    "1px #e5e5e6",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #ffffff@0.04",
+    1
+   ],
+   [
+    "1px #ffffff@0.06",
+    1
+   ],
+   [
+    "1px #ffffff@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Inter Variable\", \"SF Pro Display\", -apple-system",
+    3770
+   ],
+   [
+    "\"Berkeley Mono\", ui-monospace, \"SF Mono\"",
+    35
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    954
+   ],
+   [
+    "18px/400",
+    634
+   ],
+   [
+    "13px/400",
+    520
+   ],
+   [
+    "32px/400",
+    336
+   ],
+   [
+    "32px/590",
+    297
+   ],
+   [
+    "13px/510",
+    153
+   ],
+   [
+    "14px/400",
+    152
+   ],
+   [
+    "12px/400",
+    141
+   ],
+   [
+    "15px/510",
+    131
+   ],
+   [
+    "18px/510",
+    128
+   ],
+   [
+    "12px/510",
+    107
+   ],
+   [
+    "14px/510",
+    52
+   ],
+   [
+    "44px/590",
+    48
+   ],
+   [
+    "72px/510",
+    38
+   ],
+   [
+    "12px/500",
+    29
+   ],
+   [
+    "15px/590",
+    26
+   ],
+   [
+    "10px/510",
+    23
+   ],
+   [
+    "24px/590",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    48
+   ],
+   [
+    "6px",
+    23
+   ],
+   [
+    "8px",
+    19
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "21px",
+    1
+   ],
+   [
+    "15px",
+    1
+   ],
+   [
+    "5.25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "lch(100 0 0 / 0.137) 0px 0px 0px 1px, lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0, 0.07) 0px 1px 1px 0px, rgba(0, 0, 0, 0",
+    3
+   ],
+   [
+    "rgb(8, 9, 10) 0px 0px 0px 2px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px",
+    2
+   ],
+   [
+    "rgb(35, 37, 42) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgb(8, 9, 10) 0px 12px 64px 0px",
+    1
+   ],
+   [
+    "lch(100 0 0 / 0.229) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1436px",
+    12
+   ],
+   [
+    "1250px",
+    4
+   ],
+   [
+    "672px",
+    4
+   ],
+   [
+    "620px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "128px/128px",
+   "128px/128px",
+   "0px/0px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 73,
+   "pos": "relative",
+   "bg": null,
+   "blur": "blur(20px)",
+   "border": "1px #ffffff@0.08"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where your teams plan, build, and review software",
+    "size": "44px",
+    "weight": "590",
+    "lh": "44px",
+    "ls": "-0.44px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 297
+   },
+   {
+    "tag": "h3",
+    "text": "Trip summary",
+    "size": "24px",
+    "weight": "590",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 766
+   },
+   {
+    "tag": "h4",
+    "text": "Direction",
+    "size": "19px",
+    "weight": "590",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 986
+   },
+   {
+    "tag": "h2",
+    "text": "Build on a shared foundation. Structured context for your software fac",
+    "size": "32px",
+    "weight": "590",
+    "lh": "40px",
+    "ls": "-0.16px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 1688
+   },
+   {
+    "tag": "h3",
+    "text": "Intake",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 1868
+   },
+   {
+    "tag": "h3",
+    "text": "Plan",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 1868
+   },
+   {
+    "tag": "h3",
+    "text": "Build",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 1868
+   },
+   {
+    "tag": "h3",
+    "text": "Review",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 1868
+   },
+   {
+    "tag": "h2",
+    "text": "The best place to build with AI. Start, steer, and review agent work.",
+    "size": "32px",
+    "weight": "590",
+    "lh": "40px",
+    "ls": "-0.16px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 2786
+   },
+   {
+    "tag": "h2",
+    "text": "Review more than just code. Understand what’s changed and why.",
+    "size": "32px",
+    "weight": "590",
+    "lh": "40px",
+    "ls": "-0.16px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 4528
+   },
+   {
+    "tag": "h2",
+    "text": "Self-driving product operations. Automate recurring workstreams.",
+    "size": "32px",
+    "weight": "590",
+    "lh": "40px",
+    "ls": "-0.16px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 5506
+   },
+   {
+    "tag": "h2",
+    "text": "A platform you can build on",
+    "size": "32px",
+    "weight": "590",
+    "lh": "40px",
+    "ls": "-0.16px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 6564
+   },
+   {
+    "tag": "h4",
+    "text": "Integrations",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 6748
+   },
+   {
+    "tag": "h4",
+    "text": "Linear MCP",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 6748
+   },
+   {
+    "tag": "h4",
+    "text": "Developer platform",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 6748
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the future. Available today.",
+    "size": "72px",
+    "weight": "510",
+    "lh": "72px",
+    "ls": "-1.44px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 7929
+   },
+   {
+    "tag": "h3",
+    "text": "Core product",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8418
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8418
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8418
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8418
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8418
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The trip summary is the last thing a rider sees, and right now it’s th",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 1026
+   },
+   {
+    "tag": "p",
+    "text": "We want riders to close the app knowing exactly what they paid for. Fi",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 1110
+   },
+   {
+    "tag": "p",
+    "text": "Documents. Turn ideas into concrete specs, PRDs, and shared context.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 2441
+   },
+   {
+    "tag": "p",
+    "text": "Issues, projects, initiatives. A clear hierarchy to organize product w",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 2441
+   },
+   {
+    "tag": "p",
+    "text": "Workbench. A cloud IDE for all your agents. A single focused interface",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 3499
+   },
+   {
+    "tag": "p",
+    "text": "Linear Code. A cloud coding agent that already knows the work.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 3499
+   },
+   {
+    "tag": "p",
+    "text": "With Linear’s context and coordination layer, we see our productivity ",
+    "size": "32px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.704px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 3848
+   },
+   {
+    "tag": "p",
+    "text": "You have a choice between moving fast and moving with care. Linear hel",
+    "size": "32px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.704px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#08090a",
+    "transform": "none",
+    "y": 3848
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 84
+   },
+   {
+    "text": "Get started",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 425
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f8f8",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px",
+    "y": 425
+   },
+   {
+    "text": "Trip summary",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f8f8",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 745
+   },
+   {
+    "text": "Get started",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 8113
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f8f8",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px",
+    "y": 8113
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Linear – Plan, build, and review software",
+  "lang": "en",
+  "pageHeight": 9495,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-blur",
+    "20px"
+   ],
+   [
+    "--page-padding-inline",
+    "24px"
+   ],
+   [
+    "--page-padding-block",
+    "64px"
+   ],
+   [
+    "--page-padding-left",
+    "max(0px, 24px)"
+   ],
+   [
+    "--page-padding-right",
+    "max(0px, 24px)"
+   ],
+   [
+    "--page-max-width",
+    "1024px"
+   ],
+   [
+    "--prose-max-width",
+    "624px"
+   ],
+   [
+    "--homepage-outer-padding",
+    "16px"
+   ],
+   [
+    "--homepage-max-width",
+    "calc(1344px + 16px * 2)"
+   ],
+   [
+    "--homepage-padding-inset",
+    "8px"
+   ],
+   [
+    "--page-inset",
+    "32px"
+   ],
+   [
+    "--radius-4",
+    "4px"
+   ],
+   [
+    "--radius-6",
+    "6px"
+   ],
+   [
+    "--radius-8",
+    "8px"
+   ],
+   [
+    "--radius-12",
+    "12px"
+   ],
+   [
+    "--radius-16",
+    "16px"
+   ],
+   [
+    "--radius-24",
+    "24px"
+   ],
+   [
+    "--radius-32",
+    "32px"
+   ],
+   [
+    "--radius-rounded",
+    "9999px"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-hairline",
+    ".5px"
+   ],
+   [
+    "--font-serif-display",
+    "\"Tiempos Headline\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif"
+   ],
+   [
+    "--font-monospace",
+    "\"Berkeley Mono\", ui-monospace, \"SF Mono\", \"Menlo\", monospace"
+   ],
+   [
+    "--font-monospace-settings",
+    "\"cv01\", \"ss02\""
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-normal",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "510"
+   ],
+   [
+    "--font-weight-semibold",
+    "590"
+   ],
+   [
+    "--font-weight-bold",
+    "680"
+   ],
+   [
+    "--underline-thickness",
+    "from-font"
+   ],
+   [
+    "--underline-offset",
+    "clamp(2px, .175em, 4px)"
+   ],
+   [
+    "--mask-ease",
+    "#0003"
+   ],
+   [
+    "--shadow-none",
+    "0px 0px 0px transparent"
+   ],
+   [
+    "--shadow-tiny",
+    "0px 0px 0px transparent"
+   ],
+   [
+    "--shadow-low",
+    "0px 2px 4px #0000001a"
+   ],
+   [
+    "--shadow-medium",
+    "0px 4px 24px #0003"
+   ],
+   [
+    "--shadow-high",
+    "0px 7px 32px #00000059"
+   ],
+   [
+    "--transparent",
+    "#fff0"
+   ],
+   [
+    "--min-tap-size",
+    "44px"
+   ],
+   [
+    "--scrollbar-color",
+    "#ffffff1a"
+   ],
+   [
+    "--scrollbar-color-hover",
+    "#fff3"
+   ],
+   [
+    "--scrollbar-color-active",
+    "#fff6"
+   ],
+   [
+    "--scrollbar-size",
+    "6px"
+   ],
+   [
+    "--scrollbar-size-active",
+    "10px"
+   ],
+   [
+    "--scrollbar-gap",
+    "4px"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-blue",
+    "#4ea7fc"
+   ],
+   [
+    "--color-red",
+    "#eb5757"
+   ],
+   [
+    "--color-green",
+    "#27a644"
+   ],
+   [
+    "--color-orange",
+    "#fc7840"
+   ],
+   [
+    "--color-yellow",
+    "#f0bf00"
+   ],
+   [
+    "--color-indigo",
+    "#5e6ad2"
+   ],
+   [
+    "--color-teal",
+    "#00b8cc"
+   ],
+   [
+    "--color-linear-plan",
+    "#68cc58"
+   ],
+   [
+    "--color-linear-build",
+    "#d4b144"
+   ],
+   [
+    "--color-linear-security",
+    "#7a7fad"
+   ],
+   [
+    "--focus-ring-color",
+    "#5e69d1"
+   ],
+   [
+    "--focus-ring-width",
+    "1px"
+   ],
+   [
+    "--focus-ring-offset",
+    "2px"
+   ],
+   [
+    "--focus-ring-outline",
+    "1px solid #5e69d1"
+   ],
+   [
+    "--focus-ring-space",
+    "calc(1px + 2px)"
+   ],
+   [
+    "--font-size-micro",
+    ".6875rem"
+   ],
+   [
+    "--font-size-microPlus",
+    ".6875rem"
+   ],
+   [
+    "--font-size-mini",
+    ".75rem"
+   ],
+   [
+    "--font-size-miniPlus",
+    ".75rem"
+   ],
+   [
+    "--font-size-small",
+    ".8125rem"
+   ],
+   [
+    "--font-size-smallPlus",
+    ".8125rem"
+   ],
+   [
+    "--font-size-regular",
+    ".9375rem"
+   ],
+   [
+    "--font-size-regularPlus",
+    ".9375rem"
+   ],
+   [
+    "--font-size-large",
+    "1.125rem"
+   ],
+   [
+    "--font-size-largePlus",
+    "1.125rem"
+   ],
+   [
+    "--font-size-title1",
+    "2.25rem"
+   ],
+   [
+    "--font-size-title2",
+    "1.5rem"
+   ],
+   [
+    "--font-size-title3",
+    "1.25rem"
+   ],
+   [
+    "--title-1-size",
+    "1.0625rem"
+   ],
+   [
+    "--title-1-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-2-size",
+    "1.25rem"
+   ],
+   [
+    "--title-2-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-3-size",
+    "1.5rem"
+   ],
+   [
+    "--title-3-letter-spacing",
+    "-.012em"
+   ],
+   [
+    "--title-4-size",
+    "2rem"
+   ],
+   [
+    "--title-4-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-5-size",
+    "2.5rem"
+   ],
+   [
+    "--title-5-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-6-size",
+    "3rem"
+   ],
+   [
+    "--title-6-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-7-size",
+    "3.5rem"
+   ],
+   [
+    "--title-7-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-8-size",
+    "4rem"
+   ],
+   [
+    "--title-8-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--title-9-size",
+    "4.5rem"
+   ],
+   [
+    "--title-9-letter-spacing",
+    "-.022em"
+   ],
+   [
+    "--orbit-mobile-title-size",
+    "20px"
+   ],
+   [
+    "--orbit-mobile-title-line-height",
+    "28px"
+   ],
+   [
+    "--orbit-mobile-title-letter-spacing",
+    "-.1px"
+   ],
+   [
+    "--orbit-mobile-body-size",
+    "15px"
+   ],
+   [
+    "--orbit-mobile-body-line-height",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-link-size",
+    "13px"
+   ],
+   [
+    "--orbit-mobile-link-line-height",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-label-line-height",
+    "20px"
+   ],
+   [
+    "--orbit-mobile-label-letter-spacing",
+    "-.06px"
+   ],
+   [
+    "--orbit-mobile-gutter",
+    "24px"
+   ],
+   [
+    "--orbit-mobile-section-top",
+    "96px"
+   ],
+   [
+    "--orbit-mobile-section-bottom",
+    "48px"
+   ],
+   [
+    "--orbit-mobile-card-bottom",
+    "32px"
+   ],
+   [
+    "--orbit-mobile-caption-width",
+    "305px"
+   ],
+   [
+    "--orbit-mobile-list-padding",
+    "24px"
+   ],
+   [
+    "--text-large-size",
+    "1.0625rem"
+   ],
+   [
+    "--text-regular-size",
+    ".9375rem"
+   ],
+   [
+    "--text-regular-letter-spacing",
+    "-.011em"
+   ],
+   [
+    "--text-small-size",
+    ".875rem"
+   ],
+   [
+    "--text-small-letter-spacing",
+    "-.013em"
+   ],
+   [
+    "--text-mini-size",
+    ".8125rem"
+   ],
+   [
+    "--text-mini-letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--text-micro-size",
+    ".75rem"
+   ],
+   [
+    "--text-tiny-size",
+    ".625rem"
+   ],
+   [
+    "--text-tiny-letter-spacing",
+    "-.015em"
+   ],
+   [
+    "--font-settings",
+    "\"cv01\", \"ss03\""
+   ],
+   [
+    "--font-variations",
+    "\"opsz\" auto"
+   ],
+   [
+    "--active-tab-left",
+    "0px"
+   ],
+   [
+    "--active-tab-top",
+    "0px"
+   ],
+   [
+    "--active-tab-width",
+    "0px"
+   ],
+   [
+    "--active-tab-height",
+    "0px"
+   ],
+   [
+    "--btn-overlay-shadow",
+    "none"
+   ],
+   [
+    "--btn-overlay-shadow-hover",
+    "none"
+   ],
+   [
+    "--sx-1a798ef",
+    "6px"
+   ],
+   [
+    "--sx-ds2y8i",
+    "5px"
+   ],
+   [
+    "--editor-hairline",
+    "0.5px"
+   ],
+   [
+    "--editor-bg-border-thin",
+    "#3d3f44"
+   ],
+   [
+    "--editor-border-solid",
+    "#37393e"
+   ],
+   [
+    "--editor-border-solid-hover",
+    "#424449"
+   ],
+   [
+    "--editor-bg-shade",
+    "#222427"
+   ],
+   [
+    "--editor-bg-shade-hover",
+    "#24262a"
+   ],
+   [
+    "--editor-block-spacing",
+    "1rem"
+   ],
+   [
+    "--editor-block-spacing-large",
+    "calc(1.375 * 1rem)"
+   ],
+   [
+    "--editor-block-spacing-small",
+    "calc(.375 * 1rem)"
+   ],
+   [
+    "--editor-placeholder-height",
+    "0px"
+   ],
+   [
+    "--editor-image-max-height",
+    "600px"
+   ],
+   [
+    "--editor-block-radius",
+    "6px"
+   ],
+   [
+    "--editor-block-menu-size",
+    "20px"
+   ],
+   [
+    "--editor-block-menu-offset",
+    "28px"
+   ],
+   [
+    "--editor-last-invisible-paragraph-spacing",
+    "10px"
+   ],
+   [
+    "--editor-font-weight",
+    "400"
+   ],
+   [
+    "--editor-bold-font-weight",
+    "590"
+   ],
+   [
+    "--editor-letter-spacing",
+    "-.00666667em"
+   ],
+   [
+    "--editor-list-inset",
+    "round(1.5rem, 1px)"
+   ],
+   [
+    "--editor-bullet-disc-width",
+    ".5em"
+   ],
+   [
+    "--editor-bullet-disc-offset",
+    ".5em"
+   ],
+   [
+    "--editor-todolist-checkbox-width",
+    "14px"
+   ],
+   [
+    "--editor-font-size",
+    ".9375rem"
+   ],
+   [
+    "--editor-text-color",
+    "#e4e5e9"
+   ],
+   [
+    "--editor-surface-background",
+    "#1e2022"
+   ],
+   [
+    "--inline-chip-bg",
+    "rgba(255, 255, 255, 0.075)"
+   ],
+   [
+    "--inline-chip-border-color",
+    "#53555a"
+   ],
+   [
+    "--inline-chip-border-width",
+    "0.5px"
+   ],
+   [
+    "--inline-chip-radius",
+    ".35em"
+   ],
+   [
+    "--scrollbar-width",
+    "12px"
+   ],
+   [
+    "--selection-bg",
+    "color-mix(in srgb, #9c9da1 36%, transparent)"
+   ],
+   [
+    "--selection-bg-active",
+    "color-mix(in srgb, #5e69d1 40%, transparent)"
+   ],
+   [
+    "--sx-18pfyxa",
+    "6px 12px"
+   ],
+   [
+    "--sx-x8afrf",
+    "6px"
+   ],
+   [
+    "--sx-1uu732i",
+    "12px"
+   ],
+   [
+    "--sx-1mc3c6y",
+    "#1e2022"
+   ],
+   [
+    "--sx-6zt3z6",
+    "1px solid #323439"
+   ],
+   [
+    "--sx-ykavoc",
+    "8px"
+   ],
+   [
+    "--sx-11lpf43",
+    "0.8125rem"
+   ],
+   [
+    "--sx-19kmplp",
+    "0px"
+   ],
+   [
+    "--sx-98tf78",
+    "0px"
+   ],
+   [
+    "--sx-16kh7r6",
+    "0px"
+   ],
+   [
+    "--sx-v2l2es",
+    "0px"
+   ],
+   [
+    "--sx-1ele6il",
+    "0.5px"
+   ],
+   [
+    "--sx-1m4y240",
+    "#18191c"
+   ],
+   [
+    "--sx-g52i5g",
+    "#1b1e25"
+   ],
+   [
+    "--sx-1ubxoo9",
+    "#1e2022"
+   ],
+   [
+    "--sx-1gxylln",
+    "#27282c"
+   ],
+   [
+    "--sx-1gm0lru",
+    "#222427"
+   ],
+   [
+    "--sx-1gcjx5j",
+    "#24262a"
+   ],
+   [
+    "--sx-1gakdvt",
+    "#25283f"
+   ],
+   [
+    "--sx-1rsaf4u",
+    "#2a2d48"
+   ],
+   [
+    "--sx-7jk47a",
+    "#313336"
+   ],
+   [
+    "--sx-1qdowq0",
+    "#00000066"
+   ],
+   [
+    "--sx-142jeir",
+    "#323439"
+   ],
+   [
+    "--sx-k68kma",
+    "#37393e"
+   ],
+   [
+    "--sx-1o1lnwn",
+    "#3d3f44"
+   ],
+   [
+    "--sx-d29rh7",
+    "#28292e"
+   ],
+   [
+    "--sx-1uv3w6h",
+    "#2c2d32"
+   ],
+   [
+    "--sx-15wwovl",
+    "#303136"
+   ],
+   [
+    "--sx-cx2ark",
+    "#37393e"
+   ],
+   [
+    "--sx-138kmyo",
+    "#424449"
+   ],
+   [
+    "--sx-w1p5jj",
+    "#53555a"
+   ],
+   [
+    "--sx-1d2fpwc",
+    "#8f9197"
+   ],
+   [
+    "--sx-13epfux",
+    "#a8aab0"
+   ],
+   [
+    "--sx-9pdekr",
+    "#b5b7bd"
+   ],
+   [
+    "--sx-5igtf4",
+    "#ffffff1b"
+   ],
+   [
+    "--sx-1ospiv4",
+    "#ffffff22"
+   ],
+   [
+    "--sx-1jmjcvw",
+    "#ffffff29"
+   ],
+   [
+    "--sx-1n1r1h9",
+    "#ffffff0d"
+   ],
+   [
+    "--sx-irmyh9",
+    "#ffffff13"
+   ],
+   [
+    "--sx-1urpf9d",
+    "#ffffff18"
+   ],
+   [
+    "--sx-193njt9",
+    "#ffffff22"
+   ],
+   [
+    "--sx-1uztw8p",
+    "#ffffff30"
+   ],
+   [
+    "--sx-1ikf7kw",
+    "#ffffff45"
+   ],
+   [
+    "--sx-18yrgu8",
+    "#ffffff8b"
+   ],
+   [
+    "--sx-1ub7w50",
+    "#ffffffa7"
+   ],
+   [
+    "--sx-9jlh1t",
+    "#ffffffb5"
+   ],
+   [
+    "--sx-pqiwo2",
+    "#373a56"
+   ],
+   [
+    "--sx-35jz1e",
+    "#3c3f5c"
+   ],
+   [
+    "--sx-ys2i3t",
+    "#ffffff"
+   ],
+   [
+    "--sx-16143rj",
+    "#d9d9d9"
+   ],
+   [
+    "--sx-3zwjav",
+    "#e4e5e9"
+   ],
+   [
+    "--sx-1awr4hy",
+    "#c3c4c8"
+   ],
+   [
+    "--sx-1dd5bcf",
+    "#9c9da1"
+   ],
+   [
+    "--sx-f6abet",
+    "#b1b2b6"
+   ],
+   [
+    "--sx-1eapsa9",
+    "#626366"
+   ],
+   [
+    "--sx-1xaoi8i",
+    "#7a88ff"
+   ],
+   [
+    "--sx-n8xqcl",
+    "#5e69d1"
+   ],
+   [
+    "--sx-ickszr",
+    "#fefeff"
+   ],
+   [
+    "--sx-1jffjrl",
+    "#6a76e3"
+   ]
+  ],
+  "text": [
+   [
+    "#8a8f98",
+    1499
+   ],
+   [
+    "#f7f8f8",
+    857
+   ],
+   [
+    "#08090a",
+    653
+   ],
+   [
+    "#d0d6e0",
+    364
+   ],
+   [
+    "#282a30",
+    24
+   ],
+   [
+    "#828fff",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2031
+   ],
+   [
+    "#08090a",
+    1996
+   ],
+   [
+    "#ffffff@0.08",
+    496
+   ],
+   [
+    "#090a0b",
+    116
+   ],
+   [
+    "#101112",
+    116
+   ],
+   [
+    "#0f1011",
+    83
+   ],
+   [
+    "#f7f8f8",
+    62
+   ],
+   [
+    "#e4f222",
+    31
+   ],
+   [
+    "#1c85e8",
+    31
+   ],
+   [
+    "#e5e5e6",
+    3
+   ],
+   [
+    "#ffffff@0.05",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #23252a",
+    7
+   ],
+   [
+    "1px #e5e5e6",
+    3
+   ],
+   [
+    "1px #ffffff@0.08",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #ffffff@0.04",
+    1
+   ],
+   [
+    "1px #ffffff@0.06",
+    1
+   ],
+   [
+    "1px #ffffff@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Inter Variable\", \"SF Pro Display\", -apple-system",
+    3434
+   ],
+   [
+    "\"Berkeley Mono\", ui-monospace, \"SF Mono\"",
+    35
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    980
+   ],
+   [
+    "24px/400",
+    508
+   ],
+   [
+    "10.08px/400",
+    480
+   ],
+   [
+    "20px/590",
+    297
+   ],
+   [
+    "13px/400",
+    294
+   ],
+   [
+    "15px/510",
+    202
+   ],
+   [
+    "13px/510",
+    178
+   ],
+   [
+    "14px/510",
+    82
+   ],
+   [
+    "14px/400",
+    67
+   ],
+   [
+    "8.064px/510",
+    60
+   ],
+   [
+    "8.064px/400",
+    57
+   ],
+   [
+    "8.736px/400",
+    55
+   ],
+   [
+    "24px/590",
+    48
+   ],
+   [
+    "38px/510",
+    38
+   ],
+   [
+    "12px/590",
+    35
+   ],
+   [
+    "10px/510",
+    23
+   ],
+   [
+    "12px/400",
+    21
+   ],
+   [
+    "15px/590",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    33
+   ],
+   [
+    "13.44px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "5.376px",
+    7
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "4.032px",
+    2
+   ],
+   [
+    "8.064px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "lch(100 0 0 / 0.137) 0px 0px 0px 0.5px, lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0, 0.07) 0px 1px 1px 0px, rgba(0, 0, 0, 0",
+    3
+   ],
+   [
+    "rgb(8, 9, 10) 0px 0px 0px 1.344px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px",
+    2
+   ],
+   [
+    "rgb(8, 9, 10) 0px 8.064px 43.008px 0px",
+    1
+   ],
+   [
+    "lch(100 0 0 / 0.229) 0px 0px 0px 0.5px",
+    1
+   ],
+   [
+    "rgb(0, 0, 0) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1376px",
+    12
+   ],
+   [
+    "1250px",
+    4
+   ],
+   [
+    "620px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "relative",
+   "bg": null,
+   "blur": "blur(20px)",
+   "border": "1px #ffffff@0.08"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Where your teams plan, build, and review software",
+    "size": "24px",
+    "weight": "590",
+    "lh": "31.92px",
+    "ls": "-0.288px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 225
+   },
+   {
+    "tag": "h3",
+    "text": "Trip summary",
+    "size": "16.128px",
+    "weight": "590",
+    "lh": "21.504px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 579
+   },
+   {
+    "tag": "h4",
+    "text": "Direction",
+    "size": "12.768px",
+    "weight": "590",
+    "lh": "16.128px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 726
+   },
+   {
+    "tag": "h2",
+    "text": "Build on a shared foundation. Structured context for your software fac",
+    "size": "20px",
+    "weight": "590",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 1173
+   },
+   {
+    "tag": "h2",
+    "text": "The best place to build with AI. Start, steer, and review agent work.",
+    "size": "20px",
+    "weight": "590",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 2729
+   },
+   {
+    "tag": "h2",
+    "text": "Review more than just code. Understand what’s changed and why.",
+    "size": "20px",
+    "weight": "590",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 4518
+   },
+   {
+    "tag": "h2",
+    "text": "Self-driving product operations. Automate recurring workstreams.",
+    "size": "20px",
+    "weight": "590",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 5873
+   },
+   {
+    "tag": "h2",
+    "text": "A platform you can build on",
+    "size": "20px",
+    "weight": "590",
+    "lh": "28px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 7200
+   },
+   {
+    "tag": "h4",
+    "text": "Integrations",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 7300
+   },
+   {
+    "tag": "h4",
+    "text": "Linear MCP",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 7489
+   },
+   {
+    "tag": "h4",
+    "text": "Developer platform",
+    "size": "15px",
+    "weight": "510",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#d0d6e0",
+    "transform": "none",
+    "y": 7678
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the future. Available today.",
+    "size": "38px",
+    "weight": "510",
+    "lh": "41.8px",
+    "ls": "-0.836px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8353
+   },
+   {
+    "tag": "h3",
+    "text": "Core product",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8677
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8677
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8979
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 8979
+   },
+   {
+    "tag": "h3",
+    "text": "Connect",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 9281
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "13px",
+    "weight": "510",
+    "lh": "22px",
+    "ls": "-0.13px",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 9281
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The trip summary is the last thing a rider sees, and right now it’s th",
+    "size": "10.08px",
+    "weight": "400",
+    "lh": "16.128px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 753
+   },
+   {
+    "tag": "p",
+    "text": "We want riders to close the app knowing exactly what they paid for. Fi",
+    "size": "10.08px",
+    "weight": "400",
+    "lh": "16.128px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#f7f8f8",
+    "transform": "none",
+    "y": 810
+   },
+   {
+    "tag": "p",
+    "text": "Documents. Turn ideas into concrete specs, PRDs, and shared context.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 2110
+   },
+   {
+    "tag": "p",
+    "text": "Issues, projects, initiatives. A clear hierarchy to organize product w",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 2551
+   },
+   {
+    "tag": "p",
+    "text": "Workbench. A cloud IDE for all your agents. A single focused interface",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 3291
+   },
+   {
+    "tag": "p",
+    "text": "Linear Code. A cloud coding agent that already knows the work.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 3878
+   },
+   {
+    "tag": "p",
+    "text": "Review Agent. Go beyond code. Automatically review changes against the",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 5108
+   },
+   {
+    "tag": "p",
+    "text": "Guided Reviews & Diffs. A clear path through complex changes, with the",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Variable\", \"SF Pro Display\"",
+    "color": "#8a8f98",
+    "transform": "none",
+    "y": 5671
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 80
+   },
+   {
+    "text": "Get started",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 313
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f8f8",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "13px",
+    "weight": "510",
+    "shadow": "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px",
+    "y": 313
+   },
+   {
+    "text": "Get started",
+    "bg": "#e5e5e6",
+    "color": "#08090a",
+    "border": "1px #e5e5e6",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0",
+    "y": 8476
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f8f8",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "510",
+    "shadow": "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.6) 0px",
+    "y": 8476
+   }
+  ]
+ }
+}

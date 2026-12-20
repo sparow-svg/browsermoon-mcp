@@ -1,0 +1,2142 @@
+{
+ "url": "https://www.raycast.com",
+ "slug": "raycast",
+ "measuredAt": "2026-12-20T17:05:16.852Z",
+ "desktop": {
+  "title": "Raycast - Your shortcut to everything",
+  "lang": "en",
+  "pageHeight": 15931,
+  "bodyBg": "#07080a",
+  "tokenVars": [
+   [
+    "--rounding-none",
+    "0px"
+   ],
+   [
+    "--rounding-xs",
+    "4px"
+   ],
+   [
+    "--rounding-sm",
+    "6px"
+   ],
+   [
+    "--rounding-normal",
+    "8px"
+   ],
+   [
+    "--rounding-md",
+    "12px"
+   ],
+   [
+    "--rounding-lg",
+    "16px"
+   ],
+   [
+    "--rounding-xl",
+    "20px"
+   ],
+   [
+    "--rounding-xxl",
+    "24px"
+   ],
+   [
+    "--spacing-none",
+    "0px"
+   ],
+   [
+    "--spacing-0-5",
+    "4px"
+   ],
+   [
+    "--spacing-1",
+    "8px"
+   ],
+   [
+    "--spacing-1-5",
+    "12px"
+   ],
+   [
+    "--spacing-2",
+    "16px"
+   ],
+   [
+    "--spacing-2-5",
+    "20px"
+   ],
+   [
+    "--spacing-3",
+    "24px"
+   ],
+   [
+    "--spacing-4",
+    "32px"
+   ],
+   [
+    "--spacing-5",
+    "40px"
+   ],
+   [
+    "--spacing-6",
+    "48px"
+   ],
+   [
+    "--spacing-7",
+    "56px"
+   ],
+   [
+    "--spacing-8",
+    "64px"
+   ],
+   [
+    "--spacing-9",
+    "80px"
+   ],
+   [
+    "--spacing-10",
+    "96px"
+   ],
+   [
+    "--spacing-11",
+    "112px"
+   ],
+   [
+    "--spacing-12",
+    "168px"
+   ],
+   [
+    "--spacing-13",
+    "224px"
+   ],
+   [
+    "--Base-White",
+    "#fff"
+   ],
+   [
+    "--grey-50",
+    "#e6e6e6"
+   ],
+   [
+    "--grey-100",
+    "#cdcece"
+   ],
+   [
+    "--grey-200",
+    "#9c9c9d"
+   ],
+   [
+    "--grey-300",
+    "#6a6b6c"
+   ],
+   [
+    "--grey-400",
+    "#434345"
+   ],
+   [
+    "--grey-500",
+    "#2f3031"
+   ],
+   [
+    "--grey-600",
+    "#1b1c1e"
+   ],
+   [
+    "--grey-700",
+    "#111214"
+   ],
+   [
+    "--grey-800",
+    "#0c0d0f"
+   ],
+   [
+    "--grey-900",
+    "#07080a"
+   ],
+   [
+    "--Base-Black",
+    "#000"
+   ],
+   [
+    "--main-font",
+    "\"Inter\", \"Inter Fallback\", sans-serif"
+   ],
+   [
+    "--monospace-font",
+    "\"jetBrainsMono\", \"jetBrainsMono Fallback\", Menlo, Monaco, Courier, monospace"
+   ],
+   [
+    "--container-xs-width",
+    "746px"
+   ],
+   [
+    "--container-sm-width",
+    "1064px"
+   ],
+   [
+    "--container-width",
+    "1204px"
+   ],
+   [
+    "--container-lg-width",
+    "1280px"
+   ],
+   [
+    "--grid-gap",
+    "32px"
+   ],
+   [
+    "--navbar-width",
+    "1204px"
+   ],
+   [
+    "--background",
+    "#07080a"
+   ],
+   [
+    "--reverse-background",
+    "#fff"
+   ],
+   [
+    "--font-color-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--reverse-font-color-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--lines-color-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--radius-md",
+    "6px"
+   ],
+   [
+    "--blue-dark",
+    "#56c2ff"
+   ],
+   [
+    "--red-dark",
+    "#ff6363"
+   ],
+   [
+    "--color-bg",
+    "#07080a"
+   ],
+   [
+    "--color-bg-100",
+    "#101111"
+   ],
+   [
+    "--color-bg-200",
+    "#18191a"
+   ],
+   [
+    "--color-bg-300",
+    "#313133"
+   ],
+   [
+    "--color-bg-400",
+    "#494b4d"
+   ],
+   [
+    "--color-fg",
+    "#f4f4f6"
+   ],
+   [
+    "--color-fg-200",
+    "#c2c7ca"
+   ],
+   [
+    "--color-fg-300",
+    "#78787c"
+   ],
+   [
+    "--color-fg-400",
+    "#5e6366"
+   ],
+   [
+    "--color-yellow",
+    "#ffc533"
+   ],
+   [
+    "--color-yellow-transparent",
+    "#ffc53326"
+   ],
+   [
+    "--color-red",
+    "#ff6161"
+   ],
+   [
+    "--color-red-transparent",
+    "#ff616126"
+   ],
+   [
+    "--color-blue",
+    "#57c1ff"
+   ],
+   [
+    "--color-blue-transparent",
+    "#57c1ff26"
+   ],
+   [
+    "--color-green",
+    "#59d499"
+   ],
+   [
+    "--color-green-transparent",
+    "#59d49926"
+   ],
+   [
+    "--color-border",
+    "#242728"
+   ],
+   [
+    "--color-button-bg",
+    "#ffffffd0"
+   ],
+   [
+    "--color-button-bg-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-fg",
+    "#18191a"
+   ],
+   [
+    "--navbar-height",
+    "76px"
+   ],
+   [
+    "--navbar-container-padding-top",
+    "16px"
+   ],
+   [
+    "--navbar-total-spacing",
+    "calc(76px + (2 * 16px))"
+   ],
+   [
+    "--removed-body-scroll-bar-size",
+    "0px"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    4553
+   ],
+   [
+    "#9c9c9d",
+    1687
+   ],
+   [
+    "#6a6b6c",
+    1315
+   ],
+   [
+    "#ffffff@0.60",
+    813
+   ],
+   [
+    "#ffffff@0.40",
+    685
+   ],
+   [
+    "#434345",
+    423
+   ],
+   [
+    "#ffffff@0.30",
+    151
+   ],
+   [
+    "#ffffff@0.80",
+    66
+   ],
+   [
+    "#ffffff@0.70",
+    66
+   ],
+   [
+    "#ffffff@0.50",
+    63
+   ],
+   [
+    "#8cd6ff",
+    54
+   ],
+   [
+    "#2f3031",
+    52
+   ],
+   [
+    "#ff6363",
+    21
+   ],
+   [
+    "#ffffff@0.20",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#07080a",
+    1099
+   ],
+   [
+    "#000000@0.44",
+    39
+   ],
+   [
+    "#9ebed7@0.10",
+    29
+   ],
+   [
+    "#ffffff@0.05",
+    27
+   ],
+   [
+    "#434345",
+    23
+   ],
+   [
+    "#111214",
+    8
+   ],
+   [
+    "#ffffff@0.10",
+    6
+   ],
+   [
+    "#ffffff",
+    1
+   ],
+   [
+    "#e6e6e6",
+    1
+   ],
+   [
+    "#ff6363",
+    1
+   ],
+   [
+    "#000000@0.20",
+    1
+   ],
+   [
+    "#08090c",
+    1
+   ],
+   [
+    "#1b1c1e",
+    0
+   ],
+   [
+    "#ffffff@0.90",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.10",
+    26
+   ],
+   [
+    "1px null",
+    23
+   ],
+   [
+    "1px #ffffff@0.06",
+    14
+   ],
+   [
+    "1.25px #ff6363",
+    6
+   ],
+   [
+    "1px #2f3031",
+    4
+   ],
+   [
+    "1px #8e8c90@0.20",
+    3
+   ],
+   [
+    "1px #ffffff@0.08",
+    2
+   ],
+   [
+    "1px #1b1c1e",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", sans-serif",
+    8892
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    655
+   ],
+   [
+    "\"SF Pro Text\", \"SF Pro Icons\", Inter",
+    268
+   ],
+   [
+    "\"Apple Color Emoji\", system-ui, \"Segoe UI Emoji\"",
+    118
+   ],
+   [
+    "Inter, \"Inter Fallback\"",
+    63
+   ],
+   [
+    "jetBrainsMono, \"jetBrainsMono Fallback\", Menlo",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/500",
+    2240
+   ],
+   [
+    "16px/500",
+    1451
+   ],
+   [
+    "13px/400",
+    1322
+   ],
+   [
+    "16px/600",
+    794
+   ],
+   [
+    "14px/600",
+    689
+   ],
+   [
+    "20px/500",
+    604
+   ],
+   [
+    "18px/400",
+    514
+   ],
+   [
+    "14px/400",
+    500
+   ],
+   [
+    "12px/400",
+    450
+   ],
+   [
+    "24px/500",
+    340
+   ],
+   [
+    "15px/400",
+    300
+   ],
+   [
+    "11px/400",
+    205
+   ],
+   [
+    "18px/350",
+    126
+   ],
+   [
+    "41px/400",
+    116
+   ],
+   [
+    "23.75px/500",
+    101
+   ],
+   [
+    "16px/700",
+    33
+   ],
+   [
+    "32px/500",
+    31
+   ],
+   [
+    "10px/300",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "11px",
+    159
+   ],
+   [
+    "12px",
+    133
+   ],
+   [
+    "6px",
+    51
+   ],
+   [
+    "10px",
+    50
+   ],
+   [
+    "20px",
+    39
+   ],
+   [
+    "25%",
+    33
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "8px",
+    24
+   ],
+   [
+    "99999px",
+    24
+   ],
+   [
+    "18px",
+    16
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.4) 0px 1.5px 0.5px 2.5px, rgb(0, 0, 0) 0px 0px 0.5px 1px, rgba(0, 0, 0, 0.25) 0px 2px 1px 1px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px 1px in",
+    157
+   ],
+   [
+    "rgb(27, 28, 30) 0px 0px 0px 1px, rgb(7, 8, 10) 0px 0px 0px 1px inset",
+    54
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 0px 0.5px",
+    18
+   ],
+   [
+    "rgba(215, 201, 175, 0.05) 0px 0px 20px 5px, rgba(215, 201, 175, 0.05) 0px 0px 16px -7px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.28) 0px 1.189px 2.377px 0px",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.25) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 16px 48px 8px, rgba(0, 0, 0, 0.75) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.4) 0px 4px 8px 0px, rgba(0, 0, 0, 0.8) 0px 12px 32px 0px",
+    8
+   ]
+  ],
+  "widths": [
+   [
+    "1204px",
+    7
+   ],
+   [
+    "1440px",
+    5
+   ],
+   [
+    "1252px",
+    2
+   ],
+   [
+    "1064px",
+    2
+   ],
+   [
+    "818px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 42,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your shortcut to everything.",
+    "size": "64px",
+    "weight": "600",
+    "lh": "64px",
+    "ls": "-1.28px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 300
+   },
+   {
+    "tag": "h2",
+    "text": "Take shortcuts, not detours.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1205
+   },
+   {
+    "tag": "h2",
+    "text": "It’s not about saving time.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2638
+   },
+   {
+    "tag": "h2",
+    "text": "There’s an extension for that.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3300
+   },
+   {
+    "tag": "h3",
+    "text": "Plus thousands more...",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3897
+   },
+   {
+    "tag": "h2",
+    "text": "Meet your new virtual assistant",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-0.8px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4607
+   },
+   {
+    "tag": "h3",
+    "text": "AI Chat",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5210
+   },
+   {
+    "tag": "h3",
+    "text": "Quick AI",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5753
+   },
+   {
+    "tag": "h3",
+    "text": "AI Extensions",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5753
+   },
+   {
+    "tag": "h2",
+    "text": "Built for professionals like you.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6326
+   },
+   {
+    "tag": "h2",
+    "text": "Don't repeat yourself.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7450
+   },
+   {
+    "tag": "h1",
+    "text": "Meeting notes",
+    "size": "22px",
+    "weight": "600",
+    "lh": "27.5px",
+    "ls": "-0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8718
+   },
+   {
+    "tag": "h2",
+    "text": "Task list",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.12px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8824
+   },
+   {
+    "tag": "h2",
+    "text": "Stay in the loop.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9357
+   },
+   {
+    "tag": "h3",
+    "text": "Build the perfect tools.",
+    "size": "56px",
+    "weight": "400",
+    "lh": "65.52px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10619
+   },
+   {
+    "tag": "h4",
+    "text": "Cross-platform",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11456
+   },
+   {
+    "tag": "h4",
+    "text": "Built-in UI",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11812
+   },
+   {
+    "tag": "h4",
+    "text": "Batteries included",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12291
+   },
+   {
+    "tag": "h4",
+    "text": "Publish to the Store",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12748
+   },
+   {
+    "tag": "h2",
+    "text": "Take the short way.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14151
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "A collection of powerful productivity tools all within an extendable l",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 448
+   },
+   {
+    "tag": "p",
+    "text": "Create, search and modify your issues without leaving your keyboard.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Use Google Translate to effortlessly translate into multiple languages",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Search for music and podcasts, browse your library, and control playba",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Navigate your open tabs or search through your browser history.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Easily grab any password or credential from your 1Password vaults.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Manage your JIRA issues and sprints without leaving your keyboard.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   },
+   {
+    "tag": "p",
+    "text": "Set your presence, see unread messages and search your chats.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3544
+   }
+  ],
+  "btns": [
+   {
+    "text": "Download",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 36
+   },
+   {
+    "text": "Download for Mac",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 558
+   },
+   {
+    "text": "Download",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 2758
+   },
+   {
+    "text": "Sync linear tasks",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "8px 12px",
+    "h": 33,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4988
+   },
+   {
+    "text": "Send",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "4px",
+    "pad": "2px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 7681
+   },
+   {
+    "text": "Download for Mac",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 14279
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(7, 8, 10)",
+ "mobile": {
+  "title": "Raycast - Your shortcut to everything",
+  "lang": "en",
+  "pageHeight": 16129,
+  "bodyBg": "#07080a",
+  "tokenVars": [
+   [
+    "--rounding-none",
+    "0px"
+   ],
+   [
+    "--rounding-xs",
+    "4px"
+   ],
+   [
+    "--rounding-sm",
+    "6px"
+   ],
+   [
+    "--rounding-normal",
+    "8px"
+   ],
+   [
+    "--rounding-md",
+    "12px"
+   ],
+   [
+    "--rounding-lg",
+    "16px"
+   ],
+   [
+    "--rounding-xl",
+    "20px"
+   ],
+   [
+    "--rounding-xxl",
+    "24px"
+   ],
+   [
+    "--spacing-none",
+    "0px"
+   ],
+   [
+    "--spacing-0-5",
+    "4px"
+   ],
+   [
+    "--spacing-1",
+    "8px"
+   ],
+   [
+    "--spacing-1-5",
+    "12px"
+   ],
+   [
+    "--spacing-2",
+    "16px"
+   ],
+   [
+    "--spacing-2-5",
+    "20px"
+   ],
+   [
+    "--spacing-3",
+    "24px"
+   ],
+   [
+    "--spacing-4",
+    "32px"
+   ],
+   [
+    "--spacing-5",
+    "40px"
+   ],
+   [
+    "--spacing-6",
+    "48px"
+   ],
+   [
+    "--spacing-7",
+    "56px"
+   ],
+   [
+    "--spacing-8",
+    "64px"
+   ],
+   [
+    "--spacing-9",
+    "80px"
+   ],
+   [
+    "--spacing-10",
+    "96px"
+   ],
+   [
+    "--spacing-11",
+    "112px"
+   ],
+   [
+    "--spacing-12",
+    "168px"
+   ],
+   [
+    "--spacing-13",
+    "224px"
+   ],
+   [
+    "--Base-White",
+    "#fff"
+   ],
+   [
+    "--grey-50",
+    "#e6e6e6"
+   ],
+   [
+    "--grey-100",
+    "#cdcece"
+   ],
+   [
+    "--grey-200",
+    "#9c9c9d"
+   ],
+   [
+    "--grey-300",
+    "#6a6b6c"
+   ],
+   [
+    "--grey-400",
+    "#434345"
+   ],
+   [
+    "--grey-500",
+    "#2f3031"
+   ],
+   [
+    "--grey-600",
+    "#1b1c1e"
+   ],
+   [
+    "--grey-700",
+    "#111214"
+   ],
+   [
+    "--grey-800",
+    "#0c0d0f"
+   ],
+   [
+    "--grey-900",
+    "#07080a"
+   ],
+   [
+    "--Base-Black",
+    "#000"
+   ],
+   [
+    "--main-font",
+    "\"Inter\", \"Inter Fallback\", sans-serif"
+   ],
+   [
+    "--monospace-font",
+    "\"jetBrainsMono\", \"jetBrainsMono Fallback\", Menlo, Monaco, Courier, monospace"
+   ],
+   [
+    "--container-xs-width",
+    "746px"
+   ],
+   [
+    "--container-sm-width",
+    "1064px"
+   ],
+   [
+    "--container-width",
+    "1204px"
+   ],
+   [
+    "--container-lg-width",
+    "1280px"
+   ],
+   [
+    "--grid-gap",
+    "24px"
+   ],
+   [
+    "--navbar-width",
+    "1204px"
+   ],
+   [
+    "--background",
+    "#07080a"
+   ],
+   [
+    "--reverse-background",
+    "#fff"
+   ],
+   [
+    "--font-color-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--reverse-font-color-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--lines-color-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--radius-md",
+    "6px"
+   ],
+   [
+    "--blue-dark",
+    "#56c2ff"
+   ],
+   [
+    "--red-dark",
+    "#ff6363"
+   ],
+   [
+    "--color-bg",
+    "#07080a"
+   ],
+   [
+    "--color-bg-100",
+    "#101111"
+   ],
+   [
+    "--color-bg-200",
+    "#18191a"
+   ],
+   [
+    "--color-bg-300",
+    "#313133"
+   ],
+   [
+    "--color-bg-400",
+    "#494b4d"
+   ],
+   [
+    "--color-fg",
+    "#f4f4f6"
+   ],
+   [
+    "--color-fg-200",
+    "#c2c7ca"
+   ],
+   [
+    "--color-fg-300",
+    "#78787c"
+   ],
+   [
+    "--color-fg-400",
+    "#5e6366"
+   ],
+   [
+    "--color-yellow",
+    "#ffc533"
+   ],
+   [
+    "--color-yellow-transparent",
+    "#ffc53326"
+   ],
+   [
+    "--color-red",
+    "#ff6161"
+   ],
+   [
+    "--color-red-transparent",
+    "#ff616126"
+   ],
+   [
+    "--color-blue",
+    "#57c1ff"
+   ],
+   [
+    "--color-blue-transparent",
+    "#57c1ff26"
+   ],
+   [
+    "--color-green",
+    "#59d499"
+   ],
+   [
+    "--color-green-transparent",
+    "#59d49926"
+   ],
+   [
+    "--color-border",
+    "#242728"
+   ],
+   [
+    "--color-button-bg",
+    "#ffffffd0"
+   ],
+   [
+    "--color-button-bg-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-fg",
+    "#18191a"
+   ],
+   [
+    "--navbar-height",
+    "58px"
+   ],
+   [
+    "--navbar-container-padding-top",
+    "16px"
+   ],
+   [
+    "--navbar-total-spacing",
+    "calc(58px + (2 * 16px))"
+   ],
+   [
+    "--removed-body-scroll-bar-size",
+    "0px"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    4504
+   ],
+   [
+    "#9c9c9d",
+    1379
+   ],
+   [
+    "#6a6b6c",
+    1216
+   ],
+   [
+    "#ffffff@0.60",
+    813
+   ],
+   [
+    "#ffffff@0.40",
+    685
+   ],
+   [
+    "#434345",
+    211
+   ],
+   [
+    "#ffffff@0.30",
+    151
+   ],
+   [
+    "#ffffff@0.80",
+    66
+   ],
+   [
+    "#ffffff@0.70",
+    66
+   ],
+   [
+    "#ffffff@0.50",
+    63
+   ],
+   [
+    "#8cd6ff",
+    54
+   ],
+   [
+    "#ff6363",
+    21
+   ],
+   [
+    "#ffffff@0.20",
+    14
+   ],
+   [
+    "#000000",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#07080a",
+    1095
+   ],
+   [
+    "#434345",
+    85
+   ],
+   [
+    "#000000@0.44",
+    33
+   ],
+   [
+    "#ffffff@0.05",
+    24
+   ],
+   [
+    "#111214",
+    22
+   ],
+   [
+    "#9ebed7@0.10",
+    20
+   ],
+   [
+    "#ffffff@0.10",
+    9
+   ],
+   [
+    "#000000@0.20",
+    3
+   ],
+   [
+    "#ffffff@0.90",
+    2
+   ],
+   [
+    "#ffffff",
+    2
+   ],
+   [
+    "#1b1c1e",
+    2
+   ],
+   [
+    "#08090c",
+    1
+   ],
+   [
+    "#ff6363",
+    1
+   ],
+   [
+    "#e6e6e6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.10",
+    26
+   ],
+   [
+    "1px null",
+    23
+   ],
+   [
+    "1px #ffffff@0.06",
+    14
+   ],
+   [
+    "2.42718px #ff6363",
+    6
+   ],
+   [
+    "1px #2f3031",
+    4
+   ],
+   [
+    "1.66667px #8e8c90@0.20",
+    3
+   ],
+   [
+    "1px #ffffff@0.08",
+    2
+   ],
+   [
+    "1px #1b1c1e",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", sans-serif",
+    8372
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    467
+   ],
+   [
+    "\"SF Pro Text\", \"SF Pro Icons\", Inter",
+    268
+   ],
+   [
+    "\"Apple Color Emoji\", system-ui, \"Segoe UI Emoji\"",
+    118
+   ],
+   [
+    "Inter, \"Inter Fallback\"",
+    45
+   ],
+   [
+    "jetBrainsMono, \"jetBrainsMono Fallback\", Menlo",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/500",
+    2908
+   ],
+   [
+    "13px/400",
+    1622
+   ],
+   [
+    "14px/600",
+    1271
+   ],
+   [
+    "14px/400",
+    781
+   ],
+   [
+    "18px/500",
+    493
+   ],
+   [
+    "12px/400",
+    361
+   ],
+   [
+    "24px/500",
+    322
+   ],
+   [
+    "16px/500",
+    289
+   ],
+   [
+    "11px/400",
+    205
+   ],
+   [
+    "18px/400",
+    170
+   ],
+   [
+    "18px/350",
+    126
+   ],
+   [
+    "41px/400",
+    116
+   ],
+   [
+    "20px/500",
+    111
+   ],
+   [
+    "23.75px/500",
+    101
+   ],
+   [
+    "11px/500",
+    72
+   ],
+   [
+    "15px/400",
+    63
+   ],
+   [
+    "16px/700",
+    33
+   ],
+   [
+    "32px/500",
+    31
+   ]
+  ],
+  "radii": [
+   [
+    "11px",
+    158
+   ],
+   [
+    "12px",
+    156
+   ],
+   [
+    "10px",
+    47
+   ],
+   [
+    "20px",
+    40
+   ],
+   [
+    "99999px",
+    24
+   ],
+   [
+    "8px",
+    20
+   ],
+   [
+    "18px",
+    15
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "26px",
+    8
+   ],
+   [
+    "16px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.4) 0px 1.5px 0.5px 2.5px, rgb(0, 0, 0) 0px 0px 0.5px 1px, rgba(0, 0, 0, 0.25) 0px 2px 1px 1px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px 1px in",
+    158
+   ],
+   [
+    "rgb(27, 28, 30) 0px 0px 0px 1px, rgb(7, 8, 10) 0px 0px 0px 1px inset",
+    42
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 0px 0.5px",
+    18
+   ],
+   [
+    "rgba(215, 201, 175, 0.05) 0px 0px 20px 5px, rgba(215, 201, 175, 0.05) 0px 0px 16px -7px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.28) 0px 1.189px 2.377px 0px",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.25) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 16px 48px 8px, rgba(0, 0, 0, 0.75) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.4) 0px 4px 8px 0px, rgba(0, 0, 0, 0.8) 0px 12px 32px 0px",
+    8
+   ]
+  ],
+  "widths": [
+   [
+    "1204px",
+    6
+   ],
+   [
+    "1252px",
+    2
+   ],
+   [
+    "1064px",
+    2
+   ],
+   [
+    "818px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ],
+   [
+    "2000px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 436,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your shortcut to everything.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 210
+   },
+   {
+    "tag": "h2",
+    "text": "Take shortcuts, not detours.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 874
+   },
+   {
+    "tag": "h2",
+    "text": "It’s not about saving time.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2372
+   },
+   {
+    "tag": "h2",
+    "text": "There’s an extension for that.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2650
+   },
+   {
+    "tag": "h3",
+    "text": "Plus thousands more...",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3270
+   },
+   {
+    "tag": "h2",
+    "text": "Meet your new virtual assistant",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-0.8px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3802
+   },
+   {
+    "tag": "h3",
+    "text": "AI Chat",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4163
+   },
+   {
+    "tag": "h3",
+    "text": "Quick AI",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4544
+   },
+   {
+    "tag": "h3",
+    "text": "AI Extensions",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5059
+   },
+   {
+    "tag": "h2",
+    "text": "Built for professionals like you.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5442
+   },
+   {
+    "tag": "h2",
+    "text": "Don't repeat yourself.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6316
+   },
+   {
+    "tag": "h1",
+    "text": "Meeting notes",
+    "size": "22px",
+    "weight": "600",
+    "lh": "27.5px",
+    "ls": "-0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7933
+   },
+   {
+    "tag": "h2",
+    "text": "Task list",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.12px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7987
+   },
+   {
+    "tag": "h2",
+    "text": "Stay in the loop.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8779
+   },
+   {
+    "tag": "h3",
+    "text": "Build the perfect tools.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "37.44px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10479
+   },
+   {
+    "tag": "h4",
+    "text": "Cross-platform",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11312
+   },
+   {
+    "tag": "h4",
+    "text": "Built-in UI",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11944
+   },
+   {
+    "tag": "h4",
+    "text": "Publish to the Store",
+    "size": "24px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12572
+   },
+   {
+    "tag": "h2",
+    "text": "Take the short way.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13494
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "A collection of powerful productivity tools all within an extendable l",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 302
+   },
+   {
+    "tag": "p",
+    "text": "Create, search and modify your issues without leaving your keyboard.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Use Google Translate to effortlessly translate into multiple languages",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Search for music and podcasts, browse your library, and control playba",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Navigate your open tabs or search through your browser history.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Easily grab any password or credential from your 1Password vaults.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Manage your JIRA issues and sprints without leaving your keyboard.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Set your presence, see unread messages and search your chats.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2972
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sync linear tasks",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "8px 12px",
+    "h": 11,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4075
+   },
+   {
+    "text": "Send",
+    "bg": "#e6e6e6",
+    "color": "#2f3031",
+    "border": null,
+    "radius": "4px",
+    "pad": "2px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px in",
+    "y": 6573
+   }
+  ]
+ }
+}

@@ -1,0 +1,2715 @@
+{
+ "url": "https://www.airbnb.com",
+ "slug": "airbnb",
+ "measuredAt": "2026-12-20T17:04:01.381Z",
+ "desktop": {
+  "title": "Airbnb | Vacation rentals, cabins, beach houses, & more",
+  "lang": "en",
+  "pageHeight": 2245,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--corner-radius-tiny4px-border-radius",
+    "4px"
+   ],
+   [
+    "--corner-radius-small8px-border-radius",
+    "8px"
+   ],
+   [
+    "--corner-radius-medium12px-border-radius",
+    "12px"
+   ],
+   [
+    "--corner-radius-large16px-border-radius",
+    "16px"
+   ],
+   [
+    "--corner-radius-xlarge20px-border-radius",
+    "20px"
+   ],
+   [
+    "--corner-radius-xxlarge24px-border-radius",
+    "24px"
+   ],
+   [
+    "--corner-radius-xxlarge28px-border-radius",
+    "28px"
+   ],
+   [
+    "--corner-radius-xxxlarge32px-border-radius",
+    "32px"
+   ],
+   [
+    "--edge-effects-brand-sharp-before-box-shadow",
+    "inset 0 -1px 3px 0 rgba(0,0,0,0.3),inset 0 0 0.5px 0.5px rgba(255,255,255,0.10)"
+   ],
+   [
+    "--edge-effects-brand-soft-before-box-shadow",
+    "inset 0 -1px 4px 0 rgba(0,0,0,0.24),inset -1px 2px 4px 0 rgba(255,255,255,0.12)"
+   ],
+   [
+    "--edge-effects-brand-soft-after-box-shadow",
+    "inset 1px 2px 4px 0 rgba(255,255,255,0.27)"
+   ],
+   [
+    "--edge-effects-sharp-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-soft-before-box-shadow",
+    "inset 0 -1.25px 3px rgba(0,0,0,0.14)"
+   ],
+   [
+    "--edge-effects-sharp-inverse-before-box-shadow",
+    "inset 0 -1px 2px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-inverse-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.24)"
+   ],
+   [
+    "--edge-effects-soft-inverse-before-box-shadow",
+    "inset 0 -1.5px 3px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--edge-effects-sharp-always-light-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-always-light-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-soft-always-light-before-box-shadow",
+    "inset 0 -1.25px 3px rgba(0,0,0,0.14)"
+   ],
+   [
+    "--edge-effects-sharp-always-dark-before-box-shadow",
+    "inset 0 -1px 2px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-always-dark-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.24)"
+   ],
+   [
+    "--edge-effects-soft-always-dark-before-box-shadow",
+    "inset 0 -1.5px 3px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--elevation-high-box-shadow",
+    "0 8px 28px rgba(0,0,0,0.28)"
+   ],
+   [
+    "--elevation-high-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-primary-box-shadow",
+    "0 6px 20px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--elevation-primary-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-secondary-box-shadow",
+    "0 6px 16px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--elevation-secondary-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-sharp-edge-background",
+    "rgba(0,0,0,0.08)"
+   ],
+   [
+    "--elevation-tertiary-box-shadow",
+    "0 2px 4px rgba(0,0,0,0.18)"
+   ],
+   [
+    "--elevation-tertiary-border",
+    "1px solid rgba(0,0,0,0.08)"
+   ],
+   [
+    "--elevation-elevation0-box-shadow",
+    "0px 0px 0px 1px #DDDDDD inset"
+   ],
+   [
+    "--elevation-brand-glow-box-shadow",
+    "0 2px 2px 0 rgba(205,13,75,0.20)"
+   ],
+   [
+    "--material-backgrounds-extra-thin-background-color",
+    "rgba(218,218,218,0.40)"
+   ],
+   [
+    "--material-backgrounds-extra-thin-backdrop-filter",
+    "blur(8px) saturate(1)"
+   ],
+   [
+    "--material-backgrounds-thin-background-color",
+    "rgba(240,240,240,0.50)"
+   ],
+   [
+    "--material-backgrounds-thin-backdrop-filter",
+    "blur(36px) saturate(1.6)"
+   ],
+   [
+    "--material-backgrounds-regular-background-color",
+    "rgba(250,250,250,0.72)"
+   ],
+   [
+    "--material-backgrounds-regular-backdrop-filter",
+    "blur(24px) saturate(1.6)"
+   ],
+   [
+    "--material-backgrounds-thick-background-color",
+    "rgba(240,240,240,0.86)"
+   ],
+   [
+    "--material-backgrounds-thick-backdrop-filter",
+    "blur(12px) saturate(3.00)"
+   ],
+   [
+    "--material-backgrounds-extra-thick-background-color",
+    "rgba(255,255,255,0.925)"
+   ],
+   [
+    "--material-backgrounds-extra-thick-backdrop-filter",
+    "blur(16px) saturate(1.6)"
+   ],
+   [
+    "--palette-black",
+    "#000000"
+   ],
+   [
+    "--palette-hof",
+    "#222222"
+   ],
+   [
+    "--palette-foggy",
+    "#6A6A6A"
+   ],
+   [
+    "--palette-bobo",
+    "#B0B0B0"
+   ],
+   [
+    "--palette-deco",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bebe",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-faint",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-white",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-arches",
+    "#C13515"
+   ],
+   [
+    "--palette-arches2",
+    "#B32505"
+   ],
+   [
+    "--palette-arches12",
+    "#FFF8F6"
+   ],
+   [
+    "--palette-ondo",
+    "#E07912"
+   ],
+   [
+    "--palette-spruce",
+    "#008A05"
+   ],
+   [
+    "--palette-rausch",
+    "#FF385C"
+   ],
+   [
+    "--palette-product-rausch",
+    "#E00B41"
+   ],
+   [
+    "--palette-plus",
+    "#92174D"
+   ],
+   [
+    "--palette-luxe",
+    "#222222"
+   ],
+   [
+    "--palette-rausch-gradient-linear-gradient",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-rausch-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-plus-gradient-linear-gradient",
+    "linear-gradient(to right,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-plus-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-luxe-gradient-linear-gradient",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-luxe-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-primary",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-primary-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-primary-hover",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-primary-selected",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-primary-error",
+    "#FFF5F3"
+   ],
+   [
+    "--palette-bg-primary-core",
+    "#FF385C"
+   ],
+   [
+    "--palette-bg-primary-luxe",
+    "#222222"
+   ],
+   [
+    "--palette-bg-primary-plus",
+    "#92174D"
+   ],
+   [
+    "--palette-bg-primary-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-bg-primary-inverse-hover",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-bg-primary-inverse-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-primary-inverse-error",
+    "#C13515"
+   ],
+   [
+    "--palette-bg-primary-inverse-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-bg-secondary",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-secondary-core",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-core-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-plus",
+    "linear-gradient(to right,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-bg-secondary-plus-rtl",
+    "linear-gradient(to left,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-bg-secondary-luxe",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-luxe-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-tertiary-legacy",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-tertiary",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-tertiary-hover",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-bg-tertiary-disabled",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-fill-disabled",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-tertiary-core",
+    "#DA1249"
+   ],
+   [
+    "--palette-bg-quaternary",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-quaternary-hover",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-loading",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-loading-tinted",
+    "color-mix(in srgb,#000000 8%,transparent)"
+   ],
+   [
+    "--palette-bg-surface-elevated",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-interactive",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-brand-secondary",
+    "#FBEFF8"
+   ],
+   [
+    "--palette-bg-invalid-filled-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-bg-primary-invalid",
+    "#FFF5F3"
+   ],
+   [
+    "--palette-bg-invalid-filled",
+    "#D7251C"
+   ],
+   [
+    "--palette-bg-primary-inverse-invalid-hover",
+    "#772320"
+   ],
+   [
+    "--palette-bg-tertiary-selected",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-bg-success",
+    "#E6F6E9"
+   ],
+   [
+    "--palette-bg-input-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-quaternary-selected",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-invalid-tint-secondary",
+    "#FFE6E2"
+   ],
+   [
+    "--palette-bg-success-secondary",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-info",
+    "#E8F3FE"
+   ],
+   [
+    "--palette-bg-purple",
+    "#ECE9FE"
+   ],
+   [
+    "--palette-bg-primary-inverse-selected",
+    "#000000"
+   ],
+   [
+    "--palette-bg-primary-inverse-screens",
+    "#000000"
+   ],
+   [
+    "--palette-bg-beige-primary",
+    "#232221"
+   ],
+   [
+    "--palette-bg-beige-secondary",
+    "#DFDCD6"
+   ],
+   [
+    "--palette-bg-beige-disabled",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-beige-secondary-hover",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-bg-material-focused",
+    "color-mix(in srgb,#FFFFFF 0.5%,transparent)"
+   ],
+   [
+    "--palette-bg-link",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-bg-cursor",
+    "#000000"
+   ],
+   [
+    "--palette-bg-scrollbar-handle",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-scrollbar-handle-active",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-bg-placeholder",
+    "#F0F8FF"
+   ],
+   [
+    "--palette-bg-progress-active",
+    "#222222"
+   ],
+   [
+    "--palette-bg-progress-inactive",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-slider-track-inactive",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-bg-slider-track-active",
+    "#222222"
+   ],
+   [
+    "--palette-bg-slider-track-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-primary-invalid-hover",
+    "#FFEFEC"
+   ],
+   [
+    "--palette-bg-default",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-discount",
+    "#E6F6E9"
+   ],
+   [
+    "--palette-bg-default-disabled",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-ai-badge",
+    "#FBFBFB"
+   ],
+   [
+    "--palette-bg-beige-primary-hover",
+    "#413F3D"
+   ],
+   [
+    "--palette-bg-beige-primary-pressed",
+    "#413F3D"
+   ],
+   [
+    "--palette-bg-beige-secondary-pressed",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-bg-beige-secondary-loading",
+    "#DFDCD6"
+   ],
+   [
+    "--palette-bg-quaternary-pressed",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-search-explore",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-surface-beige",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-primary-inverse-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-bg-divider",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-stepper-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-interactive-selected",
+    "#222222"
+   ],
+   [
+    "--palette-bg-quaternary-disabled",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-on-banner-action",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-dataviz-progress-green",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-dataviz-progress-red",
+    "#FFE6E2"
+   ],
+   [
+    "--palette-bg-chart-brand",
+    "#FAE6F5"
+   ],
+   [
+    "--palette-bg-handle",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-input",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-secondary-disabled",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-slider-handle-primary",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-handle-home-indicator",
+    "#000000"
+   ],
+   [
+    "--palette-bg-tooltip-button",
+    "#222222"
+   ],
+   [
+    "--palette-bg-handle-hover",
+    "#222222"
+   ],
+   [
+    "--palette-bg-avatar-scheme-blue",
+    "#DDEDFE"
+   ],
+   [
+    "--palette-bg-avatar-scheme-green",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-avatar-scheme-magenta",
+    "#FAE6F5"
+   ],
+   [
+    "--palette-bg-avatar-scheme-orange",
+    "#FDE8D4"
+   ],
+   [
+    "--palette-bg-avatar-scheme-purple",
+    "#ECE9FE"
+   ],
+   [
+    "--palette-bg-avatar-scheme-rausch",
+    "#FEE5E7"
+   ],
+   [
+    "--palette-bg-pagination-dots-on-media",
+    "color-mix(in srgb,#FFFFFF 60%,transparent)"
+   ],
+   [
+    "--palette-bg-pagination-on-media",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-primary",
+    "#222222"
+   ],
+   [
+    "--palette-text-primary-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-primary-hover",
+    "#000000"
+   ],
+   [
+    "--palette-text-primary-error",
+    "#C13515"
+   ],
+   [
+    "--palette-text-primary-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-primary-inverse",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-primary-core",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-text-secondary",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-text-secondary-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-text-fill-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-secondary-error",
+    "#C13515"
+   ],
+   [
+    "--palette-text-secondary-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-legal",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-link-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-focused",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-text-material-disabled",
+    "color-mix(in srgb,#000000 24%,transparent)"
+   ],
+   [
+    "--palette-text-tertiary",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-text-secondary-inverse",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-brand-selected",
+    "#DA1249"
+   ],
+   [
+    "--palette-text-primary-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-text-brand",
+    "#DA1249"
+   ],
+   [
+    "--palette-text-success",
+    "#038026"
+   ],
+   [
+    "--palette-text-success-on-tint",
+    "#015F1A"
+   ],
+   [
+    "--palette-text-info",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-purple",
+    "#503EB2"
+   ],
+   [
+    "--palette-text-beige-primary",
+    "#F7F6F2"
+   ],
+   [
+    "--palette-text-beige-disabled",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-text-placeholder",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-text-number-placeholder",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-quaternary",
+    "#515151"
+   ],
+   [
+    "--palette-text-beige-secondary",
+    "#232221"
+   ],
+   [
+    "--palette-text-primary-beige",
+    "#232221"
+   ],
+   [
+    "--palette-text-secondary-beige",
+    "#232221"
+   ],
+   [
+    "--palette-text-disabled-beige",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-text-on-brand",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-on-material",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-material-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-text-material-inverse-disabled",
+    "color-mix(in srgb,#000000 30%,transparent)"
+   ],
+   [
+    "--palette-text-material-tooltip",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-text-on-media",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-media-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-text-primary-invalid-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-secondary-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-text-secondary-invalid-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-on-banner-action",
+    "#222222"
+   ],
+   [
+    "--palette-text-chart-label",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-text-tooltip-secondary",
+    "#A6A6A6"
+   ],
+   [
+    "--palette-text-avatar-scheme-blue",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-avatar-scheme-green",
+    "#015F1A"
+   ],
+   [
+    "--palette-text-avatar-scheme-magenta",
+    "#901E7C"
+   ],
+   [
+    "--palette-text-avatar-scheme-orange",
+    "#8F3400"
+   ],
+   [
+    "--palette-text-avatar-scheme-purple",
+    "#503EB2"
+   ],
+   [
+    "--palette-text-avatar-scheme-rausch",
+    "#A21039"
+   ],
+   [
+    "--palette-icon-primary",
+    "#222222"
+   ],
+   [
+    "--palette-icon-primary-disabled",
+    "#C1C1C1"
+   ]
+  ],
+  "text": [
+   [
+    "#6c6c6c",
+    1605
+   ],
+   [
+    "#222222",
+    1255
+   ],
+   [
+    "#c1c1c1",
+    72
+   ],
+   [
+    "#ffffff",
+    55
+   ],
+   [
+    "#ebebeb",
+    3
+   ]
+  ],
+  "bg": [
+   [
+    "#dddddd",
+    227
+   ],
+   [
+    "#ffffff",
+    88
+   ],
+   [
+    "#282828",
+    48
+   ],
+   [
+    "#f2f2f2",
+    3
+   ],
+   [
+    "#da1249",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    18
+   ],
+   [
+    "1px #dddddd",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Airbnb Cereal VF\", Circular, -apple-system",
+    2990
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    1556
+   ],
+   [
+    "13px/500",
+    525
+   ],
+   [
+    "14px/600",
+    252
+   ],
+   [
+    "11px/600",
+    252
+   ],
+   [
+    "14px/400",
+    103
+   ],
+   [
+    "20px/600",
+    78
+   ],
+   [
+    "12px/700",
+    72
+   ],
+   [
+    "18px/600",
+    55
+   ],
+   [
+    "14px/500",
+    46
+   ],
+   [
+    "13px/600",
+    21
+   ],
+   [
+    "28px/700",
+    15
+   ],
+   [
+    "12px/500",
+    12
+   ],
+   [
+    "14px/700",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    76
+   ],
+   [
+    "50%",
+    32
+   ],
+   [
+    "14px",
+    21
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "50px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px 0px",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px -6px 15px 0px, rgba(0, 0, 0, 0.08) 0px 4px 4px 0px, rgba(0, 0, 0, 0.18) 0px 12px 15px 0px",
+    1
+   ],
+   [
+    "rgba(218, 218, 218, 0.6) 0px 0.5px 1px 0px, rgba(0, 0, 0, 0.12) 0px -0.502px 1.004px 0px, rgba(0, 0, 0, 0.04) 0px -1.5px 3.5px 0px, rgba(0, 0, 0, 0.05) 0px 3px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.16) 0px 2px 2px 0px, rgba(255, 255, 255, 0.04) 1px 1.5px 3px 0px inset, rgba(255, 255, 255, 0.04) -1px 1.25px 3px 0px inset, rgba(255, 56, 92, 0",
+    1
+   ],
+   [
+    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    1
+   ],
+   [
+    "850px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 96,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #222222"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Airbnb homepage",
+    "size": "28px",
+    "weight": "700",
+    "lh": "40.04px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h2",
+    "text": "Check out homes in Leavenworth",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 332
+   },
+   {
+    "tag": "h2",
+    "text": "Popular homes in Spokane",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 645
+   },
+   {
+    "tag": "h2",
+    "text": "Popular homes in Seattle",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 941
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#c1c1c1",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 330
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#222222",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 330
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 171,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
+    "y": 374
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#c1c1c1",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 643
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#222222",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 643
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 171,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
+    "y": 687
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#c1c1c1",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 939
+   },
+   {
+    "text": "_",
+    "bg": "#f2f2f2",
+    "color": "#222222",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 939
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 171,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px ",
+    "y": 983
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Airbnb | Vacation rentals, cabins, beach houses, & more",
+  "lang": "en",
+  "pageHeight": 4472,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--corner-radius-tiny4px-border-radius",
+    "4px"
+   ],
+   [
+    "--corner-radius-small8px-border-radius",
+    "8px"
+   ],
+   [
+    "--corner-radius-medium12px-border-radius",
+    "12px"
+   ],
+   [
+    "--corner-radius-large16px-border-radius",
+    "16px"
+   ],
+   [
+    "--corner-radius-xlarge20px-border-radius",
+    "20px"
+   ],
+   [
+    "--corner-radius-xxlarge24px-border-radius",
+    "24px"
+   ],
+   [
+    "--corner-radius-xxlarge28px-border-radius",
+    "28px"
+   ],
+   [
+    "--corner-radius-xxxlarge32px-border-radius",
+    "32px"
+   ],
+   [
+    "--edge-effects-brand-sharp-before-box-shadow",
+    "inset 0 -1px 3px 0 rgba(0,0,0,0.3),inset 0 0 0.5px 0.5px rgba(255,255,255,0.10)"
+   ],
+   [
+    "--edge-effects-brand-soft-before-box-shadow",
+    "inset 0 -1px 4px 0 rgba(0,0,0,0.24),inset -1px 2px 4px 0 rgba(255,255,255,0.12)"
+   ],
+   [
+    "--edge-effects-brand-soft-after-box-shadow",
+    "inset 1px 2px 4px 0 rgba(255,255,255,0.27)"
+   ],
+   [
+    "--edge-effects-sharp-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-soft-before-box-shadow",
+    "inset 0 -1.25px 3px rgba(0,0,0,0.14)"
+   ],
+   [
+    "--edge-effects-sharp-inverse-before-box-shadow",
+    "inset 0 -1px 2px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-inverse-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.24)"
+   ],
+   [
+    "--edge-effects-soft-inverse-before-box-shadow",
+    "inset 0 -1.5px 3px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--edge-effects-sharp-always-light-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-always-light-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.06)"
+   ],
+   [
+    "--edge-effects-soft-always-light-before-box-shadow",
+    "inset 0 -1.25px 3px rgba(0,0,0,0.14)"
+   ],
+   [
+    "--edge-effects-sharp-always-dark-before-box-shadow",
+    "inset 0 -1px 2px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--edge-effects-sharp-subtle-always-dark-before-box-shadow",
+    "inset 0 -1px 1px rgba(0,0,0,0.24)"
+   ],
+   [
+    "--edge-effects-soft-always-dark-before-box-shadow",
+    "inset 0 -1.5px 3px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--elevation-high-box-shadow",
+    "0 8px 28px rgba(0,0,0,0.28)"
+   ],
+   [
+    "--elevation-high-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-primary-box-shadow",
+    "0 6px 20px rgba(0,0,0,0.2)"
+   ],
+   [
+    "--elevation-primary-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-secondary-box-shadow",
+    "0 6px 16px rgba(0,0,0,0.12)"
+   ],
+   [
+    "--elevation-secondary-border",
+    "1px solid rgba(0,0,0,0.04)"
+   ],
+   [
+    "--elevation-sharp-edge-background",
+    "rgba(0,0,0,0.08)"
+   ],
+   [
+    "--elevation-tertiary-box-shadow",
+    "0 2px 4px rgba(0,0,0,0.18)"
+   ],
+   [
+    "--elevation-tertiary-border",
+    "1px solid rgba(0,0,0,0.08)"
+   ],
+   [
+    "--elevation-elevation0-box-shadow",
+    "0px 0px 0px 1px #DDDDDD inset"
+   ],
+   [
+    "--elevation-brand-glow-box-shadow",
+    "0 2px 2px 0 rgba(205,13,75,0.20)"
+   ],
+   [
+    "--material-backgrounds-extra-thin-background-color",
+    "rgba(218,218,218,0.40)"
+   ],
+   [
+    "--material-backgrounds-extra-thin-backdrop-filter",
+    "blur(8px) saturate(1)"
+   ],
+   [
+    "--material-backgrounds-thin-background-color",
+    "rgba(240,240,240,0.50)"
+   ],
+   [
+    "--material-backgrounds-thin-backdrop-filter",
+    "blur(36px) saturate(1.6)"
+   ],
+   [
+    "--material-backgrounds-regular-background-color",
+    "rgba(250,250,250,0.72)"
+   ],
+   [
+    "--material-backgrounds-regular-backdrop-filter",
+    "blur(24px) saturate(1.6)"
+   ],
+   [
+    "--material-backgrounds-thick-background-color",
+    "rgba(240,240,240,0.86)"
+   ],
+   [
+    "--material-backgrounds-thick-backdrop-filter",
+    "blur(12px) saturate(3.00)"
+   ],
+   [
+    "--material-backgrounds-extra-thick-background-color",
+    "rgba(255,255,255,0.925)"
+   ],
+   [
+    "--material-backgrounds-extra-thick-backdrop-filter",
+    "blur(16px) saturate(1.6)"
+   ],
+   [
+    "--palette-black",
+    "#000000"
+   ],
+   [
+    "--palette-hof",
+    "#222222"
+   ],
+   [
+    "--palette-foggy",
+    "#6A6A6A"
+   ],
+   [
+    "--palette-bobo",
+    "#B0B0B0"
+   ],
+   [
+    "--palette-deco",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bebe",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-faint",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-white",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-arches",
+    "#C13515"
+   ],
+   [
+    "--palette-arches2",
+    "#B32505"
+   ],
+   [
+    "--palette-arches12",
+    "#FFF8F6"
+   ],
+   [
+    "--palette-ondo",
+    "#E07912"
+   ],
+   [
+    "--palette-spruce",
+    "#008A05"
+   ],
+   [
+    "--palette-rausch",
+    "#FF385C"
+   ],
+   [
+    "--palette-product-rausch",
+    "#E00B41"
+   ],
+   [
+    "--palette-plus",
+    "#92174D"
+   ],
+   [
+    "--palette-luxe",
+    "#222222"
+   ],
+   [
+    "--palette-rausch-gradient-linear-gradient",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-rausch-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-plus-gradient-linear-gradient",
+    "linear-gradient(to right,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-plus-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-luxe-gradient-linear-gradient",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-luxe-gradient-linear-gradient-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-primary",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-primary-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-primary-hover",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-primary-selected",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-primary-error",
+    "#FFF5F3"
+   ],
+   [
+    "--palette-bg-primary-core",
+    "#FF385C"
+   ],
+   [
+    "--palette-bg-primary-luxe",
+    "#222222"
+   ],
+   [
+    "--palette-bg-primary-plus",
+    "#92174D"
+   ],
+   [
+    "--palette-bg-primary-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-bg-primary-inverse-hover",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-bg-primary-inverse-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-primary-inverse-error",
+    "#C13515"
+   ],
+   [
+    "--palette-bg-primary-inverse-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-bg-secondary",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-secondary-core",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-core-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-plus",
+    "linear-gradient(to right,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-bg-secondary-plus-rtl",
+    "linear-gradient(to left,#BD1E59 0%,#92174D 50%,#861453 100%)"
+   ],
+   [
+    "--palette-bg-secondary-luxe",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-secondary-luxe-rtl",
+    "linear-gradient(to left,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-bg-tertiary-legacy",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-tertiary",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-tertiary-hover",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-bg-tertiary-disabled",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-fill-disabled",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-tertiary-core",
+    "#DA1249"
+   ],
+   [
+    "--palette-bg-quaternary",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-quaternary-hover",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-loading",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-loading-tinted",
+    "color-mix(in srgb,#000000 8%,transparent)"
+   ],
+   [
+    "--palette-bg-surface-elevated",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-interactive",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-brand-secondary",
+    "#FBEFF8"
+   ],
+   [
+    "--palette-bg-invalid-filled-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-bg-primary-invalid",
+    "#FFF5F3"
+   ],
+   [
+    "--palette-bg-invalid-filled",
+    "#D7251C"
+   ],
+   [
+    "--palette-bg-primary-inverse-invalid-hover",
+    "#772320"
+   ],
+   [
+    "--palette-bg-tertiary-selected",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-bg-success",
+    "#E6F6E9"
+   ],
+   [
+    "--palette-bg-input-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-quaternary-selected",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-invalid-tint-secondary",
+    "#FFE6E2"
+   ],
+   [
+    "--palette-bg-success-secondary",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-info",
+    "#E8F3FE"
+   ],
+   [
+    "--palette-bg-purple",
+    "#ECE9FE"
+   ],
+   [
+    "--palette-bg-primary-inverse-selected",
+    "#000000"
+   ],
+   [
+    "--palette-bg-primary-inverse-screens",
+    "#000000"
+   ],
+   [
+    "--palette-bg-beige-primary",
+    "#232221"
+   ],
+   [
+    "--palette-bg-beige-secondary",
+    "#DFDCD6"
+   ],
+   [
+    "--palette-bg-beige-disabled",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-beige-secondary-hover",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-bg-material-focused",
+    "color-mix(in srgb,#FFFFFF 0.5%,transparent)"
+   ],
+   [
+    "--palette-bg-link",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-bg-cursor",
+    "#000000"
+   ],
+   [
+    "--palette-bg-scrollbar-handle",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-scrollbar-handle-active",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-bg-placeholder",
+    "#F0F8FF"
+   ],
+   [
+    "--palette-bg-progress-active",
+    "#222222"
+   ],
+   [
+    "--palette-bg-progress-inactive",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-slider-track-inactive",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-bg-slider-track-active",
+    "#222222"
+   ],
+   [
+    "--palette-bg-slider-track-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-bg-primary-invalid-hover",
+    "#FFEFEC"
+   ],
+   [
+    "--palette-bg-default",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-discount",
+    "#E6F6E9"
+   ],
+   [
+    "--palette-bg-default-disabled",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-ai-badge",
+    "#FBFBFB"
+   ],
+   [
+    "--palette-bg-beige-primary-hover",
+    "#413F3D"
+   ],
+   [
+    "--palette-bg-beige-primary-pressed",
+    "#413F3D"
+   ],
+   [
+    "--palette-bg-beige-secondary-pressed",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-bg-beige-secondary-loading",
+    "#DFDCD6"
+   ],
+   [
+    "--palette-bg-quaternary-pressed",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-search-explore",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-surface-beige",
+    "#F4F2EC"
+   ],
+   [
+    "--palette-bg-primary-inverse-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-bg-divider",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-bg-stepper-disabled",
+    "#F2F2F2"
+   ],
+   [
+    "--palette-bg-interactive-selected",
+    "#222222"
+   ],
+   [
+    "--palette-bg-quaternary-disabled",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-on-banner-action",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-dataviz-progress-green",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-dataviz-progress-red",
+    "#FFE6E2"
+   ],
+   [
+    "--palette-bg-chart-brand",
+    "#FAE6F5"
+   ],
+   [
+    "--palette-bg-handle",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-bg-input",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-secondary-disabled",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-bg-slider-handle-primary",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-bg-handle-home-indicator",
+    "#000000"
+   ],
+   [
+    "--palette-bg-tooltip-button",
+    "#222222"
+   ],
+   [
+    "--palette-bg-handle-hover",
+    "#222222"
+   ],
+   [
+    "--palette-bg-avatar-scheme-blue",
+    "#DDEDFE"
+   ],
+   [
+    "--palette-bg-avatar-scheme-green",
+    "#DCF1E1"
+   ],
+   [
+    "--palette-bg-avatar-scheme-magenta",
+    "#FAE6F5"
+   ],
+   [
+    "--palette-bg-avatar-scheme-orange",
+    "#FDE8D4"
+   ],
+   [
+    "--palette-bg-avatar-scheme-purple",
+    "#ECE9FE"
+   ],
+   [
+    "--palette-bg-avatar-scheme-rausch",
+    "#FEE5E7"
+   ],
+   [
+    "--palette-bg-pagination-dots-on-media",
+    "color-mix(in srgb,#FFFFFF 60%,transparent)"
+   ],
+   [
+    "--palette-bg-pagination-on-media",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-primary",
+    "#222222"
+   ],
+   [
+    "--palette-text-primary-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-primary-hover",
+    "#000000"
+   ],
+   [
+    "--palette-text-primary-error",
+    "#C13515"
+   ],
+   [
+    "--palette-text-primary-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-primary-inverse",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-primary-core",
+    "linear-gradient(to right,#E61E4D 0%,#E31C5F 50%,#D70466 100%)"
+   ],
+   [
+    "--palette-text-secondary",
+    "#6C6C6C"
+   ],
+   [
+    "--palette-text-secondary-disabled",
+    "#DDDDDD"
+   ],
+   [
+    "--palette-text-fill-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-secondary-error",
+    "#C13515"
+   ],
+   [
+    "--palette-text-secondary-error-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-legal",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-link-disabled",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-focused",
+    "#3F3F3F"
+   ],
+   [
+    "--palette-text-material-disabled",
+    "color-mix(in srgb,#000000 24%,transparent)"
+   ],
+   [
+    "--palette-text-tertiary",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-text-secondary-inverse",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-brand-selected",
+    "#DA1249"
+   ],
+   [
+    "--palette-text-primary-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-text-brand",
+    "#DA1249"
+   ],
+   [
+    "--palette-text-success",
+    "#038026"
+   ],
+   [
+    "--palette-text-success-on-tint",
+    "#015F1A"
+   ],
+   [
+    "--palette-text-info",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-purple",
+    "#503EB2"
+   ],
+   [
+    "--palette-text-beige-primary",
+    "#F7F6F2"
+   ],
+   [
+    "--palette-text-beige-disabled",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-text-placeholder",
+    "#8C8C8C"
+   ],
+   [
+    "--palette-text-number-placeholder",
+    "#C1C1C1"
+   ],
+   [
+    "--palette-text-quaternary",
+    "#515151"
+   ],
+   [
+    "--palette-text-beige-secondary",
+    "#232221"
+   ],
+   [
+    "--palette-text-primary-beige",
+    "#232221"
+   ],
+   [
+    "--palette-text-secondary-beige",
+    "#232221"
+   ],
+   [
+    "--palette-text-disabled-beige",
+    "#C5C1BB"
+   ],
+   [
+    "--palette-text-on-brand",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-on-material",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-material-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-text-material-inverse-disabled",
+    "color-mix(in srgb,#000000 30%,transparent)"
+   ],
+   [
+    "--palette-text-material-tooltip",
+    "#F7F7F7"
+   ],
+   [
+    "--palette-text-on-media",
+    "#FFFFFF"
+   ],
+   [
+    "--palette-text-media-inverse",
+    "#222222"
+   ],
+   [
+    "--palette-text-primary-invalid-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-secondary-invalid",
+    "#D7251C"
+   ],
+   [
+    "--palette-text-secondary-invalid-hover",
+    "#A3150F"
+   ],
+   [
+    "--palette-text-on-banner-action",
+    "#222222"
+   ],
+   [
+    "--palette-text-chart-label",
+    "#EBEBEB"
+   ],
+   [
+    "--palette-text-tooltip-secondary",
+    "#A6A6A6"
+   ],
+   [
+    "--palette-text-avatar-scheme-blue",
+    "#0D4DAA"
+   ],
+   [
+    "--palette-text-avatar-scheme-green",
+    "#015F1A"
+   ],
+   [
+    "--palette-text-avatar-scheme-magenta",
+    "#901E7C"
+   ],
+   [
+    "--palette-text-avatar-scheme-orange",
+    "#8F3400"
+   ],
+   [
+    "--palette-text-avatar-scheme-purple",
+    "#503EB2"
+   ],
+   [
+    "--palette-text-avatar-scheme-rausch",
+    "#A21039"
+   ],
+   [
+    "--palette-icon-primary",
+    "#222222"
+   ],
+   [
+    "--palette-icon-primary-disabled",
+    "#C1C1C1"
+   ]
+  ],
+  "text": [
+   [
+    "#6c6c6c",
+    4613
+   ],
+   [
+    "#222222",
+    3984
+   ],
+   [
+    "#c1c1c1",
+    192
+   ],
+   [
+    "#ffffff",
+    7
+   ],
+   [
+    "#da1249",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#dddddd",
+    949
+   ],
+   [
+    "#f7f7f7",
+    429
+   ],
+   [
+    "#ffffff",
+    220
+   ],
+   [
+    "#f2f2f2",
+    4
+   ],
+   [
+    "#0073e5",
+    1
+   ],
+   [
+    "#ff385c",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    49
+   ],
+   [
+    "1px #ffffff",
+    4
+   ],
+   [
+    "1px #dddddd",
+    3
+   ],
+   [
+    "1px #ebebeb",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Airbnb Cereal VF\", Circular, -apple-system",
+    8796
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, Roboto",
+    7
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    4389
+   ],
+   [
+    "13px/500",
+    1423
+   ],
+   [
+    "14px/400",
+    848
+   ],
+   [
+    "14px/600",
+    672
+   ],
+   [
+    "11px/600",
+    672
+   ],
+   [
+    "14px/500",
+    280
+   ],
+   [
+    "18px/600",
+    192
+   ],
+   [
+    "12px/700",
+    192
+   ],
+   [
+    "13px/600",
+    56
+   ],
+   [
+    "22px/500",
+    31
+   ],
+   [
+    "28px/700",
+    15
+   ],
+   [
+    "10px/400",
+    15
+   ],
+   [
+    "21px/700",
+    11
+   ],
+   [
+    "10px/500",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    200
+   ],
+   [
+    "50%",
+    68
+   ],
+   [
+    "14px",
+    56
+   ],
+   [
+    "4px",
+    32
+   ],
+   [
+    "8px",
+    17
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    72
+   ],
+   [
+    "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.04) 0px 2px 6px 0px, color(srgb 0 0 0 / 0.1) 0px 4px 8px 0px",
+    48
+   ],
+   [
+    "color(srgb 0 0 0 / 0.1) 0px 3px 2.5px 0px, color(srgb 0 0 0 / 0.15) 0px 1px 1px 0px, color(srgb 0 0 0 / 0.15) 0px 0.8px 0.4px 0px, rgb(255, 255, 255) 0px 1px 1.",
+    4
+   ],
+   [
+    "color(srgb 0 0 0 / 0.1) 0px 6px 20px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 2px 12px 0px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 1px 0.5px 0px, color(srgb 0 0 0 / 0.15) 0px -0.5px 1px 0px, color(srgb 0 0 0 / 0.05) 0px -1.2px 0.5px 1px, color(srgb 0 0 0 / 0.05) 0px 8",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "24px/24px",
+   "24px/24px",
+   "24px/24px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 125,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #222222"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Airbnb homepage",
+    "size": "28px",
+    "weight": "700",
+    "lh": "40.04px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h2",
+    "text": "Check out homes in Leavenworth",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 221
+   },
+   {
+    "tag": "h2",
+    "text": "Stay in Eugene",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 520
+   },
+   {
+    "tag": "h2",
+    "text": "Available next month in Anchorage",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 803
+   },
+   {
+    "tag": "h2",
+    "text": "Popular homes in Seattle",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1085
+   },
+   {
+    "tag": "h2",
+    "text": "Places to stay in Salt Lake City",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1368
+   },
+   {
+    "tag": "h2",
+    "text": "Stay in Las Vegas",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1667
+   },
+   {
+    "tag": "h2",
+    "text": "Homes in Vancouver",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1950
+   },
+   {
+    "tag": "h2",
+    "text": "Popular homes in Spokane",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.02px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2248
+   },
+   {
+    "tag": "h2",
+    "text": "Inspiration for future getaways",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.44px",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2602
+   },
+   {
+    "tag": "h2",
+    "text": "Site Footer",
+    "size": "21px",
+    "weight": "700",
+    "lh": "30.03px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2973
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2997
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 3352
+   },
+   {
+    "tag": "h3",
+    "text": "Airbnb",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Airbnb Cereal VF\", Circular",
+    "color": "#222222",
+    "transform": "none",
+    "y": 3887
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "Use app",
+    "bg": "#0073e5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 23
+   },
+   {
+    "text": "All",
+    "bg": null,
+    "color": "#222222",
+    "border": "1px null",
+    "radius": "40px",
+    "pad": "10px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 159
+   },
+   {
+    "text": "Homes",
+    "bg": null,
+    "color": "#222222",
+    "border": "1px #ffffff",
+    "radius": "40px",
+    "pad": "10px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 157
+   },
+   {
+    "text": "Hotels",
+    "bg": null,
+    "color": "#222222",
+    "border": "1px #ffffff",
+    "radius": "40px",
+    "pad": "10px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 157
+   },
+   {
+    "text": "Experiences",
+    "bg": null,
+    "color": "#222222",
+    "border": "1px #ffffff",
+    "radius": "40px",
+    "pad": "10px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 157
+   },
+   {
+    "text": "Services",
+    "bg": null,
+    "color": "#222222",
+    "border": "1px #ffffff",
+    "radius": "40px",
+    "pad": "10px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 157
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 279
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 578
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 861
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 1127
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 1426
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 1709
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 2008
+   },
+   {
+    "text": "See all",
+    "bg": "#ffffff",
+    "color": "#222222",
+    "border": null,
+    "radius": "20px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "color(srgb 0 0 0 / 0.02) 0px 0px 0px 1px, color(srgb 0 0 0 / 0.1) 0px 8px 24px 0px",
+    "y": 2306
+   }
+  ]
+ }
+}

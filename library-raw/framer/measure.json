@@ -1,0 +1,1860 @@
+{
+ "url": "https://www.framer.com",
+ "slug": "framer",
+ "measuredAt": "2026-12-20T17:04:50.269Z",
+ "desktop": {
+  "title": "Framer: Free website builder and AI design agent",
+  "lang": "en",
+  "pageHeight": 13290,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff@0.60",
+    2084
+   ],
+   [
+    "#ffffff",
+    903
+   ],
+   [
+    "#000000",
+    62
+   ],
+   [
+    "#999999",
+    10
+   ],
+   [
+    "#050505",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1690
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#ffffff",
+    1
+   ],
+   [
+    "#121212",
+    0
+   ],
+   [
+    "#0099ff@0.10",
+    0
+   ],
+   [
+    "#000000@0.70",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"Inter Variable\", \"Inter Variable Placeholder\", sans-serif",
+    2677
+   ],
+   [
+    "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\", sans-serif",
+    291
+   ],
+   [
+    "Inter, \"Inter Placeholder\", sans-serif",
+    69
+   ],
+   [
+    "sans-serif",
+    15
+   ],
+   [
+    "\"Inter Variable\"",
+    7
+   ],
+   [
+    "\"GT Walsheim Medium\"",
+    6
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1044
+   ],
+   [
+    "18px/400",
+    1004
+   ],
+   [
+    "15px/400",
+    470
+   ],
+   [
+    "44px/500",
+    194
+   ],
+   [
+    "54px/500",
+    103
+   ],
+   [
+    "13px/400",
+    87
+   ],
+   [
+    "12px/400",
+    63
+   ],
+   [
+    "12px/500",
+    30
+   ],
+   [
+    "7px/400",
+    27
+   ],
+   [
+    "16px/400",
+    23
+   ],
+   [
+    "10px/500",
+    10
+   ],
+   [
+    "9px/700",
+    6
+   ],
+   [
+    "6px/400",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    121
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "3px",
+    12
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "25px",
+    6
+   ],
+   [
+    "11.28px",
+    6
+   ],
+   [
+    "15.04px",
+    6
+   ],
+   [
+    "7px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "9.024px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    15
+   ],
+   [
+    "1500px",
+    1
+   ],
+   [
+    "1240px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "100px/100px",
+   "0px/0px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "120px/102px",
+   "120px/120px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Framer is the pro website builder with a world-class design agent",
+    "size": "54px",
+    "weight": "500",
+    "lh": "54px",
+    "ls": "-2.16px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 164
+   },
+   {
+    "tag": "h2",
+    "text": "The website builder for shipping standout sites",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1454
+   },
+   {
+    "tag": "h3",
+    "text": "Start with the agent",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1839
+   },
+   {
+    "tag": "h3",
+    "text": "Refine on the canvas",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1839
+   },
+   {
+    "tag": "h3",
+    "text": "Publish complete sites instantly",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1839
+   },
+   {
+    "tag": "h2",
+    "text": "Build your website together with agents",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2190
+   },
+   {
+    "tag": "h3",
+    "text": "Design with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3117
+   },
+   {
+    "tag": "h3",
+    "text": "Run your CMS with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3817
+   },
+   {
+    "tag": "h3",
+    "text": "Code with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4517
+   },
+   {
+    "tag": "h2",
+    "text": "Not just vibes, a full platform",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5614
+   },
+   {
+    "tag": "h3",
+    "text": "Performance",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6240
+   },
+   {
+    "tag": "h3",
+    "text": "CMS",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6240
+   },
+   {
+    "tag": "h3",
+    "text": "SEO",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6720
+   },
+   {
+    "tag": "h3",
+    "text": "Collaboration",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6480
+   },
+   {
+    "tag": "h3",
+    "text": "Localization",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6720
+   },
+   {
+    "tag": "h4",
+    "text": "uptime",
+    "size": "54px",
+    "weight": "500",
+    "lh": "43.2px",
+    "ls": "-2.16px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6384
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6480
+   },
+   {
+    "tag": "h3",
+    "text": "Security",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6720
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7200
+   },
+   {
+    "tag": "h3",
+    "text": "A/B Testing",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7200
+   },
+   {
+    "tag": "h2",
+    "text": "Shipped with Framer",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7489
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams shipping big sites",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8347
+   },
+   {
+    "tag": "h2",
+    "text": "Explore the marketplace",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9166
+   },
+   {
+    "tag": "h2",
+    "text": "Your next idea starts here",
+    "size": "54px",
+    "weight": "500",
+    "lh": "54px",
+    "ls": "-2.16px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10512
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build your website with agents and make it your own on an editable des",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 287
+   },
+   {
+    "tag": "p",
+    "text": "Describe what you need, and the design agent builds layouts, sections,",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "p",
+    "text": "Everything stays editable. Adjust type, components, breakpoints, and e",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "p",
+    "text": "Hosting, CMS, analytics, SEO, and AEO are already there, so you can go",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "p",
+    "text": "A professional design agent, native to the canvas. It works directly o",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3141
+   },
+   {
+    "tag": "p",
+    "text": "Manage more. Publish faster. The CMS agent sets up, organizes, and upd",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3841
+   },
+   {
+    "tag": "p",
+    "text": "Agents turn your wildest ideas into code and put them on your site. Fr",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 4541
+   },
+   {
+    "tag": "p",
+    "text": "Take action on your site from anywhere. Update copy from Slack. Trigge",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 5246
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 10px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 336
+   },
+   {
+    "text": "Start with agents",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2250
+   },
+   {
+    "text": "See Framer sites",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7500
+   },
+   {
+    "text": "Read stories",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8407
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8554
+   },
+   {
+    "text": "Browse the marketplace",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9177
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10581
+   },
+   {
+    "text": "Product",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11457
+   },
+   {
+    "text": "Solutions",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11985
+   },
+   {
+    "text": "Marketplace",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12459
+   },
+   {
+    "text": "Tools",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12663
+   },
+   {
+    "text": "Business",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12867
+   },
+   {
+    "text": "Resources",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11457
+   },
+   {
+    "text": "Compare",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11904
+   },
+   {
+    "text": "Company",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12458
+   },
+   {
+    "text": "By Framer",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12689
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Framer: Free website builder and AI design agent",
+  "lang": "en",
+  "pageHeight": 12080,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff@0.60",
+    2084
+   ],
+   [
+    "#ffffff",
+    903
+   ],
+   [
+    "#000000",
+    62
+   ],
+   [
+    "#999999",
+    10
+   ],
+   [
+    "#050505",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1838
+   ],
+   [
+    "#ffffff@0.10",
+    3
+   ],
+   [
+    "#ffffff",
+    3
+   ],
+   [
+    "#121212",
+    2
+   ],
+   [
+    "#0099ff@0.10",
+    0
+   ],
+   [
+    "#000000@0.70",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"Inter Variable\", \"Inter Variable Placeholder\", sans-serif",
+    2677
+   ],
+   [
+    "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\", sans-serif",
+    291
+   ],
+   [
+    "Inter, \"Inter Placeholder\", sans-serif",
+    69
+   ],
+   [
+    "sans-serif",
+    15
+   ],
+   [
+    "\"Inter Variable\"",
+    7
+   ],
+   [
+    "\"GT Walsheim Medium\"",
+    6
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1044
+   ],
+   [
+    "18px/400",
+    1004
+   ],
+   [
+    "15px/400",
+    470
+   ],
+   [
+    "28px/500",
+    194
+   ],
+   [
+    "36px/500",
+    91
+   ],
+   [
+    "13px/400",
+    87
+   ],
+   [
+    "12px/400",
+    63
+   ],
+   [
+    "12px/500",
+    30
+   ],
+   [
+    "7px/400",
+    27
+   ],
+   [
+    "16px/400",
+    23
+   ],
+   [
+    "54px/500",
+    12
+   ],
+   [
+    "10px/500",
+    10
+   ],
+   [
+    "9px/700",
+    6
+   ],
+   [
+    "6px/400",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    121
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "3px",
+    12
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "5px",
+    3
+   ],
+   [
+    "7px",
+    2
+   ],
+   [
+    "25px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    13
+   ],
+   [
+    "1500px",
+    1
+   ],
+   [
+    "1240px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "60px/60px",
+   "0px/0px",
+   "20px/60px",
+   "60px/60px",
+   "80px/60px",
+   "60px/60px",
+   "60px/60px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Framer is the pro website builder with a world-class design agent",
+    "size": "36px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-1.44px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 124
+   },
+   {
+    "tag": "h2",
+    "text": "The website builder for shipping standout sites",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 850
+   },
+   {
+    "tag": "h3",
+    "text": "Start with the agent",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1303
+   },
+   {
+    "tag": "h3",
+    "text": "Refine on the canvas",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1484
+   },
+   {
+    "tag": "h3",
+    "text": "Publish complete sites instantly",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1665
+   },
+   {
+    "tag": "h2",
+    "text": "Build your website together with agents",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1856
+   },
+   {
+    "tag": "h3",
+    "text": "Design with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2254
+   },
+   {
+    "tag": "h3",
+    "text": "Run your CMS with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2751
+   },
+   {
+    "tag": "h3",
+    "text": "Code with an agent",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3248
+   },
+   {
+    "tag": "h2",
+    "text": "Not just vibes, a full platform",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4061
+   },
+   {
+    "tag": "h3",
+    "text": "Performance",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4676
+   },
+   {
+    "tag": "h3",
+    "text": "CMS",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5156
+   },
+   {
+    "tag": "h3",
+    "text": "SEO",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5636
+   },
+   {
+    "tag": "h3",
+    "text": "Collaboration",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5956
+   },
+   {
+    "tag": "h3",
+    "text": "Localization",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6276
+   },
+   {
+    "tag": "h4",
+    "text": "uptime",
+    "size": "54px",
+    "weight": "500",
+    "lh": "43.2px",
+    "ls": "-2.16px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6421
+   },
+   {
+    "tag": "h3",
+    "text": "Hosting",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6516
+   },
+   {
+    "tag": "h3",
+    "text": "Security",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6756
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7236
+   },
+   {
+    "tag": "h3",
+    "text": "A/B Testing",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7716
+   },
+   {
+    "tag": "h2",
+    "text": "Shipped with Framer",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7905
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams shipping big sites",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8656
+   },
+   {
+    "tag": "h2",
+    "text": "Explore the marketplace",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-1.12px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9247
+   },
+   {
+    "tag": "h2",
+    "text": "Your next idea starts here",
+    "size": "36px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-1.44px",
+    "family": "\"GT Walsheim Medium\", \"GT Walsheim Medium Placeholder\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9761
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build your website with agents and make it your own on an editable des",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 283
+   },
+   {
+    "tag": "p",
+    "text": "Describe what you need, and the design agent builds layouts, sections,",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1323
+   },
+   {
+    "tag": "p",
+    "text": "Everything stays editable. Adjust type, components, breakpoints, and e",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1504
+   },
+   {
+    "tag": "p",
+    "text": "Hosting, CMS, analytics, SEO, and AEO are already there, so you can go",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.25px",
+    "ls": "-0.1px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1685
+   },
+   {
+    "tag": "p",
+    "text": "A professional design agent, native to the canvas. It works directly o",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2278
+   },
+   {
+    "tag": "p",
+    "text": "Manage more. Publish faster. The CMS agent sets up, organizes, and upd",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2775
+   },
+   {
+    "tag": "p",
+    "text": "Agents turn your wildest ideas into code and put them on your site. Fr",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3273
+   },
+   {
+    "tag": "p",
+    "text": "Take action on your site from anywhere. Update copy from Slack. Trigge",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "-0.2px",
+    "family": "\"Inter Variable\", \"Inter Variable Placeholder\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3746
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 10px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 347
+   },
+   {
+    "text": "Start with agents",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1937
+   },
+   {
+    "text": "See Framer sites",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7938
+   },
+   {
+    "text": "Read stories",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8738
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Read story",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "18px",
+    "pad": "40px 40px",
+    "h": 319,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8807
+   },
+   {
+    "text": "Browse the marketplace",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 29,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9298
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 14px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9848
+   },
+   {
+    "text": "Product",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10247
+   },
+   {
+    "text": "Solutions",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10775
+   },
+   {
+    "text": "Marketplace",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11249
+   },
+   {
+    "text": "Tools",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11453
+   },
+   {
+    "text": "Business",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11657
+   },
+   {
+    "text": "Resources",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10247
+   },
+   {
+    "text": "Compare",
+    "bg": "#000000",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10694
+   },
+   {
+    "text": "Company",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11248
+   },
+   {
+    "text": "By Framer",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11479
+   }
+  ]
+ }
+}

@@ -1,0 +1,2499 @@
+{
+ "url": "https://stripe.com",
+ "slug": "stripe",
+ "measuredAt": "2026-12-20T17:00:01.769Z",
+ "desktop": {
+  "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+  "lang": "en-US",
+  "pageHeight": 15114,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#50617a",
+    4648
+   ],
+   [
+    "#061b31",
+    4380
+   ],
+   [
+    "#64748d",
+    3096
+   ],
+   [
+    "#ffffff",
+    804
+   ],
+   [
+    "#533afd",
+    587
+   ],
+   [
+    "#839bc8",
+    481
+   ],
+   [
+    "#a3b5d6",
+    309
+   ],
+   [
+    "#000000",
+    270
+   ],
+   [
+    "#1a2c44",
+    185
+   ],
+   [
+    "#3c4f69",
+    171
+   ],
+   [
+    "#81b81a",
+    124
+   ],
+   [
+    "#000eff@0.50",
+    124
+   ],
+   [
+    "#7d8ba4",
+    118
+   ],
+   [
+    "#273951",
+    110
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    930
+   ],
+   [
+    "#f8fafd",
+    175
+   ],
+   [
+    "#e5edf5",
+    168
+   ],
+   [
+    "#0d1738",
+    155
+   ],
+   [
+    "#f8fafd@0.45",
+    54
+   ],
+   [
+    "#122054",
+    17
+   ],
+   [
+    "#3b4766",
+    15
+   ],
+   [
+    "#fffafd",
+    15
+   ],
+   [
+    "#533afd",
+    4
+   ],
+   [
+    "#5d0252",
+    4
+   ],
+   [
+    "#2b408a",
+    3
+   ],
+   [
+    "#171055",
+    2
+   ],
+   [
+    "#15286a",
+    1
+   ],
+   [
+    "#2c2484",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5edf5",
+    53
+   ],
+   [
+    "1px #362baa",
+    12
+   ],
+   [
+    "1px #b9b9f9",
+    10
+   ],
+   [
+    "1px #d6d9fc",
+    9
+   ],
+   [
+    "1px #15be53@0.40",
+    7
+   ],
+   [
+    "1px #ffd7ef",
+    4
+   ],
+   [
+    "1px #152460",
+    4
+   ],
+   [
+    "1px #e2e4ff",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "sohne-var, \"SF Pro Display\", sans-serif",
+    15698
+   ],
+   [
+    "SourceCodePro, SFMono-Regular, monospace",
+    429
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/300",
+    3929
+   ],
+   [
+    "26px/300",
+    1915
+   ],
+   [
+    "22px/300",
+    1861
+   ],
+   [
+    "16px/400",
+    1475
+   ],
+   [
+    "10px/300",
+    1418
+   ],
+   [
+    "10px/400",
+    784
+   ],
+   [
+    "18px/300",
+    566
+   ],
+   [
+    "11px/300",
+    506
+   ],
+   [
+    "32px/300",
+    501
+   ],
+   [
+    "48px/300",
+    418
+   ],
+   [
+    "14px/400",
+    329
+   ],
+   [
+    "12px/300",
+    301
+   ],
+   [
+    "9px/300",
+    263
+   ],
+   [
+    "14px/300",
+    256
+   ],
+   [
+    "12px/400",
+    243
+   ],
+   [
+    "12px/500",
+    213
+   ],
+   [
+    "9px/500",
+    209
+   ],
+   [
+    "9px/400",
+    187
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    107
+   ],
+   [
+    "6px",
+    72
+   ],
+   [
+    "5px",
+    7
+   ],
+   [
+    "100%",
+    4
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "4.51px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(3, 3, 39, 0.25) 0px 14.088px 21.132px -14.088px, rgba(0, 0, 0, 0.1) 0px 8.453px 16.906px -8.453px",
+    5
+   ],
+   [
+    "rgba(50, 50, 93, 0.25) 0px 30px 45px -30px, rgba(0, 0, 0, 0.1) 0px 18px 36px -18px",
+    4
+   ],
+   [
+    "rgba(23, 23, 23, 0.08) 0px 15px 35px 0px",
+    3
+   ],
+   [
+    "rgba(23, 23, 23, 0.06) 0px 3px 6px 0px",
+    3
+   ],
+   [
+    "rgba(50, 50, 93, 0.12) 0px 16px 32px 0px",
+    2
+   ],
+   [
+    "rgba(0, 59, 137, 0.05) 0px 2px 8px 0px, rgba(0, 55, 112, 0.08) 0px 5px 14px 0px",
+    1
+   ],
+   [
+    "rgba(50, 50, 93, 0.12) 0px 15.931px 31.863px 0px",
+    1
+   ],
+   [
+    "rgba(55, 39, 37, 0.15) 0px 10px 50px -7.79776px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1266px",
+    15
+   ],
+   [
+    "817.778px",
+    8
+   ],
+   [
+    "608px",
+    4
+   ],
+   [
+    "864px",
+    4
+   ],
+   [
+    "856px",
+    3
+   ],
+   [
+    "752px",
+    3
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 76,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "48px",
+    "weight": "300",
+    "lh": "55.2px",
+    "ls": "-0.96px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#81b81a",
+    "transform": "none",
+    "y": 258
+   },
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "48px",
+    "weight": "300",
+    "lh": "55.2px",
+    "ls": "-0.96px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#000eff@0.50",
+    "transform": "none",
+    "y": 258
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible solutions for every business model.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 854
+   },
+   {
+    "tag": "h3",
+    "text": "Accept and optimize payments globally—online, in person, and through a",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "h3",
+    "text": "Enable any billing model",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "h3",
+    "text": "Stop fraud without stopping growth",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1743
+   },
+   {
+    "tag": "h3",
+    "text": "Create a card issuing program",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1743
+   },
+   {
+    "tag": "h3",
+    "text": "Access borderless money movement with stablecoins and crypto",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1743
+   },
+   {
+    "tag": "h3",
+    "text": "Embed payments in your platform",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 2435
+   },
+   {
+    "tag": "h2",
+    "text": "The backbone of global commerce",
+    "size": "56px",
+    "weight": "300",
+    "lh": "57.68px",
+    "ls": "-1.4px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#edeff0",
+    "transform": "none",
+    "y": 3597
+   },
+   {
+    "tag": "h2",
+    "text": "Powering businesses of all sizes.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 4587
+   },
+   {
+    "tag": "h3",
+    "text": "Transform your enterprise with agile financial infrastructure",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 4789
+   },
+   {
+    "tag": "h3",
+    "text": "Hertz unifies commerce with Stripe.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "24.2px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 4992
+   },
+   {
+    "tag": "h3",
+    "text": "URBN consolidates $5 billion in online and in-store revenue onto Strip",
+    "size": "22px",
+    "weight": "300",
+    "lh": "24.2px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 5690
+   },
+   {
+    "tag": "h3",
+    "text": "Instacart powers online grocery delivery with Stripe.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "24.2px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 5763
+   },
+   {
+    "tag": "h3",
+    "text": "Le Monde improves local and international payments with Stripe.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "24.2px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 5836
+   },
+   {
+    "tag": "h4",
+    "text": "Professional services.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe-certified experts.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "h4",
+    "text": "Support plans.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "h3",
+    "text": "Build a foundation for your startup that enables faster growth",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6337
+   },
+   {
+    "tag": "h4",
+    "text": "Lovable grows into a vibe-coding juggernaut with Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Gamma expands to $100M ARR and 70 million users with Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Runway protects developer time with no-code solutions from Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Luma scales to one million event sign-ups per week with Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Supabase delivers its backend-as-a-service to 150 countries with Strip",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Linear partners with Stripe to handle billing and payments.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "ElevenLabs grows into a $3B AI audio leader with Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Browserbase offers usage-based billing for an AI agent browser with St",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7027
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Startups program.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7227
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Atlas.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7227
+   },
+   {
+    "tag": "h3",
+    "text": "Make your SaaS platform a complete financial operating system",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7523
+   },
+   {
+    "tag": "h4",
+    "text": "Get to market faster.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8377
+   },
+   {
+    "tag": "h4",
+    "text": "Grow new lines of revenue.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8377
+   },
+   {
+    "tag": "h4",
+    "text": "Manage platform risk.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8377
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable, extensible infrastructure for every stack.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9197
+   },
+   {
+    "tag": "h3",
+    "text": "Connect to existing systems.",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9477
+   },
+   {
+    "tag": "h3",
+    "text": "Scale with confidence.",
+    "size": "26px",
+    "weight": "300",
+    "lh": "29.12px",
+    "ls": "-0.26px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10143
+   },
+   {
+    "tag": "h4",
+    "text": "500M+",
+    "size": "48px",
+    "weight": "300",
+    "lh": "49.44px",
+    "ls": "-0.96px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10572
+   },
+   {
+    "tag": "h4",
+    "text": "10K+",
+    "size": "48px",
+    "weight": "300",
+    "lh": "49.44px",
+    "ls": "-0.96px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10572
+   },
+   {
+    "tag": "h4",
+    "text": "150K+",
+    "size": "48px",
+    "weight": "300",
+    "lh": "49.44px",
+    "ls": "-0.96px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10572
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Grow your business with a comprehensive set of payments and financial ",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#64748d",
+    "transform": "none",
+    "y": 854
+   },
+   {
+    "tag": "p",
+    "text": "Run your business on a reliable platform that adapts to your needs.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#64748d",
+    "transform": "none",
+    "y": 4587
+   },
+   {
+    "tag": "p",
+    "text": "50% of Fortune 100 companies have used Stripe to grow their businesses",
+    "size": "18px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 4789
+   },
+   {
+    "tag": "p",
+    "text": "Get tailored guidance from Stripe on implementation, complex integrati",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "p",
+    "text": "Work with a Stripe consulting partner that can integrate and deploy St",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "p",
+    "text": "Receive ongoing assistance and day-to-day support for technical questi",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "p",
+    "text": "From stablecoin pioneers to 88% of the Forbes AI 50, Stripe helps star",
+    "size": "18px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 6337
+   },
+   {
+    "tag": "p",
+    "text": "Access financial benefits, a focused community, and expert resources t",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 7227
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign inSign in",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "10.5px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "11.5px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Get started",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 519
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff@0.65",
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 519
+   },
+   {
+    "text": "Register now",
+    "bg": "#ffffff",
+    "color": "#533afd",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3199
+   },
+   {
+    "text": "Stripe for enterprises",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4872
+   },
+   {
+    "text": "Read the story",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #d6d9fc",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4984
+   },
+   {
+    "text": "Read the story",
+    "bg": "#e2e4ff@0.96",
+    "color": "#533afd",
+    "border": "1px #e2e4ff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5682
+   },
+   {
+    "text": "Read the story",
+    "bg": "#e2e4ff@0.96",
+    "color": "#533afd",
+    "border": "1px #e2e4ff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5755
+   },
+   {
+    "text": "Read the story",
+    "bg": "#e2e4ff@0.96",
+    "color": "#533afd",
+    "border": "1px #e2e4ff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5828
+   },
+   {
+    "text": "Stripe for startups",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6419
+   },
+   {
+    "text": "Stripe for platforms",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7605
+   },
+   {
+    "text": "View developer docs",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9302
+   },
+   {
+    "text": "View Stripe’s GitHub",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #4834db@0.70",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9302
+   },
+   {
+    "text": "App Marketplace",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9806
+   },
+   {
+    "text": "Read the letter",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "See the numbers",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Get the data",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Watch video",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Learn how",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "View announcement",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Read more",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Get the report",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12168
+   },
+   {
+    "text": "Stripe Press",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #e5edf5",
+    "radius": "4px",
+    "pad": "2px 2px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13069
+   },
+   {
+    "text": "Works in Progress",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #e5edf5",
+    "radius": "4px",
+    "pad": "2px 2px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13069
+   },
+   {
+    "text": "Start now",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13518
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13518
+   },
+   {
+    "text": "Continue",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "15.5px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14850
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+  "lang": "en-US",
+  "pageHeight": 20962,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#50617a",
+    4705
+   ],
+   [
+    "#061b31",
+    3543
+   ],
+   [
+    "#64748d",
+    2803
+   ],
+   [
+    "#ffffff",
+    1012
+   ],
+   [
+    "#839bc8",
+    481
+   ],
+   [
+    "#533afd",
+    360
+   ],
+   [
+    "#a3b5d6",
+    309
+   ],
+   [
+    "#000000",
+    277
+   ],
+   [
+    "#1a2c44",
+    185
+   ],
+   [
+    "#3c4f69",
+    171
+   ],
+   [
+    "#273951",
+    110
+   ],
+   [
+    "#f2f7fe",
+    106
+   ],
+   [
+    "#00b261",
+    77
+   ],
+   [
+    "#ff6118",
+    65
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1038
+   ],
+   [
+    "#e5edf5",
+    390
+   ],
+   [
+    "#f8fafd",
+    251
+   ],
+   [
+    "#0d1738",
+    187
+   ],
+   [
+    "#f8fafd@0.45",
+    48
+   ],
+   [
+    "#122054",
+    36
+   ],
+   [
+    "#f6f9fc",
+    26
+   ],
+   [
+    "#3b4766",
+    16
+   ],
+   [
+    "#fffafd",
+    15
+   ],
+   [
+    "#533afd",
+    14
+   ],
+   [
+    "#ffe6f5@0.20",
+    10
+   ],
+   [
+    "#2b408a",
+    7
+   ],
+   [
+    "#171055",
+    4
+   ],
+   [
+    "#2c2484",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5edf5",
+    48
+   ],
+   [
+    "1px #362baa",
+    12
+   ],
+   [
+    "1px #d6d9fc",
+    8
+   ],
+   [
+    "1px #b9b9f9",
+    7
+   ],
+   [
+    "1px #15be53@0.40",
+    7
+   ],
+   [
+    "1px #152460",
+    4
+   ],
+   [
+    "1px #e7ecf1",
+    2
+   ],
+   [
+    "1px #ffd7ef",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "sohne-var, \"SF Pro Display\", sans-serif",
+    14183
+   ],
+   [
+    "SourceCodePro, SFMono-Regular, monospace",
+    429
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/300",
+    4098
+   ],
+   [
+    "20px/300",
+    2730
+   ],
+   [
+    "16px/400",
+    1302
+   ],
+   [
+    "10px/300",
+    1223
+   ],
+   [
+    "18px/300",
+    1134
+   ],
+   [
+    "10px/400",
+    752
+   ],
+   [
+    "11px/300",
+    535
+   ],
+   [
+    "22px/300",
+    464
+   ],
+   [
+    "12px/400",
+    324
+   ],
+   [
+    "12px/300",
+    321
+   ],
+   [
+    "9px/300",
+    242
+   ],
+   [
+    "12px/500",
+    213
+   ],
+   [
+    "8px/500",
+    209
+   ],
+   [
+    "9px/400",
+    187
+   ],
+   [
+    "11px/400",
+    169
+   ],
+   [
+    "34px/300",
+    123
+   ],
+   [
+    "14px/400",
+    108
+   ],
+   [
+    "9.42px/400",
+    103
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    87
+   ],
+   [
+    "6px",
+    78
+   ],
+   [
+    "1px",
+    14
+   ],
+   [
+    "5px",
+    13
+   ],
+   [
+    "100%",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "4.51px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(3, 3, 39, 0.25) 0px 14.088px 21.132px -14.088px, rgba(0, 0, 0, 0.1) 0px 8.453px 16.906px -8.453px",
+    5
+   ],
+   [
+    "rgba(50, 50, 93, 0.25) 0px 30px 45px -30px, rgba(0, 0, 0, 0.1) 0px 18px 36px -18px",
+    4
+   ],
+   [
+    "rgba(23, 23, 23, 0.08) 0px 15px 35px 0px",
+    2
+   ],
+   [
+    "rgba(23, 23, 23, 0.06) 0px 3px 6px 0px",
+    2
+   ],
+   [
+    "rgba(50, 50, 93, 0.12) 0px 16px 32px 0px",
+    2
+   ],
+   [
+    "rgba(0, 59, 137, 0.05) 0px 2px 8px 0px, rgba(0, 55, 112, 0.08) 0px 5px 14px 0px",
+    1
+   ],
+   [
+    "rgba(50, 50, 93, 0.12) 0px 15.931px 31.863px 0px",
+    1
+   ],
+   [
+    "rgba(50, 50, 93, 0.12) 0px 15.931px 31.863px -8px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1266px",
+    12
+   ],
+   [
+    "856px",
+    3
+   ],
+   [
+    "608px",
+    3
+   ],
+   [
+    "752px",
+    3
+   ],
+   [
+    "680px",
+    2
+   ],
+   [
+    "602px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 66,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "34px",
+    "weight": "300",
+    "lh": "35.02px",
+    "ls": "-0.34px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#81b81a",
+    "transform": "none",
+    "y": 191
+   },
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "34px",
+    "weight": "300",
+    "lh": "35.02px",
+    "ls": "-0.34px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#000eff@0.50",
+    "transform": "none",
+    "y": 191
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible solutions for every business model.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 605
+   },
+   {
+    "tag": "h3",
+    "text": "Accept and optimize payments globally—online, in person, and through a",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 794
+   },
+   {
+    "tag": "h3",
+    "text": "Enable any billing model",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1334
+   },
+   {
+    "tag": "h3",
+    "text": "Stop fraud without stopping growth",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 1875
+   },
+   {
+    "tag": "h3",
+    "text": "Create a card issuing program",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 2415
+   },
+   {
+    "tag": "h3",
+    "text": "Access borderless money movement with stablecoins and crypto",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 2956
+   },
+   {
+    "tag": "h3",
+    "text": "Embed payments in your platform",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 3496
+   },
+   {
+    "tag": "h2",
+    "text": "The backbone of global commerce",
+    "size": "34px",
+    "weight": "300",
+    "lh": "35.02px",
+    "ls": "-0.68px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4773
+   },
+   {
+    "tag": "h2",
+    "text": "Powering businesses of all sizes.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 5587
+   },
+   {
+    "tag": "h3",
+    "text": "Transform your enterprise with agile financial infrastructure",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 5775
+   },
+   {
+    "tag": "h3",
+    "text": "Hertz unifies commerce with Stripe.",
+    "size": "18px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6025
+   },
+   {
+    "tag": "h3",
+    "text": "URBN consolidates $5 billion in online and in-store revenue onto Strip",
+    "size": "18px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6496
+   },
+   {
+    "tag": "h3",
+    "text": "Instacart powers online grocery delivery with Stripe.",
+    "size": "18px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 6990
+   },
+   {
+    "tag": "h3",
+    "text": "Le Monde improves local and international payments with Stripe.",
+    "size": "18px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 7461
+   },
+   {
+    "tag": "h4",
+    "text": "Professional services.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8105
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe-certified experts.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8289
+   },
+   {
+    "tag": "h4",
+    "text": "Support plans.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8473
+   },
+   {
+    "tag": "h3",
+    "text": "Build a foundation for your startup that enables faster growth",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 8696
+   },
+   {
+    "tag": "h4",
+    "text": "Lovable grows into a vibe-coding juggernaut with Stripe.",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 9329
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Startups program.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 9481
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Atlas.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 9633
+   },
+   {
+    "tag": "h3",
+    "text": "Make your SaaS platform a complete financial operating system",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 9849
+   },
+   {
+    "tag": "h4",
+    "text": "Get to market faster.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 10736
+   },
+   {
+    "tag": "h4",
+    "text": "Grow new lines of revenue.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 10942
+   },
+   {
+    "tag": "h4",
+    "text": "Manage platform risk.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 11149
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable, extensible infrastructure for every stack.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11912
+   },
+   {
+    "tag": "h3",
+    "text": "Connect to existing systems.",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12219
+   },
+   {
+    "tag": "h3",
+    "text": "Scale with confidence.",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13005
+   },
+   {
+    "tag": "h4",
+    "text": "500M+",
+    "size": "28px",
+    "weight": "300",
+    "lh": "29.96px",
+    "ls": "-0.28px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13150
+   },
+   {
+    "tag": "h4",
+    "text": "10K+",
+    "size": "28px",
+    "weight": "300",
+    "lh": "29.96px",
+    "ls": "-0.28px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13254
+   },
+   {
+    "tag": "h4",
+    "text": "150K+",
+    "size": "28px",
+    "weight": "300",
+    "lh": "29.96px",
+    "ls": "-0.28px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13358
+   },
+   {
+    "tag": "h3",
+    "text": "Choose an integration path.",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13502
+   },
+   {
+    "tag": "h4",
+    "text": "Don’t code?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13942
+   },
+   {
+    "tag": "h4",
+    "text": "Use a pre-integrated platform.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14372
+   },
+   {
+    "tag": "h4",
+    "text": "Build your own integration.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14779
+   },
+   {
+    "tag": "h2",
+    "text": "What’s happening",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 15017
+   },
+   {
+    "tag": "h3",
+    "text": "Book of the week",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 15823
+   },
+   {
+    "tag": "h4",
+    "text": "New York Intellect: A History of Intellectual Life in New York City fr",
+    "size": "20px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#061b31",
+    "transform": "none",
+    "y": 16356
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Grow your business with the most comprehensive set of payments and fin",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#64748d",
+    "transform": "none",
+    "y": 631
+   },
+   {
+    "tag": "p",
+    "text": "Run your business on a reliable platform that adapts to your needs.",
+    "size": "22px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.22px",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#64748d",
+    "transform": "none",
+    "y": 5614
+   },
+   {
+    "tag": "p",
+    "text": "50% of Fortune 100 companies have used Stripe to grow their businesses",
+    "size": "16px",
+    "weight": "300",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 5831
+   },
+   {
+    "tag": "p",
+    "text": "Get tailored guidance from Stripe on implementation, complex integrati",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 8105
+   },
+   {
+    "tag": "p",
+    "text": "Work with a Stripe consulting partner that can integrate and deploy St",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 8289
+   },
+   {
+    "tag": "p",
+    "text": "Receive ongoing assistance and day-to-day support for technical questi",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 8473
+   },
+   {
+    "tag": "p",
+    "text": "From stablecoin pioneers to 88% of the Forbes AI 50, Stripe helps star",
+    "size": "16px",
+    "weight": "300",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 8752
+   },
+   {
+    "tag": "p",
+    "text": "Access financial benefits, a focused community, and expert resources t",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "sohne-var, \"SF Pro Display\"",
+    "color": "#50617a",
+    "transform": "none",
+    "y": 9481
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 301
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff@0.65",
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 353
+   },
+   {
+    "text": "Register now",
+    "bg": "#ffffff",
+    "color": "#533afd",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4326
+   },
+   {
+    "text": "Stripe for enterprises",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5941
+   },
+   {
+    "text": "Read the story",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6403
+   },
+   {
+    "text": "Read the story",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6897
+   },
+   {
+    "text": "Read the story",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7368
+   },
+   {
+    "text": "Read the story",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7861
+   },
+   {
+    "text": "Stripe for startups",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8840
+   },
+   {
+    "text": "Stripe for platforms",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10016
+   },
+   {
+    "text": "View developer docs",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12043
+   },
+   {
+    "text": "View Stripe’s GitHub",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #4834db@0.70",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12095
+   },
+   {
+    "text": "Read the letter",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15699
+   },
+   {
+    "text": "Stripe Press",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #e5edf5",
+    "radius": "4px",
+    "pad": "2px 2px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16840
+   },
+   {
+    "text": "Works in Progress",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #e5edf5",
+    "radius": "4px",
+    "pad": "2px 2px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16886
+   },
+   {
+    "text": "Start now",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17218
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#533afd",
+    "border": "1px #b9b9f9",
+    "radius": "4px",
+    "pad": "12.5px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17218
+   },
+   {
+    "text": "Continue",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "13.5px 12px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 20689
+   }
+  ]
+ }
+}

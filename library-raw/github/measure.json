@@ -1,0 +1,3315 @@
+{
+ "url": "https://github.com",
+ "slug": "github",
+ "measuredAt": "2026-12-20T17:07:38.480Z",
+ "desktop": {
+  "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+  "lang": "en",
+  "pageHeight": 8489,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--base-size-112",
+    "7rem"
+   ],
+   [
+    "--base-size-12",
+    ".75rem"
+   ],
+   [
+    "--base-size-128",
+    "8rem"
+   ],
+   [
+    "--base-size-16",
+    "1rem"
+   ],
+   [
+    "--base-size-2",
+    ".125rem"
+   ],
+   [
+    "--base-size-20",
+    "1.25rem"
+   ],
+   [
+    "--base-size-24",
+    "1.5rem"
+   ],
+   [
+    "--base-size-28",
+    "1.75rem"
+   ],
+   [
+    "--base-size-32",
+    "2rem"
+   ],
+   [
+    "--base-size-36",
+    "2.25rem"
+   ],
+   [
+    "--base-size-4",
+    ".25rem"
+   ],
+   [
+    "--base-size-40",
+    "2.5rem"
+   ],
+   [
+    "--base-size-44",
+    "2.75rem"
+   ],
+   [
+    "--base-size-48",
+    "3rem"
+   ],
+   [
+    "--base-size-6",
+    ".375rem"
+   ],
+   [
+    "--base-size-64",
+    "4rem"
+   ],
+   [
+    "--base-size-8",
+    ".5rem"
+   ],
+   [
+    "--base-size-80",
+    "5rem"
+   ],
+   [
+    "--base-size-96",
+    "6rem"
+   ],
+   [
+    "--base-size-negative-12",
+    "-.75rem"
+   ],
+   [
+    "--base-size-negative-16",
+    "-1rem"
+   ],
+   [
+    "--base-size-negative-2",
+    "-.125rem"
+   ],
+   [
+    "--base-size-negative-20",
+    "-1.25rem"
+   ],
+   [
+    "--base-size-negative-24",
+    "-1.5rem"
+   ],
+   [
+    "--base-size-negative-28",
+    "-1.75rem"
+   ],
+   [
+    "--base-size-negative-32",
+    "-2rem"
+   ],
+   [
+    "--base-size-negative-36",
+    "-2.25rem"
+   ],
+   [
+    "--base-size-negative-4",
+    "-.25rem"
+   ],
+   [
+    "--base-size-negative-40",
+    "-2.5rem"
+   ],
+   [
+    "--base-size-negative-44",
+    "-2.75rem"
+   ],
+   [
+    "--base-size-negative-48",
+    "-3rem"
+   ],
+   [
+    "--base-size-negative-6",
+    "-.375rem"
+   ],
+   [
+    "--base-size-negative-8",
+    "-.5rem"
+   ],
+   [
+    "--base-text-size-2xl",
+    "2.5rem"
+   ],
+   [
+    "--base-text-size-lg",
+    "1.25rem"
+   ],
+   [
+    "--base-text-size-md",
+    "1rem"
+   ],
+   [
+    "--base-text-size-sm",
+    ".875rem"
+   ],
+   [
+    "--base-text-size-xl",
+    "2rem"
+   ],
+   [
+    "--base-text-size-xs",
+    ".75rem"
+   ],
+   [
+    "--base-text-weight-semibold",
+    "600"
+   ],
+   [
+    "--borderWidth-thick",
+    ".125rem"
+   ],
+   [
+    "--borderWidth-thicker",
+    ".25rem"
+   ],
+   [
+    "--borderWidth-thin",
+    ".0625rem"
+   ],
+   [
+    "--focus-outline-offset",
+    "-.125rem"
+   ],
+   [
+    "--focus-outline-width",
+    ".125rem"
+   ],
+   [
+    "--borderWidth-default",
+    ".0625rem"
+   ],
+   [
+    "--boxShadow-thick",
+    "inset 0 0 0 .125rem"
+   ],
+   [
+    "--boxShadow-thicker",
+    "inset 0 0 0 .25rem"
+   ],
+   [
+    "--boxShadow-thin",
+    "inset 0 0 0 .0625rem"
+   ],
+   [
+    "--outline-focus-offset",
+    "-.125rem"
+   ],
+   [
+    "--outline-focus-width",
+    ".125rem"
+   ],
+   [
+    "--breakpoint-large",
+    "63.25rem"
+   ],
+   [
+    "--breakpoint-medium",
+    "48rem"
+   ],
+   [
+    "--breakpoint-small",
+    "34rem"
+   ],
+   [
+    "--breakpoint-xlarge",
+    "80rem"
+   ],
+   [
+    "--breakpoint-xsmall",
+    "20rem"
+   ],
+   [
+    "--breakpoint-xxlarge",
+    "87.5rem"
+   ],
+   [
+    "--borderRadius-full",
+    "624.938rem"
+   ],
+   [
+    "--borderRadius-large",
+    ".75rem"
+   ],
+   [
+    "--borderRadius-medium",
+    ".375rem"
+   ],
+   [
+    "--borderRadius-small",
+    ".1875rem"
+   ],
+   [
+    "--borderRadius-default",
+    ".375rem"
+   ],
+   [
+    "--control-large-paddingBlock",
+    ".625rem"
+   ],
+   [
+    "--control-medium-paddingBlock",
+    ".375rem"
+   ],
+   [
+    "--control-xlarge-paddingBlock",
+    ".875rem"
+   ],
+   [
+    "--control-xsmall-paddingBlock",
+    ".125rem"
+   ],
+   [
+    "--overlay-height-large",
+    "27rem"
+   ],
+   [
+    "--overlay-height-medium",
+    "20rem"
+   ],
+   [
+    "--overlay-height-small",
+    "16rem"
+   ],
+   [
+    "--overlay-height-xlarge",
+    "37.5rem"
+   ],
+   [
+    "--overlay-offset",
+    ".25rem"
+   ],
+   [
+    "--overlay-width-large",
+    "40rem"
+   ],
+   [
+    "--overlay-width-medium",
+    "30rem"
+   ],
+   [
+    "--overlay-width-small",
+    "20rem"
+   ],
+   [
+    "--overlay-width-xlarge",
+    "60rem"
+   ],
+   [
+    "--overlay-width-xsmall",
+    "12rem"
+   ],
+   [
+    "--spinner-strokeWidth-default",
+    ".125rem"
+   ],
+   [
+    "--control-large-gap",
+    ".5rem"
+   ],
+   [
+    "--control-large-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-large-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-large-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-large-size",
+    "2.5rem"
+   ],
+   [
+    "--control-medium-gap",
+    ".5rem"
+   ],
+   [
+    "--control-medium-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-medium-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-medium-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-medium-size",
+    "2rem"
+   ],
+   [
+    "--control-minTarget-coarse",
+    "2.75rem"
+   ],
+   [
+    "--control-minTarget-fine",
+    "1rem"
+   ],
+   [
+    "--control-small-gap",
+    ".25rem"
+   ],
+   [
+    "--control-small-paddingBlock",
+    ".25rem"
+   ],
+   [
+    "--control-small-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-small-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-small-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-small-size",
+    "1.75rem"
+   ],
+   [
+    "--control-xlarge-gap",
+    ".5rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-xlarge-size",
+    "3rem"
+   ],
+   [
+    "--control-xsmall-gap",
+    ".25rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-condensed",
+    ".25rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-normal",
+    ".5rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-spacious",
+    ".75rem"
+   ],
+   [
+    "--control-xsmall-size",
+    "1.5rem"
+   ],
+   [
+    "--controlStack-large-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-large-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-large-gap-spacious",
+    ".75rem"
+   ],
+   [
+    "--controlStack-medium-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-medium-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-medium-gap-spacious",
+    ".75rem"
+   ],
+   [
+    "--controlStack-small-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-small-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-small-gap-spacious",
+    "1rem"
+   ],
+   [
+    "--overlay-borderRadius",
+    ".375rem"
+   ],
+   [
+    "--overlay-padding-condensed",
+    ".5rem"
+   ],
+   [
+    "--overlay-padding-normal",
+    "1rem"
+   ],
+   [
+    "--overlay-paddingBlock-condensed",
+    ".25rem"
+   ],
+   [
+    "--overlay-paddingBlock-normal",
+    ".75rem"
+   ],
+   [
+    "--spinner-size-large",
+    "4rem"
+   ],
+   [
+    "--spinner-size-medium",
+    "2rem"
+   ],
+   [
+    "--spinner-size-small",
+    "1rem"
+   ],
+   [
+    "--stack-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--stack-gap-normal",
+    "1rem"
+   ],
+   [
+    "--stack-gap-spacious",
+    "1.5rem"
+   ],
+   [
+    "--stack-padding-condensed",
+    ".5rem"
+   ],
+   [
+    "--stack-padding-normal",
+    "1rem"
+   ],
+   [
+    "--stack-padding-spacious",
+    "1.5rem"
+   ],
+   [
+    "--space-lg",
+    "1rem"
+   ],
+   [
+    "--space-md",
+    ".75rem"
+   ],
+   [
+    "--space-sm",
+    ".5rem"
+   ],
+   [
+    "--space-xl",
+    "1.5rem"
+   ],
+   [
+    "--space-xs",
+    ".25rem"
+   ],
+   [
+    "--space-xxs",
+    ".125rem"
+   ],
+   [
+    "--text-codeBlock-size",
+    ".8125rem"
+   ],
+   [
+    "--text-codeInline-size",
+    ".9285em"
+   ],
+   [
+    "--text-body-size-large",
+    "1rem"
+   ],
+   [
+    "--text-body-size-medium",
+    ".875rem"
+   ],
+   [
+    "--text-body-size-small",
+    ".75rem"
+   ],
+   [
+    "--text-caption-size",
+    ".75rem"
+   ],
+   [
+    "--text-display-size",
+    "2.5rem"
+   ],
+   [
+    "--text-subtitle-size",
+    "1.25rem"
+   ],
+   [
+    "--text-title-size-large",
+    "2rem"
+   ],
+   [
+    "--text-title-size-medium",
+    "1.25rem"
+   ],
+   [
+    "--text-title-size-small",
+    "1rem"
+   ],
+   [
+    "--h00-size-mobile",
+    "2.5rem"
+   ],
+   [
+    "--h0-size-mobile",
+    "2rem"
+   ],
+   [
+    "--h1-size-mobile",
+    "1.625rem"
+   ],
+   [
+    "--h2-size-mobile",
+    "1.375rem"
+   ],
+   [
+    "--h3-size-mobile",
+    "1.125rem"
+   ],
+   [
+    "--h00-size",
+    "3rem"
+   ],
+   [
+    "--h0-size",
+    "2.5rem"
+   ],
+   [
+    "--h1-size",
+    "2rem"
+   ],
+   [
+    "--h2-size",
+    "1.5rem"
+   ],
+   [
+    "--h3-size",
+    "1.25rem"
+   ],
+   [
+    "--h4-size",
+    "1rem"
+   ],
+   [
+    "--h5-size",
+    ".875rem"
+   ],
+   [
+    "--h6-size",
+    ".75rem"
+   ],
+   [
+    "--body-font-size",
+    ".875rem"
+   ],
+   [
+    "--font-size-small",
+    ".75rem"
+   ],
+   [
+    "--Layout-pane-width",
+    "220px"
+   ],
+   [
+    "--Layout-template-columns",
+    "1fr 220px"
+   ],
+   [
+    "--Layout-template-areas",
+    "\"content pane\""
+   ],
+   [
+    "--Layout-column-gap",
+    "1rem"
+   ],
+   [
+    "--Layout-row-gap",
+    "1rem"
+   ],
+   [
+    "--Layout-outer-spacing-x",
+    "0px"
+   ],
+   [
+    "--Layout-outer-spacing-y",
+    "0px"
+   ],
+   [
+    "--Layout-inner-spacing-min",
+    "0px"
+   ],
+   [
+    "--Layout-inner-spacing-max",
+    "0px"
+   ],
+   [
+    "--actionListContent-paddingBlock",
+    ".375rem"
+   ],
+   [
+    "--color-workflow-card-bg",
+    "#fff"
+   ],
+   [
+    "--color-workflow-card-header-shadow",
+    "#0000"
+   ],
+   [
+    "--color-bg-discussions-row-emoji-box",
+    "#d1d5da80"
+   ],
+   [
+    "--color-notifications-row-read-bg",
+    "#f6f8fa"
+   ],
+   [
+    "--color-notifications-row-bg",
+    "#fff"
+   ],
+   [
+    "--color-user-mention-fg",
+    "#1f2328"
+   ],
+   [
+    "--color-mktg-btn-shadow-outline",
+    "#00000026 0 0 0 1px inset"
+   ],
+   [
+    "--color-marketing-icon-primary",
+    "#218bff"
+   ],
+   [
+    "--color-marketing-icon-secondary",
+    "#54aeff"
+   ],
+   [
+    "--color-project-header-bg",
+    "#24292f"
+   ],
+   [
+    "--color-project-sidebar-bg",
+    "#fff"
+   ],
+   [
+    "--color-project-gradient-in",
+    "#fff"
+   ],
+   [
+    "--color-project-gradient-out",
+    "#fff0"
+   ],
+   [
+    "--color-text-white",
+    "#fff"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2105
+   ],
+   [
+    "#58635b",
+    1298
+   ],
+   [
+    "#ffffff",
+    107
+   ],
+   [
+    "#1f2328",
+    37
+   ],
+   [
+    "#08872b",
+    17
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2960
+   ],
+   [
+    "#f2f5f3",
+    186
+   ],
+   [
+    "#e4ebe6",
+    9
+   ],
+   [
+    "#000000@0.06",
+    8
+   ],
+   [
+    "#08872b",
+    3
+   ],
+   [
+    "#c898fd",
+    2
+   ],
+   [
+    "#ff80d2",
+    2
+   ],
+   [
+    "#0fbf3e",
+    2
+   ],
+   [
+    "#353d37",
+    1
+   ],
+   [
+    "#f9fbf9",
+    0
+   ],
+   [
+    "#ebf9f4",
+    0
+   ],
+   [
+    "#000000",
+    0
+   ],
+   [
+    "#0377ff",
+    0
+   ],
+   [
+    "#5fb9ff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #d2d9d4",
+    50
+   ],
+   [
+    "1px null",
+    13
+   ],
+   [
+    "1px #e4ebe6",
+    11
+   ],
+   [
+    "1px #b6bfb8",
+    5
+   ],
+   [
+    "2px #08872b",
+    1
+   ],
+   [
+    "2px #0d6731",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Mona Sans\", MonaSansFallback, -apple-system",
+    3036
+   ],
+   [
+    "\"Mona Sans Mono\", monospace",
+    368
+   ],
+   [
+    "\"Mona Sans VF\", -apple-system, BlinkMacSystemFont",
+    160
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1349
+   ],
+   [
+    "14px/500",
+    608
+   ],
+   [
+    "18px/400",
+    507
+   ],
+   [
+    "22px/400",
+    173
+   ],
+   [
+    "32px/480",
+    155
+   ],
+   [
+    "24px/600",
+    123
+   ],
+   [
+    "16px/500",
+    120
+   ],
+   [
+    "16px/400",
+    106
+   ],
+   [
+    "12px/500",
+    81
+   ],
+   [
+    "20px/400",
+    59
+   ],
+   [
+    "34px/400",
+    59
+   ],
+   [
+    "14px/480",
+    56
+   ],
+   [
+    "34px/460",
+    44
+   ],
+   [
+    "40px/400",
+    38
+   ],
+   [
+    "56px/440",
+    34
+   ],
+   [
+    "40px/460",
+    29
+   ],
+   [
+    "28px/400",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    41
+   ],
+   [
+    "8px",
+    24
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "9999.01px",
+    9
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(228, 235, 230) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1376px",
+    16
+   ],
+   [
+    "1280px",
+    14
+   ],
+   [
+    "924px",
+    2
+   ],
+   [
+    "600px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Navigation Menu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h1",
+    "text": "Software still starts with you",
+    "size": "56px",
+    "weight": "440",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 128
+   },
+   {
+    "tag": "h2",
+    "text": "Product walkthrough",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 468
+   },
+   {
+    "tag": "h2",
+    "text": "GitHub activity",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1471
+   },
+   {
+    "tag": "h2",
+    "text": "Let Copilot handle the models",
+    "size": "40px",
+    "weight": "460",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1757
+   },
+   {
+    "tag": "h2",
+    "text": "GitHub Platform",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2611
+   },
+   {
+    "tag": "h3",
+    "text": "GitHub",
+    "size": "28px",
+    "weight": "400",
+    "lh": "37.8px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3255
+   },
+   {
+    "tag": "h3",
+    "text": "Copilot",
+    "size": "28px",
+    "weight": "400",
+    "lh": "37.8px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3255
+   },
+   {
+    "tag": "h2",
+    "text": "More ways to use GitHub",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3536
+   },
+   {
+    "tag": "h3",
+    "text": "Actions",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4068
+   },
+   {
+    "tag": "h3",
+    "text": "Code Quality",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4068
+   },
+   {
+    "tag": "h3",
+    "text": "Code Security",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4672
+   },
+   {
+    "tag": "h3",
+    "text": "Secret Protection",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4672
+   },
+   {
+    "tag": "h3",
+    "text": "Codespaces",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4671
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you're building, you can build it on GitHub",
+    "size": "34px",
+    "weight": "400",
+    "lh": "44.2px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5106
+   },
+   {
+    "tag": "h2",
+    "text": "What our customers say",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5330
+   },
+   {
+    "tag": "h2",
+    "text": "Companies using GitHub",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.21px",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 6023
+   },
+   {
+    "tag": "h2",
+    "text": "Customer stories",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6221
+   },
+   {
+    "tag": "h3",
+    "text": "Figma streamlines development and strengthens security",
+    "size": "22px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6349
+   },
+   {
+    "tag": "h3",
+    "text": "Mercedes-Benz standardizes source code and automates onboarding",
+    "size": "22px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6349
+   },
+   {
+    "tag": "h3",
+    "text": "Mercado Libre cuts coding time by 50%with GitHub Copilot",
+    "size": "22px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6349
+   },
+   {
+    "tag": "h2",
+    "text": "Featured repositories",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6700
+   },
+   {
+    "tag": "h2",
+    "text": "Join the world's largest developer community",
+    "size": "34px",
+    "weight": "460",
+    "lh": "44.2px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7220
+   },
+   {
+    "tag": "h2",
+    "text": "Site-wide Links",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7460
+   },
+   {
+    "tag": "h3",
+    "text": "The developer newsletter",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 7584
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 7806
+   },
+   {
+    "tag": "h3",
+    "text": "Developers",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 7806
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 7806
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 7806
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Copilot Fusion selects or combines models to balance quality, speed, a",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.18px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 1829
+   },
+   {
+    "tag": "p",
+    "text": "Every project adds something new to the community. Explore what develo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.18px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 7119
+   },
+   {
+    "tag": "p",
+    "text": "Get tips, technical guides, and best practices. Twice a month. Right i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.24px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 7625
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#0969da",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 1,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Search/",
+    "bg": null,
+    "color": "#58635b",
+    "border": "1px #b6bfb8",
+    "radius": "6px",
+    "pad": "1px 4px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Sign up for GitHub",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 288
+   },
+   {
+    "text": "Download GitHub Copilot app",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 53,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 283
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1915
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1915
+   },
+   {
+    "text": "Learn more",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3352
+   },
+   {
+    "text": "See plans and pricing",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3352
+   },
+   {
+    "text": "Learn more",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3352
+   },
+   {
+    "text": "See plans and pricing",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3352
+   },
+   {
+    "text": "Explore Actions",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4137
+   },
+   {
+    "text": "Explore Code Quality",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4137
+   },
+   {
+    "text": "Explore Code Security",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4741
+   },
+   {
+    "text": "Explore Secret Protection",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4741
+   },
+   {
+    "text": "Explore Codespaces",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4740
+   },
+   {
+    "text": "Start Enterprise free trial",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5226
+   },
+   {
+    "text": "Sign up for GitHub",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7261
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7693
+   },
+   {
+    "text": "English",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "2px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8425
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+  "lang": "en",
+  "pageHeight": 11093,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--base-size-112",
+    "7rem"
+   ],
+   [
+    "--base-size-12",
+    ".75rem"
+   ],
+   [
+    "--base-size-128",
+    "8rem"
+   ],
+   [
+    "--base-size-16",
+    "1rem"
+   ],
+   [
+    "--base-size-2",
+    ".125rem"
+   ],
+   [
+    "--base-size-20",
+    "1.25rem"
+   ],
+   [
+    "--base-size-24",
+    "1.5rem"
+   ],
+   [
+    "--base-size-28",
+    "1.75rem"
+   ],
+   [
+    "--base-size-32",
+    "2rem"
+   ],
+   [
+    "--base-size-36",
+    "2.25rem"
+   ],
+   [
+    "--base-size-4",
+    ".25rem"
+   ],
+   [
+    "--base-size-40",
+    "2.5rem"
+   ],
+   [
+    "--base-size-44",
+    "2.75rem"
+   ],
+   [
+    "--base-size-48",
+    "3rem"
+   ],
+   [
+    "--base-size-6",
+    ".375rem"
+   ],
+   [
+    "--base-size-64",
+    "4rem"
+   ],
+   [
+    "--base-size-8",
+    ".5rem"
+   ],
+   [
+    "--base-size-80",
+    "5rem"
+   ],
+   [
+    "--base-size-96",
+    "6rem"
+   ],
+   [
+    "--base-size-negative-12",
+    "-.75rem"
+   ],
+   [
+    "--base-size-negative-16",
+    "-1rem"
+   ],
+   [
+    "--base-size-negative-2",
+    "-.125rem"
+   ],
+   [
+    "--base-size-negative-20",
+    "-1.25rem"
+   ],
+   [
+    "--base-size-negative-24",
+    "-1.5rem"
+   ],
+   [
+    "--base-size-negative-28",
+    "-1.75rem"
+   ],
+   [
+    "--base-size-negative-32",
+    "-2rem"
+   ],
+   [
+    "--base-size-negative-36",
+    "-2.25rem"
+   ],
+   [
+    "--base-size-negative-4",
+    "-.25rem"
+   ],
+   [
+    "--base-size-negative-40",
+    "-2.5rem"
+   ],
+   [
+    "--base-size-negative-44",
+    "-2.75rem"
+   ],
+   [
+    "--base-size-negative-48",
+    "-3rem"
+   ],
+   [
+    "--base-size-negative-6",
+    "-.375rem"
+   ],
+   [
+    "--base-size-negative-8",
+    "-.5rem"
+   ],
+   [
+    "--base-text-size-2xl",
+    "2.5rem"
+   ],
+   [
+    "--base-text-size-lg",
+    "1.25rem"
+   ],
+   [
+    "--base-text-size-md",
+    "1rem"
+   ],
+   [
+    "--base-text-size-sm",
+    ".875rem"
+   ],
+   [
+    "--base-text-size-xl",
+    "2rem"
+   ],
+   [
+    "--base-text-size-xs",
+    ".75rem"
+   ],
+   [
+    "--base-text-weight-semibold",
+    "600"
+   ],
+   [
+    "--borderWidth-thick",
+    ".125rem"
+   ],
+   [
+    "--borderWidth-thicker",
+    ".25rem"
+   ],
+   [
+    "--borderWidth-thin",
+    ".0625rem"
+   ],
+   [
+    "--focus-outline-offset",
+    "-.125rem"
+   ],
+   [
+    "--focus-outline-width",
+    ".125rem"
+   ],
+   [
+    "--borderWidth-default",
+    ".0625rem"
+   ],
+   [
+    "--boxShadow-thick",
+    "inset 0 0 0 .125rem"
+   ],
+   [
+    "--boxShadow-thicker",
+    "inset 0 0 0 .25rem"
+   ],
+   [
+    "--boxShadow-thin",
+    "inset 0 0 0 .0625rem"
+   ],
+   [
+    "--outline-focus-offset",
+    "-.125rem"
+   ],
+   [
+    "--outline-focus-width",
+    ".125rem"
+   ],
+   [
+    "--breakpoint-large",
+    "63.25rem"
+   ],
+   [
+    "--breakpoint-medium",
+    "48rem"
+   ],
+   [
+    "--breakpoint-small",
+    "34rem"
+   ],
+   [
+    "--breakpoint-xlarge",
+    "80rem"
+   ],
+   [
+    "--breakpoint-xsmall",
+    "20rem"
+   ],
+   [
+    "--breakpoint-xxlarge",
+    "87.5rem"
+   ],
+   [
+    "--borderRadius-full",
+    "624.938rem"
+   ],
+   [
+    "--borderRadius-large",
+    ".75rem"
+   ],
+   [
+    "--borderRadius-medium",
+    ".375rem"
+   ],
+   [
+    "--borderRadius-small",
+    ".1875rem"
+   ],
+   [
+    "--borderRadius-default",
+    ".375rem"
+   ],
+   [
+    "--control-large-paddingBlock",
+    ".625rem"
+   ],
+   [
+    "--control-medium-paddingBlock",
+    ".375rem"
+   ],
+   [
+    "--control-xlarge-paddingBlock",
+    ".875rem"
+   ],
+   [
+    "--control-xsmall-paddingBlock",
+    ".125rem"
+   ],
+   [
+    "--overlay-height-large",
+    "27rem"
+   ],
+   [
+    "--overlay-height-medium",
+    "20rem"
+   ],
+   [
+    "--overlay-height-small",
+    "16rem"
+   ],
+   [
+    "--overlay-height-xlarge",
+    "37.5rem"
+   ],
+   [
+    "--overlay-offset",
+    ".25rem"
+   ],
+   [
+    "--overlay-width-large",
+    "40rem"
+   ],
+   [
+    "--overlay-width-medium",
+    "30rem"
+   ],
+   [
+    "--overlay-width-small",
+    "20rem"
+   ],
+   [
+    "--overlay-width-xlarge",
+    "60rem"
+   ],
+   [
+    "--overlay-width-xsmall",
+    "12rem"
+   ],
+   [
+    "--spinner-strokeWidth-default",
+    ".125rem"
+   ],
+   [
+    "--control-large-gap",
+    ".5rem"
+   ],
+   [
+    "--control-large-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-large-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-large-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-large-size",
+    "2.5rem"
+   ],
+   [
+    "--control-medium-gap",
+    ".5rem"
+   ],
+   [
+    "--control-medium-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-medium-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-medium-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-medium-size",
+    "2rem"
+   ],
+   [
+    "--control-minTarget-coarse",
+    "2.75rem"
+   ],
+   [
+    "--control-minTarget-fine",
+    "1rem"
+   ],
+   [
+    "--control-small-gap",
+    ".25rem"
+   ],
+   [
+    "--control-small-paddingBlock",
+    ".25rem"
+   ],
+   [
+    "--control-small-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-small-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-small-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-small-size",
+    "1.75rem"
+   ],
+   [
+    "--control-xlarge-gap",
+    ".5rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-condensed",
+    ".5rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-normal",
+    ".75rem"
+   ],
+   [
+    "--control-xlarge-paddingInline-spacious",
+    "1rem"
+   ],
+   [
+    "--control-xlarge-size",
+    "3rem"
+   ],
+   [
+    "--control-xsmall-gap",
+    ".25rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-condensed",
+    ".25rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-normal",
+    ".5rem"
+   ],
+   [
+    "--control-xsmall-paddingInline-spacious",
+    ".75rem"
+   ],
+   [
+    "--control-xsmall-size",
+    "1.5rem"
+   ],
+   [
+    "--controlStack-large-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-large-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-large-gap-spacious",
+    ".75rem"
+   ],
+   [
+    "--controlStack-medium-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-medium-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-medium-gap-spacious",
+    ".75rem"
+   ],
+   [
+    "--controlStack-small-gap-auto",
+    ".5rem"
+   ],
+   [
+    "--controlStack-small-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--controlStack-small-gap-spacious",
+    "1rem"
+   ],
+   [
+    "--overlay-borderRadius",
+    ".375rem"
+   ],
+   [
+    "--overlay-padding-condensed",
+    ".5rem"
+   ],
+   [
+    "--overlay-padding-normal",
+    "1rem"
+   ],
+   [
+    "--overlay-paddingBlock-condensed",
+    ".25rem"
+   ],
+   [
+    "--overlay-paddingBlock-normal",
+    ".75rem"
+   ],
+   [
+    "--spinner-size-large",
+    "4rem"
+   ],
+   [
+    "--spinner-size-medium",
+    "2rem"
+   ],
+   [
+    "--spinner-size-small",
+    "1rem"
+   ],
+   [
+    "--stack-gap-condensed",
+    ".5rem"
+   ],
+   [
+    "--stack-gap-normal",
+    "1rem"
+   ],
+   [
+    "--stack-gap-spacious",
+    "1.5rem"
+   ],
+   [
+    "--stack-padding-condensed",
+    ".5rem"
+   ],
+   [
+    "--stack-padding-normal",
+    "1rem"
+   ],
+   [
+    "--stack-padding-spacious",
+    "1.5rem"
+   ],
+   [
+    "--space-lg",
+    "1rem"
+   ],
+   [
+    "--space-md",
+    ".75rem"
+   ],
+   [
+    "--space-sm",
+    ".5rem"
+   ],
+   [
+    "--space-xl",
+    "1.5rem"
+   ],
+   [
+    "--space-xs",
+    ".25rem"
+   ],
+   [
+    "--space-xxs",
+    ".125rem"
+   ],
+   [
+    "--text-codeBlock-size",
+    ".8125rem"
+   ],
+   [
+    "--text-codeInline-size",
+    ".9285em"
+   ],
+   [
+    "--text-body-size-large",
+    "1rem"
+   ],
+   [
+    "--text-body-size-medium",
+    ".875rem"
+   ],
+   [
+    "--text-body-size-small",
+    ".75rem"
+   ],
+   [
+    "--text-caption-size",
+    ".75rem"
+   ],
+   [
+    "--text-display-size",
+    "2.5rem"
+   ],
+   [
+    "--text-subtitle-size",
+    "1.25rem"
+   ],
+   [
+    "--text-title-size-large",
+    "2rem"
+   ],
+   [
+    "--text-title-size-medium",
+    "1.25rem"
+   ],
+   [
+    "--text-title-size-small",
+    "1rem"
+   ],
+   [
+    "--h00-size-mobile",
+    "2.5rem"
+   ],
+   [
+    "--h0-size-mobile",
+    "2rem"
+   ],
+   [
+    "--h1-size-mobile",
+    "1.625rem"
+   ],
+   [
+    "--h2-size-mobile",
+    "1.375rem"
+   ],
+   [
+    "--h3-size-mobile",
+    "1.125rem"
+   ],
+   [
+    "--h00-size",
+    "3rem"
+   ],
+   [
+    "--h0-size",
+    "2.5rem"
+   ],
+   [
+    "--h1-size",
+    "2rem"
+   ],
+   [
+    "--h2-size",
+    "1.5rem"
+   ],
+   [
+    "--h3-size",
+    "1.25rem"
+   ],
+   [
+    "--h4-size",
+    "1rem"
+   ],
+   [
+    "--h5-size",
+    ".875rem"
+   ],
+   [
+    "--h6-size",
+    ".75rem"
+   ],
+   [
+    "--body-font-size",
+    ".875rem"
+   ],
+   [
+    "--font-size-small",
+    ".75rem"
+   ],
+   [
+    "--Layout-pane-width",
+    "220px"
+   ],
+   [
+    "--Layout-template-columns",
+    "1fr 220px"
+   ],
+   [
+    "--Layout-template-areas",
+    "\"content pane\""
+   ],
+   [
+    "--Layout-column-gap",
+    "1rem"
+   ],
+   [
+    "--Layout-row-gap",
+    "1rem"
+   ],
+   [
+    "--Layout-outer-spacing-x",
+    "0px"
+   ],
+   [
+    "--Layout-outer-spacing-y",
+    "0px"
+   ],
+   [
+    "--Layout-inner-spacing-min",
+    "0px"
+   ],
+   [
+    "--Layout-inner-spacing-max",
+    "0px"
+   ],
+   [
+    "--actionListContent-paddingBlock",
+    ".375rem"
+   ],
+   [
+    "--color-workflow-card-bg",
+    "#fff"
+   ],
+   [
+    "--color-workflow-card-header-shadow",
+    "#0000"
+   ],
+   [
+    "--color-bg-discussions-row-emoji-box",
+    "#d1d5da80"
+   ],
+   [
+    "--color-notifications-row-read-bg",
+    "#f6f8fa"
+   ],
+   [
+    "--color-notifications-row-bg",
+    "#fff"
+   ],
+   [
+    "--color-user-mention-fg",
+    "#1f2328"
+   ],
+   [
+    "--color-mktg-btn-shadow-outline",
+    "#00000026 0 0 0 1px inset"
+   ],
+   [
+    "--color-marketing-icon-primary",
+    "#218bff"
+   ],
+   [
+    "--color-marketing-icon-secondary",
+    "#54aeff"
+   ],
+   [
+    "--color-project-header-bg",
+    "#24292f"
+   ],
+   [
+    "--color-project-sidebar-bg",
+    "#fff"
+   ],
+   [
+    "--color-project-gradient-in",
+    "#fff"
+   ],
+   [
+    "--color-project-gradient-out",
+    "#fff0"
+   ],
+   [
+    "--color-text-white",
+    "#fff"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1999
+   ],
+   [
+    "#58635b",
+    1292
+   ],
+   [
+    "#ffffff",
+    100
+   ],
+   [
+    "#0055d5",
+    57
+   ],
+   [
+    "#1f2328",
+    37
+   ],
+   [
+    "#08872b",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2949
+   ],
+   [
+    "#f2f5f3",
+    339
+   ],
+   [
+    "#000000@0.06",
+    29
+   ],
+   [
+    "#e4ebe6",
+    13
+   ],
+   [
+    "#08872b",
+    13
+   ],
+   [
+    "#353d37",
+    3
+   ],
+   [
+    "#0fbf3e",
+    3
+   ],
+   [
+    "#ff80d2",
+    3
+   ],
+   [
+    "#c898fd",
+    3
+   ],
+   [
+    "#ebf9f4",
+    1
+   ],
+   [
+    "#f9fbf9",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #d2d9d4",
+    50
+   ],
+   [
+    "1px #e4ebe6",
+    13
+   ],
+   [
+    "1px null",
+    9
+   ],
+   [
+    "2px #08872b",
+    1
+   ],
+   [
+    "2px #0d6731",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Mona Sans\", MonaSansFallback, -apple-system",
+    2974
+   ],
+   [
+    "\"Mona Sans Mono\", monospace",
+    366
+   ],
+   [
+    "\"Mona Sans VF\", -apple-system, BlinkMacSystemFont",
+    160
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1243
+   ],
+   [
+    "14px/500",
+    595
+   ],
+   [
+    "18px/400",
+    566
+   ],
+   [
+    "16px/500",
+    177
+   ],
+   [
+    "20px/400",
+    173
+   ],
+   [
+    "24px/480",
+    155
+   ],
+   [
+    "24px/600",
+    123
+   ],
+   [
+    "16px/400",
+    106
+   ],
+   [
+    "12px/500",
+    81
+   ],
+   [
+    "24px/400",
+    59
+   ],
+   [
+    "14px/480",
+    56
+   ],
+   [
+    "24px/460",
+    44
+   ],
+   [
+    "28px/400",
+    38
+   ],
+   [
+    "36px/440",
+    34
+   ],
+   [
+    "28px/460",
+    29
+   ],
+   [
+    "22px/400",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    24
+   ],
+   [
+    "6px",
+    18
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "9999.01px",
+    9
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1280px",
+    14
+   ],
+   [
+    "924px",
+    2
+   ],
+   [
+    "960px",
+    1
+   ],
+   [
+    "600px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 52,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Navigation Menu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h1",
+    "text": "Software still starts with you",
+    "size": "36px",
+    "weight": "440",
+    "lh": "43.2px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 100
+   },
+   {
+    "tag": "h2",
+    "text": "Product walkthrough",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 521
+   },
+   {
+    "tag": "h2",
+    "text": "GitHub activity",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1238
+   },
+   {
+    "tag": "h2",
+    "text": "Let Copilot handle the models",
+    "size": "28px",
+    "weight": "460",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h2",
+    "text": "GitHub Platform",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2345
+   },
+   {
+    "tag": "h3",
+    "text": "GitHub",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2825
+   },
+   {
+    "tag": "h3",
+    "text": "Copilot",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3418
+   },
+   {
+    "tag": "h2",
+    "text": "More ways to use GitHub",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3677
+   },
+   {
+    "tag": "h3",
+    "text": "Actions",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4064
+   },
+   {
+    "tag": "h3",
+    "text": "Code Quality",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4517
+   },
+   {
+    "tag": "h3",
+    "text": "Code Security",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4969
+   },
+   {
+    "tag": "h3",
+    "text": "Secret Protection",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5422
+   },
+   {
+    "tag": "h3",
+    "text": "Codespaces",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5874
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you're building, you can build it on GitHub",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6221
+   },
+   {
+    "tag": "h2",
+    "text": "What our customers say",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6415
+   },
+   {
+    "tag": "h2",
+    "text": "Companies using GitHub",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.21px",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 7322
+   },
+   {
+    "tag": "h2",
+    "text": "Customer stories",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7496
+   },
+   {
+    "tag": "h3",
+    "text": "Figma streamlines development and strengthens security",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7600
+   },
+   {
+    "tag": "h3",
+    "text": "Mercedes-Benz standardizes source code and automates onboarding",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7857
+   },
+   {
+    "tag": "h3",
+    "text": "Mercado Libre cuts coding time by 50%with GitHub Copilot",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8142
+   },
+   {
+    "tag": "h2",
+    "text": "Featured repositories",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans VF\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8356
+   },
+   {
+    "tag": "h2",
+    "text": "Join the world's largest developer community",
+    "size": "24px",
+    "weight": "460",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8947
+   },
+   {
+    "tag": "h2",
+    "text": "Site-wide Links",
+    "size": "24px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9404
+   },
+   {
+    "tag": "h3",
+    "text": "The developer newsletter",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9528
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 9750
+   },
+   {
+    "tag": "h3",
+    "text": "Developers",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 9750
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 10361
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "480",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Mona Sans Mono\", monospace",
+    "color": "#58635b",
+    "transform": "uppercase",
+    "y": 10361
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Copilot Fusion selects or combines models to balance quality, speed, a",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.18px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 1633
+   },
+   {
+    "tag": "p",
+    "text": "Every project adds something new to the community. Explore what develo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.18px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 9075
+   },
+   {
+    "tag": "p",
+    "text": "Get tips, technical guides, and best practices. Twice a month. Right i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.24px",
+    "family": "\"Mona Sans\", MonaSansFallback",
+    "color": "#58635b",
+    "transform": "none",
+    "y": 9569
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#0969da",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 1,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Sign up for GitHub",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 276
+   },
+   {
+    "text": "Download GitHub Copilot app",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 53,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 336
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1746
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1805
+   },
+   {
+    "text": "Learn more",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2940
+   },
+   {
+    "text": "See plans and pricing",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2940
+   },
+   {
+    "text": "Learn more",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3533
+   },
+   {
+    "text": "See plans and pricing",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3533
+   },
+   {
+    "text": "Explore Actions",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4131
+   },
+   {
+    "text": "Explore Code Quality",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4583
+   },
+   {
+    "text": "Explore Code Security",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5036
+   },
+   {
+    "text": "Explore Secret Protection",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5488
+   },
+   {
+    "text": "Explore Codespaces",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5940
+   },
+   {
+    "text": "Start Enterprise free trial",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6311
+   },
+   {
+    "text": "Sign up for GitHub",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "6px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9261
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#08872b",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9637
+   },
+   {
+    "text": "English",
+    "bg": "#000000@0.06",
+    "color": "#000000",
+    "border": "1px #d2d9d4",
+    "radius": "6px",
+    "pad": "2px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11029
+   }
+  ]
+ }
+}

@@ -1,0 +1,3059 @@
+{
+ "url": "https://supabase.com",
+ "slug": "supabase",
+ "measuredAt": "2026-12-20T17:05:04.588Z",
+ "desktop": {
+  "title": "Supabase | The Postgres Development Platform",
+  "lang": "en",
+  "pageHeight": 7682,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--colors-gray-dark-alpha-100",
+    "#0000"
+   ],
+   [
+    "--colors-gray-dark-alpha-200",
+    "#ffffff08"
+   ],
+   [
+    "--colors-gray-dark-alpha-300",
+    "#ffffff0f"
+   ],
+   [
+    "--colors-gray-dark-alpha-400",
+    "#ffffff14"
+   ],
+   [
+    "--colors-gray-dark-alpha-500",
+    "#ffffff1a"
+   ],
+   [
+    "--colors-gray-dark-alpha-600",
+    "#ffffff21"
+   ],
+   [
+    "--colors-gray-dark-alpha-700",
+    "#ffffff2b"
+   ],
+   [
+    "--colors-gray-dark-alpha-800",
+    "#ffffff40"
+   ],
+   [
+    "--colors-gray-dark-alpha-900",
+    "#ffffff63"
+   ],
+   [
+    "--colors-gray-dark-alpha-1000",
+    "#ffffff73"
+   ],
+   [
+    "--colors-gray-dark-alpha-1100",
+    "#ffffff96"
+   ],
+   [
+    "--colors-gray-dark-alpha-1200",
+    "#ffffffeb"
+   ],
+   [
+    "--colors-gray-light-alpha-100",
+    "#00000003"
+   ],
+   [
+    "--colors-gray-light-alpha-200",
+    "#00000008"
+   ],
+   [
+    "--colors-gray-light-alpha-300",
+    "#0000000d"
+   ],
+   [
+    "--colors-gray-light-alpha-400",
+    "#00000012"
+   ],
+   [
+    "--colors-gray-light-alpha-500",
+    "#00000017"
+   ],
+   [
+    "--colors-gray-light-alpha-600",
+    "#0000001c"
+   ],
+   [
+    "--colors-gray-light-alpha-700",
+    "#00000024"
+   ],
+   [
+    "--colors-gray-light-alpha-800",
+    "#00000038"
+   ],
+   [
+    "--colors-gray-light-alpha-900",
+    "#00000070"
+   ],
+   [
+    "--colors-gray-light-alpha-1000",
+    "#0000007a"
+   ],
+   [
+    "--colors-gray-light-alpha-1100",
+    "#0000008f"
+   ],
+   [
+    "--colors-gray-light-alpha-1200",
+    "#000000e8"
+   ],
+   [
+    "--colors-slate-dark-alpha-100",
+    "#0000"
+   ],
+   [
+    "--colors-slate-dark-alpha-200",
+    "#d5feff08"
+   ],
+   [
+    "--colors-slate-dark-alpha-300",
+    "#d6fbfc0f"
+   ],
+   [
+    "--colors-slate-dark-alpha-400",
+    "#e2f0fd14"
+   ],
+   [
+    "--colors-slate-dark-alpha-500",
+    "#dff3fd1c"
+   ],
+   [
+    "--colors-slate-dark-alpha-600",
+    "#dfeffe24"
+   ],
+   [
+    "--colors-slate-dark-alpha-700",
+    "#e0f3ff2e"
+   ],
+   [
+    "--colors-slate-dark-alpha-800",
+    "#e5f2fe42"
+   ],
+   [
+    "--colors-slate-dark-alpha-900",
+    "#e1f1ff69"
+   ],
+   [
+    "--colors-slate-dark-alpha-1000",
+    "#e7f3ff78"
+   ],
+   [
+    "--colors-slate-dark-alpha-1100",
+    "#eff7ff9e"
+   ],
+   [
+    "--colors-slate-dark-alpha-1200",
+    "#fdfeffed"
+   ],
+   [
+    "--colors-slate-light-alpha-100",
+    "#05448205"
+   ],
+   [
+    "--colors-slate-light-alpha-200",
+    "#05294d08"
+   ],
+   [
+    "--colors-slate-light-alpha-300",
+    "#0025490d"
+   ],
+   [
+    "--colors-slate-light-alpha-400",
+    "#021c3714"
+   ],
+   [
+    "--colors-slate-light-alpha-500",
+    "#0217351a"
+   ],
+   [
+    "--colors-slate-light-alpha-600",
+    "#01213921"
+   ],
+   [
+    "--colors-slate-light-alpha-700",
+    "#001a3329"
+   ],
+   [
+    "--colors-slate-light-alpha-800",
+    "#011e323d"
+   ],
+   [
+    "--colors-slate-light-alpha-900",
+    "#00111e78"
+   ],
+   [
+    "--colors-slate-light-alpha-1000",
+    "#00101b82"
+   ],
+   [
+    "--colors-slate-light-alpha-1100",
+    "#000e1896"
+   ],
+   [
+    "--colors-slate-light-alpha-1200",
+    "#00080ced"
+   ],
+   [
+    "--spacing-scale",
+    "2px"
+   ],
+   [
+    "--spacing-xs",
+    "4px"
+   ],
+   [
+    "--spacing-sm",
+    "8px"
+   ],
+   [
+    "--spacing-md",
+    "16px"
+   ],
+   [
+    "--spacing-lg",
+    "32px"
+   ],
+   [
+    "--spacing-xl",
+    "64px"
+   ],
+   [
+    "--sizing-scale",
+    "1.5px"
+   ],
+   [
+    "--sizing-xs",
+    "4px"
+   ],
+   [
+    "--sizing-sm",
+    "6px"
+   ],
+   [
+    "--sizing-md",
+    "9px"
+   ],
+   [
+    "--sizing-lg",
+    "13.5px"
+   ],
+   [
+    "--sizing-xl",
+    "20.25px"
+   ],
+   [
+    "--borderradius-sm",
+    "4px"
+   ],
+   [
+    "--borderradius-lg",
+    "8px"
+   ],
+   [
+    "--borderradius-xl",
+    "16px"
+   ],
+   [
+    "--borderradius-xs",
+    "2px"
+   ],
+   [
+    "--borderradius-tableheader",
+    "4px"
+   ],
+   [
+    "--borderwidth-xs",
+    "1px"
+   ],
+   [
+    "--borderwidth-sm",
+    "2px"
+   ],
+   [
+    "--borderwidth-md",
+    "4px"
+   ],
+   [
+    "--borderwidth-lg",
+    "8px"
+   ],
+   [
+    "--icon-xs",
+    "12px"
+   ],
+   [
+    "--icon-sm",
+    "16px"
+   ],
+   [
+    "--icon-md",
+    "18px"
+   ],
+   [
+    "--iconwidth-default",
+    "1px"
+   ],
+   [
+    "--panel",
+    "2px"
+   ],
+   [
+    "--padding-x-sm",
+    "1rem"
+   ],
+   [
+    "--padding-x-md",
+    "1.5rem"
+   ],
+   [
+    "--card-padding-x",
+    "1rem"
+   ],
+   [
+    "--card-padding-x-md",
+    "1.5rem"
+   ],
+   [
+    "--datatable-headericon",
+    "16px"
+   ],
+   [
+    "--datatable-rowheight",
+    "28px"
+   ],
+   [
+    "--options-icon",
+    "18px"
+   ],
+   [
+    "--input-sm-height",
+    "28px"
+   ],
+   [
+    "--panel2",
+    "4px"
+   ],
+   [
+    "--xxl",
+    "128px"
+   ],
+   [
+    "--content-width-screen-xl",
+    "1128px"
+   ],
+   [
+    "--font-family-body",
+    "Inter"
+   ],
+   [
+    "--background",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--foreground-contrast",
+    "oklch(.995 calc(0 * .55) calc(157.5 + 180))"
+   ],
+   [
+    "--card",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--popover",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1.5) c h)"
+   ],
+   [
+    "--primary",
+    "oklch(.525 .12 157.5)"
+   ],
+   [
+    "--primary-bright",
+    "oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(.99 .00275 157.5)"
+   ],
+   [
+    "--primary-solid",
+    "oklch(.525 .12 157.5)"
+   ],
+   [
+    "--primary-solid-foreground",
+    "oklch(.99 .00275 157.5)"
+   ],
+   [
+    "--secondary",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--field",
+    "oklch(0 0 0/.015)"
+   ],
+   [
+    "--warning",
+    "oklch(.55 .14 58)"
+   ],
+   [
+    "--destructive",
+    "oklch(.52 .14 clamp(12,calc(25 + (157.5 - 157.5) * .15),42))"
+   ],
+   [
+    "--info",
+    "oklch(.54 .14 clamp(272,calc(288 + (157.5 - 157.5) * .15),302))"
+   ],
+   [
+    "--border-warning",
+    "oklch(from oklch(.55 .14 58) l c h/30%)"
+   ],
+   [
+    "--border-brand-default",
+    "oklch(from hsl(152.9deg 60% 52.9%) l c h/30%)"
+   ],
+   [
+    "--border-primary-bright",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/30%)"
+   ],
+   [
+    "--ring",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/55%)"
+   ],
+   [
+    "--background-default",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-200",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-alternative-default",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-alternative-200",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-75",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-100",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-300",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-overlay-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-button-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-dialog-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1.5) c h)"
+   ],
+   [
+    "--background-dash-sidebar",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-dash-canvas",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--sidebar-background",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--sidebar-primary-foreground",
+    "oklch(.55 .14 58)"
+   ],
+   [
+    "--sidebar-ring",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/55%)"
+   ],
+   [
+    "--color-amber-100",
+    "#fefdfb"
+   ],
+   [
+    "--color-amber-200",
+    "#fff9ed"
+   ],
+   [
+    "--color-amber-300",
+    "#fff4d5"
+   ],
+   [
+    "--color-amber-400",
+    "#ffecbc"
+   ],
+   [
+    "--color-amber-500",
+    "#ffe3a2"
+   ],
+   [
+    "--color-amber-600",
+    "#ffd386"
+   ],
+   [
+    "--color-amber-700",
+    "#f3ba63"
+   ],
+   [
+    "--color-amber-800",
+    "#ee9d2b"
+   ],
+   [
+    "--color-amber-900",
+    "#ffb224"
+   ],
+   [
+    "--color-amber-1000",
+    "#ffa01c"
+   ],
+   [
+    "--color-amber-1100",
+    "#ad5700"
+   ],
+   [
+    "--color-amber-1200",
+    "#4e2009"
+   ],
+   [
+    "--color-blue-100",
+    "#fbfdff"
+   ],
+   [
+    "--color-blue-200",
+    "#f5faff"
+   ],
+   [
+    "--color-blue-300",
+    "#edf6ff"
+   ],
+   [
+    "--color-blue-400",
+    "#e1f0ff"
+   ],
+   [
+    "--color-blue-500",
+    "#cee7fe"
+   ],
+   [
+    "--color-blue-600",
+    "#b7d9f8"
+   ],
+   [
+    "--color-blue-700",
+    "#96c7f2"
+   ],
+   [
+    "--color-blue-800",
+    "#5eb0ef"
+   ],
+   [
+    "--color-blue-900",
+    "#0090ff"
+   ],
+   [
+    "--color-blue-1000",
+    "#0081f1"
+   ],
+   [
+    "--color-blue-1100",
+    "#006adc"
+   ],
+   [
+    "--color-blue-1200",
+    "#00254d"
+   ],
+   [
+    "--color-crimson-100",
+    "#fffcfd"
+   ],
+   [
+    "--color-crimson-200",
+    "#fff7fb"
+   ],
+   [
+    "--color-crimson-300",
+    "#feeff6"
+   ],
+   [
+    "--color-crimson-400",
+    "#fce5f0"
+   ],
+   [
+    "--color-crimson-500",
+    "#f9d8e7"
+   ],
+   [
+    "--color-crimson-600",
+    "#f4c6db"
+   ],
+   [
+    "--color-crimson-700",
+    "#edadc8"
+   ],
+   [
+    "--color-crimson-800",
+    "#e58fb1"
+   ],
+   [
+    "--color-crimson-900",
+    "#e93d82"
+   ],
+   [
+    "--color-crimson-1000",
+    "#e03177"
+   ],
+   [
+    "--color-crimson-1100",
+    "#d31e66"
+   ],
+   [
+    "--color-crimson-1200",
+    "#3d0d1d"
+   ],
+   [
+    "--color-gold-100",
+    "#fdfdfc"
+   ],
+   [
+    "--color-gold-200",
+    "#fbf9f2"
+   ],
+   [
+    "--color-gold-300",
+    "#f5f2e9"
+   ],
+   [
+    "--color-gold-400",
+    "#eeeadd"
+   ],
+   [
+    "--color-gold-500",
+    "#e5dfd0"
+   ],
+   [
+    "--color-gold-600",
+    "#dad1bd"
+   ],
+   [
+    "--color-gold-700",
+    "#cbbda4"
+   ],
+   [
+    "--color-gold-800",
+    "#b8a383"
+   ],
+   [
+    "--color-gold-900",
+    "#978365"
+   ],
+   [
+    "--color-gold-1000",
+    "#8c795d"
+   ],
+   [
+    "--color-gold-1100",
+    "#776750"
+   ],
+   [
+    "--color-gold-1200",
+    "#3b352b"
+   ],
+   [
+    "--color-gray-100",
+    "#fcfcfc"
+   ],
+   [
+    "--color-gray-200",
+    "#f8f8f8"
+   ],
+   [
+    "--color-gray-300",
+    "#f3f3f3"
+   ],
+   [
+    "--color-gray-400",
+    "#ededed"
+   ],
+   [
+    "--color-gray-500",
+    "#e8e8e8"
+   ],
+   [
+    "--color-gray-600",
+    "#e2e2e2"
+   ],
+   [
+    "--color-gray-700",
+    "#dbdbdb"
+   ],
+   [
+    "--color-gray-800",
+    "#c7c7c7"
+   ],
+   [
+    "--color-gray-900",
+    "#8f8f8f"
+   ],
+   [
+    "--color-gray-1000",
+    "#858585"
+   ],
+   [
+    "--color-gray-1100",
+    "#6f6f6f"
+   ],
+   [
+    "--color-gray-1200",
+    "#171717"
+   ],
+   [
+    "--color-green-100",
+    "#fbfefc"
+   ],
+   [
+    "--color-green-200",
+    "#f2fcf5"
+   ],
+   [
+    "--color-green-300",
+    "#e9f9ee"
+   ],
+   [
+    "--color-green-400",
+    "#ddf3e4"
+   ],
+   [
+    "--color-green-500",
+    "#ccebd7"
+   ],
+   [
+    "--color-green-600",
+    "#b4dfc4"
+   ],
+   [
+    "--color-green-700",
+    "#92ceac"
+   ],
+   [
+    "--color-green-800",
+    "#5bb98c"
+   ],
+   [
+    "--color-green-900",
+    "#30a46c"
+   ],
+   [
+    "--color-green-1000",
+    "#299764"
+   ],
+   [
+    "--color-green-1100",
+    "#18794e"
+   ],
+   [
+    "--color-green-1200",
+    "#153226"
+   ],
+   [
+    "--color-indigo-100",
+    "#fdfdfe"
+   ],
+   [
+    "--color-indigo-200",
+    "#f8faff"
+   ],
+   [
+    "--color-indigo-300",
+    "#f0f4ff"
+   ],
+   [
+    "--color-indigo-400",
+    "#e6edfe"
+   ],
+   [
+    "--color-indigo-500",
+    "#d9e2fc"
+   ],
+   [
+    "--color-indigo-600",
+    "#c6d4f9"
+   ],
+   [
+    "--color-indigo-700",
+    "#aec0f5"
+   ],
+   [
+    "--color-indigo-800",
+    "#8da4ef"
+   ],
+   [
+    "--color-indigo-900",
+    "#3e63dd"
+   ],
+   [
+    "--color-indigo-1000",
+    "#3a5ccc"
+   ],
+   [
+    "--color-indigo-1100",
+    "#3451b2"
+   ],
+   [
+    "--color-indigo-1200",
+    "#101d46"
+   ],
+   [
+    "--color-orange-100",
+    "#fefcfb"
+   ],
+   [
+    "--color-orange-200",
+    "#fef8f4"
+   ],
+   [
+    "--color-orange-300",
+    "#fff1e7"
+   ],
+   [
+    "--color-orange-400",
+    "#ffe8d7"
+   ],
+   [
+    "--color-orange-500",
+    "#ffdcc3"
+   ],
+   [
+    "--color-orange-600",
+    "#ffcca7"
+   ],
+   [
+    "--color-orange-700",
+    "#ffb381"
+   ],
+   [
+    "--color-orange-800",
+    "#fa934e"
+   ],
+   [
+    "--color-orange-900",
+    "#f76808"
+   ],
+   [
+    "--color-orange-1000",
+    "#ed5f00"
+   ],
+   [
+    "--color-orange-1100",
+    "#bd4b00"
+   ],
+   [
+    "--color-orange-1200",
+    "#451e11"
+   ],
+   [
+    "--color-pink-100",
+    "#fffcfe"
+   ],
+   [
+    "--color-pink-200",
+    "#fff7fc"
+   ],
+   [
+    "--color-pink-300",
+    "#feeef8"
+   ],
+   [
+    "--color-pink-400",
+    "#fce5f3"
+   ],
+   [
+    "--color-pink-500",
+    "#f9d8ec"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    862
+   ],
+   [
+    "#ffffff@0.60",
+    334
+   ],
+   [
+    "#ffffff@0.65",
+    192
+   ],
+   [
+    "#15593b",
+    117
+   ],
+   [
+    "#ffffff@0.70",
+    80
+   ],
+   [
+    "#525252",
+    78
+   ],
+   [
+    "#6b35dc",
+    51
+   ],
+   [
+    "#b45309",
+    26
+   ],
+   [
+    "#a0a0a0",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#0c0f24",
+    3
+   ],
+   [
+    "#002533",
+    3
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#a9f1ca",
+    0
+   ],
+   [
+    "#8e4ec6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    113
+   ],
+   [
+    "1px #3fcf8e",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    5911
+   ],
+   [
+    "Manrope, \"Manrope Fallback\", system-ui",
+    1383
+   ],
+   [
+    "\"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\"",
+    284
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/450",
+    2278
+   ],
+   [
+    "15px/450",
+    2198
+   ],
+   [
+    "22px/450",
+    882
+   ],
+   [
+    "12px/450",
+    706
+   ],
+   [
+    "14px/500",
+    431
+   ],
+   [
+    "13px/500",
+    328
+   ],
+   [
+    "34px/600",
+    270
+   ],
+   [
+    "16px/450",
+    263
+   ],
+   [
+    "16px/600",
+    81
+   ],
+   [
+    "12px/500",
+    55
+   ],
+   [
+    "15px/600",
+    51
+   ],
+   [
+    "46px/500",
+    35
+   ]
+  ],
+  "radii": [
+   [
+    "10.6667px",
+    70
+   ],
+   [
+    "3.35544e+07px",
+    42
+   ],
+   [
+    "5.33333px",
+    26
+   ],
+   [
+    "21.3333px",
+    16
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "9.29231px",
+    4
+   ],
+   [
+    "8.86154px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px ",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.12) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0p",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    13
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build in a weekendScale to millions",
+    "size": "46px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 216
+   },
+   {
+    "tag": "h2",
+    "text": "Postgres Database",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 475
+   },
+   {
+    "tag": "h2",
+    "text": "Authentication",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 467
+   },
+   {
+    "tag": "h2",
+    "text": "Edge Functions",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 467
+   },
+   {
+    "tag": "h2",
+    "text": "Storage",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 879
+   },
+   {
+    "tag": "h2",
+    "text": "Realtime",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 879
+   },
+   {
+    "tag": "h2",
+    "text": "Vector",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 879
+   },
+   {
+    "tag": "h2",
+    "text": "Data APIs",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 879
+   },
+   {
+    "tag": "h3",
+    "text": "Stay productive and manage your app without leaving the dashboard",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1749
+   },
+   {
+    "tag": "h3",
+    "text": "Use Supabase with React",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 2620
+   },
+   {
+    "tag": "h3",
+    "text": "Kickstart your next project with production ready templates",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3316
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Subscriptions Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3506
+   },
+   {
+    "tag": "h4",
+    "text": "Next.js Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3506
+   },
+   {
+    "tag": "h4",
+    "text": "AI Chatbot",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3915
+   },
+   {
+    "tag": "h4",
+    "text": "LangChain + Next.js Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3915
+   },
+   {
+    "tag": "h4",
+    "text": "Flutter User Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3915
+   },
+   {
+    "tag": "h4",
+    "text": "Expo React Native Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3915
+   },
+   {
+    "tag": "h3",
+    "text": "How industry leaders are building with Supabase",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4213
+   },
+   {
+    "tag": "h3",
+    "text": "Join the community",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 5009
+   },
+   {
+    "tag": "h2",
+    "text": "Open source from day one",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 5934
+   },
+   {
+    "tag": "h2",
+    "text": "Build in a weekend, scale to millions",
+    "size": "34px",
+    "weight": "600",
+    "lh": "40.8px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 6339
+   },
+   {
+    "tag": "h2",
+    "text": "Footer",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 6585
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start your project with a Postgres database. Add Authentication, Data ",
+    "size": "16px",
+    "weight": "450",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 260
+   },
+   {
+    "tag": "p",
+    "text": "Every project is a full Postgres database, the world's most trusted re",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 515
+   },
+   {
+    "tag": "p",
+    "text": "Add user sign ups and logins, securing your data with Row Level Securi",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 507
+   },
+   {
+    "tag": "p",
+    "text": "Easily write custom code without deploying or scaling servers.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 507
+   },
+   {
+    "tag": "p",
+    "text": "Store, organize, and serve large files, from videos to images.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 919
+   },
+   {
+    "tag": "p",
+    "text": "Build multiplayer experiences with real-time data synchronization.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 919
+   },
+   {
+    "tag": "p",
+    "text": "Integrate your favorite ML-models to store, index and search vector em",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 919
+   },
+   {
+    "tag": "p",
+    "text": "Use one or all. Best of breed products. Integrated as a platform.",
+    "size": "22px",
+    "weight": "450",
+    "lh": "29.3333px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1266
+   }
+  ],
+  "btns": [
+   {
+    "text": "116.2K",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 26,
+    "size": "12px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 15
+   },
+   {
+    "text": "Table Editor",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 32px",
+    "h": 38,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1857
+   },
+   {
+    "text": "SQL Editor",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 32px",
+    "h": 38,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1857
+   },
+   {
+    "text": "RLS Policies",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 32px",
+    "h": 38,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1857
+   },
+   {
+    "text": "Read docs for React",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "450",
+    "shadow": null,
+    "y": 3076
+   }
+  ]
+ },
+ "darkBodyBg": "oklch(0.19 0.0025 157.5)",
+ "mobile": {
+  "title": "Supabase | The Postgres Development Platform",
+  "lang": "en",
+  "pageHeight": 9883,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--colors-gray-dark-alpha-100",
+    "#0000"
+   ],
+   [
+    "--colors-gray-dark-alpha-200",
+    "#ffffff08"
+   ],
+   [
+    "--colors-gray-dark-alpha-300",
+    "#ffffff0f"
+   ],
+   [
+    "--colors-gray-dark-alpha-400",
+    "#ffffff14"
+   ],
+   [
+    "--colors-gray-dark-alpha-500",
+    "#ffffff1a"
+   ],
+   [
+    "--colors-gray-dark-alpha-600",
+    "#ffffff21"
+   ],
+   [
+    "--colors-gray-dark-alpha-700",
+    "#ffffff2b"
+   ],
+   [
+    "--colors-gray-dark-alpha-800",
+    "#ffffff40"
+   ],
+   [
+    "--colors-gray-dark-alpha-900",
+    "#ffffff63"
+   ],
+   [
+    "--colors-gray-dark-alpha-1000",
+    "#ffffff73"
+   ],
+   [
+    "--colors-gray-dark-alpha-1100",
+    "#ffffff96"
+   ],
+   [
+    "--colors-gray-dark-alpha-1200",
+    "#ffffffeb"
+   ],
+   [
+    "--colors-gray-light-alpha-100",
+    "#00000003"
+   ],
+   [
+    "--colors-gray-light-alpha-200",
+    "#00000008"
+   ],
+   [
+    "--colors-gray-light-alpha-300",
+    "#0000000d"
+   ],
+   [
+    "--colors-gray-light-alpha-400",
+    "#00000012"
+   ],
+   [
+    "--colors-gray-light-alpha-500",
+    "#00000017"
+   ],
+   [
+    "--colors-gray-light-alpha-600",
+    "#0000001c"
+   ],
+   [
+    "--colors-gray-light-alpha-700",
+    "#00000024"
+   ],
+   [
+    "--colors-gray-light-alpha-800",
+    "#00000038"
+   ],
+   [
+    "--colors-gray-light-alpha-900",
+    "#00000070"
+   ],
+   [
+    "--colors-gray-light-alpha-1000",
+    "#0000007a"
+   ],
+   [
+    "--colors-gray-light-alpha-1100",
+    "#0000008f"
+   ],
+   [
+    "--colors-gray-light-alpha-1200",
+    "#000000e8"
+   ],
+   [
+    "--colors-slate-dark-alpha-100",
+    "#0000"
+   ],
+   [
+    "--colors-slate-dark-alpha-200",
+    "#d5feff08"
+   ],
+   [
+    "--colors-slate-dark-alpha-300",
+    "#d6fbfc0f"
+   ],
+   [
+    "--colors-slate-dark-alpha-400",
+    "#e2f0fd14"
+   ],
+   [
+    "--colors-slate-dark-alpha-500",
+    "#dff3fd1c"
+   ],
+   [
+    "--colors-slate-dark-alpha-600",
+    "#dfeffe24"
+   ],
+   [
+    "--colors-slate-dark-alpha-700",
+    "#e0f3ff2e"
+   ],
+   [
+    "--colors-slate-dark-alpha-800",
+    "#e5f2fe42"
+   ],
+   [
+    "--colors-slate-dark-alpha-900",
+    "#e1f1ff69"
+   ],
+   [
+    "--colors-slate-dark-alpha-1000",
+    "#e7f3ff78"
+   ],
+   [
+    "--colors-slate-dark-alpha-1100",
+    "#eff7ff9e"
+   ],
+   [
+    "--colors-slate-dark-alpha-1200",
+    "#fdfeffed"
+   ],
+   [
+    "--colors-slate-light-alpha-100",
+    "#05448205"
+   ],
+   [
+    "--colors-slate-light-alpha-200",
+    "#05294d08"
+   ],
+   [
+    "--colors-slate-light-alpha-300",
+    "#0025490d"
+   ],
+   [
+    "--colors-slate-light-alpha-400",
+    "#021c3714"
+   ],
+   [
+    "--colors-slate-light-alpha-500",
+    "#0217351a"
+   ],
+   [
+    "--colors-slate-light-alpha-600",
+    "#01213921"
+   ],
+   [
+    "--colors-slate-light-alpha-700",
+    "#001a3329"
+   ],
+   [
+    "--colors-slate-light-alpha-800",
+    "#011e323d"
+   ],
+   [
+    "--colors-slate-light-alpha-900",
+    "#00111e78"
+   ],
+   [
+    "--colors-slate-light-alpha-1000",
+    "#00101b82"
+   ],
+   [
+    "--colors-slate-light-alpha-1100",
+    "#000e1896"
+   ],
+   [
+    "--colors-slate-light-alpha-1200",
+    "#00080ced"
+   ],
+   [
+    "--spacing-scale",
+    "2px"
+   ],
+   [
+    "--spacing-xs",
+    "4px"
+   ],
+   [
+    "--spacing-sm",
+    "8px"
+   ],
+   [
+    "--spacing-md",
+    "16px"
+   ],
+   [
+    "--spacing-lg",
+    "32px"
+   ],
+   [
+    "--spacing-xl",
+    "64px"
+   ],
+   [
+    "--sizing-scale",
+    "1.5px"
+   ],
+   [
+    "--sizing-xs",
+    "4px"
+   ],
+   [
+    "--sizing-sm",
+    "6px"
+   ],
+   [
+    "--sizing-md",
+    "9px"
+   ],
+   [
+    "--sizing-lg",
+    "13.5px"
+   ],
+   [
+    "--sizing-xl",
+    "20.25px"
+   ],
+   [
+    "--borderradius-sm",
+    "4px"
+   ],
+   [
+    "--borderradius-lg",
+    "8px"
+   ],
+   [
+    "--borderradius-xl",
+    "16px"
+   ],
+   [
+    "--borderradius-xs",
+    "2px"
+   ],
+   [
+    "--borderradius-tableheader",
+    "4px"
+   ],
+   [
+    "--borderwidth-xs",
+    "1px"
+   ],
+   [
+    "--borderwidth-sm",
+    "2px"
+   ],
+   [
+    "--borderwidth-md",
+    "4px"
+   ],
+   [
+    "--borderwidth-lg",
+    "8px"
+   ],
+   [
+    "--icon-xs",
+    "12px"
+   ],
+   [
+    "--icon-sm",
+    "16px"
+   ],
+   [
+    "--icon-md",
+    "18px"
+   ],
+   [
+    "--iconwidth-default",
+    "1px"
+   ],
+   [
+    "--panel",
+    "2px"
+   ],
+   [
+    "--padding-x-sm",
+    "1rem"
+   ],
+   [
+    "--padding-x-md",
+    "1.5rem"
+   ],
+   [
+    "--card-padding-x",
+    "1rem"
+   ],
+   [
+    "--card-padding-x-md",
+    "1.5rem"
+   ],
+   [
+    "--datatable-headericon",
+    "16px"
+   ],
+   [
+    "--datatable-rowheight",
+    "28px"
+   ],
+   [
+    "--options-icon",
+    "18px"
+   ],
+   [
+    "--input-sm-height",
+    "28px"
+   ],
+   [
+    "--panel2",
+    "4px"
+   ],
+   [
+    "--xxl",
+    "128px"
+   ],
+   [
+    "--content-width-screen-xl",
+    "1128px"
+   ],
+   [
+    "--font-family-body",
+    "Inter"
+   ],
+   [
+    "--background",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--foreground-contrast",
+    "oklch(.995 calc(0 * .55) calc(157.5 + 180))"
+   ],
+   [
+    "--card",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--popover",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1.5) c h)"
+   ],
+   [
+    "--primary",
+    "oklch(.525 .12 157.5)"
+   ],
+   [
+    "--primary-bright",
+    "oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(.99 .00275 157.5)"
+   ],
+   [
+    "--primary-solid",
+    "oklch(.525 .12 157.5)"
+   ],
+   [
+    "--primary-solid-foreground",
+    "oklch(.99 .00275 157.5)"
+   ],
+   [
+    "--secondary",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--field",
+    "oklch(0 0 0/.015)"
+   ],
+   [
+    "--warning",
+    "oklch(.55 .14 58)"
+   ],
+   [
+    "--destructive",
+    "oklch(.52 .14 clamp(12,calc(25 + (157.5 - 157.5) * .15),42))"
+   ],
+   [
+    "--info",
+    "oklch(.54 .14 clamp(272,calc(288 + (157.5 - 157.5) * .15),302))"
+   ],
+   [
+    "--border-warning",
+    "oklch(from oklch(.55 .14 58) l c h/30%)"
+   ],
+   [
+    "--border-brand-default",
+    "oklch(from hsl(152.9deg 60% 52.9%) l c h/30%)"
+   ],
+   [
+    "--border-primary-bright",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/30%)"
+   ],
+   [
+    "--ring",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/55%)"
+   ],
+   [
+    "--background-default",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-200",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-alternative-default",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-alternative-200",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-75",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-100",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1) c h)"
+   ],
+   [
+    "--background-surface-300",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-overlay-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-button-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 2) c h)"
+   ],
+   [
+    "--background-dialog-default",
+    "oklch(from oklch(.995 calc(0 * .5) calc(157.5 + 180)) calc(l + .024 * 1.5) c h)"
+   ],
+   [
+    "--background-dash-sidebar",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--background-dash-canvas",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--sidebar-background",
+    "oklch(.995 calc(0 * .5) calc(157.5 + 180))"
+   ],
+   [
+    "--sidebar-primary-foreground",
+    "oklch(.55 .14 58)"
+   ],
+   [
+    "--sidebar-ring",
+    "oklch(from oklch(from oklch(.525 .12 157.5) max(l,.7) max(c,.15) h) l c h/55%)"
+   ],
+   [
+    "--color-amber-100",
+    "#fefdfb"
+   ],
+   [
+    "--color-amber-200",
+    "#fff9ed"
+   ],
+   [
+    "--color-amber-300",
+    "#fff4d5"
+   ],
+   [
+    "--color-amber-400",
+    "#ffecbc"
+   ],
+   [
+    "--color-amber-500",
+    "#ffe3a2"
+   ],
+   [
+    "--color-amber-600",
+    "#ffd386"
+   ],
+   [
+    "--color-amber-700",
+    "#f3ba63"
+   ],
+   [
+    "--color-amber-800",
+    "#ee9d2b"
+   ],
+   [
+    "--color-amber-900",
+    "#ffb224"
+   ],
+   [
+    "--color-amber-1000",
+    "#ffa01c"
+   ],
+   [
+    "--color-amber-1100",
+    "#ad5700"
+   ],
+   [
+    "--color-amber-1200",
+    "#4e2009"
+   ],
+   [
+    "--color-blue-100",
+    "#fbfdff"
+   ],
+   [
+    "--color-blue-200",
+    "#f5faff"
+   ],
+   [
+    "--color-blue-300",
+    "#edf6ff"
+   ],
+   [
+    "--color-blue-400",
+    "#e1f0ff"
+   ],
+   [
+    "--color-blue-500",
+    "#cee7fe"
+   ],
+   [
+    "--color-blue-600",
+    "#b7d9f8"
+   ],
+   [
+    "--color-blue-700",
+    "#96c7f2"
+   ],
+   [
+    "--color-blue-800",
+    "#5eb0ef"
+   ],
+   [
+    "--color-blue-900",
+    "#0090ff"
+   ],
+   [
+    "--color-blue-1000",
+    "#0081f1"
+   ],
+   [
+    "--color-blue-1100",
+    "#006adc"
+   ],
+   [
+    "--color-blue-1200",
+    "#00254d"
+   ],
+   [
+    "--color-crimson-100",
+    "#fffcfd"
+   ],
+   [
+    "--color-crimson-200",
+    "#fff7fb"
+   ],
+   [
+    "--color-crimson-300",
+    "#feeff6"
+   ],
+   [
+    "--color-crimson-400",
+    "#fce5f0"
+   ],
+   [
+    "--color-crimson-500",
+    "#f9d8e7"
+   ],
+   [
+    "--color-crimson-600",
+    "#f4c6db"
+   ],
+   [
+    "--color-crimson-700",
+    "#edadc8"
+   ],
+   [
+    "--color-crimson-800",
+    "#e58fb1"
+   ],
+   [
+    "--color-crimson-900",
+    "#e93d82"
+   ],
+   [
+    "--color-crimson-1000",
+    "#e03177"
+   ],
+   [
+    "--color-crimson-1100",
+    "#d31e66"
+   ],
+   [
+    "--color-crimson-1200",
+    "#3d0d1d"
+   ],
+   [
+    "--color-gold-100",
+    "#fdfdfc"
+   ],
+   [
+    "--color-gold-200",
+    "#fbf9f2"
+   ],
+   [
+    "--color-gold-300",
+    "#f5f2e9"
+   ],
+   [
+    "--color-gold-400",
+    "#eeeadd"
+   ],
+   [
+    "--color-gold-500",
+    "#e5dfd0"
+   ],
+   [
+    "--color-gold-600",
+    "#dad1bd"
+   ],
+   [
+    "--color-gold-700",
+    "#cbbda4"
+   ],
+   [
+    "--color-gold-800",
+    "#b8a383"
+   ],
+   [
+    "--color-gold-900",
+    "#978365"
+   ],
+   [
+    "--color-gold-1000",
+    "#8c795d"
+   ],
+   [
+    "--color-gold-1100",
+    "#776750"
+   ],
+   [
+    "--color-gold-1200",
+    "#3b352b"
+   ],
+   [
+    "--color-gray-100",
+    "#fcfcfc"
+   ],
+   [
+    "--color-gray-200",
+    "#f8f8f8"
+   ],
+   [
+    "--color-gray-300",
+    "#f3f3f3"
+   ],
+   [
+    "--color-gray-400",
+    "#ededed"
+   ],
+   [
+    "--color-gray-500",
+    "#e8e8e8"
+   ],
+   [
+    "--color-gray-600",
+    "#e2e2e2"
+   ],
+   [
+    "--color-gray-700",
+    "#dbdbdb"
+   ],
+   [
+    "--color-gray-800",
+    "#c7c7c7"
+   ],
+   [
+    "--color-gray-900",
+    "#8f8f8f"
+   ],
+   [
+    "--color-gray-1000",
+    "#858585"
+   ],
+   [
+    "--color-gray-1100",
+    "#6f6f6f"
+   ],
+   [
+    "--color-gray-1200",
+    "#171717"
+   ],
+   [
+    "--color-green-100",
+    "#fbfefc"
+   ],
+   [
+    "--color-green-200",
+    "#f2fcf5"
+   ],
+   [
+    "--color-green-300",
+    "#e9f9ee"
+   ],
+   [
+    "--color-green-400",
+    "#ddf3e4"
+   ],
+   [
+    "--color-green-500",
+    "#ccebd7"
+   ],
+   [
+    "--color-green-600",
+    "#b4dfc4"
+   ],
+   [
+    "--color-green-700",
+    "#92ceac"
+   ],
+   [
+    "--color-green-800",
+    "#5bb98c"
+   ],
+   [
+    "--color-green-900",
+    "#30a46c"
+   ],
+   [
+    "--color-green-1000",
+    "#299764"
+   ],
+   [
+    "--color-green-1100",
+    "#18794e"
+   ],
+   [
+    "--color-green-1200",
+    "#153226"
+   ],
+   [
+    "--color-indigo-100",
+    "#fdfdfe"
+   ],
+   [
+    "--color-indigo-200",
+    "#f8faff"
+   ],
+   [
+    "--color-indigo-300",
+    "#f0f4ff"
+   ],
+   [
+    "--color-indigo-400",
+    "#e6edfe"
+   ],
+   [
+    "--color-indigo-500",
+    "#d9e2fc"
+   ],
+   [
+    "--color-indigo-600",
+    "#c6d4f9"
+   ],
+   [
+    "--color-indigo-700",
+    "#aec0f5"
+   ],
+   [
+    "--color-indigo-800",
+    "#8da4ef"
+   ],
+   [
+    "--color-indigo-900",
+    "#3e63dd"
+   ],
+   [
+    "--color-indigo-1000",
+    "#3a5ccc"
+   ],
+   [
+    "--color-indigo-1100",
+    "#3451b2"
+   ],
+   [
+    "--color-indigo-1200",
+    "#101d46"
+   ],
+   [
+    "--color-orange-100",
+    "#fefcfb"
+   ],
+   [
+    "--color-orange-200",
+    "#fef8f4"
+   ],
+   [
+    "--color-orange-300",
+    "#fff1e7"
+   ],
+   [
+    "--color-orange-400",
+    "#ffe8d7"
+   ],
+   [
+    "--color-orange-500",
+    "#ffdcc3"
+   ],
+   [
+    "--color-orange-600",
+    "#ffcca7"
+   ],
+   [
+    "--color-orange-700",
+    "#ffb381"
+   ],
+   [
+    "--color-orange-800",
+    "#fa934e"
+   ],
+   [
+    "--color-orange-900",
+    "#f76808"
+   ],
+   [
+    "--color-orange-1000",
+    "#ed5f00"
+   ],
+   [
+    "--color-orange-1100",
+    "#bd4b00"
+   ],
+   [
+    "--color-orange-1200",
+    "#451e11"
+   ],
+   [
+    "--color-pink-100",
+    "#fffcfe"
+   ],
+   [
+    "--color-pink-200",
+    "#fff7fc"
+   ],
+   [
+    "--color-pink-300",
+    "#feeef8"
+   ],
+   [
+    "--color-pink-400",
+    "#fce5f3"
+   ],
+   [
+    "--color-pink-500",
+    "#f9d8ec"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    154
+   ],
+   [
+    "#15593b",
+    117
+   ],
+   [
+    "#525252",
+    78
+   ],
+   [
+    "#ffffff@0.60",
+    72
+   ],
+   [
+    "#6b35dc",
+    51
+   ],
+   [
+    "#ffffff@0.65",
+    37
+   ],
+   [
+    "#b45309",
+    26
+   ],
+   [
+    "#ffffff@0.70",
+    16
+   ],
+   [
+    "#a0a0a0",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#0c0f24",
+    6
+   ],
+   [
+    "#002533",
+    6
+   ],
+   [
+    "#000000",
+    6
+   ],
+   [
+    "#8e4ec6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    50
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    5210
+   ],
+   [
+    "Manrope, \"Manrope Fallback\", system-ui",
+    712
+   ],
+   [
+    "\"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\"",
+    284
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/450",
+    2198
+   ],
+   [
+    "14px/450",
+    2184
+   ],
+   [
+    "14px/500",
+    394
+   ],
+   [
+    "13px/500",
+    284
+   ],
+   [
+    "16px/450",
+    263
+   ],
+   [
+    "18px/450",
+    211
+   ],
+   [
+    "22px/600",
+    210
+   ],
+   [
+    "12px/450",
+    202
+   ],
+   [
+    "16px/600",
+    81
+   ],
+   [
+    "15px/600",
+    51
+   ],
+   [
+    "25.6px/600",
+    36
+   ],
+   [
+    "34px/500",
+    35
+   ],
+   [
+    "12px/500",
+    33
+   ],
+   [
+    "34px/600",
+    24
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    35
+   ],
+   [
+    "5.33333px",
+    26
+   ],
+   [
+    "10.6667px",
+    22
+   ],
+   [
+    "21.3333px",
+    16
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "9.66667px",
+    7
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "9.29231px",
+    4
+   ],
+   [
+    "8.86154px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px ",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0p",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    13
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 57,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "1px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build in a weekendScale to millions",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h2",
+    "text": "Postgres Database",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 404
+   },
+   {
+    "tag": "h2",
+    "text": "Authentication",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 526
+   },
+   {
+    "tag": "h2",
+    "text": "Edge Functions",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 648
+   },
+   {
+    "tag": "h2",
+    "text": "Storage",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 770
+   },
+   {
+    "tag": "h2",
+    "text": "Realtime",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 892
+   },
+   {
+    "tag": "h2",
+    "text": "Vector",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1014
+   },
+   {
+    "tag": "h2",
+    "text": "Data APIs",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1136
+   },
+   {
+    "tag": "h3",
+    "text": "Stay productive and manage your app without leaving the dashboard",
+    "size": "22px",
+    "weight": "600",
+    "lh": "29.3333px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1878
+   },
+   {
+    "tag": "h3",
+    "text": "Use Supabase with React",
+    "size": "22px",
+    "weight": "600",
+    "lh": "29.3333px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 2305
+   },
+   {
+    "tag": "h3",
+    "text": "Kickstart your next project with production ready templates",
+    "size": "22px",
+    "weight": "600",
+    "lh": "29.3333px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3023
+   },
+   {
+    "tag": "h4",
+    "text": "Stripe Subscriptions Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3262
+   },
+   {
+    "tag": "h4",
+    "text": "Next.js Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 3668
+   },
+   {
+    "tag": "h4",
+    "text": "AI Chatbot",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4097
+   },
+   {
+    "tag": "h4",
+    "text": "LangChain + Next.js Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4287
+   },
+   {
+    "tag": "h4",
+    "text": "Flutter User Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4477
+   },
+   {
+    "tag": "h4",
+    "text": "Expo React Native Starter",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4667
+   },
+   {
+    "tag": "h3",
+    "text": "How industry leaders are building with Supabase",
+    "size": "22px",
+    "weight": "600",
+    "lh": "29.3333px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 4965
+   },
+   {
+    "tag": "h3",
+    "text": "Join the community",
+    "size": "22px",
+    "weight": "600",
+    "lh": "29.3333px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 5938
+   },
+   {
+    "tag": "h2",
+    "text": "Open source from day one",
+    "size": "34px",
+    "weight": "600",
+    "lh": "37.7778px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 6878
+   },
+   {
+    "tag": "h2",
+    "text": "Build in a weekend, scale to millions",
+    "size": "25.6px",
+    "weight": "600",
+    "lh": "30.72px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 7569
+   },
+   {
+    "tag": "h2",
+    "text": "Footer",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, \"Manrope Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 7836
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start your project with a Postgres database. Add Authentication, Data ",
+    "size": "16px",
+    "weight": "450",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 197
+   },
+   {
+    "tag": "p",
+    "text": "Every project is a full Postgres database, the world's most trusted re",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 436
+   },
+   {
+    "tag": "p",
+    "text": "Add user sign ups and logins, securing your data with Row Level Securi",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 558
+   },
+   {
+    "tag": "p",
+    "text": "Easily write custom code without deploying or scaling servers.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 680
+   },
+   {
+    "tag": "p",
+    "text": "Store, organize, and serve large files, from videos to images.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 802
+   },
+   {
+    "tag": "p",
+    "text": "Build multiplayer experiences with real-time data synchronization.",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 924
+   },
+   {
+    "tag": "p",
+    "text": "Integrate your favorite ML-models to store, index and search vector em",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1046
+   },
+   {
+    "tag": "p",
+    "text": "Use one or all. Best of breed products. Integrated as a platform.",
+    "size": "18px",
+    "weight": "450",
+    "lh": "25.2px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": null,
+    "transform": "none",
+    "y": 1221
+   }
+  ],
+  "btns": [
+   {
+    "text": "Table Editor",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1998
+   },
+   {
+    "text": "SQL Editor",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1998
+   },
+   {
+    "text": "RLS Policies",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 34,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1998
+   },
+   {
+    "text": "Read docs for React",
+    "bg": null,
+    "color": null,
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2815
+   }
+  ]
+ }
+}

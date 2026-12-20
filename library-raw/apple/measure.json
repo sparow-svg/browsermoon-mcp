@@ -1,0 +1,2429 @@
+{
+ "url": "https://www.apple.com",
+ "slug": "apple",
+ "measuredAt": "2026-12-20T17:00:31.127Z",
+ "desktop": {
+  "title": "Apple",
+  "lang": "en-US",
+  "pageHeight": 5885,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--r-globalnav-background-opened",
+    "#fafafc"
+   ],
+   [
+    "--r-globalnav-background-opened-dark",
+    "#161617"
+   ],
+   [
+    "--sk-focus-color",
+    "#0071e3"
+   ],
+   [
+    "--sk-focus-color-alt",
+    "rgb(0, 0, 0)"
+   ],
+   [
+    "--sk-focus-offset",
+    "1px"
+   ],
+   [
+    "--sk-focus-offset-container",
+    "3px"
+   ],
+   [
+    "--r-globalnav-height",
+    "44px"
+   ],
+   [
+    "--r-globalmessage-segment-height",
+    "0px"
+   ],
+   [
+    "--r-globalnav-segmentbar-height",
+    "0px"
+   ],
+   [
+    "--r-localnav-height",
+    "calc(52px * 1)"
+   ],
+   [
+    "--r-localnav-stacked-height",
+    "calc(66px * 1)"
+   ],
+   [
+    "--r-localnav-gn-height",
+    "44px"
+   ],
+   [
+    "--r-localnav-viewport-large-min-width",
+    "1024px"
+   ],
+   [
+    "--r-localnav-viewport-large-query",
+    "min-width(1024px)"
+   ],
+   [
+    "--r-localnav-viewport-medium-min-width",
+    "834px"
+   ],
+   [
+    "--r-localnav-viewport-medium-max-width",
+    "1023px"
+   ],
+   [
+    "--r-localnav-viewport-medium-query",
+    "min-width(834px)"
+   ],
+   [
+    "--r-localnav-viewport-small-min-width",
+    "320px"
+   ],
+   [
+    "--r-localnav-viewport-small-max-width",
+    "833px"
+   ],
+   [
+    "--r-localnav-viewport-small-query",
+    "min-width(320px)"
+   ],
+   [
+    "--sk-body-text-color",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-headline-text-color",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-body-background-color",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--sk-body-font-stack",
+    "text"
+   ],
+   [
+    "--sk-default-stacked-margin",
+    "0.4em"
+   ],
+   [
+    "--sk-paragraph-plus-element-margin",
+    "0.8em"
+   ],
+   [
+    "--sk-headline-plus-first-element-margin",
+    "0.8em"
+   ],
+   [
+    "--sk-headline-plus-headline-margin",
+    "0.4em"
+   ],
+   [
+    "--sk-paragraph-plus-headline-margin",
+    "1.6em"
+   ],
+   [
+    "--sk-body-link-color",
+    "rgb(0, 102, 204)"
+   ],
+   [
+    "--sk-footnote-font-size",
+    "0.6em"
+   ],
+   [
+    "--sk-footnote-offset-top",
+    "-0.5em"
+   ],
+   [
+    "--sk-glyph",
+    "rgb(0, 0, 0)"
+   ],
+   [
+    "--sk-glyph-gray",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-glyph-gray-alpha",
+    "rgba(0, 0, 0, 0.88)"
+   ],
+   [
+    "--sk-glyph-gray-secondary",
+    "rgb(110, 110, 115)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alpha",
+    "rgba(0, 0, 0, 0.56)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alt",
+    "rgb(66, 66, 69)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alt-alpha",
+    "rgba(0, 0, 0, 0.72)"
+   ],
+   [
+    "--sk-glyph-gray-tertiary",
+    "rgb(134, 134, 139)"
+   ],
+   [
+    "--sk-glyph-gray-tertiary-alpha",
+    "rgba(0, 0, 0, 0.48)"
+   ],
+   [
+    "--sk-glyph-blue",
+    "rgb(0, 102, 204)"
+   ],
+   [
+    "--sk-glyph-orange",
+    "rgb(182, 68, 0)"
+   ],
+   [
+    "--sk-glyph-green",
+    "rgb(0, 128, 9)"
+   ],
+   [
+    "--sk-glyph-red",
+    "rgb(227, 0, 0)"
+   ],
+   [
+    "--sk-fill",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--sk-fill-secondary",
+    "rgb(250, 250, 252)"
+   ],
+   [
+    "--sk-fill-tertiary",
+    "rgb(245, 245, 247)"
+   ],
+   [
+    "--sk-fill-gray",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-fill-gray-alpha",
+    "rgba(0, 0, 0, 0.88)"
+   ],
+   [
+    "--sk-fill-gray-secondary",
+    "rgb(134, 134, 139)"
+   ],
+   [
+    "--sk-fill-gray-secondary-alpha",
+    "rgba(0, 0, 0, 0.48)"
+   ],
+   [
+    "--sk-fill-gray-tertiary",
+    "rgb(210, 210, 215)"
+   ],
+   [
+    "--sk-fill-gray-tertiary-alpha",
+    "rgba(0, 0, 0, 0.16)"
+   ],
+   [
+    "--sk-fill-gray-quaternary",
+    "rgb(232, 232, 237)"
+   ],
+   [
+    "--sk-fill-gray-quaternary-alpha",
+    "rgba(0, 0, 0, 0.08)"
+   ],
+   [
+    "--sk-fill-blue",
+    "rgb(0, 113, 227)"
+   ],
+   [
+    "--sk-fill-orange",
+    "rgb(245, 99, 0)"
+   ],
+   [
+    "--sk-fill-orange-secondary",
+    "rgb(255, 249, 244)"
+   ],
+   [
+    "--sk-fill-green",
+    "rgb(3, 161, 14)"
+   ],
+   [
+    "--sk-fill-green-secondary",
+    "rgb(245, 255, 246)"
+   ],
+   [
+    "--sk-fill-red",
+    "rgb(227, 0, 0)"
+   ],
+   [
+    "--sk-fill-red-secondary",
+    "rgb(255, 242, 244)"
+   ],
+   [
+    "--sk-fill-yellow",
+    "rgb(255, 224, 69)"
+   ],
+   [
+    "--sk-fill-yellow-secondary",
+    "rgb(255, 254, 242)"
+   ],
+   [
+    "--sk-productred",
+    "rgb(175, 30, 45)"
+   ],
+   [
+    "--sk-enviro-green",
+    "rgb(0, 217, 89)"
+   ],
+   [
+    "--sk-enviro-neutral",
+    "rgb(232, 232, 237)"
+   ],
+   [
+    "--sk-footnote-reduced-font-size",
+    ".45em"
+   ],
+   [
+    "--sk-footnote-reduced-offset-top",
+    "-.86em"
+   ],
+   [
+    "--globalnav-height",
+    "44px"
+   ],
+   [
+    "--globalnav-collective-height",
+    "44px"
+   ],
+   [
+    "--hero-content-height",
+    "692px"
+   ],
+   [
+    "--promo-content-height",
+    "580px"
+   ],
+   [
+    "--media-gallery-section-padding-bottom",
+    "12px"
+   ],
+   [
+    "--media-gallery-tile-gap",
+    "13px"
+   ],
+   [
+    "--media-gallery-dotnav-gap",
+    "12px"
+   ],
+   [
+    "--media-gallery-dotnav-iconcontrol-margin-right",
+    "calc(12px + 0px)"
+   ],
+   [
+    "--media-gallery-genre-m-dot-padding",
+    "0.25em"
+   ],
+   [
+    "--media-gallery-longnote-position-left",
+    "18px"
+   ],
+   [
+    "--media-gallery-tile-width",
+    "930px"
+   ],
+   [
+    "--media-gallery-tile-height",
+    "523px"
+   ],
+   [
+    "--fam-gallery-tile-height",
+    "234px"
+   ],
+   [
+    "--media-gallery-headline-margin-bottom",
+    "26px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-left",
+    "48px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-bottom",
+    "40px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-right",
+    "48px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000@0.56",
+    2807
+   ],
+   [
+    "#000000@0.72",
+    988
+   ],
+   [
+    "#f5f5f7",
+    685
+   ],
+   [
+    "#1d1d1f",
+    663
+   ],
+   [
+    "#000000",
+    193
+   ],
+   [
+    "#2997ff",
+    186
+   ],
+   [
+    "#000000@0.88",
+    167
+   ],
+   [
+    "#0066cc",
+    133
+   ],
+   [
+    "#ffffff",
+    90
+   ],
+   [
+    "#000000@0.80",
+    76
+   ],
+   [
+    "#000000@0.48",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#f5f5f7",
+    935
+   ],
+   [
+    "#000000",
+    680
+   ],
+   [
+    "#f4f8fb",
+    12
+   ],
+   [
+    "#0c0d02",
+    12
+   ],
+   [
+    "#9fc6f4",
+    12
+   ],
+   [
+    "#7b81ef",
+    12
+   ],
+   [
+    "#1f0f0f",
+    12
+   ],
+   [
+    "#272e45",
+    12
+   ],
+   [
+    "#a5b8c3",
+    12
+   ],
+   [
+    "#7424b5",
+    12
+   ],
+   [
+    "#ffffff@0.80",
+    7
+   ],
+   [
+    "#0071e3",
+    5
+   ],
+   [
+    "#d2d2d7@0.64",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    27
+   ],
+   [
+    "1px #0066cc",
+    6
+   ],
+   [
+    "1px #2997ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"SF Pro Text\", \"Myriad Set Pro\", \"SF Pro Icons\"",
+    4009
+   ],
+   [
+    "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\"",
+    995
+   ],
+   [
+    "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\"",
+    986
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    3947
+   ],
+   [
+    "21px/400",
+    607
+   ],
+   [
+    "17px/400",
+    556
+   ],
+   [
+    "14px/600",
+    187
+   ],
+   [
+    "14px/400",
+    162
+   ],
+   [
+    "28px/400",
+    150
+   ],
+   [
+    "12px/600",
+    133
+   ],
+   [
+    "40px/600",
+    101
+   ],
+   [
+    "56px/600",
+    72
+   ],
+   [
+    "21px/700",
+    65
+   ],
+   [
+    "34px/600",
+    5
+   ],
+   [
+    "17px/600",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "980px",
+    34
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "999px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.22) 3px 5px 30px 0px",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1024px",
+    1
+   ],
+   [
+    "2560px",
+    1
+   ],
+   [
+    "980px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "17px/11px",
+   "37px/11px"
+  ],
+  "nav": {
+   "h": 44,
+   "pos": "fixed",
+   "bg": "#ffffff@0.80",
+   "blur": "saturate(1.8) blur(20px)",
+   "border": "0px #1d1d1f"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Apple",
+    "size": "34px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "-0.374px",
+    "family": "\"SF Pro Text\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h2",
+    "text": "Last-minute gifts they’ll love.",
+    "size": "56px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-0.28px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 454
+   },
+   {
+    "tag": "h2",
+    "text": "iPhone",
+    "size": "56px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-0.28px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 804
+   },
+   {
+    "tag": "h2",
+    "text": "AirPods Pro 3",
+    "size": "56px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-0.28px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 1508
+   },
+   {
+    "tag": "h3",
+    "text": "iPad",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 2209
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Watch Series 12",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 2213
+   },
+   {
+    "tag": "h3",
+    "text": "Apple HomeView",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 2805
+   },
+   {
+    "tag": "h3",
+    "text": "MacBook Neo",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 2801
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Upgrade",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 3397
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Card",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 3397
+   },
+   {
+    "tag": "h2",
+    "text": "Endless entertainment.",
+    "size": "56px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "-0.28px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3985
+   },
+   {
+    "tag": "h2",
+    "text": "Apple Footer",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 4889
+   },
+   {
+    "tag": "h3",
+    "text": "Shop and Learn Shop and Learn",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5319
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Wallet Apple Wallet",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5640
+   },
+   {
+    "tag": "h3",
+    "text": "Account Account",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5319
+   },
+   {
+    "tag": "h3",
+    "text": "Entertainment Entertainment",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5436
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Store Apple Store",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5319
+   },
+   {
+    "tag": "h3",
+    "text": "For Business For Business",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5319
+   },
+   {
+    "tag": "h3",
+    "text": "For Education For Education",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5410
+   },
+   {
+    "tag": "h3",
+    "text": "For Healthcare For Healthcare",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5527
+   },
+   {
+    "tag": "h3",
+    "text": "For Government For Government",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5592
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Values Apple Values",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5319
+   },
+   {
+    "tag": "h3",
+    "text": "About Apple About Apple",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5538
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Now with the speed of the A16 chip and double the starting storage.",
+    "size": "21px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.231px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 2256
+   },
+   {
+    "tag": "p",
+    "text": "ComedyVince Vaughn finds trouble on the shady side of paradise.",
+    "size": "21px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.231px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 4520
+   },
+   {
+    "tag": "p",
+    "text": "AnimationDash along with Snoopy to earn a spot at the top of Santa’s n",
+    "size": "21px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.231px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 4504
+   },
+   {
+    "tag": "p",
+    "text": "To access and use all Apple Card features and products available only ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 5053
+   },
+   {
+    "tag": "p",
+    "text": "Apple Payments Services LLC, a subsidiary of Apple Inc., is a service ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 5101
+   },
+   {
+    "tag": "p",
+    "text": "All communications from Apple and Goldman Sachs Bank USA about Apple C",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 5143
+   }
+  ],
+  "btns": [
+   {
+    "text": "Shop gifts",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "h": 44,
+    "size": "17px",
+    "weight": "400",
+    "shadow": null,
+    "y": 629
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "h": 44,
+    "size": "17px",
+    "weight": "400",
+    "shadow": null,
+    "y": 919
+   },
+   {
+    "text": "Shop iPhone",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "h": 44,
+    "size": "17px",
+    "weight": "400",
+    "shadow": null,
+    "y": 919
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "h": 44,
+    "size": "17px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1623
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "h": 44,
+    "size": "17px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1623
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2318
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2318
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2640
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#2997ff",
+    "border": "1px #2997ff",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2640
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2886
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2886
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2885
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2885
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3478
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3503
+   },
+   {
+    "text": "Apply now",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3503
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Apple",
+  "lang": "en-US",
+  "pageHeight": 7049,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--r-globalnav-background-opened",
+    "#fafafc"
+   ],
+   [
+    "--r-globalnav-background-opened-dark",
+    "#161617"
+   ],
+   [
+    "--sk-focus-color",
+    "#0071e3"
+   ],
+   [
+    "--sk-focus-color-alt",
+    "rgb(0, 0, 0)"
+   ],
+   [
+    "--sk-focus-offset",
+    "1px"
+   ],
+   [
+    "--sk-focus-offset-container",
+    "3px"
+   ],
+   [
+    "--r-globalnav-height",
+    "48px"
+   ],
+   [
+    "--r-globalmessage-segment-height",
+    "0px"
+   ],
+   [
+    "--r-globalnav-segmentbar-height",
+    "0px"
+   ],
+   [
+    "--r-localnav-height",
+    "calc(48px * 1)"
+   ],
+   [
+    "--r-localnav-stacked-height",
+    "calc(63px * 1)"
+   ],
+   [
+    "--r-localnav-gn-height",
+    "calc(48px * 1)"
+   ],
+   [
+    "--r-localnav-viewport-large-min-width",
+    "1024px"
+   ],
+   [
+    "--r-localnav-viewport-large-query",
+    "min-width(1024px)"
+   ],
+   [
+    "--r-localnav-viewport-medium-min-width",
+    "834px"
+   ],
+   [
+    "--r-localnav-viewport-medium-max-width",
+    "1023px"
+   ],
+   [
+    "--r-localnav-viewport-medium-query",
+    "min-width(834px)"
+   ],
+   [
+    "--r-localnav-viewport-small-min-width",
+    "320px"
+   ],
+   [
+    "--r-localnav-viewport-small-max-width",
+    "833px"
+   ],
+   [
+    "--r-localnav-viewport-small-query",
+    "min-width(320px)"
+   ],
+   [
+    "--sk-body-text-color",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-headline-text-color",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-body-background-color",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--sk-body-font-stack",
+    "text"
+   ],
+   [
+    "--sk-default-stacked-margin",
+    "0.4em"
+   ],
+   [
+    "--sk-paragraph-plus-element-margin",
+    "0.8em"
+   ],
+   [
+    "--sk-headline-plus-first-element-margin",
+    "0.8em"
+   ],
+   [
+    "--sk-headline-plus-headline-margin",
+    "0.4em"
+   ],
+   [
+    "--sk-paragraph-plus-headline-margin",
+    "1.6em"
+   ],
+   [
+    "--sk-body-link-color",
+    "rgb(0, 102, 204)"
+   ],
+   [
+    "--sk-footnote-font-size",
+    "0.6em"
+   ],
+   [
+    "--sk-footnote-offset-top",
+    "-0.5em"
+   ],
+   [
+    "--sk-glyph",
+    "rgb(0, 0, 0)"
+   ],
+   [
+    "--sk-glyph-gray",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-glyph-gray-alpha",
+    "rgba(0, 0, 0, 0.88)"
+   ],
+   [
+    "--sk-glyph-gray-secondary",
+    "rgb(110, 110, 115)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alpha",
+    "rgba(0, 0, 0, 0.56)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alt",
+    "rgb(66, 66, 69)"
+   ],
+   [
+    "--sk-glyph-gray-secondary-alt-alpha",
+    "rgba(0, 0, 0, 0.72)"
+   ],
+   [
+    "--sk-glyph-gray-tertiary",
+    "rgb(134, 134, 139)"
+   ],
+   [
+    "--sk-glyph-gray-tertiary-alpha",
+    "rgba(0, 0, 0, 0.48)"
+   ],
+   [
+    "--sk-glyph-blue",
+    "rgb(0, 102, 204)"
+   ],
+   [
+    "--sk-glyph-orange",
+    "rgb(182, 68, 0)"
+   ],
+   [
+    "--sk-glyph-green",
+    "rgb(0, 128, 9)"
+   ],
+   [
+    "--sk-glyph-red",
+    "rgb(227, 0, 0)"
+   ],
+   [
+    "--sk-fill",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--sk-fill-secondary",
+    "rgb(250, 250, 252)"
+   ],
+   [
+    "--sk-fill-tertiary",
+    "rgb(245, 245, 247)"
+   ],
+   [
+    "--sk-fill-gray",
+    "rgb(29, 29, 31)"
+   ],
+   [
+    "--sk-fill-gray-alpha",
+    "rgba(0, 0, 0, 0.88)"
+   ],
+   [
+    "--sk-fill-gray-secondary",
+    "rgb(134, 134, 139)"
+   ],
+   [
+    "--sk-fill-gray-secondary-alpha",
+    "rgba(0, 0, 0, 0.48)"
+   ],
+   [
+    "--sk-fill-gray-tertiary",
+    "rgb(210, 210, 215)"
+   ],
+   [
+    "--sk-fill-gray-tertiary-alpha",
+    "rgba(0, 0, 0, 0.16)"
+   ],
+   [
+    "--sk-fill-gray-quaternary",
+    "rgb(232, 232, 237)"
+   ],
+   [
+    "--sk-fill-gray-quaternary-alpha",
+    "rgba(0, 0, 0, 0.08)"
+   ],
+   [
+    "--sk-fill-blue",
+    "rgb(0, 113, 227)"
+   ],
+   [
+    "--sk-fill-orange",
+    "rgb(245, 99, 0)"
+   ],
+   [
+    "--sk-fill-orange-secondary",
+    "rgb(255, 249, 244)"
+   ],
+   [
+    "--sk-fill-green",
+    "rgb(3, 161, 14)"
+   ],
+   [
+    "--sk-fill-green-secondary",
+    "rgb(245, 255, 246)"
+   ],
+   [
+    "--sk-fill-red",
+    "rgb(227, 0, 0)"
+   ],
+   [
+    "--sk-fill-red-secondary",
+    "rgb(255, 242, 244)"
+   ],
+   [
+    "--sk-fill-yellow",
+    "rgb(255, 224, 69)"
+   ],
+   [
+    "--sk-fill-yellow-secondary",
+    "rgb(255, 254, 242)"
+   ],
+   [
+    "--sk-productred",
+    "rgb(175, 30, 45)"
+   ],
+   [
+    "--sk-enviro-green",
+    "rgb(0, 217, 89)"
+   ],
+   [
+    "--sk-enviro-neutral",
+    "rgb(232, 232, 237)"
+   ],
+   [
+    "--sk-footnote-reduced-font-size",
+    ".45em"
+   ],
+   [
+    "--sk-footnote-reduced-offset-top",
+    "-.86em"
+   ],
+   [
+    "--globalnav-height",
+    "48px"
+   ],
+   [
+    "--globalnav-collective-height",
+    "48px"
+   ],
+   [
+    "--hero-content-height",
+    "500px"
+   ],
+   [
+    "--promo-content-height",
+    "500px"
+   ],
+   [
+    "--media-gallery-section-padding-bottom",
+    "10px"
+   ],
+   [
+    "--media-gallery-tile-gap",
+    "13px"
+   ],
+   [
+    "--media-gallery-dotnav-gap",
+    "10px"
+   ],
+   [
+    "--media-gallery-dotnav-iconcontrol-margin-right",
+    "calc(10px + 0px)"
+   ],
+   [
+    "--media-gallery-genre-m-dot-padding",
+    "0.25em"
+   ],
+   [
+    "--media-gallery-button-margin-top",
+    "13px"
+   ],
+   [
+    "--media-gallery-tile-width",
+    "275px"
+   ],
+   [
+    "--media-gallery-tile-height",
+    "496px"
+   ],
+   [
+    "--fam-gallery-tile-height",
+    "254px"
+   ],
+   [
+    "--media-gallery-headline-margin-bottom",
+    "17px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-left",
+    "15px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-bottom",
+    "30px"
+   ],
+   [
+    "--media-gallery-bottom-content-padding-right",
+    "15px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000@0.56",
+    2744
+   ],
+   [
+    "#f5f5f7",
+    685
+   ],
+   [
+    "#1d1d1f",
+    663
+   ],
+   [
+    "#2997ff",
+    258
+   ],
+   [
+    "#000000@0.88",
+    211
+   ],
+   [
+    "#000000",
+    198
+   ],
+   [
+    "#000000@0.72",
+    135
+   ],
+   [
+    "#0066cc",
+    133
+   ],
+   [
+    "#ffffff",
+    90
+   ],
+   [
+    "#000000@0.48",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#f5f5f7",
+    977
+   ],
+   [
+    "#000000",
+    691
+   ],
+   [
+    "#f4f8fb",
+    17
+   ],
+   [
+    "#0c0d02",
+    17
+   ],
+   [
+    "#9fc6f4",
+    17
+   ],
+   [
+    "#a5b8c3",
+    17
+   ],
+   [
+    "#7b81ef",
+    17
+   ],
+   [
+    "#1f0f0f",
+    17
+   ],
+   [
+    "#7424b5",
+    17
+   ],
+   [
+    "#272e45",
+    17
+   ],
+   [
+    "#0071e3",
+    12
+   ],
+   [
+    "#ffffff@0.80",
+    7
+   ],
+   [
+    "#d2d2d7@0.64",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    27
+   ],
+   [
+    "1px #0066cc",
+    6
+   ],
+   [
+    "1px #2997ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"SF Pro Text\", \"Myriad Set Pro\", \"SF Pro Icons\"",
+    3137
+   ],
+   [
+    "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\"",
+    1401
+   ],
+   [
+    "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\"",
+    581
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    3196
+   ],
+   [
+    "17px/400",
+    848
+   ],
+   [
+    "19px/400",
+    403
+   ],
+   [
+    "14px/400",
+    237
+   ],
+   [
+    "12px/600",
+    187
+   ],
+   [
+    "32px/600",
+    173
+   ],
+   [
+    "17px/700",
+    65
+   ],
+   [
+    "34px/600",
+    5
+   ],
+   [
+    "19px/600",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "980px",
+    34
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "999px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.22) 3px 5px 30px 0px",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1024px",
+    1
+   ],
+   [
+    "2560px",
+    1
+   ],
+   [
+    "980px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "17px/11px",
+   "17px/9px"
+  ],
+  "nav": {
+   "h": 48,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "saturate(1.8) blur(20px)",
+   "border": "0px #1d1d1f"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Apple",
+    "size": "34px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "-0.374px",
+    "family": "\"SF Pro Text\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 0
+   },
+   {
+    "tag": "h2",
+    "text": "Last-minute gifts they’ll love.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 336
+   },
+   {
+    "tag": "h2",
+    "text": "iPhone",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 599
+   },
+   {
+    "tag": "h2",
+    "text": "AirPods Pro 3",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 1111
+   },
+   {
+    "tag": "h3",
+    "text": "iPad",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 1623
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Watch Series 12",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 2139
+   },
+   {
+    "tag": "h3",
+    "text": "Apple HomeView",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 2651
+   },
+   {
+    "tag": "h3",
+    "text": "MacBook Neo",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 3159
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Upgrade",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 3675
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Card",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.064px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 4187
+   },
+   {
+    "tag": "h2",
+    "text": "Endless entertainment.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "0.128px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4692
+   },
+   {
+    "tag": "h2",
+    "text": "Apple Footer",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 5552
+   },
+   {
+    "tag": "h3",
+    "text": "Shop and Learn Shop and Learn",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6462
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Wallet Apple Wallet",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6499
+   },
+   {
+    "tag": "h3",
+    "text": "Account Account",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6536
+   },
+   {
+    "tag": "h3",
+    "text": "Entertainment Entertainment",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6573
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Store Apple Store",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6610
+   },
+   {
+    "tag": "h3",
+    "text": "For Business For Business",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6647
+   },
+   {
+    "tag": "h3",
+    "text": "For Education For Education",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6684
+   },
+   {
+    "tag": "h3",
+    "text": "For Healthcare For Healthcare",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6721
+   },
+   {
+    "tag": "h3",
+    "text": "For Government For Government",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6758
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Values Apple Values",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6795
+   },
+   {
+    "tag": "h3",
+    "text": "About Apple About Apple",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.88",
+    "transform": "none",
+    "y": 6832
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Now with the speed of the A16 chip and double the starting storage.",
+    "size": "19px",
+    "weight": "400",
+    "lh": "23px",
+    "ls": "0.228px",
+    "family": "\"SF Pro Display\", \"SF Pro Icons\"",
+    "color": "#1d1d1f",
+    "transform": "none",
+    "y": 1663
+   },
+   {
+    "tag": "p",
+    "text": "ComedyVince Vaughn finds trouble on the shady side of paradise.",
+    "size": "17px",
+    "weight": "400",
+    "lh": "21.0012px",
+    "ls": "-0.374px",
+    "family": "\"SF Pro Text\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 5101
+   },
+   {
+    "tag": "p",
+    "text": "AnimationDash along with Snoopy to earn a spot at the top of Santa’s n",
+    "size": "17px",
+    "weight": "400",
+    "lh": "21.0012px",
+    "ls": "-0.374px",
+    "family": "\"SF Pro Text\", \"SF Pro Icons\"",
+    "color": "#f5f5f7",
+    "transform": "none",
+    "y": 5080
+   },
+   {
+    "tag": "p",
+    "text": "To access and use all Apple Card features and products available only ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 5956
+   },
+   {
+    "tag": "p",
+    "text": "Apple Payments Services LLC, a subsidiary of Apple Inc., is a service ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 6068
+   },
+   {
+    "tag": "p",
+    "text": "All communications from Apple and Goldman Sachs Bank USA about Apple C",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "family": "\"SF Pro Text\", \"Myriad Set Pro\"",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 6142
+   }
+  ],
+  "btns": [
+   {
+    "text": "Shop gifts",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 469
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 696
+   },
+   {
+    "text": "Shop iPhone",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 696
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1208
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1208
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1720
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1720
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2517
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#2997ff",
+    "border": "1px #2997ff",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2517
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2721
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2721
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3233
+   },
+   {
+    "text": "Buy",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3233
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3745
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4280
+   },
+   {
+    "text": "Apply now",
+    "bg": null,
+    "color": "#0066cc",
+    "border": "1px #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4280
+   },
+   {
+    "text": "Shop and Learn",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6462
+   },
+   {
+    "text": "Apple Wallet",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6499
+   },
+   {
+    "text": "Account",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6536
+   },
+   {
+    "text": "Entertainment",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6573
+   },
+   {
+    "text": "Apple Store",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6610
+   },
+   {
+    "text": "For Business",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6647
+   },
+   {
+    "text": "For Education",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6684
+   },
+   {
+    "text": "For Healthcare",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6721
+   },
+   {
+    "text": "For Government",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6758
+   },
+   {
+    "text": "Apple Values",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6795
+   },
+   {
+    "text": "About Apple",
+    "bg": "#f5f5f7",
+    "color": "#000000@0.88",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 0px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6832
+   }
+  ]
+ }
+}

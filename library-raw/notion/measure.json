@@ -1,0 +1,3019 @@
+{
+ "url": "https://www.notion.com",
+ "slug": "notion",
+ "measuredAt": "2026-12-20T17:03:39.378Z",
+ "desktop": {
+  "title": "A shared brain for your team and agents | Notion",
+  "lang": "en-us",
+  "pageHeight": 5283,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--tatami-border-radius-0",
+    "0"
+   ],
+   [
+    "--tatami-border-radius-200",
+    ".25rem"
+   ],
+   [
+    "--tatami-border-radius-300",
+    ".3125rem"
+   ],
+   [
+    "--tatami-border-radius-400",
+    ".375rem"
+   ],
+   [
+    "--tatami-border-radius-500",
+    ".5rem"
+   ],
+   [
+    "--tatami-border-radius-600",
+    ".625rem"
+   ],
+   [
+    "--tatami-border-radius-700",
+    ".75rem"
+   ],
+   [
+    "--tatami-border-radius-800",
+    ".875rem"
+   ],
+   [
+    "--tatami-border-radius-900",
+    "1rem"
+   ],
+   [
+    "--tatami-border-radius-round",
+    "624.938rem"
+   ],
+   [
+    "--tatami-border-width-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-color-artwork-notetaker-charcoal",
+    "#1b1616"
+   ],
+   [
+    "--tatami-color-artwork-notetaker-blue",
+    "#2383e2"
+   ],
+   [
+    "--tatami-color-gray-100",
+    "#f9f9f8"
+   ],
+   [
+    "--tatami-color-gray-200",
+    "#f6f5f4"
+   ],
+   [
+    "--tatami-color-gray-300",
+    "#dfdcd9"
+   ],
+   [
+    "--tatami-color-gray-400",
+    "#a39e98"
+   ],
+   [
+    "--tatami-color-gray-500",
+    "#78736f"
+   ],
+   [
+    "--tatami-color-gray-600",
+    "#615d59"
+   ],
+   [
+    "--tatami-color-gray-700",
+    "#494744"
+   ],
+   [
+    "--tatami-color-gray-800",
+    "#31302e"
+   ],
+   [
+    "--tatami-color-gray-900",
+    "#191918"
+   ],
+   [
+    "--tatami-color-red-100",
+    "#fef3f1"
+   ],
+   [
+    "--tatami-color-red-200",
+    "#fdd3cd"
+   ],
+   [
+    "--tatami-color-red-300",
+    "#ff8b7c"
+   ],
+   [
+    "--tatami-color-red-400",
+    "#f77463"
+   ],
+   [
+    "--tatami-color-red-500",
+    "#f64932"
+   ],
+   [
+    "--tatami-color-red-600",
+    "#e32d14"
+   ],
+   [
+    "--tatami-color-red-700",
+    "#b01601"
+   ],
+   [
+    "--tatami-color-red-800",
+    "#6f0d00"
+   ],
+   [
+    "--tatami-color-red-900",
+    "#4f0900"
+   ],
+   [
+    "--tatami-color-orange-100",
+    "#fff5ed"
+   ],
+   [
+    "--tatami-color-orange-200",
+    "#ffdec4"
+   ],
+   [
+    "--tatami-color-orange-300",
+    "#ffad71"
+   ],
+   [
+    "--tatami-color-orange-400",
+    "#ff8a33"
+   ],
+   [
+    "--tatami-color-orange-500",
+    "#ff6d00"
+   ],
+   [
+    "--tatami-color-orange-600",
+    "#dd5b00"
+   ],
+   [
+    "--tatami-color-orange-700",
+    "#ab4a00"
+   ],
+   [
+    "--tatami-color-orange-800",
+    "#793400"
+   ],
+   [
+    "--tatami-color-orange-900",
+    "#532200"
+   ],
+   [
+    "--tatami-color-yellow-100",
+    "#fff5e0"
+   ],
+   [
+    "--tatami-color-yellow-200",
+    "#ffe4af"
+   ],
+   [
+    "--tatami-color-yellow-300",
+    "#ffd786"
+   ],
+   [
+    "--tatami-color-yellow-400",
+    "#ffc95e"
+   ],
+   [
+    "--tatami-color-yellow-500",
+    "#ffb110"
+   ],
+   [
+    "--tatami-color-yellow-600",
+    "#e89d01"
+   ],
+   [
+    "--tatami-color-yellow-700",
+    "#c78600"
+   ],
+   [
+    "--tatami-color-yellow-800",
+    "#a16c00"
+   ],
+   [
+    "--tatami-color-yellow-900",
+    "#704b00"
+   ],
+   [
+    "--tatami-color-teal-100",
+    "#f2fafa"
+   ],
+   [
+    "--tatami-color-teal-200",
+    "#bde6e4"
+   ],
+   [
+    "--tatami-color-teal-300",
+    "#83cbc9"
+   ],
+   [
+    "--tatami-color-teal-400",
+    "#2a9d99"
+   ],
+   [
+    "--tatami-color-teal-500",
+    "#27918d"
+   ],
+   [
+    "--tatami-color-teal-600",
+    "#0a7b77"
+   ],
+   [
+    "--tatami-color-teal-700",
+    "#126764"
+   ],
+   [
+    "--tatami-color-teal-800",
+    "#0a4d4b"
+   ],
+   [
+    "--tatami-color-teal-900",
+    "#042b29"
+   ],
+   [
+    "--tatami-color-blue-100",
+    "#f2f9ff"
+   ],
+   [
+    "--tatami-color-blue-200",
+    "#e6f3fe"
+   ],
+   [
+    "--tatami-color-blue-300",
+    "#93cdfe"
+   ],
+   [
+    "--tatami-color-blue-400",
+    "#62aef0"
+   ],
+   [
+    "--tatami-color-blue-500",
+    "#097fe8"
+   ],
+   [
+    "--tatami-color-blue-600",
+    "#0075de"
+   ],
+   [
+    "--tatami-color-blue-700",
+    "#005bab"
+   ],
+   [
+    "--tatami-color-blue-800",
+    "#00396b"
+   ],
+   [
+    "--tatami-color-blue-900",
+    "#002a4f"
+   ],
+   [
+    "--tatami-color-purple-100",
+    "#f8f5fc"
+   ],
+   [
+    "--tatami-color-purple-200",
+    "#eadbfa"
+   ],
+   [
+    "--tatami-color-purple-300",
+    "#d6b6f6"
+   ],
+   [
+    "--tatami-color-purple-400",
+    "#ad6ded"
+   ],
+   [
+    "--tatami-color-purple-500",
+    "#9849e8"
+   ],
+   [
+    "--tatami-color-purple-600",
+    "#7237ae"
+   ],
+   [
+    "--tatami-color-purple-700",
+    "#562983"
+   ],
+   [
+    "--tatami-color-purple-800",
+    "#391c57"
+   ],
+   [
+    "--tatami-color-purple-900",
+    "#1c0e2c"
+   ],
+   [
+    "--tatami-color-green-100",
+    "#f0faf2"
+   ],
+   [
+    "--tatami-color-green-200",
+    "#d0f4d8"
+   ],
+   [
+    "--tatami-color-green-300",
+    "#abe5b8"
+   ],
+   [
+    "--tatami-color-green-400",
+    "#68ce7e"
+   ],
+   [
+    "--tatami-color-green-500",
+    "#1aae39"
+   ],
+   [
+    "--tatami-color-green-600",
+    "#14832b"
+   ],
+   [
+    "--tatami-color-green-700",
+    "#0f6220"
+   ],
+   [
+    "--tatami-color-green-800",
+    "#0a4216"
+   ],
+   [
+    "--tatami-color-green-900",
+    "#05210b"
+   ],
+   [
+    "--tatami-color-pink-100",
+    "#fff5fc"
+   ],
+   [
+    "--tatami-color-pink-200",
+    "#ffcdf1"
+   ],
+   [
+    "--tatami-color-pink-300",
+    "#ffb5eb"
+   ],
+   [
+    "--tatami-color-pink-400",
+    "#ff83dd"
+   ],
+   [
+    "--tatami-color-pink-500",
+    "#ff64c8"
+   ],
+   [
+    "--tatami-color-pink-600",
+    "#d13f9d"
+   ],
+   [
+    "--tatami-color-pink-700",
+    "#9d2472"
+   ],
+   [
+    "--tatami-color-pink-800",
+    "#6c1b4f"
+   ],
+   [
+    "--tatami-color-pink-900",
+    "#481034"
+   ],
+   [
+    "--tatami-color-brown-100",
+    "#fcf8f5"
+   ],
+   [
+    "--tatami-color-brown-200",
+    "#ebd5c5"
+   ],
+   [
+    "--tatami-color-brown-300",
+    "#d9b79f"
+   ],
+   [
+    "--tatami-color-brown-400",
+    "#b18164"
+   ],
+   [
+    "--tatami-color-brown-500",
+    "#9c7054"
+   ],
+   [
+    "--tatami-color-brown-600",
+    "#885d3d"
+   ],
+   [
+    "--tatami-color-brown-700",
+    "#744d2d"
+   ],
+   [
+    "--tatami-color-brown-800",
+    "#654124"
+   ],
+   [
+    "--tatami-color-brown-900",
+    "#523410"
+   ],
+   [
+    "--tatami-color-black",
+    "#000"
+   ],
+   [
+    "--tatami-color-white",
+    "#fff"
+   ],
+   [
+    "--tatami-color-alpha-black-100",
+    "#0000000d"
+   ],
+   [
+    "--tatami-color-alpha-black-200",
+    "#0000001a"
+   ],
+   [
+    "--tatami-color-alpha-black-300",
+    "#0003"
+   ],
+   [
+    "--tatami-color-alpha-black-400",
+    "#0000004d"
+   ],
+   [
+    "--tatami-color-alpha-black-500",
+    "#0000008a"
+   ],
+   [
+    "--tatami-color-alpha-black-600",
+    "#00000096"
+   ],
+   [
+    "--tatami-color-alpha-black-700",
+    "#000000bf"
+   ],
+   [
+    "--tatami-color-alpha-black-800",
+    "#000000e5"
+   ],
+   [
+    "--tatami-color-alpha-black-900",
+    "#000000f2"
+   ],
+   [
+    "--tatami-color-alpha-white-100",
+    "#ffffff0d"
+   ],
+   [
+    "--tatami-color-alpha-white-200",
+    "#ffffff1a"
+   ],
+   [
+    "--tatami-color-alpha-white-300",
+    "#fff3"
+   ],
+   [
+    "--tatami-color-alpha-white-400",
+    "#ffffff4d"
+   ],
+   [
+    "--tatami-color-alpha-white-500",
+    "#ffffff80"
+   ],
+   [
+    "--tatami-color-alpha-white-600",
+    "#ffffffa8"
+   ],
+   [
+    "--tatami-color-alpha-white-700",
+    "#ffffffbf"
+   ],
+   [
+    "--tatami-color-alpha-white-800",
+    "#ffffffd9"
+   ],
+   [
+    "--tatami-color-alpha-white-900",
+    "#fffffff2"
+   ],
+   [
+    "--tatami-color-transparent",
+    "#fff0"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-200",
+    "#2537b1"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-300",
+    "#607df6"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-400",
+    "#455dd3"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-500",
+    "#394ea3"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-600",
+    "#213183"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-900",
+    "#02093a"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-yellow",
+    "#fefcd5"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-blue",
+    "#1313ba"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-black",
+    "#0a0a5d"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-neon",
+    "#6666fd"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-slate",
+    "#7171a8"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-lavender",
+    "#cbcbef"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-gray",
+    "#f6f6fc"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-white",
+    "#fff"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-blue",
+    "#1313baa8"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-white",
+    "#ffffffbf"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-lavender",
+    "#cbcbef70"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-gray",
+    "#f6f6fc70"
+   ],
+   [
+    "--tatami-dimension-spacing-4",
+    ".25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-8",
+    ".5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-12",
+    ".75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-16",
+    "1rem"
+   ],
+   [
+    "--tatami-dimension-spacing-20",
+    "1.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-24",
+    "1.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-28",
+    "1.75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-30",
+    "1.875rem"
+   ],
+   [
+    "--tatami-dimension-spacing-32",
+    "2rem"
+   ],
+   [
+    "--tatami-dimension-spacing-36",
+    "2.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-40",
+    "2.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-44",
+    "2.75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-48",
+    "3rem"
+   ],
+   [
+    "--tatami-dimension-spacing-52",
+    "3.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-56",
+    "3.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-64",
+    "4rem"
+   ],
+   [
+    "--tatami-dimension-spacing-72",
+    "4.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-80",
+    "5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-96",
+    "6rem"
+   ],
+   [
+    "--tatami-dimension-spacing-100",
+    "6.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-120",
+    "7.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-128",
+    "8rem"
+   ],
+   [
+    "--tatami-dimension-spacing-160",
+    "10rem"
+   ],
+   [
+    "--tatami-dimension-size-960",
+    "60rem"
+   ],
+   [
+    "--tatami-dimension-size-1252",
+    "78.25rem"
+   ],
+   [
+    "--tatami-dimension-size-1344",
+    "84rem"
+   ],
+   [
+    "--tatami-dimension-offset-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-dimension-offset-2",
+    ".125rem"
+   ],
+   [
+    "--tatami-dimension-thickness-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-dimension-thickness-2",
+    ".125rem"
+   ],
+   [
+    "--tatami-font-family-primary-sans",
+    "NotionInter"
+   ],
+   [
+    "--tatami-font-family-primary-sans-neue",
+    "\"Die Grotesk\""
+   ],
+   [
+    "--tatami-font-family-primary-serif",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-neue",
+    "Termoli"
+   ],
+   [
+    "--tatami-font-family-primary-serif-japanese",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-chinese-simplified",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-chinese-traditional",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-sans-vietnamese",
+    "ui-sans-serif"
+   ],
+   [
+    "--tatami-font-family-primary-serif-vietnamese",
+    "ui-serif"
+   ],
+   [
+    "--tatami-font-family-primary-sans-arabic",
+    "\"Noto Sans Arabic\""
+   ],
+   [
+    "--tatami-font-family-primary-sans-hebrew",
+    "\"Noto Sans Hebrew\""
+   ],
+   [
+    "--tatami-font-family-primary-handwriting",
+    "NotionHand"
+   ],
+   [
+    "--tatami-font-family-primary-mono",
+    "\"iA Writer Mono\""
+   ],
+   [
+    "--tatami-font-family-primary-emoji",
+    "\"Apple Color Emoji\""
+   ],
+   [
+    "--tatami-font-family-fallback-serif-japanese",
+    "Georgia, YuMincho, \"Yu Mincho\", \"Hiragino Mincho ProN\", serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-chinese-simplified",
+    "Georgia, \"Songti TC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-chinese-traditional",
+    "Georgia, \"Songti SC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-vietnamese",
+    "\"Times New Roman\", serif"
+   ],
+   [
+    "--tatami-font-family-fallback-mono",
+    "Nitti, Menlo, Courier, monospace"
+   ],
+   [
+    "--tatami-font-family-sans-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-neue-a-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-a-font-variation-settings",
+    "\"opsz\" 6"
+   ],
+   [
+    "--tatami-font-family-sans-neue-b-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-b-font-variation-settings",
+    "\"opsz\" 18"
+   ],
+   [
+    "--tatami-font-family-sans-neue-c-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-c-font-variation-settings",
+    "\"opsz\" 30"
+   ],
+   [
+    "--tatami-font-family-sans-neue-d-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-d-font-variation-settings",
+    "\"opsz\" 42"
+   ],
+   [
+    "--tatami-font-family-serif-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-neue-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-japanese",
+    "\"Lyon Text\", Georgia, YuMincho, \"Yu Mincho\", \"Hiragino Mincho ProN\", serif"
+   ],
+   [
+    "--tatami-font-family-serif-japanese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-simplified",
+    "\"Lyon Text\", Georgia, \"Songti TC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-simplified-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-traditional",
+    "\"Lyon Text\", Georgia, \"Songti SC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-traditional-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-vietnamese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-serif-vietnamese",
+    "ui-serif, \"Times New Roman\", serif"
+   ],
+   [
+    "--tatami-font-family-serif-vietnamese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-arabic-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-hebrew-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-mono",
+    "\"iA Writer Mono\", Nitti, Menlo, Courier, monospace"
+   ],
+   [
+    "--tatami-font-family-mono-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-size-50",
+    ".75rem"
+   ],
+   [
+    "--tatami-font-size-75",
+    ".8125rem"
+   ],
+   [
+    "--tatami-font-size-100",
+    ".875rem"
+   ],
+   [
+    "--tatami-font-size-150",
+    ".9375rem"
+   ],
+   [
+    "--tatami-font-size-200",
+    "1rem"
+   ]
+  ],
+  "text": [
+   [
+    "#000000@0.54",
+    651
+   ],
+   [
+    "#000000@0.90",
+    440
+   ],
+   [
+    "#000000@0.95",
+    305
+   ],
+   [
+    "#000000",
+    58
+   ],
+   [
+    "#6f6e69",
+    55
+   ],
+   [
+    "#b9b8b5",
+    45
+   ],
+   [
+    "#ffffff",
+    43
+   ],
+   [
+    "#78736f",
+    17
+   ],
+   [
+    "#000000@0.59",
+    12
+   ],
+   [
+    "#a3a29f",
+    10
+   ],
+   [
+    "#f6f5f4",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#f6f5f4",
+    461
+   ],
+   [
+    "#ffffff",
+    160
+   ],
+   [
+    "#f5f4f2",
+    8
+   ],
+   [
+    "#ffffff@0.75",
+    5
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#000000@0.05",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    16
+   ],
+   [
+    "1.65495px #000000@0.10",
+    6
+   ],
+   [
+    "1px #000000@0.10",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui, ui-sans-serif, -apple-system",
+    2434
+   ],
+   [
+    "\"Die Grotesk\", Inter, -apple-system",
+    1497
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, sans-serif",
+    55
+   ],
+   [
+    "Termoli, Georgia, YuMincho",
+    54
+   ],
+   [
+    "NotionInter, Inter, -apple-system",
+    30
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/450",
+    2130
+   ],
+   [
+    "16px/400",
+    535
+   ],
+   [
+    "14px/420",
+    376
+   ],
+   [
+    "16px/500",
+    212
+   ],
+   [
+    "12px/550",
+    164
+   ],
+   [
+    "14px/550",
+    109
+   ],
+   [
+    "54px/500",
+    108
+   ],
+   [
+    "20px/420",
+    72
+   ],
+   [
+    "18px/400",
+    71
+   ],
+   [
+    "80px/500",
+    68
+   ],
+   [
+    "15px/460",
+    54
+   ],
+   [
+    "33px/650",
+    45
+   ],
+   [
+    "12px/420",
+    33
+   ],
+   [
+    "22px/500",
+    30
+   ],
+   [
+    "14px/500",
+    22
+   ],
+   [
+    "40px/750",
+    22
+   ],
+   [
+    "50px/650",
+    10
+   ],
+   [
+    "32px/700",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    254
+   ],
+   [
+    "6px",
+    72
+   ],
+   [
+    "12px",
+    50
+   ],
+   [
+    "9999.01px",
+    29
+   ],
+   [
+    "27.5%",
+    25
+   ],
+   [
+    "4px",
+    20
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "9999px",
+    9
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.027) 0px 2.025px 7.847px 0px, rgba(0, 0, 0, 0.04) 0px 4p",
+    39
+   ],
+   [
+    "oklch(0.1898 0.0388 86.43 / 0.11) 0px 0px 0px 1px inset",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.027) 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.016) 0px 0.7px 1.462px 0px, rgba(0, 0, 0, 0.03) 0px 3px 9px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "3.35544e+07px",
+    16
+   ],
+   [
+    "1100px",
+    10
+   ],
+   [
+    "1344px",
+    3
+   ],
+   [
+    "814px",
+    2
+   ],
+   [
+    "1152px",
+    2
+   ],
+   [
+    "1612px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/160px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000@0.95"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A shared brain for your team and agents.",
+    "size": "80px",
+    "weight": "500",
+    "lh": "80px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 144
+   },
+   {
+    "tag": "h2",
+    "text": "Scaling your ambitions",
+    "size": "40px",
+    "weight": "750",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "system-ui, ui-sans-serif",
+    "color": null,
+    "transform": "none",
+    "y": 709
+   },
+   {
+    "tag": "h2",
+    "text": "Notion knows what your agents don’t.",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 1439
+   },
+   {
+    "tag": "h3",
+    "text": "Acme HQ",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "system-ui, ui-sans-serif",
+    "color": null,
+    "transform": "none",
+    "y": 1716
+   },
+   {
+    "tag": "h3",
+    "text": "Bring all your context together",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2055
+   },
+   {
+    "tag": "h3",
+    "text": "Make any agent smarter",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2055
+   },
+   {
+    "tag": "h3",
+    "text": "More control, lower cost",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2055
+   },
+   {
+    "tag": "h2",
+    "text": "All your context, in one place.",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 2303
+   },
+   {
+    "tag": "h3",
+    "text": "Know what everyone knows",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2399
+   },
+   {
+    "tag": "h3",
+    "text": "Do the work once",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2399
+   },
+   {
+    "tag": "h3",
+    "text": "Have more “aha!” moments",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2399
+   },
+   {
+    "tag": "h2",
+    "text": "The smartest teams already work this way.",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 3227
+   },
+   {
+    "tag": "h2",
+    "text": "Join the new way of working.",
+    "size": "80px",
+    "weight": "500",
+    "lh": "80px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 4326
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Notion turns your team’s knowledge into the context your AI is missing",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 336
+   },
+   {
+    "tag": "p",
+    "text": "With docs, projects, meetings, and tools together, your team and agent",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2095
+   },
+   {
+    "tag": "p",
+    "text": "ChatGPT, Claude, Cursor… they all share your context. Switch agents wi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2095
+   },
+   {
+    "tag": "p",
+    "text": "With Notion MCP, you decide what agents can and can’t do. All while sp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2095
+   },
+   {
+    "tag": "p",
+    "text": "Never wonder where you saw that stat. Your team’s knowledge is just a ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2439
+   },
+   {
+    "tag": "p",
+    "text": "Stop re-explaining old decisions and re-researching what the company a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2439
+   },
+   {
+    "tag": "p",
+    "text": "Three customers asked for the same thing, in three different places. N",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2439
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Notion freeRequest a demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 396
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f6f5f4",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 396
+   },
+   {
+    "text": "How they work",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3239
+   },
+   {
+    "text": "Get Notion freeRequest a demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4454
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f6f5f4",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4454
+   },
+   {
+    "text": "English (US)",
+    "bg": "#ffffff",
+    "color": "#000000@0.95",
+    "border": "1px #000000@0.10",
+    "radius": "9999.01px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5221
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "A shared brain for your team and agents | Notion",
+  "lang": "en-us",
+  "pageHeight": 4545,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--tatami-border-radius-0",
+    "0"
+   ],
+   [
+    "--tatami-border-radius-200",
+    ".25rem"
+   ],
+   [
+    "--tatami-border-radius-300",
+    ".3125rem"
+   ],
+   [
+    "--tatami-border-radius-400",
+    ".375rem"
+   ],
+   [
+    "--tatami-border-radius-500",
+    ".5rem"
+   ],
+   [
+    "--tatami-border-radius-600",
+    ".625rem"
+   ],
+   [
+    "--tatami-border-radius-700",
+    ".75rem"
+   ],
+   [
+    "--tatami-border-radius-800",
+    ".875rem"
+   ],
+   [
+    "--tatami-border-radius-900",
+    "1rem"
+   ],
+   [
+    "--tatami-border-radius-round",
+    "624.938rem"
+   ],
+   [
+    "--tatami-border-width-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-color-artwork-notetaker-charcoal",
+    "#1b1616"
+   ],
+   [
+    "--tatami-color-artwork-notetaker-blue",
+    "#2383e2"
+   ],
+   [
+    "--tatami-color-gray-100",
+    "#f9f9f8"
+   ],
+   [
+    "--tatami-color-gray-200",
+    "#f6f5f4"
+   ],
+   [
+    "--tatami-color-gray-300",
+    "#dfdcd9"
+   ],
+   [
+    "--tatami-color-gray-400",
+    "#a39e98"
+   ],
+   [
+    "--tatami-color-gray-500",
+    "#78736f"
+   ],
+   [
+    "--tatami-color-gray-600",
+    "#615d59"
+   ],
+   [
+    "--tatami-color-gray-700",
+    "#494744"
+   ],
+   [
+    "--tatami-color-gray-800",
+    "#31302e"
+   ],
+   [
+    "--tatami-color-gray-900",
+    "#191918"
+   ],
+   [
+    "--tatami-color-red-100",
+    "#fef3f1"
+   ],
+   [
+    "--tatami-color-red-200",
+    "#fdd3cd"
+   ],
+   [
+    "--tatami-color-red-300",
+    "#ff8b7c"
+   ],
+   [
+    "--tatami-color-red-400",
+    "#f77463"
+   ],
+   [
+    "--tatami-color-red-500",
+    "#f64932"
+   ],
+   [
+    "--tatami-color-red-600",
+    "#e32d14"
+   ],
+   [
+    "--tatami-color-red-700",
+    "#b01601"
+   ],
+   [
+    "--tatami-color-red-800",
+    "#6f0d00"
+   ],
+   [
+    "--tatami-color-red-900",
+    "#4f0900"
+   ],
+   [
+    "--tatami-color-orange-100",
+    "#fff5ed"
+   ],
+   [
+    "--tatami-color-orange-200",
+    "#ffdec4"
+   ],
+   [
+    "--tatami-color-orange-300",
+    "#ffad71"
+   ],
+   [
+    "--tatami-color-orange-400",
+    "#ff8a33"
+   ],
+   [
+    "--tatami-color-orange-500",
+    "#ff6d00"
+   ],
+   [
+    "--tatami-color-orange-600",
+    "#dd5b00"
+   ],
+   [
+    "--tatami-color-orange-700",
+    "#ab4a00"
+   ],
+   [
+    "--tatami-color-orange-800",
+    "#793400"
+   ],
+   [
+    "--tatami-color-orange-900",
+    "#532200"
+   ],
+   [
+    "--tatami-color-yellow-100",
+    "#fff5e0"
+   ],
+   [
+    "--tatami-color-yellow-200",
+    "#ffe4af"
+   ],
+   [
+    "--tatami-color-yellow-300",
+    "#ffd786"
+   ],
+   [
+    "--tatami-color-yellow-400",
+    "#ffc95e"
+   ],
+   [
+    "--tatami-color-yellow-500",
+    "#ffb110"
+   ],
+   [
+    "--tatami-color-yellow-600",
+    "#e89d01"
+   ],
+   [
+    "--tatami-color-yellow-700",
+    "#c78600"
+   ],
+   [
+    "--tatami-color-yellow-800",
+    "#a16c00"
+   ],
+   [
+    "--tatami-color-yellow-900",
+    "#704b00"
+   ],
+   [
+    "--tatami-color-teal-100",
+    "#f2fafa"
+   ],
+   [
+    "--tatami-color-teal-200",
+    "#bde6e4"
+   ],
+   [
+    "--tatami-color-teal-300",
+    "#83cbc9"
+   ],
+   [
+    "--tatami-color-teal-400",
+    "#2a9d99"
+   ],
+   [
+    "--tatami-color-teal-500",
+    "#27918d"
+   ],
+   [
+    "--tatami-color-teal-600",
+    "#0a7b77"
+   ],
+   [
+    "--tatami-color-teal-700",
+    "#126764"
+   ],
+   [
+    "--tatami-color-teal-800",
+    "#0a4d4b"
+   ],
+   [
+    "--tatami-color-teal-900",
+    "#042b29"
+   ],
+   [
+    "--tatami-color-blue-100",
+    "#f2f9ff"
+   ],
+   [
+    "--tatami-color-blue-200",
+    "#e6f3fe"
+   ],
+   [
+    "--tatami-color-blue-300",
+    "#93cdfe"
+   ],
+   [
+    "--tatami-color-blue-400",
+    "#62aef0"
+   ],
+   [
+    "--tatami-color-blue-500",
+    "#097fe8"
+   ],
+   [
+    "--tatami-color-blue-600",
+    "#0075de"
+   ],
+   [
+    "--tatami-color-blue-700",
+    "#005bab"
+   ],
+   [
+    "--tatami-color-blue-800",
+    "#00396b"
+   ],
+   [
+    "--tatami-color-blue-900",
+    "#002a4f"
+   ],
+   [
+    "--tatami-color-purple-100",
+    "#f8f5fc"
+   ],
+   [
+    "--tatami-color-purple-200",
+    "#eadbfa"
+   ],
+   [
+    "--tatami-color-purple-300",
+    "#d6b6f6"
+   ],
+   [
+    "--tatami-color-purple-400",
+    "#ad6ded"
+   ],
+   [
+    "--tatami-color-purple-500",
+    "#9849e8"
+   ],
+   [
+    "--tatami-color-purple-600",
+    "#7237ae"
+   ],
+   [
+    "--tatami-color-purple-700",
+    "#562983"
+   ],
+   [
+    "--tatami-color-purple-800",
+    "#391c57"
+   ],
+   [
+    "--tatami-color-purple-900",
+    "#1c0e2c"
+   ],
+   [
+    "--tatami-color-green-100",
+    "#f0faf2"
+   ],
+   [
+    "--tatami-color-green-200",
+    "#d0f4d8"
+   ],
+   [
+    "--tatami-color-green-300",
+    "#abe5b8"
+   ],
+   [
+    "--tatami-color-green-400",
+    "#68ce7e"
+   ],
+   [
+    "--tatami-color-green-500",
+    "#1aae39"
+   ],
+   [
+    "--tatami-color-green-600",
+    "#14832b"
+   ],
+   [
+    "--tatami-color-green-700",
+    "#0f6220"
+   ],
+   [
+    "--tatami-color-green-800",
+    "#0a4216"
+   ],
+   [
+    "--tatami-color-green-900",
+    "#05210b"
+   ],
+   [
+    "--tatami-color-pink-100",
+    "#fff5fc"
+   ],
+   [
+    "--tatami-color-pink-200",
+    "#ffcdf1"
+   ],
+   [
+    "--tatami-color-pink-300",
+    "#ffb5eb"
+   ],
+   [
+    "--tatami-color-pink-400",
+    "#ff83dd"
+   ],
+   [
+    "--tatami-color-pink-500",
+    "#ff64c8"
+   ],
+   [
+    "--tatami-color-pink-600",
+    "#d13f9d"
+   ],
+   [
+    "--tatami-color-pink-700",
+    "#9d2472"
+   ],
+   [
+    "--tatami-color-pink-800",
+    "#6c1b4f"
+   ],
+   [
+    "--tatami-color-pink-900",
+    "#481034"
+   ],
+   [
+    "--tatami-color-brown-100",
+    "#fcf8f5"
+   ],
+   [
+    "--tatami-color-brown-200",
+    "#ebd5c5"
+   ],
+   [
+    "--tatami-color-brown-300",
+    "#d9b79f"
+   ],
+   [
+    "--tatami-color-brown-400",
+    "#b18164"
+   ],
+   [
+    "--tatami-color-brown-500",
+    "#9c7054"
+   ],
+   [
+    "--tatami-color-brown-600",
+    "#885d3d"
+   ],
+   [
+    "--tatami-color-brown-700",
+    "#744d2d"
+   ],
+   [
+    "--tatami-color-brown-800",
+    "#654124"
+   ],
+   [
+    "--tatami-color-brown-900",
+    "#523410"
+   ],
+   [
+    "--tatami-color-black",
+    "#000"
+   ],
+   [
+    "--tatami-color-white",
+    "#fff"
+   ],
+   [
+    "--tatami-color-alpha-black-100",
+    "#0000000d"
+   ],
+   [
+    "--tatami-color-alpha-black-200",
+    "#0000001a"
+   ],
+   [
+    "--tatami-color-alpha-black-300",
+    "#0003"
+   ],
+   [
+    "--tatami-color-alpha-black-400",
+    "#0000004d"
+   ],
+   [
+    "--tatami-color-alpha-black-500",
+    "#0000008a"
+   ],
+   [
+    "--tatami-color-alpha-black-600",
+    "#00000096"
+   ],
+   [
+    "--tatami-color-alpha-black-700",
+    "#000000bf"
+   ],
+   [
+    "--tatami-color-alpha-black-800",
+    "#000000e5"
+   ],
+   [
+    "--tatami-color-alpha-black-900",
+    "#000000f2"
+   ],
+   [
+    "--tatami-color-alpha-white-100",
+    "#ffffff0d"
+   ],
+   [
+    "--tatami-color-alpha-white-200",
+    "#ffffff1a"
+   ],
+   [
+    "--tatami-color-alpha-white-300",
+    "#fff3"
+   ],
+   [
+    "--tatami-color-alpha-white-400",
+    "#ffffff4d"
+   ],
+   [
+    "--tatami-color-alpha-white-500",
+    "#ffffff80"
+   ],
+   [
+    "--tatami-color-alpha-white-600",
+    "#ffffffa8"
+   ],
+   [
+    "--tatami-color-alpha-white-700",
+    "#ffffffbf"
+   ],
+   [
+    "--tatami-color-alpha-white-800",
+    "#ffffffd9"
+   ],
+   [
+    "--tatami-color-alpha-white-900",
+    "#fffffff2"
+   ],
+   [
+    "--tatami-color-transparent",
+    "#fff0"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-200",
+    "#2537b1"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-300",
+    "#607df6"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-400",
+    "#455dd3"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-500",
+    "#394ea3"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-600",
+    "#213183"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-blue-900",
+    "#02093a"
+   ],
+   [
+    "--tatami-color-campaigns-agents-launch-yellow",
+    "#fefcd5"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-blue",
+    "#1313ba"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-black",
+    "#0a0a5d"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-neon",
+    "#6666fd"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-slate",
+    "#7171a8"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-lavender",
+    "#cbcbef"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-gray",
+    "#f6f6fc"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-white",
+    "#fff"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-blue",
+    "#1313baa8"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-white",
+    "#ffffffbf"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-lavender",
+    "#cbcbef70"
+   ],
+   [
+    "--tatami-color-campaigns-dev-platform-dos-alpha-gray",
+    "#f6f6fc70"
+   ],
+   [
+    "--tatami-dimension-spacing-4",
+    ".25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-8",
+    ".5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-12",
+    ".75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-16",
+    "1rem"
+   ],
+   [
+    "--tatami-dimension-spacing-20",
+    "1.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-24",
+    "1.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-28",
+    "1.75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-30",
+    "1.875rem"
+   ],
+   [
+    "--tatami-dimension-spacing-32",
+    "2rem"
+   ],
+   [
+    "--tatami-dimension-spacing-36",
+    "2.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-40",
+    "2.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-44",
+    "2.75rem"
+   ],
+   [
+    "--tatami-dimension-spacing-48",
+    "3rem"
+   ],
+   [
+    "--tatami-dimension-spacing-52",
+    "3.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-56",
+    "3.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-64",
+    "4rem"
+   ],
+   [
+    "--tatami-dimension-spacing-72",
+    "4.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-80",
+    "5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-96",
+    "6rem"
+   ],
+   [
+    "--tatami-dimension-spacing-100",
+    "6.25rem"
+   ],
+   [
+    "--tatami-dimension-spacing-120",
+    "7.5rem"
+   ],
+   [
+    "--tatami-dimension-spacing-128",
+    "8rem"
+   ],
+   [
+    "--tatami-dimension-spacing-160",
+    "10rem"
+   ],
+   [
+    "--tatami-dimension-size-960",
+    "60rem"
+   ],
+   [
+    "--tatami-dimension-size-1252",
+    "78.25rem"
+   ],
+   [
+    "--tatami-dimension-size-1344",
+    "84rem"
+   ],
+   [
+    "--tatami-dimension-offset-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-dimension-offset-2",
+    ".125rem"
+   ],
+   [
+    "--tatami-dimension-thickness-1",
+    ".0625rem"
+   ],
+   [
+    "--tatami-dimension-thickness-2",
+    ".125rem"
+   ],
+   [
+    "--tatami-font-family-primary-sans",
+    "NotionInter"
+   ],
+   [
+    "--tatami-font-family-primary-sans-neue",
+    "\"Die Grotesk\""
+   ],
+   [
+    "--tatami-font-family-primary-serif",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-neue",
+    "Termoli"
+   ],
+   [
+    "--tatami-font-family-primary-serif-japanese",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-chinese-simplified",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-serif-chinese-traditional",
+    "\"Lyon Text\""
+   ],
+   [
+    "--tatami-font-family-primary-sans-vietnamese",
+    "ui-sans-serif"
+   ],
+   [
+    "--tatami-font-family-primary-serif-vietnamese",
+    "ui-serif"
+   ],
+   [
+    "--tatami-font-family-primary-sans-arabic",
+    "\"Noto Sans Arabic\""
+   ],
+   [
+    "--tatami-font-family-primary-sans-hebrew",
+    "\"Noto Sans Hebrew\""
+   ],
+   [
+    "--tatami-font-family-primary-handwriting",
+    "NotionHand"
+   ],
+   [
+    "--tatami-font-family-primary-mono",
+    "\"iA Writer Mono\""
+   ],
+   [
+    "--tatami-font-family-primary-emoji",
+    "\"Apple Color Emoji\""
+   ],
+   [
+    "--tatami-font-family-fallback-serif-japanese",
+    "Georgia, YuMincho, \"Yu Mincho\", \"Hiragino Mincho ProN\", serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-chinese-simplified",
+    "Georgia, \"Songti TC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-chinese-traditional",
+    "Georgia, \"Songti SC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-fallback-serif-vietnamese",
+    "\"Times New Roman\", serif"
+   ],
+   [
+    "--tatami-font-family-fallback-mono",
+    "Nitti, Menlo, Courier, monospace"
+   ],
+   [
+    "--tatami-font-family-sans-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-neue-a-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-a-font-variation-settings",
+    "\"opsz\" 6"
+   ],
+   [
+    "--tatami-font-family-sans-neue-b-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-b-font-variation-settings",
+    "\"opsz\" 18"
+   ],
+   [
+    "--tatami-font-family-sans-neue-c-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-c-font-variation-settings",
+    "\"opsz\" 30"
+   ],
+   [
+    "--tatami-font-family-sans-neue-d-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"ss01\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-neue-d-font-variation-settings",
+    "\"opsz\" 42"
+   ],
+   [
+    "--tatami-font-family-serif-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-neue-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-japanese",
+    "\"Lyon Text\", Georgia, YuMincho, \"Yu Mincho\", \"Hiragino Mincho ProN\", serif"
+   ],
+   [
+    "--tatami-font-family-serif-japanese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-simplified",
+    "\"Lyon Text\", Georgia, \"Songti TC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-simplified-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-traditional",
+    "\"Lyon Text\", Georgia, \"Songti SC\", SimSun, serif"
+   ],
+   [
+    "--tatami-font-family-serif-chinese-traditional-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0, \"liga\" 1"
+   ],
+   [
+    "--tatami-font-family-sans-vietnamese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-serif-vietnamese",
+    "ui-serif, \"Times New Roman\", serif"
+   ],
+   [
+    "--tatami-font-family-serif-vietnamese-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-arabic-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-sans-hebrew-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-family-mono",
+    "\"iA Writer Mono\", Nitti, Menlo, Courier, monospace"
+   ],
+   [
+    "--tatami-font-family-mono-font-feature-settings",
+    "\"lnum\" 1, \"locl\" 0"
+   ],
+   [
+    "--tatami-font-size-50",
+    ".75rem"
+   ],
+   [
+    "--tatami-font-size-75",
+    ".8125rem"
+   ],
+   [
+    "--tatami-font-size-100",
+    ".875rem"
+   ],
+   [
+    "--tatami-font-size-150",
+    ".9375rem"
+   ],
+   [
+    "--tatami-font-size-200",
+    "1rem"
+   ]
+  ],
+  "text": [
+   [
+    "#000000@0.54",
+    683
+   ],
+   [
+    "#000000@0.90",
+    440
+   ],
+   [
+    "#000000@0.95",
+    241
+   ],
+   [
+    "#000000",
+    44
+   ],
+   [
+    "#ffffff",
+    43
+   ],
+   [
+    "#78736f",
+    33
+   ],
+   [
+    "#b9b8b5",
+    22
+   ],
+   [
+    "#000000@0.59",
+    12
+   ],
+   [
+    "#a3a29f",
+    10
+   ],
+   [
+    "#f6f5f4",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#f6f5f4",
+    980
+   ],
+   [
+    "#ffffff",
+    279
+   ],
+   [
+    "#ffffff@0.75",
+    14
+   ],
+   [
+    "#000000",
+    12
+   ],
+   [
+    "#f5f4f2",
+    10
+   ],
+   [
+    "#ffcb00@0.12",
+    5
+   ],
+   [
+    "#000000@0.05",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    18
+   ],
+   [
+    "1px #000000@0.10",
+    7
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px #000000@0.54",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui, ui-sans-serif, -apple-system",
+    1609
+   ],
+   [
+    "\"Die Grotesk\", Inter, -apple-system",
+    1480
+   ],
+   [
+    "-apple-system, BlinkMacSystemFont, sans-serif",
+    32
+   ],
+   [
+    "NotionInter, Inter, -apple-system",
+    16
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/450",
+    1247
+   ],
+   [
+    "16px/400",
+    606
+   ],
+   [
+    "14px/420",
+    307
+   ],
+   [
+    "16px/500",
+    212
+   ],
+   [
+    "16px/450",
+    154
+   ],
+   [
+    "26px/600",
+    108
+   ],
+   [
+    "12px/550",
+    98
+   ],
+   [
+    "14px/550",
+    79
+   ],
+   [
+    "40px/600",
+    68
+   ],
+   [
+    "12px/420",
+    66
+   ],
+   [
+    "14px/400",
+    48
+   ],
+   [
+    "13px/500",
+    43
+   ],
+   [
+    "14px/500",
+    38
+   ],
+   [
+    "40px/750",
+    22
+   ],
+   [
+    "14px/650",
+    22
+   ],
+   [
+    "20px/650",
+    10
+   ],
+   [
+    "32px/700",
+    7
+   ],
+   [
+    "12px/650",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    156
+   ],
+   [
+    "12px",
+    56
+   ],
+   [
+    "6px",
+    40
+   ],
+   [
+    "9999.01px",
+    21
+   ],
+   [
+    "9999px",
+    17
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "27.5%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.027) 0px 2.025px 7.847px 0px, rgba(0, 0, 0, 0.04) 0px 4p",
+    30
+   ],
+   [
+    "oklch(0.1898 0.0388 86.43 / 0.11) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.016) 0px 0.7px 1.462px 0px, rgba(0, 0, 0, 0.03) 0px 3px 9px 0px",
+    5
+   ],
+   [
+    "oklch(1 0.0001 263.28) 0px 0px 0px 2px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.01) 0px 0.175px 1.041px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.027) 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "3.35544e+07px",
+    16
+   ],
+   [
+    "1100px",
+    5
+   ],
+   [
+    "1344px",
+    3
+   ],
+   [
+    "814px",
+    2
+   ],
+   [
+    "1152px",
+    1
+   ],
+   [
+    "912px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/120px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000@0.95"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A shared brain for your team and agents.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 104
+   },
+   {
+    "tag": "h2",
+    "text": "Scaling your ambitions",
+    "size": "40px",
+    "weight": "750",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "system-ui, ui-sans-serif",
+    "color": null,
+    "transform": "none",
+    "y": 715
+   },
+   {
+    "tag": "h2",
+    "text": "Notion knows what your agents don’t.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 941
+   },
+   {
+    "tag": "h3",
+    "text": "Acme HQ",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "system-ui, ui-sans-serif",
+    "color": null,
+    "transform": "none",
+    "y": 1151
+   },
+   {
+    "tag": "h3",
+    "text": "Bring all your context together",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 1461
+   },
+   {
+    "tag": "h3",
+    "text": "Make any agent smarter",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 1561
+   },
+   {
+    "tag": "h3",
+    "text": "More control, lower cost",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 1661
+   },
+   {
+    "tag": "h2",
+    "text": "All your context, in one place.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 1869
+   },
+   {
+    "tag": "h3",
+    "text": "Know what everyone knows",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2440
+   },
+   {
+    "tag": "h3",
+    "text": "Do the work once",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2540
+   },
+   {
+    "tag": "h3",
+    "text": "Have more “aha!” moments",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 2640
+   },
+   {
+    "tag": "h2",
+    "text": "The smartest teams already work this way.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 2848
+   },
+   {
+    "tag": "h2",
+    "text": "Join the new way of working.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.95",
+    "transform": "none",
+    "y": 3560
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Notion turns your team’s knowledge into the context your AI is missing",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 256
+   },
+   {
+    "tag": "p",
+    "text": "With docs, projects, meetings, and tools together, your team and agent",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 1501
+   },
+   {
+    "tag": "p",
+    "text": "ChatGPT, Claude, Cursor… they all share your context. Switch agents wi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 1601
+   },
+   {
+    "tag": "p",
+    "text": "With Notion MCP, you decide what agents can and can’t do. All while sp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 1701
+   },
+   {
+    "tag": "p",
+    "text": "Never wonder where you saw that stat. Your team’s knowledge is just a ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2480
+   },
+   {
+    "tag": "p",
+    "text": "Stop re-explaining old decisions and re-researching what the company a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2580
+   },
+   {
+    "tag": "p",
+    "text": "Three customers asked for the same thing, in three different places. N",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Die Grotesk\", Inter",
+    "color": "#000000@0.54",
+    "transform": "none",
+    "y": 2680
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Notion",
+    "bg": "#000000@0.05",
+    "color": "#000000@0.95",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "3px 11px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15
+   },
+   {
+    "text": "Get Notion freeRequest a demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 336
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f6f5f4",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 336
+   },
+   {
+    "text": "How they work",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2936
+   },
+   {
+    "text": "Get Notion freeRequest a demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3672
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#f6f5f4",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999.01px",
+    "pad": "6px 23px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3672
+   },
+   {
+    "text": "English (US)",
+    "bg": "#ffffff",
+    "color": "#000000@0.95",
+    "border": "1px #000000@0.10",
+    "radius": "9999.01px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4395
+   }
+  ]
+ }
+}
