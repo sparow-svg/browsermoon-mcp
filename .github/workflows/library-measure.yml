@@ -30,4 +30,5 @@ jobs:
           git config user.email "bot@browsermoon.com"
           git add library-raw
           git commit -m "Measured brand sites [skip ci]" || echo "nothing new"
+          git pull --rebase origin library-build
           git push origin HEAD:library-build
