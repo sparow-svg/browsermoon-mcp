@@ -1,0 +1,3224 @@
+{
+ "url": "https://www.assemblyai.com",
+ "slug": "assemblyai",
+ "measuredAt": "2026-12-21T10:07:03.806Z",
+ "desktop": {
+  "title": "AssemblyAI | AI models to transcribe and understand speech",
+  "lang": "en",
+  "pageHeight": 11949,
+  "bodyBg": "#fdfcf8",
+  "tokenVars": [
+   [
+    "--k-banner-buttons-primary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-primary-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-buttons-primary-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-buttons-secondary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-secondary-background-color",
+    "rgba(235, 235, 235, 1)"
+   ],
+   [
+    "--k-banner-buttons-secondary-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-buttons-tertiary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-tertiary-background-color",
+    "rgba(235, 235, 235, 1)"
+   ],
+   [
+    "--k-banner-buttons-tertiary-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-container-backdrop-background-color",
+    "rgba(0, 0, 0, 0.24)"
+   ],
+   [
+    "--k-banner-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-container-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-banner-description-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-banner-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-banner-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-container-backdrop-background-color",
+    "rgba(0, 0, 0, 0.24)"
+   ],
+   [
+    "--k-modal-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-container-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-modal-description-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-description-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-footer-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-footer-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-modal-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-modal-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeContent-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeFill-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeOutline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeCornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeLinks-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-cornerRadius",
+    "0px"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-exitButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-exitButton-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-exitButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-exitButton-cornerRadius",
+    "undefined"
+   ],
+   [
+    "--k-preference-header-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-navigation-layout-item-selectedBackground-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-selectedText-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-unselectedBackground-color",
+    "rgba(230, 232, 233, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-unselectedText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-navigation-layout-item-arrowIcon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-profile-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-profile-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeContent-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeFill-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeOutline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeCornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeLinks-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-cornerRadius",
+    "0px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-active-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-active-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-fieldLabel-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-hintText-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inactive-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inactive-outline-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inputText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-error-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-groupTitle-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-groupDescription-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-background-color",
+    "rgba(214, 214, 214, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-outline-color",
+    "rgba(214, 214, 214, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-background-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-label-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-groupTitle-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-groupDescription-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-background-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-label-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-dividers-subtitle-color",
+    "rgba(112, 112, 112, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-dividers-title-color",
+    "rgba(112, 112, 112, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-cornerRadius",
+    "4px"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-active-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-active-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-fieldLabel-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-hintText-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inactive-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inactive-outline-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inputText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-error-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-form-error-text-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-text-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-text-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-background-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ]
+  ],
+  "text": [
+   [
+    "#a5a4a2",
+    1566
+   ],
+   [
+    "#4a4945",
+    1208
+   ],
+   [
+    "#777673",
+    1173
+   ],
+   [
+    "#f5f3eb",
+    981
+   ],
+   [
+    "#000000",
+    701
+   ],
+   [
+    "#1d1b16",
+    612
+   ],
+   [
+    "#d2d1d0",
+    399
+   ],
+   [
+    "#ecebe5",
+    146
+   ],
+   [
+    "#ffffff",
+    144
+   ],
+   [
+    "#f5f3eb@0.60",
+    119
+   ],
+   [
+    "#3923c7",
+    77
+   ],
+   [
+    "#887bdd",
+    72
+   ],
+   [
+    "#b0a7e9",
+    27
+   ],
+   [
+    "#f8db7c",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#14120c",
+    351
+   ],
+   [
+    "#f5f3eb",
+    321
+   ],
+   [
+    "#fdfcf8",
+    315
+   ],
+   [
+    "#1d1b16",
+    285
+   ],
+   [
+    "#ffffff",
+    62
+   ],
+   [
+    "#4a4945",
+    42
+   ],
+   [
+    "#a5a4a2",
+    9
+   ],
+   [
+    "#3923c7",
+    3
+   ],
+   [
+    "#887bdd",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #dad7cb",
+    52
+   ],
+   [
+    "1px #b1ae97",
+    9
+   ],
+   [
+    "1px #4a4945",
+    5
+   ],
+   [
+    "1px #3923c7",
+    2
+   ],
+   [
+    "1px #b0a7e9",
+    2
+   ],
+   [
+    "1px #ffffff@0.35",
+    1
+   ],
+   [
+    "1px #c7c3b2",
+    1
+   ],
+   [
+    "1px #777673",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"UN 11ST\", system-ui, sans-serif",
+    5380
+   ],
+   [
+    "\"Oceanic Text\", Georgia, serif",
+    764
+   ],
+   [
+    "Arial, Helvetica, sans-serif",
+    701
+   ],
+   [
+    "\"Modern Gothic Mono\", \"JetBrains Mono\", monospace",
+    387
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3122
+   ],
+   [
+    "14px/400",
+    1063
+   ],
+   [
+    "18px/400",
+    963
+   ],
+   [
+    "15px/400",
+    569
+   ],
+   [
+    "24px/400",
+    492
+   ],
+   [
+    "13px/400",
+    208
+   ],
+   [
+    "56px/400",
+    170
+   ],
+   [
+    "12px/400",
+    165
+   ],
+   [
+    "28px/400",
+    139
+   ],
+   [
+    "17.9935px/400",
+    124
+   ],
+   [
+    "64px/400",
+    69
+   ],
+   [
+    "72px/400",
+    66
+   ],
+   [
+    "32px/400",
+    37
+   ],
+   [
+    "20px/700",
+    20
+   ],
+   [
+    "11px/400",
+    11
+   ],
+   [
+    "25.0054px/400",
+    11
+   ],
+   [
+    "10px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    34
+   ],
+   [
+    "4px",
+    28
+   ],
+   [
+    "9999px",
+    11
+   ],
+   [
+    "2px",
+    4
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(29, 27, 22, 0.12) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(7, 26, 36, 0.24) 0px 3px 10px 1px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 24px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    5
+   ],
+   [
+    "1145px",
+    3
+   ],
+   [
+    "1144px",
+    2
+   ],
+   [
+    "1204px",
+    2
+   ],
+   [
+    "725px",
+    1
+   ],
+   [
+    "700px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "120px/120px",
+   "120px/120px",
+   "0px/0px",
+   "0px/0px",
+   "60px/120px",
+   "200px/200px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h3",
+    "text": "Your Privacy Choices",
+    "size": "20px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "Arial, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 430
+   },
+   {
+    "tag": "h1",
+    "text": "Industry leading voice models. Infrastructure built to run them.",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-3.6px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 314
+   },
+   {
+    "tag": "h2",
+    "text": "Millions build on AssemblyAI",
+    "size": "56px",
+    "weight": "400",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 1352
+   },
+   {
+    "tag": "h2",
+    "text": "The industry’s leading voice models built on frontier research",
+    "size": "56px",
+    "weight": "400",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 2076
+   },
+   {
+    "tag": "h2",
+    "text": "Ranked first by independent benchmarks",
+    "size": "56px",
+    "weight": "400",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 2899
+   },
+   {
+    "tag": "h2",
+    "text": "The infrastructure that supports Voice AI",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-3.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 3826
+   },
+   {
+    "tag": "h3",
+    "text": "Inference",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 4104
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 4249
+   },
+   {
+    "tag": "h3",
+    "text": "APIs",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 4331
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 4469
+   },
+   {
+    "tag": "h3",
+    "text": "Modes",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 4551
+   },
+   {
+    "tag": "h3",
+    "text": "Inference",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7499
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7678
+   },
+   {
+    "tag": "h3",
+    "text": "APIs",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7914
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 8264
+   },
+   {
+    "tag": "h3",
+    "text": "Modes",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 8557
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build with Voice AI",
+    "size": "56px",
+    "weight": "400",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 9007
+   },
+   {
+    "tag": "h2",
+    "text": "Unlock the power ofVoice AI",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-3.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#f5f3eb",
+    "transform": "none",
+    "y": 10600
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "To provide and personalize our offerings, make recommendations, and im",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.13px",
+    "family": "Arial, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 482
+   },
+   {
+    "tag": "p",
+    "text": "Knows who spoke, holds the language they spoke in, and gets the names,",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#777673",
+    "transform": "none",
+    "y": 2707
+   },
+   {
+    "tag": "p",
+    "text": "Speaker labels are final the moment a turn ends, and 32 languages run ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#777673",
+    "transform": "none",
+    "y": 2722
+   },
+   {
+    "tag": "p",
+    "text": "Short replies, numbers, and names your agent can act on, with backgrou",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#777673",
+    "transform": "none",
+    "y": 2722
+   },
+   {
+    "tag": "p",
+    "text": "Trained on millions of real phone calls, so it sounds like a person, a",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#777673",
+    "transform": "none",
+    "y": 2707
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#3923c7",
+    "border": "1px #3923c7",
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Get started",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 57
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#b0a7e9",
+    "border": "1px #b0a7e9",
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 24
+   },
+   {
+    "text": "Get started",
+    "bg": "#887bdd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 25
+   },
+   {
+    "text": "Get started",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 506
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#3923c7",
+    "border": "1px #3923c7",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 506
+   },
+   {
+    "text": "Text-to-Speech",
+    "bg": "#ffffff",
+    "color": "#1d1b16",
+    "border": "1px #dad7cb",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 700
+   },
+   {
+    "text": "Voice Agent",
+    "bg": null,
+    "color": "#4a4945",
+    "border": "1px #dad7cb",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 700
+   },
+   {
+    "text": "Explore all voices",
+    "bg": "#ffffff",
+    "color": "#1d1b16",
+    "border": "1px #dad7cb",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1022
+   },
+   {
+    "text": "Copy code",
+    "bg": "#ffffff",
+    "color": "#4a4945",
+    "border": "1px #dad7cb",
+    "radius": "4px",
+    "pad": "0px 8px",
+    "h": 24,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 780
+   },
+   {
+    "text": "Play",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1022
+   },
+   {
+    "text": "Get started",
+    "bg": "#887bdd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10644
+   },
+   {
+    "text": "Contact us",
+    "bg": null,
+    "color": "#b0a7e9",
+    "border": "1px #b0a7e9",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10644
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(253, 252, 248)",
+ "mobile": {
+  "title": "AssemblyAI | AI models to transcribe and understand speech",
+  "lang": "en",
+  "pageHeight": 15605,
+  "bodyBg": "#fdfcf8",
+  "tokenVars": [
+   [
+    "--k-banner-buttons-primary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-primary-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-buttons-primary-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-buttons-secondary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-secondary-background-color",
+    "rgba(235, 235, 235, 1)"
+   ],
+   [
+    "--k-banner-buttons-secondary-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-buttons-tertiary-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-banner-buttons-tertiary-background-color",
+    "rgba(235, 235, 235, 1)"
+   ],
+   [
+    "--k-banner-buttons-tertiary-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-container-backdrop-background-color",
+    "rgba(0, 0, 0, 0.24)"
+   ],
+   [
+    "--k-banner-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-container-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-banner-description-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-banner-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-banner-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-banner-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-banner-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-container-backdrop-background-color",
+    "rgba(0, 0, 0, 0.24)"
+   ],
+   [
+    "--k-modal-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-container-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-modal-description-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-description-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-footer-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-footer-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-modal-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-modal-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeContent-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeFill-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeOutline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeCornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-purposeListItems-purposeLinks-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-off-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-checkbox-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-selected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-unselected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeList-actionButton-cornerRadius",
+    "0px"
+   ],
+   [
+    "--k-modal-purposeList-switchButtons-on-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-acceptAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-rejectAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-modal-purposeListHeader-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-container-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-exitButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-exitButton-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-exitButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-exitButton-cornerRadius",
+    "undefined"
+   ],
+   [
+    "--k-preference-header-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-navigation-layout-item-selectedBackground-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-selectedText-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-unselectedBackground-color",
+    "rgba(230, 232, 233, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-unselectedText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-navigation-layout-item-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-navigation-layout-item-arrowIcon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-profile-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-profile-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-fill-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-outline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-cornerRadius",
+    "11px"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-title-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-description-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-gpcBanner-link-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeContent-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeFill-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeOutline-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeCornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-purposeListItems-purposeLinks-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-checkbox-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-selected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-unselected-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-iconColor-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-actionButton-cornerRadius",
+    "0px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-off-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeList-switchButtons-on-text-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-acceptAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-rejectAllButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-purposes-purposeListHeader-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dsrPortalLink-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-link-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-background-color",
+    "rgba(243, 243, 243, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-item-arrowIcon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-rightsList-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-active-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-active-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-fieldLabel-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-hintText-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inactive-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inactive-outline-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-inputText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-error-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-home-dataSubjectDetails-fields-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-cornerRadius",
+    "8px"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-actionButton-text-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-groupTitle-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-groupDescription-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-selected-icon-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-background-color",
+    "rgba(214, 214, 214, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-outline-color",
+    "rgba(214, 214, 214, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-background-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-checkboxes-error-label-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-groupTitle-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-groupDescription-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-background-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-thumb-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-selected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-background-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-outline-color",
+    "rgba(193, 198, 200, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-unselected-label-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-background-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-radioButtons-error-label-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-dividers-subtitle-color",
+    "rgba(112, 112, 112, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-dividers-title-color",
+    "rgba(112, 112, 112, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-cornerRadius",
+    "4px"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-active-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-active-outline-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-fieldLabel-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-hintText-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inactive-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inactive-outline-color",
+    "rgba(194, 194, 194, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-inputText-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-error-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-rightForm-form-fields-error-outline-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-form-error-text-color",
+    "rgba(240, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-text-title-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-text-description-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-background-color",
+    "rgba(235, 237, 237, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-cornerRadius",
+    "0"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-header-returnButton-icon-color",
+    "rgba(0, 0, 0, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-footer-background-color",
+    "rgba(255, 255, 255, 1)"
+   ],
+   [
+    "--k-preference-tabs-requests-submitted-footer-actionButton-background-color",
+    "rgba(0, 0, 0, 1)"
+   ]
+  ],
+  "text": [
+   [
+    "#a5a4a2",
+    1566
+   ],
+   [
+    "#4a4945",
+    1052
+   ],
+   [
+    "#f5f3eb",
+    981
+   ],
+   [
+    "#000000",
+    701
+   ],
+   [
+    "#1d1b16",
+    540
+   ],
+   [
+    "#777673",
+    436
+   ],
+   [
+    "#d2d1d0",
+    399
+   ],
+   [
+    "#ecebe5",
+    139
+   ],
+   [
+    "#ffffff",
+    126
+   ],
+   [
+    "#f5f3eb@0.60",
+    119
+   ],
+   [
+    "#887bdd",
+    72
+   ],
+   [
+    "#3923c7",
+    71
+   ],
+   [
+    "#b0a7e9",
+    21
+   ],
+   [
+    "#f8db7c",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#f5f3eb",
+    445
+   ],
+   [
+    "#1d1b16",
+    443
+   ],
+   [
+    "#fdfcf8",
+    434
+   ],
+   [
+    "#14120c",
+    124
+   ],
+   [
+    "#ffffff",
+    97
+   ],
+   [
+    "#4a4945",
+    77
+   ],
+   [
+    "#a5a4a2",
+    24
+   ],
+   [
+    "#3923c7",
+    9
+   ],
+   [
+    "#887bdd",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #dad7cb",
+    44
+   ],
+   [
+    "1px #b1ae97",
+    6
+   ],
+   [
+    "1px #4a4945",
+    5
+   ],
+   [
+    "1px #ffffff@0.35",
+    1
+   ],
+   [
+    "1px #c7c3b2",
+    1
+   ],
+   [
+    "1px #3923c7",
+    1
+   ],
+   [
+    "1px #777673",
+    1
+   ],
+   [
+    "1px #b0a7e9",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"UN 11ST\", system-ui, sans-serif",
+    4390
+   ],
+   [
+    "\"Oceanic Text\", Georgia, serif",
+    764
+   ],
+   [
+    "Arial, Helvetica, sans-serif",
+    701
+   ],
+   [
+    "\"Modern Gothic Mono\", \"JetBrains Mono\", monospace",
+    375
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2980
+   ],
+   [
+    "18px/400",
+    963
+   ],
+   [
+    "13px/400",
+    681
+   ],
+   [
+    "20px/400",
+    426
+   ],
+   [
+    "14px/400",
+    360
+   ],
+   [
+    "34px/400",
+    170
+   ],
+   [
+    "12px/400",
+    153
+   ],
+   [
+    "22px/400",
+    139
+   ],
+   [
+    "16.005px/400",
+    79
+   ],
+   [
+    "38px/400",
+    69
+   ],
+   [
+    "25.3333px/400",
+    66
+   ],
+   [
+    "24px/400",
+    66
+   ],
+   [
+    "28px/400",
+    37
+   ],
+   [
+    "20px/700",
+    20
+   ],
+   [
+    "11px/400",
+    11
+   ],
+   [
+    "22.242px/400",
+    7
+   ],
+   [
+    "10px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    34
+   ],
+   [
+    "4px",
+    28
+   ],
+   [
+    "9999px",
+    11
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(29, 27, 22, 0.12) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(7, 26, 36, 0.24) 0px 3px 10px 1px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 24px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    5
+   ],
+   [
+    "1145px",
+    3
+   ],
+   [
+    "1204px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "1144px",
+    1
+   ],
+   [
+    "725px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "64px/64px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "64px/64px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h3",
+    "text": "Your Privacy Choices",
+    "size": "20px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "Arial, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 522
+   },
+   {
+    "tag": "h1",
+    "text": "Industry leading voice models. Infrastructure built to run them.",
+    "size": "25.3333px",
+    "weight": "400",
+    "lh": "25.3333px",
+    "ls": "-1.26667px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 311
+   },
+   {
+    "tag": "h2",
+    "text": "Millions build on AssemblyAI",
+    "size": "34px",
+    "weight": "400",
+    "lh": "34px",
+    "ls": "-1.7px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 1505
+   },
+   {
+    "tag": "h2",
+    "text": "The industry’s leading voice models built on frontier research",
+    "size": "34px",
+    "weight": "400",
+    "lh": "34px",
+    "ls": "-1.7px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 2319
+   },
+   {
+    "tag": "h2",
+    "text": "Ranked first by independent benchmarks",
+    "size": "34px",
+    "weight": "400",
+    "lh": "34px",
+    "ls": "-1.7px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 4224
+   },
+   {
+    "tag": "h2",
+    "text": "The infrastructure that supports Voice AI",
+    "size": "38px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "-1.9px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 5770
+   },
+   {
+    "tag": "h3",
+    "text": "Inference",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 6291
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "APIs",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 6739
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 6940
+   },
+   {
+    "tag": "h3",
+    "text": "Modes",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"UN 11ST\", system-ui",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7141
+   },
+   {
+    "tag": "h3",
+    "text": "Inference",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7406
+   },
+   {
+    "tag": "h3",
+    "text": "Models",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 7674
+   },
+   {
+    "tag": "h3",
+    "text": "APIs",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 8102
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 8758
+   },
+   {
+    "tag": "h3",
+    "text": "Modes",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-1.2px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#ecebe5",
+    "transform": "none",
+    "y": 9254
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build with Voice AI",
+    "size": "34px",
+    "weight": "400",
+    "lh": "34px",
+    "ls": "-1.7px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#1d1b16",
+    "transform": "none",
+    "y": 9626
+   },
+   {
+    "tag": "h2",
+    "text": "Unlock the power ofVoice AI",
+    "size": "38px",
+    "weight": "400",
+    "lh": "38px",
+    "ls": "-1.9px",
+    "family": "\"Oceanic Text\", Georgia",
+    "color": "#f5f3eb",
+    "transform": "none",
+    "y": 12262
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "To provide and personalize our offerings, make recommendations, and im",
+    "size": "13px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "-0.13px",
+    "family": "Arial, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 574
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 122
+   },
+   {
+    "text": "Get started",
+    "bg": "#887bdd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get started",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 410
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#3923c7",
+    "border": "1px #3923c7",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 410
+   },
+   {
+    "text": "Text-to-Speech",
+    "bg": "#ffffff",
+    "color": "#1d1b16",
+    "border": "1px #dad7cb",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 568
+   },
+   {
+    "text": "Voice Agent",
+    "bg": null,
+    "color": "#4a4945",
+    "border": "1px #dad7cb",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 615
+   },
+   {
+    "text": "Explore all voices",
+    "bg": "#ffffff",
+    "color": "#1d1b16",
+    "border": "1px #dad7cb",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 937
+   },
+   {
+    "text": "Copy code",
+    "bg": "#ffffff",
+    "color": "#4a4945",
+    "border": "1px #dad7cb",
+    "radius": "4px",
+    "pad": "0px 8px",
+    "h": 24,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1066
+   },
+   {
+    "text": "Play",
+    "bg": "#3923c7",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1264
+   },
+   {
+    "text": "Get started",
+    "bg": "#887bdd",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12386
+   },
+   {
+    "text": "Contact us",
+    "bg": null,
+    "color": "#b0a7e9",
+    "border": "1px #b0a7e9",
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12386
+   }
+  ]
+ }
+}

@@ -1,0 +1,3331 @@
+{
+ "url": "https://weaviate.io",
+ "slug": "weaviate",
+ "measuredAt": "2026-12-21T10:05:07.020Z",
+ "desktop": {
+  "title": "The AI database developers love | Weaviate",
+  "lang": "en",
+  "pageHeight": 6393,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--fa-style-family-classic",
+    "'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-font-solid",
+    "normal 900 1em/1 'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-font-regular",
+    "normal 400 1em/1 'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-style-family-brands",
+    "'Font Awesome 6 Brands'"
+   ],
+   [
+    "--fa-font-brands",
+    "normal 400 1em/1 'Font Awesome 6 Brands'"
+   ],
+   [
+    "--ifm-button-color",
+    "#fff"
+   ],
+   [
+    "--ifm-navbar-link-hover-color",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-color-emphasis-500",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-color-scheme",
+    "light"
+   ],
+   [
+    "--ifm-color-primary",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-color-secondary",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-success",
+    "#00a400"
+   ],
+   [
+    "--ifm-color-info",
+    "#54c7ec"
+   ],
+   [
+    "--ifm-color-warning",
+    "#ffba00"
+   ],
+   [
+    "--ifm-color-danger",
+    "#fa383e"
+   ],
+   [
+    "--ifm-color-primary-dark",
+    "#306cce"
+   ],
+   [
+    "--ifm-color-primary-darker",
+    "#2d66c3"
+   ],
+   [
+    "--ifm-color-primary-darkest",
+    "#2554a0"
+   ],
+   [
+    "--ifm-color-primary-light",
+    "#538ce9"
+   ],
+   [
+    "--ifm-color-primary-lighter",
+    "#72a1ed"
+   ],
+   [
+    "--ifm-color-primary-lightest",
+    "#9abcf2"
+   ],
+   [
+    "--ifm-color-primary-contrast-background",
+    "#ebf2fc"
+   ],
+   [
+    "--ifm-color-primary-contrast-foreground",
+    "#102445"
+   ],
+   [
+    "--ifm-color-secondary-dark",
+    "#d4d5d8"
+   ],
+   [
+    "--ifm-color-secondary-darker",
+    "#c8c9cc"
+   ],
+   [
+    "--ifm-color-secondary-darkest",
+    "#a4a6a8"
+   ],
+   [
+    "--ifm-color-secondary-light",
+    "#eef0f2"
+   ],
+   [
+    "--ifm-color-secondary-lighter",
+    "#f1f2f5"
+   ],
+   [
+    "--ifm-color-secondary-lightest",
+    "#f5f6f8"
+   ],
+   [
+    "--ifm-color-secondary-contrast-background",
+    "#fdfdfe"
+   ],
+   [
+    "--ifm-color-secondary-contrast-foreground",
+    "#474748"
+   ],
+   [
+    "--ifm-color-success-dark",
+    "#009400"
+   ],
+   [
+    "--ifm-color-success-darker",
+    "#008b00"
+   ],
+   [
+    "--ifm-color-success-darkest",
+    "#007300"
+   ],
+   [
+    "--ifm-color-success-light",
+    "#26b226"
+   ],
+   [
+    "--ifm-color-success-lighter",
+    "#4dbf4d"
+   ],
+   [
+    "--ifm-color-success-lightest",
+    "#80d280"
+   ],
+   [
+    "--ifm-color-success-contrast-background",
+    "#e6f6e6"
+   ],
+   [
+    "--ifm-color-success-contrast-foreground",
+    "#003100"
+   ],
+   [
+    "--ifm-color-info-dark",
+    "#4cb3d4"
+   ],
+   [
+    "--ifm-color-info-darker",
+    "#47a9c9"
+   ],
+   [
+    "--ifm-color-info-darkest",
+    "#3b8ba5"
+   ],
+   [
+    "--ifm-color-info-light",
+    "#6ecfef"
+   ],
+   [
+    "--ifm-color-info-lighter",
+    "#87d8f2"
+   ],
+   [
+    "--ifm-color-info-lightest",
+    "#aae3f6"
+   ],
+   [
+    "--ifm-color-info-contrast-background",
+    "#eef9fd"
+   ],
+   [
+    "--ifm-color-info-contrast-foreground",
+    "#193c47"
+   ],
+   [
+    "--ifm-color-warning-dark",
+    "#e6a700"
+   ],
+   [
+    "--ifm-color-warning-darker",
+    "#d99e00"
+   ],
+   [
+    "--ifm-color-warning-darkest",
+    "#b38200"
+   ],
+   [
+    "--ifm-color-warning-light",
+    "#ffc426"
+   ],
+   [
+    "--ifm-color-warning-lighter",
+    "#ffcf4d"
+   ],
+   [
+    "--ifm-color-warning-lightest",
+    "#ffdd80"
+   ],
+   [
+    "--ifm-color-warning-contrast-background",
+    "#fff8e6"
+   ],
+   [
+    "--ifm-color-warning-contrast-foreground",
+    "#4d3800"
+   ],
+   [
+    "--ifm-color-danger-dark",
+    "#e13238"
+   ],
+   [
+    "--ifm-color-danger-darker",
+    "#d53035"
+   ],
+   [
+    "--ifm-color-danger-darkest",
+    "#af272b"
+   ],
+   [
+    "--ifm-color-danger-light",
+    "#fb565b"
+   ],
+   [
+    "--ifm-color-danger-lighter",
+    "#fb7478"
+   ],
+   [
+    "--ifm-color-danger-lightest",
+    "#fd9c9f"
+   ],
+   [
+    "--ifm-color-danger-contrast-background",
+    "#ffebec"
+   ],
+   [
+    "--ifm-color-danger-contrast-foreground",
+    "#4b1113"
+   ],
+   [
+    "--ifm-color-white",
+    "#fff"
+   ],
+   [
+    "--ifm-color-black",
+    "#000"
+   ],
+   [
+    "--ifm-color-gray-0",
+    "#fff"
+   ],
+   [
+    "--ifm-color-gray-100",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-color-gray-200",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-gray-300",
+    "#dadde1"
+   ],
+   [
+    "--ifm-color-gray-400",
+    "#ccd0d5"
+   ],
+   [
+    "--ifm-color-gray-500",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-color-gray-600",
+    "#8d949e"
+   ],
+   [
+    "--ifm-color-gray-700",
+    "#606770"
+   ],
+   [
+    "--ifm-color-gray-800",
+    "#444950"
+   ],
+   [
+    "--ifm-color-gray-900",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-gray-1000",
+    "#000"
+   ],
+   [
+    "--ifm-color-emphasis-0",
+    "#fff"
+   ],
+   [
+    "--ifm-color-emphasis-100",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-color-emphasis-200",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-emphasis-300",
+    "#dadde1"
+   ],
+   [
+    "--ifm-color-emphasis-400",
+    "#ccd0d5"
+   ],
+   [
+    "--ifm-color-emphasis-600",
+    "#8d949e"
+   ],
+   [
+    "--ifm-color-emphasis-700",
+    "#606770"
+   ],
+   [
+    "--ifm-color-emphasis-800",
+    "#444950"
+   ],
+   [
+    "--ifm-color-emphasis-900",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-emphasis-1000",
+    "#000"
+   ],
+   [
+    "--ifm-color-content",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-content-inverse",
+    "#fff"
+   ],
+   [
+    "--ifm-color-content-secondary",
+    "#525860"
+   ],
+   [
+    "--ifm-background-color",
+    "#0000"
+   ],
+   [
+    "--ifm-background-surface-color",
+    "#fff"
+   ],
+   [
+    "--ifm-global-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-global-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-hover-overlay",
+    "#0000000d"
+   ],
+   [
+    "--ifm-font-color-base",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-font-color-base-inverse",
+    "#fff"
+   ],
+   [
+    "--ifm-font-color-secondary",
+    "#525860"
+   ],
+   [
+    "--ifm-font-family-monospace",
+    "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+   ],
+   [
+    "--ifm-font-size-base",
+    "100%"
+   ],
+   [
+    "--ifm-font-weight-light",
+    "300"
+   ],
+   [
+    "--ifm-font-weight-normal",
+    "400"
+   ],
+   [
+    "--ifm-font-weight-semibold",
+    "400"
+   ],
+   [
+    "--ifm-font-weight-bold",
+    "700"
+   ],
+   [
+    "--ifm-font-weight-base",
+    "400"
+   ],
+   [
+    "--ifm-global-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-spacing-vertical",
+    "1rem"
+   ],
+   [
+    "--ifm-spacing-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-global-shadow-lw",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-global-shadow-md",
+    "0 5px 40px #0003"
+   ],
+   [
+    "--ifm-global-shadow-tl",
+    "0 12px 28px 0 #0003,0 2px 4px 0 #0000001a"
+   ],
+   [
+    "--ifm-container-width",
+    "1140px"
+   ],
+   [
+    "--ifm-container-width-xl",
+    "1320px"
+   ],
+   [
+    "--ifm-code-background",
+    "#f6f7f8"
+   ],
+   [
+    "--ifm-code-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-code-font-size",
+    "95%"
+   ],
+   [
+    "--ifm-code-padding-horizontal",
+    "0.1rem"
+   ],
+   [
+    "--ifm-code-padding-vertical",
+    "0.1rem"
+   ],
+   [
+    "--ifm-pre-background",
+    "#f6f7f8"
+   ],
+   [
+    "--ifm-pre-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-pre-padding",
+    "1rem"
+   ],
+   [
+    "--ifm-heading-color",
+    "#edf4ff"
+   ],
+   [
+    "--ifm-heading-margin-bottom",
+    "1rem"
+   ],
+   [
+    "--ifm-heading-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-h1-font-size",
+    "2rem"
+   ],
+   [
+    "--ifm-h2-font-size",
+    "2rem"
+   ],
+   [
+    "--ifm-h3-font-size",
+    "1.25rem"
+   ],
+   [
+    "--ifm-h4-font-size",
+    "1rem"
+   ],
+   [
+    "--ifm-h5-font-size",
+    "0.875rem"
+   ],
+   [
+    "--ifm-h6-font-size",
+    "0.85rem"
+   ],
+   [
+    "--ifm-image-alignment-padding",
+    "1.25rem"
+   ],
+   [
+    "--ifm-leading",
+    "calc(1.25*1rem)"
+   ],
+   [
+    "--ifm-list-left-padding",
+    "2rem"
+   ],
+   [
+    "--ifm-list-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-list-item-margin",
+    "0.25rem"
+   ],
+   [
+    "--ifm-list-paragraph-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-table-cell-padding",
+    "0.75rem"
+   ],
+   [
+    "--ifm-table-background",
+    "#0000"
+   ],
+   [
+    "--ifm-table-stripe-background",
+    "#00000008"
+   ],
+   [
+    "--ifm-table-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-table-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-table-head-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-link-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-link-hover-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-paragraph-margin-bottom",
+    "calc(1.25*1rem)"
+   ],
+   [
+    "--ifm-blockquote-font-size",
+    "100%"
+   ],
+   [
+    "--ifm-blockquote-border-left-width",
+    "2px"
+   ],
+   [
+    "--ifm-blockquote-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-blockquote-shadow",
+    "none"
+   ],
+   [
+    "--ifm-blockquote-color",
+    "#444950"
+   ],
+   [
+    "--ifm-blockquote-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-hr-background-color",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-hr-height",
+    "1px"
+   ],
+   [
+    "--ifm-hr-margin-vertical",
+    "1.5rem"
+   ],
+   [
+    "--ifm-scrollbar-size",
+    "7px"
+   ],
+   [
+    "--ifm-scrollbar-track-background-color",
+    "#f1f1f1"
+   ],
+   [
+    "--ifm-scrollbar-thumb-hover-background-color",
+    "#a7a7a7"
+   ],
+   [
+    "--ifm-alert-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-alert-border-width",
+    "0px"
+   ],
+   [
+    "--ifm-alert-border-left-width",
+    "5px"
+   ],
+   [
+    "--ifm-alert-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-alert-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-alert-padding-vertical",
+    "1rem"
+   ],
+   [
+    "--ifm-alert-shadow",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-avatar-intro-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-avatar-photo-size",
+    "3rem"
+   ],
+   [
+    "--ifm-badge-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-badge-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-badge-color",
+    "#fff"
+   ],
+   [
+    "--ifm-badge-padding-horizontal",
+    "calc(1rem*0.5)"
+   ],
+   [
+    "--ifm-badge-padding-vertical",
+    "calc(1rem*0.25)"
+   ],
+   [
+    "--ifm-breadcrumb-border-radius",
+    "1.5rem"
+   ],
+   [
+    "--ifm-breadcrumb-spacing",
+    "0.5rem"
+   ],
+   [
+    "--ifm-breadcrumb-color-active",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-breadcrumb-item-background-active",
+    "#0000000d"
+   ],
+   [
+    "--ifm-breadcrumb-padding-horizontal",
+    "0.8rem"
+   ],
+   [
+    "--ifm-breadcrumb-padding-vertical",
+    "0.4rem"
+   ],
+   [
+    "--ifm-breadcrumb-separator-size",
+    "0.5rem"
+   ],
+   [
+    "--ifm-button-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-button-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-button-padding-horizontal",
+    "1.5rem"
+   ],
+   [
+    "--ifm-button-padding-vertical",
+    "0.375rem"
+   ],
+   [
+    "--ifm-button-border-radius",
+    "calc(0.4rem*1)"
+   ],
+   [
+    "--ifm-button-group-spacing",
+    "2px"
+   ],
+   [
+    "--ifm-card-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-card-border-radius",
+    "calc(0.4rem*2)"
+   ],
+   [
+    "--ifm-card-horizontal-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-card-vertical-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-toc-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-toc-link-color",
+    "#525860"
+   ],
+   [
+    "--ifm-toc-padding-vertical",
+    "0.5rem"
+   ],
+   [
+    "--ifm-toc-padding-horizontal",
+    "0.5rem"
+   ],
+   [
+    "--ifm-dropdown-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-dropdown-font-weight",
+    "400"
+   ],
+   [
+    "--ifm-dropdown-link-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-dropdown-hover-background-color",
+    "#0000000d"
+   ],
+   [
+    "--ifm-footer-background-color",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-footer-link-color",
+    "#606770"
+   ],
+   [
+    "--ifm-footer-link-hover-color",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-footer-link-horizontal-spacing",
+    "0.5rem"
+   ],
+   [
+    "--ifm-footer-padding-horizontal",
+    "calc(1rem*2)"
+   ],
+   [
+    "--ifm-footer-padding-vertical",
+    "calc(1rem*2)"
+   ],
+   [
+    "--ifm-footer-logo-max-width",
+    "min(30rem,90vw)"
+   ],
+   [
+    "--ifm-hero-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-hero-text-color",
+    "#444950"
+   ],
+   [
+    "--ifm-menu-color",
+    "#606770"
+   ],
+   [
+    "--ifm-menu-color-active",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-menu-color-background-active",
+    "#0000000d"
+   ],
+   [
+    "--ifm-menu-color-background-hover",
+    "#0000000d"
+   ],
+   [
+    "--ifm-menu-link-padding-horizontal",
+    "0.75rem"
+   ],
+   [
+    "--ifm-menu-link-padding-vertical",
+    "0.375rem"
+   ],
+   [
+    "--ifm-navbar-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-navbar-height",
+    "4.5rem"
+   ],
+   [
+    "--ifm-navbar-item-padding-horizontal",
+    "0.75rem"
+   ],
+   [
+    "--ifm-navbar-item-padding-vertical",
+    "0.25rem"
+   ],
+   [
+    "--ifm-navbar-link-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-navbar-link-active-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-navbar-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-navbar-padding-vertical",
+    "calc(1rem*0.5)"
+   ],
+   [
+    "--ifm-navbar-shadow",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-navbar-search-input-background-color",
+    "#ebedf0"
+   ]
+  ],
+  "text": [
+   [
+    "#ddebf2",
+    2866
+   ],
+   [
+    "#b9c8de",
+    898
+   ],
+   [
+    "#b6bed0",
+    696
+   ],
+   [
+    "#ecf4f8",
+    617
+   ],
+   [
+    "#c7d4e3",
+    327
+   ],
+   [
+    "#a8b6ce",
+    174
+   ],
+   [
+    "#ffffff",
+    169
+   ],
+   [
+    "#d6deeb",
+    166
+   ],
+   [
+    "#8a93a9",
+    125
+   ],
+   [
+    "#ffffff@0.88",
+    99
+   ],
+   [
+    "#637777",
+    90
+   ],
+   [
+    "#d0d8ea",
+    87
+   ],
+   [
+    "#addb67",
+    78
+   ],
+   [
+    "#b7c3db",
+    76
+   ]
+  ],
+  "bg": [
+   [
+    "#111111",
+    1806
+   ],
+   [
+    "#f5f5f5",
+    1000
+   ],
+   [
+    "#151515",
+    423
+   ],
+   [
+    "#14161c",
+    202
+   ],
+   [
+    "#090b10",
+    123
+   ],
+   [
+    "#141414",
+    61
+   ],
+   [
+    "#130d1d@0.95",
+    43
+   ],
+   [
+    "#1a1a1a",
+    17
+   ],
+   [
+    "#090b10@0.95",
+    13
+   ],
+   [
+    "#ffffff@0.10",
+    9
+   ],
+   [
+    "#160f52",
+    8
+   ],
+   [
+    "#efefef",
+    7
+   ],
+   [
+    "#05070b",
+    3
+   ],
+   [
+    "#96b4c8@0.16",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    6
+   ],
+   [
+    "1px #68ffa8@0.70",
+    1
+   ],
+   [
+    "3px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, sans-serif",
+    5696
+   ],
+   [
+    "\"Plus Jakarta Sans\", sans-serif",
+    667
+   ],
+   [
+    "SFMono-Regular, Menlo, Monaco",
+    347
+   ],
+   [
+    "Inter, -apple-system, BlinkMacSystemFont",
+    77
+   ],
+   [
+    "\"Fields Display\", \"Times New Roman\", serif",
+    46
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    2275
+   ],
+   [
+    "14px/400",
+    1853
+   ],
+   [
+    "16px/400",
+    1034
+   ],
+   [
+    "15px/400",
+    174
+   ],
+   [
+    "15px/600",
+    164
+   ],
+   [
+    "16px/500",
+    150
+   ],
+   [
+    "13px/400",
+    125
+   ],
+   [
+    "16px/600",
+    122
+   ],
+   [
+    "17.6px/700",
+    108
+   ],
+   [
+    "19px/400",
+    99
+   ],
+   [
+    "48px/700",
+    91
+   ],
+   [
+    "40px/700",
+    76
+   ],
+   [
+    "56px/600",
+    76
+   ],
+   [
+    "14px/500",
+    67
+   ],
+   [
+    "20px/700",
+    67
+   ],
+   [
+    "13.6px/400",
+    47
+   ],
+   [
+    "68px/600",
+    46
+   ],
+   [
+    "20px/600",
+    44
+   ]
+  ],
+  "radii": [
+   [
+    "14px",
+    79
+   ],
+   [
+    "9999px",
+    34
+   ],
+   [
+    "28px",
+    19
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "9.6px",
+    2
+   ],
+   [
+    "27px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "34px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.16) 0px 20px 60px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.12) 0px 1px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.22) 0px 10px 40px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.32) 0px 20px 80px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.16) 0px 1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(104, 255, 168, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.18) 0px 18px 40px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.34) 0px 24px 80px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1320px",
+    7
+   ],
+   [
+    "896px",
+    7
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "880px",
+    1
+   ],
+   [
+    "860px",
+    1
+   ]
+  ],
+  "sections": [
+   "40px/48px",
+   "8px/48px",
+   "96px/96px",
+   "96px/96px",
+   "80px/80px",
+   "96px/96px",
+   "96px/96px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "sticky",
+   "bg": "#090b10@0.95",
+   "blur": "blur(8px)",
+   "border": "0px #1f2128"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Design, build and ship complete AI experiences",
+    "size": "68px",
+    "weight": "600",
+    "lh": "85px",
+    "ls": "-2.04px",
+    "family": "\"Fields Display\", \"Times New Roman\"",
+    "color": "#f5f7fa",
+    "transform": "none",
+    "y": 265
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build with AI",
+    "size": "40px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 1020
+   },
+   {
+    "tag": "h3",
+    "text": "Vector Database",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1298
+   },
+   {
+    "tag": "h3",
+    "text": "Query Agent",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1298
+   },
+   {
+    "tag": "h3",
+    "text": "Embeddings",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1298
+   },
+   {
+    "tag": "h2",
+    "text": "Real stories. Real results.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 1767
+   },
+   {
+    "tag": "h2",
+    "text": "Production-ready AI applications, faster",
+    "size": "40px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2551
+   },
+   {
+    "tag": "h2",
+    "text": "Easy start, boundless scale, deploy anywhere",
+    "size": "48px",
+    "weight": "700",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 3736
+   },
+   {
+    "tag": "h3",
+    "text": "AI-first features under one roof",
+    "size": "17.6px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 3952
+   },
+   {
+    "tag": "h3",
+    "text": "Billion-scale architecture",
+    "size": "17.6px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 3952
+   },
+   {
+    "tag": "h3",
+    "text": "A partner in innovation",
+    "size": "17.6px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4174
+   },
+   {
+    "tag": "h3",
+    "text": "Where the AI builders build",
+    "size": "17.6px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4174
+   },
+   {
+    "tag": "h3",
+    "text": "Production-ready for Enterprise",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4376
+   },
+   {
+    "tag": "h2",
+    "text": "Let's build together",
+    "size": "48px",
+    "weight": "700",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4878
+   },
+   {
+    "tag": "h3",
+    "text": "Start with Cloud",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 5115
+   },
+   {
+    "tag": "h3",
+    "text": "Build on your own",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 5115
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Store your data and its vectors in one place. Search, RAG, and agents,",
+    "size": "19px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff@0.88",
+    "transform": "none",
+    "y": 455
+   },
+   {
+    "tag": "p",
+    "text": "Three core capabilities, one unified platform - deployment-agnostic an",
+    "size": "18px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#b9c8de",
+    "transform": "none",
+    "y": 1090
+   },
+   {
+    "tag": "p",
+    "text": "Store your objects, metadata and vectors side by side, then search the",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1355
+   },
+   {
+    "tag": "p",
+    "text": "Ask questions in natural language. Query Agent translates intent into ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1355
+   },
+   {
+    "tag": "p",
+    "text": "Built-in vector generation from text, images, and more. No external em",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1355
+   },
+   {
+    "tag": "p",
+    "text": "With over 1B open source downloads and thousands of customers, Weaviat",
+    "size": "18px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#b9c8de",
+    "transform": "none",
+    "y": 1851
+   },
+   {
+    "tag": "p",
+    "text": "“I need peace of mind. When we are scaling our systems, I don't want t",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27.9px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2069
+   },
+   {
+    "tag": "p",
+    "text": "“Weaviate stood out as it’s clearly built for production use, not just",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27.9px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2069
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#ffffff",
+    "color": "#1c1e21",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 95,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Try now",
+    "bg": "#6be38c",
+    "color": "#081012",
+    "border": null,
+    "radius": "8px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 69
+   },
+   {
+    "text": "Start building",
+    "bg": "#f1f5f9",
+    "color": "#0f172a",
+    "border": null,
+    "radius": "10px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Documentation",
+    "bg": "#0a0c12@0.78",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Agent Skills",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2934
+   },
+   {
+    "text": "Cloud Console & Tools",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3032
+   },
+   {
+    "text": "Deployment",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3130
+   },
+   {
+    "text": "Integrations",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3228
+   },
+   {
+    "text": "Developer Resources",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3326
+   },
+   {
+    "text": "Explore Demos",
+    "bg": "#1a1a1a",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "24px",
+    "pad": "20px 20px",
+    "h": 86,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3424
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "The AI database developers love | Weaviate",
+  "lang": "en",
+  "pageHeight": 10775,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--fa-style-family-classic",
+    "'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-font-solid",
+    "normal 900 1em/1 'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-font-regular",
+    "normal 400 1em/1 'Font Awesome 6 Pro'"
+   ],
+   [
+    "--fa-style-family-brands",
+    "'Font Awesome 6 Brands'"
+   ],
+   [
+    "--fa-font-brands",
+    "normal 400 1em/1 'Font Awesome 6 Brands'"
+   ],
+   [
+    "--ifm-button-color",
+    "#fff"
+   ],
+   [
+    "--ifm-navbar-link-hover-color",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-color-emphasis-500",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-color-scheme",
+    "light"
+   ],
+   [
+    "--ifm-color-primary",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-color-secondary",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-success",
+    "#00a400"
+   ],
+   [
+    "--ifm-color-info",
+    "#54c7ec"
+   ],
+   [
+    "--ifm-color-warning",
+    "#ffba00"
+   ],
+   [
+    "--ifm-color-danger",
+    "#fa383e"
+   ],
+   [
+    "--ifm-color-primary-dark",
+    "#306cce"
+   ],
+   [
+    "--ifm-color-primary-darker",
+    "#2d66c3"
+   ],
+   [
+    "--ifm-color-primary-darkest",
+    "#2554a0"
+   ],
+   [
+    "--ifm-color-primary-light",
+    "#538ce9"
+   ],
+   [
+    "--ifm-color-primary-lighter",
+    "#72a1ed"
+   ],
+   [
+    "--ifm-color-primary-lightest",
+    "#9abcf2"
+   ],
+   [
+    "--ifm-color-primary-contrast-background",
+    "#ebf2fc"
+   ],
+   [
+    "--ifm-color-primary-contrast-foreground",
+    "#102445"
+   ],
+   [
+    "--ifm-color-secondary-dark",
+    "#d4d5d8"
+   ],
+   [
+    "--ifm-color-secondary-darker",
+    "#c8c9cc"
+   ],
+   [
+    "--ifm-color-secondary-darkest",
+    "#a4a6a8"
+   ],
+   [
+    "--ifm-color-secondary-light",
+    "#eef0f2"
+   ],
+   [
+    "--ifm-color-secondary-lighter",
+    "#f1f2f5"
+   ],
+   [
+    "--ifm-color-secondary-lightest",
+    "#f5f6f8"
+   ],
+   [
+    "--ifm-color-secondary-contrast-background",
+    "#fdfdfe"
+   ],
+   [
+    "--ifm-color-secondary-contrast-foreground",
+    "#474748"
+   ],
+   [
+    "--ifm-color-success-dark",
+    "#009400"
+   ],
+   [
+    "--ifm-color-success-darker",
+    "#008b00"
+   ],
+   [
+    "--ifm-color-success-darkest",
+    "#007300"
+   ],
+   [
+    "--ifm-color-success-light",
+    "#26b226"
+   ],
+   [
+    "--ifm-color-success-lighter",
+    "#4dbf4d"
+   ],
+   [
+    "--ifm-color-success-lightest",
+    "#80d280"
+   ],
+   [
+    "--ifm-color-success-contrast-background",
+    "#e6f6e6"
+   ],
+   [
+    "--ifm-color-success-contrast-foreground",
+    "#003100"
+   ],
+   [
+    "--ifm-color-info-dark",
+    "#4cb3d4"
+   ],
+   [
+    "--ifm-color-info-darker",
+    "#47a9c9"
+   ],
+   [
+    "--ifm-color-info-darkest",
+    "#3b8ba5"
+   ],
+   [
+    "--ifm-color-info-light",
+    "#6ecfef"
+   ],
+   [
+    "--ifm-color-info-lighter",
+    "#87d8f2"
+   ],
+   [
+    "--ifm-color-info-lightest",
+    "#aae3f6"
+   ],
+   [
+    "--ifm-color-info-contrast-background",
+    "#eef9fd"
+   ],
+   [
+    "--ifm-color-info-contrast-foreground",
+    "#193c47"
+   ],
+   [
+    "--ifm-color-warning-dark",
+    "#e6a700"
+   ],
+   [
+    "--ifm-color-warning-darker",
+    "#d99e00"
+   ],
+   [
+    "--ifm-color-warning-darkest",
+    "#b38200"
+   ],
+   [
+    "--ifm-color-warning-light",
+    "#ffc426"
+   ],
+   [
+    "--ifm-color-warning-lighter",
+    "#ffcf4d"
+   ],
+   [
+    "--ifm-color-warning-lightest",
+    "#ffdd80"
+   ],
+   [
+    "--ifm-color-warning-contrast-background",
+    "#fff8e6"
+   ],
+   [
+    "--ifm-color-warning-contrast-foreground",
+    "#4d3800"
+   ],
+   [
+    "--ifm-color-danger-dark",
+    "#e13238"
+   ],
+   [
+    "--ifm-color-danger-darker",
+    "#d53035"
+   ],
+   [
+    "--ifm-color-danger-darkest",
+    "#af272b"
+   ],
+   [
+    "--ifm-color-danger-light",
+    "#fb565b"
+   ],
+   [
+    "--ifm-color-danger-lighter",
+    "#fb7478"
+   ],
+   [
+    "--ifm-color-danger-lightest",
+    "#fd9c9f"
+   ],
+   [
+    "--ifm-color-danger-contrast-background",
+    "#ffebec"
+   ],
+   [
+    "--ifm-color-danger-contrast-foreground",
+    "#4b1113"
+   ],
+   [
+    "--ifm-color-white",
+    "#fff"
+   ],
+   [
+    "--ifm-color-black",
+    "#000"
+   ],
+   [
+    "--ifm-color-gray-0",
+    "#fff"
+   ],
+   [
+    "--ifm-color-gray-100",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-color-gray-200",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-gray-300",
+    "#dadde1"
+   ],
+   [
+    "--ifm-color-gray-400",
+    "#ccd0d5"
+   ],
+   [
+    "--ifm-color-gray-500",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-color-gray-600",
+    "#8d949e"
+   ],
+   [
+    "--ifm-color-gray-700",
+    "#606770"
+   ],
+   [
+    "--ifm-color-gray-800",
+    "#444950"
+   ],
+   [
+    "--ifm-color-gray-900",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-gray-1000",
+    "#000"
+   ],
+   [
+    "--ifm-color-emphasis-0",
+    "#fff"
+   ],
+   [
+    "--ifm-color-emphasis-100",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-color-emphasis-200",
+    "#ebedf0"
+   ],
+   [
+    "--ifm-color-emphasis-300",
+    "#dadde1"
+   ],
+   [
+    "--ifm-color-emphasis-400",
+    "#ccd0d5"
+   ],
+   [
+    "--ifm-color-emphasis-600",
+    "#8d949e"
+   ],
+   [
+    "--ifm-color-emphasis-700",
+    "#606770"
+   ],
+   [
+    "--ifm-color-emphasis-800",
+    "#444950"
+   ],
+   [
+    "--ifm-color-emphasis-900",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-emphasis-1000",
+    "#000"
+   ],
+   [
+    "--ifm-color-content",
+    "#1c1e21"
+   ],
+   [
+    "--ifm-color-content-inverse",
+    "#fff"
+   ],
+   [
+    "--ifm-color-content-secondary",
+    "#525860"
+   ],
+   [
+    "--ifm-background-color",
+    "#0000"
+   ],
+   [
+    "--ifm-background-surface-color",
+    "#fff"
+   ],
+   [
+    "--ifm-global-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-global-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-hover-overlay",
+    "#0000000d"
+   ],
+   [
+    "--ifm-font-color-base",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-font-color-base-inverse",
+    "#fff"
+   ],
+   [
+    "--ifm-font-color-secondary",
+    "#525860"
+   ],
+   [
+    "--ifm-font-family-monospace",
+    "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+   ],
+   [
+    "--ifm-font-size-base",
+    "100%"
+   ],
+   [
+    "--ifm-font-weight-light",
+    "300"
+   ],
+   [
+    "--ifm-font-weight-normal",
+    "400"
+   ],
+   [
+    "--ifm-font-weight-semibold",
+    "400"
+   ],
+   [
+    "--ifm-font-weight-bold",
+    "700"
+   ],
+   [
+    "--ifm-font-weight-base",
+    "400"
+   ],
+   [
+    "--ifm-global-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-spacing-vertical",
+    "1rem"
+   ],
+   [
+    "--ifm-spacing-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-global-shadow-lw",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-global-shadow-md",
+    "0 5px 40px #0003"
+   ],
+   [
+    "--ifm-global-shadow-tl",
+    "0 12px 28px 0 #0003,0 2px 4px 0 #0000001a"
+   ],
+   [
+    "--ifm-container-width",
+    "1140px"
+   ],
+   [
+    "--ifm-container-width-xl",
+    "1320px"
+   ],
+   [
+    "--ifm-code-background",
+    "#f6f7f8"
+   ],
+   [
+    "--ifm-code-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-code-font-size",
+    "95%"
+   ],
+   [
+    "--ifm-code-padding-horizontal",
+    "0.1rem"
+   ],
+   [
+    "--ifm-code-padding-vertical",
+    "0.1rem"
+   ],
+   [
+    "--ifm-pre-background",
+    "#f6f7f8"
+   ],
+   [
+    "--ifm-pre-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-pre-padding",
+    "1rem"
+   ],
+   [
+    "--ifm-heading-color",
+    "#edf4ff"
+   ],
+   [
+    "--ifm-heading-margin-bottom",
+    "1rem"
+   ],
+   [
+    "--ifm-heading-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-h1-font-size",
+    "2rem"
+   ],
+   [
+    "--ifm-h2-font-size",
+    "1.5rem"
+   ],
+   [
+    "--ifm-h3-font-size",
+    "1.25rem"
+   ],
+   [
+    "--ifm-h4-font-size",
+    "1rem"
+   ],
+   [
+    "--ifm-h5-font-size",
+    "0.875rem"
+   ],
+   [
+    "--ifm-h6-font-size",
+    "0.85rem"
+   ],
+   [
+    "--ifm-image-alignment-padding",
+    "1.25rem"
+   ],
+   [
+    "--ifm-leading",
+    "calc(1.25*1rem)"
+   ],
+   [
+    "--ifm-list-left-padding",
+    "2rem"
+   ],
+   [
+    "--ifm-list-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-list-item-margin",
+    "0.25rem"
+   ],
+   [
+    "--ifm-list-paragraph-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-table-cell-padding",
+    "0.75rem"
+   ],
+   [
+    "--ifm-table-background",
+    "#0000"
+   ],
+   [
+    "--ifm-table-stripe-background",
+    "#00000008"
+   ],
+   [
+    "--ifm-table-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-table-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-table-head-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-link-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-link-hover-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-paragraph-margin-bottom",
+    "calc(1.25*1rem)"
+   ],
+   [
+    "--ifm-blockquote-font-size",
+    "100%"
+   ],
+   [
+    "--ifm-blockquote-border-left-width",
+    "2px"
+   ],
+   [
+    "--ifm-blockquote-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-blockquote-shadow",
+    "none"
+   ],
+   [
+    "--ifm-blockquote-color",
+    "#444950"
+   ],
+   [
+    "--ifm-blockquote-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-hr-background-color",
+    "#bec3c9"
+   ],
+   [
+    "--ifm-hr-height",
+    "1px"
+   ],
+   [
+    "--ifm-hr-margin-vertical",
+    "1.5rem"
+   ],
+   [
+    "--ifm-scrollbar-size",
+    "7px"
+   ],
+   [
+    "--ifm-scrollbar-track-background-color",
+    "#f1f1f1"
+   ],
+   [
+    "--ifm-scrollbar-thumb-hover-background-color",
+    "#a7a7a7"
+   ],
+   [
+    "--ifm-alert-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-alert-border-width",
+    "0px"
+   ],
+   [
+    "--ifm-alert-border-left-width",
+    "5px"
+   ],
+   [
+    "--ifm-alert-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-alert-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-alert-padding-vertical",
+    "1rem"
+   ],
+   [
+    "--ifm-alert-shadow",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-avatar-intro-margin",
+    "1rem"
+   ],
+   [
+    "--ifm-avatar-photo-size",
+    "3rem"
+   ],
+   [
+    "--ifm-badge-border-radius",
+    "0.4rem"
+   ],
+   [
+    "--ifm-badge-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-badge-color",
+    "#fff"
+   ],
+   [
+    "--ifm-badge-padding-horizontal",
+    "calc(1rem*0.5)"
+   ],
+   [
+    "--ifm-badge-padding-vertical",
+    "calc(1rem*0.25)"
+   ],
+   [
+    "--ifm-breadcrumb-border-radius",
+    "1.5rem"
+   ],
+   [
+    "--ifm-breadcrumb-spacing",
+    "0.5rem"
+   ],
+   [
+    "--ifm-breadcrumb-color-active",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-breadcrumb-item-background-active",
+    "#0000000d"
+   ],
+   [
+    "--ifm-breadcrumb-padding-horizontal",
+    "0.8rem"
+   ],
+   [
+    "--ifm-breadcrumb-padding-vertical",
+    "0.4rem"
+   ],
+   [
+    "--ifm-breadcrumb-separator-size",
+    "0.5rem"
+   ],
+   [
+    "--ifm-button-border-width",
+    "1px"
+   ],
+   [
+    "--ifm-button-font-weight",
+    "700"
+   ],
+   [
+    "--ifm-button-padding-horizontal",
+    "1.5rem"
+   ],
+   [
+    "--ifm-button-padding-vertical",
+    "0.375rem"
+   ],
+   [
+    "--ifm-button-border-radius",
+    "calc(0.4rem*1)"
+   ],
+   [
+    "--ifm-button-group-spacing",
+    "2px"
+   ],
+   [
+    "--ifm-card-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-card-border-radius",
+    "calc(0.4rem*2)"
+   ],
+   [
+    "--ifm-card-horizontal-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-card-vertical-spacing",
+    "1rem"
+   ],
+   [
+    "--ifm-toc-border-color",
+    "#dadde1"
+   ],
+   [
+    "--ifm-toc-link-color",
+    "#525860"
+   ],
+   [
+    "--ifm-toc-padding-vertical",
+    "0.5rem"
+   ],
+   [
+    "--ifm-toc-padding-horizontal",
+    "0.5rem"
+   ],
+   [
+    "--ifm-dropdown-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-dropdown-font-weight",
+    "400"
+   ],
+   [
+    "--ifm-dropdown-link-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-dropdown-hover-background-color",
+    "#0000000d"
+   ],
+   [
+    "--ifm-footer-background-color",
+    "#f5f6f7"
+   ],
+   [
+    "--ifm-footer-link-color",
+    "#606770"
+   ],
+   [
+    "--ifm-footer-link-hover-color",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-footer-link-horizontal-spacing",
+    "0.5rem"
+   ],
+   [
+    "--ifm-footer-padding-horizontal",
+    "calc(1rem*2)"
+   ],
+   [
+    "--ifm-footer-padding-vertical",
+    "calc(1rem*2)"
+   ],
+   [
+    "--ifm-footer-logo-max-width",
+    "min(30rem,90vw)"
+   ],
+   [
+    "--ifm-hero-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-hero-text-color",
+    "#444950"
+   ],
+   [
+    "--ifm-menu-color",
+    "#606770"
+   ],
+   [
+    "--ifm-menu-color-active",
+    "#26d6ff"
+   ],
+   [
+    "--ifm-menu-color-background-active",
+    "#0000000d"
+   ],
+   [
+    "--ifm-menu-color-background-hover",
+    "#0000000d"
+   ],
+   [
+    "--ifm-menu-link-padding-horizontal",
+    "0.75rem"
+   ],
+   [
+    "--ifm-menu-link-padding-vertical",
+    "0.375rem"
+   ],
+   [
+    "--ifm-navbar-background-color",
+    "#fff"
+   ],
+   [
+    "--ifm-navbar-height",
+    "4.5rem"
+   ],
+   [
+    "--ifm-navbar-item-padding-horizontal",
+    "0.75rem"
+   ],
+   [
+    "--ifm-navbar-item-padding-vertical",
+    "0.25rem"
+   ],
+   [
+    "--ifm-navbar-link-color",
+    "#b9c8de"
+   ],
+   [
+    "--ifm-navbar-link-active-color",
+    "#63e689"
+   ],
+   [
+    "--ifm-navbar-padding-horizontal",
+    "1rem"
+   ],
+   [
+    "--ifm-navbar-padding-vertical",
+    "calc(1rem*0.5)"
+   ],
+   [
+    "--ifm-navbar-shadow",
+    "0 1px 2px 0 #0000001a"
+   ],
+   [
+    "--ifm-navbar-search-input-background-color",
+    "#ebedf0"
+   ]
+  ],
+  "text": [
+   [
+    "#ddebf2",
+    2382
+   ],
+   [
+    "#b9c8de",
+    759
+   ],
+   [
+    "#b6bed0",
+    696
+   ],
+   [
+    "#ecf4f8",
+    617
+   ],
+   [
+    "#c7d4e3",
+    327
+   ],
+   [
+    "#a8b6ce",
+    174
+   ],
+   [
+    "#ffffff",
+    169
+   ],
+   [
+    "#d6deeb",
+    166
+   ],
+   [
+    "#8a93a9",
+    125
+   ],
+   [
+    "#ffffff@0.88",
+    99
+   ],
+   [
+    "#637777",
+    90
+   ],
+   [
+    "#d0d8ea",
+    87
+   ],
+   [
+    "#addb67",
+    78
+   ],
+   [
+    "#43e2c5",
+    70
+   ]
+  ],
+  "bg": [
+   [
+    "#111111",
+    1619
+   ],
+   [
+    "#f5f5f5",
+    1000
+   ],
+   [
+    "#151515",
+    507
+   ],
+   [
+    "#090b10",
+    220
+   ],
+   [
+    "#14161c",
+    127
+   ],
+   [
+    "#141414",
+    102
+   ],
+   [
+    "#130d1d@0.95",
+    33
+   ],
+   [
+    "#ffffff@0.10",
+    19
+   ],
+   [
+    "#1a1a1a",
+    11
+   ],
+   [
+    "#090b10@0.95",
+    7
+   ],
+   [
+    "#05070b",
+    5
+   ],
+   [
+    "#160f52",
+    5
+   ],
+   [
+    "#96b4c8@0.16",
+    4
+   ],
+   [
+    "#f1f5f9",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.10",
+    7
+   ],
+   [
+    "1px #68ffa8",
+    1
+   ],
+   [
+    "3px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, sans-serif",
+    5086
+   ],
+   [
+    "\"Plus Jakarta Sans\", sans-serif",
+    581
+   ],
+   [
+    "SFMono-Regular, Menlo, Monaco",
+    347
+   ],
+   [
+    "Inter, -apple-system, BlinkMacSystemFont",
+    77
+   ],
+   [
+    "\"Fields Display\", \"Times New Roman\", serif",
+    46
+   ]
+  ],
+  "sizes": [
+   [
+    "17px/400",
+    1749
+   ],
+   [
+    "14px/400",
+    1464
+   ],
+   [
+    "15px/400",
+    501
+   ],
+   [
+    "18px/400",
+    391
+   ],
+   [
+    "16px/400",
+    380
+   ],
+   [
+    "12px/400",
+    347
+   ],
+   [
+    "15px/600",
+    164
+   ],
+   [
+    "16px/500",
+    150
+   ],
+   [
+    "16.8px/700",
+    144
+   ],
+   [
+    "13px/400",
+    125
+   ],
+   [
+    "12px/600",
+    104
+   ],
+   [
+    "40px/700",
+    104
+   ],
+   [
+    "32px/700",
+    96
+   ],
+   [
+    "16px/600",
+    69
+   ],
+   [
+    "12px/500",
+    60
+   ],
+   [
+    "10.24px/400",
+    47
+   ],
+   [
+    "40px/600",
+    46
+   ],
+   [
+    "20px/600",
+    44
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    81
+   ],
+   [
+    "9999px",
+    35
+   ],
+   [
+    "28px",
+    19
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "9.6px",
+    2
+   ],
+   [
+    "27px",
+    2
+   ],
+   [
+    "34px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.16) 0px 20px 60px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.12) 0px 1px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.22) 0px 10px 40px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.32) 0px 20px 80px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.16) 0px 1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.34) 0px 24px 80px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1320px",
+    7
+   ],
+   [
+    "896px",
+    7
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "880px",
+    1
+   ],
+   [
+    "860px",
+    1
+   ]
+  ],
+  "sections": [
+   "32px/32px",
+   "8px/40px",
+   "48px/48px",
+   "48px/48px",
+   "56px/56px",
+   "64px/64px",
+   "64px/64px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "sticky",
+   "bg": "#090b10@0.95",
+   "blur": "blur(8px)",
+   "border": "0px #1f2128"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Design, build and ship complete AI experiences",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "-1.2px",
+    "family": "\"Fields Display\", \"Times New Roman\"",
+    "color": "#f5f7fa",
+    "transform": "none",
+    "y": 254
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build with AI",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 982
+   },
+   {
+    "tag": "h3",
+    "text": "Vector Database",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1286
+   },
+   {
+    "tag": "h3",
+    "text": "Query Agent",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1607
+   },
+   {
+    "tag": "h3",
+    "text": "Embeddings",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ecf4f8",
+    "transform": "none",
+    "y": 1928
+   },
+   {
+    "tag": "h2",
+    "text": "Real stories. Real results.",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2244
+   },
+   {
+    "tag": "h2",
+    "text": "Production-ready AI applications, faster",
+    "size": "40px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 3087
+   },
+   {
+    "tag": "h2",
+    "text": "Easy start, boundless scale, deploy anywhere",
+    "size": "40px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4270
+   },
+   {
+    "tag": "h3",
+    "text": "AI-first features under one roof",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4632
+   },
+   {
+    "tag": "h3",
+    "text": "Billion-scale architecture",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 4852
+   },
+   {
+    "tag": "h3",
+    "text": "A partner in innovation",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 5052
+   },
+   {
+    "tag": "h3",
+    "text": "Where the AI builders build",
+    "size": "16.8px",
+    "weight": "700",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 5232
+   },
+   {
+    "tag": "h3",
+    "text": "Production-ready for Enterprise",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 5432
+   },
+   {
+    "tag": "h2",
+    "text": "Let's build together",
+    "size": "40px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 6724
+   },
+   {
+    "tag": "h3",
+    "text": "Start with Cloud",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 7305
+   },
+   {
+    "tag": "h3",
+    "text": "Build on your own",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Plus Jakarta Sans\", sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 7961
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Store your data and its vectors in one place. Search, RAG, and agents,",
+    "size": "17px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff@0.88",
+    "transform": "none",
+    "y": 424
+   },
+   {
+    "tag": "p",
+    "text": "Three core capabilities, one unified platform - deployment-agnostic an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#b9c8de",
+    "transform": "none",
+    "y": 1078
+   },
+   {
+    "tag": "p",
+    "text": "Store your objects, metadata and vectors side by side, then search the",
+    "size": "15px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1335
+   },
+   {
+    "tag": "p",
+    "text": "Ask questions in natural language. Query Agent translates intent into ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1656
+   },
+   {
+    "tag": "p",
+    "text": "Built-in vector generation from text, images, and more. No external em",
+    "size": "15px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#c7d4e3",
+    "transform": "none",
+    "y": 1977
+   },
+   {
+    "tag": "p",
+    "text": "With over 1B open source downloads and thousands of customers, Weaviat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#b9c8de",
+    "transform": "none",
+    "y": 2344
+   },
+   {
+    "tag": "p",
+    "text": "“I need peace of mind. When we are scaling our systems, I don't want t",
+    "size": "17px",
+    "weight": "400",
+    "lh": "26.35px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2602
+   },
+   {
+    "tag": "p",
+    "text": "“Weaviate stood out as it’s clearly built for production use, not just",
+    "size": "17px",
+    "weight": "400",
+    "lh": "26.35px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ddebf2",
+    "transform": "none",
+    "y": 2602
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#ffffff",
+    "color": "#1c1e21",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 95,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "☰",
+    "bg": "#12161f",
+    "color": "#b9c8de",
+    "border": "1px #ffffff@0.10",
+    "radius": "12px",
+    "pad": "1px 6px",
+    "h": 44,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "y": 68
+   },
+   {
+    "text": "Start building",
+    "bg": "#f1f5f9",
+    "color": "#0f172a",
+    "border": null,
+    "radius": "10px",
+    "pad": "14px 24px",
+    "h": 51,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 588
+   },
+   {
+    "text": "Documentation",
+    "bg": "#0a0c12@0.78",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "14px 24px",
+    "h": 51,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 651
+   },
+   {
+    "text": "Quickstart",
+    "bg": "#11141d",
+    "color": "#68ffa8",
+    "border": "1px #68ffa8",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Agent Skills",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Cloud Console & Tools",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Deployment",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Integrations",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Developer Resources",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   },
+   {
+    "text": "Explore Demos",
+    "bg": "#1a1a1a",
+    "color": "#d0d8ea",
+    "border": "1px #ffffff@0.10",
+    "radius": "9999px",
+    "pad": "12px 16px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3499
+   }
+  ]
+ }
+}

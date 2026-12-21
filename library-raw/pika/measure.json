@@ -1,0 +1,3532 @@
+{
+ "url": "https://www.pika.art",
+ "slug": "pika",
+ "measuredAt": "2026-12-21T10:07:48.585Z",
+ "desktop": {
+  "title": "Pika: AI Creative Tools for Video, Image & Audio",
+  "lang": "en",
+  "pageHeight": 13815,
+  "bodyBg": "#faf8f4",
+  "tokenVars": [
+   [
+    "--ds-black",
+    "#111"
+   ],
+   [
+    "--ds-slate",
+    "#222"
+   ],
+   [
+    "--ds-almond",
+    "#e2dacf"
+   ],
+   [
+    "--ds-ivory",
+    "#fdf7ef"
+   ],
+   [
+    "--ds-eggshell",
+    "#fcfaf7"
+   ],
+   [
+    "--ds-white",
+    "#fff"
+   ],
+   [
+    "--ds-grape",
+    "#806eca"
+   ],
+   [
+    "--ds-haze",
+    "#b8a8f5"
+   ],
+   [
+    "--ds-lilac",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-banana",
+    "#fff785"
+   ],
+   [
+    "--ds-butter",
+    "#fefbcf"
+   ],
+   [
+    "--ds-sakura",
+    "#ffd2fd"
+   ],
+   [
+    "--ds-lava",
+    "#f62121"
+   ],
+   [
+    "--ds-pink",
+    "#fb3c83"
+   ],
+   [
+    "--ds-watermelon",
+    "#ff4c62"
+   ],
+   [
+    "--ds-pepper",
+    "#de0000"
+   ],
+   [
+    "--ds-mint",
+    "#b7f699"
+   ],
+   [
+    "--ds-neon-green",
+    "#15cb74"
+   ],
+   [
+    "--ds-forest",
+    "#0d7b03"
+   ],
+   [
+    "--ds-orange",
+    "#ff7a29"
+   ],
+   [
+    "--ds-promo-grape",
+    "color-mix(in oklab, #806eca 88%, #222)"
+   ],
+   [
+    "--ds-glow-sky",
+    "#8fbcf7"
+   ],
+   [
+    "--ds-glow-blush",
+    "#f7d2dd"
+   ],
+   [
+    "--ds-glow-honey",
+    "#fce1a0"
+   ],
+   [
+    "--ds-glow-violet",
+    "#bdb2f6"
+   ],
+   [
+    "--ds-beam-violet",
+    "#9664ff"
+   ],
+   [
+    "--ds-beam-magenta",
+    "#e63cc8"
+   ],
+   [
+    "--ds-beam-indigo",
+    "#5f5aff"
+   ],
+   [
+    "--ds-beam-iris",
+    "#7846ff"
+   ],
+   [
+    "--ds-beam-electric",
+    "#4682ff"
+   ],
+   [
+    "--ds-beam-rose",
+    "#ff50b4"
+   ],
+   [
+    "--ds-beam-orchid",
+    "#af3cff"
+   ],
+   [
+    "--ds-beam-spark",
+    "#ffde46"
+   ],
+   [
+    "--ds-like",
+    "#ff5955"
+   ],
+   [
+    "--ds-primary-100",
+    "#0d0d0d08"
+   ],
+   [
+    "--ds-primary-200",
+    "#0d0d0d0d"
+   ],
+   [
+    "--ds-primary-300",
+    "#0d0d0d1a"
+   ],
+   [
+    "--ds-primary-400",
+    "#0d0d0d40"
+   ],
+   [
+    "--ds-primary-500",
+    "#22222280"
+   ],
+   [
+    "--ds-primary-600",
+    "#2229"
+   ],
+   [
+    "--ds-primary-700",
+    "#2e2e2e"
+   ],
+   [
+    "--ds-primary-800",
+    "#222"
+   ],
+   [
+    "--ds-primary-900",
+    "#111"
+   ],
+   [
+    "--ds-invert-100",
+    "#fcfaf708"
+   ],
+   [
+    "--ds-invert-200",
+    "#fcfaf70d"
+   ],
+   [
+    "--ds-invert-300",
+    "#fcfaf71a"
+   ],
+   [
+    "--ds-invert-400",
+    "#fcfaf740"
+   ],
+   [
+    "--ds-invert-500",
+    "#fcfaf780"
+   ],
+   [
+    "--ds-invert-600",
+    "#fcfaf7b3"
+   ],
+   [
+    "--ds-invert-700",
+    "#faf8f4"
+   ],
+   [
+    "--ds-invert-800",
+    "#fdfcfa"
+   ],
+   [
+    "--ds-invert-900",
+    "#fff"
+   ],
+   [
+    "--ds-accent-100",
+    "#cfc3ff08"
+   ],
+   [
+    "--ds-accent-200",
+    "#cfc3ff0d"
+   ],
+   [
+    "--ds-accent-300",
+    "#cfc3ff1a"
+   ],
+   [
+    "--ds-accent-400",
+    "#cfc3ff33"
+   ],
+   [
+    "--ds-accent-500",
+    "#cfc3ff40"
+   ],
+   [
+    "--ds-accent-600",
+    "#cfc3ff80"
+   ],
+   [
+    "--ds-accent-700",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-accent-800",
+    "#b8a8f5"
+   ],
+   [
+    "--ds-accent-900",
+    "#806eca"
+   ],
+   [
+    "--ds-yellow-100",
+    "#fff78508"
+   ],
+   [
+    "--ds-yellow-200",
+    "#fff7850d"
+   ],
+   [
+    "--ds-yellow-300",
+    "#fff7851a"
+   ],
+   [
+    "--ds-yellow-400",
+    "#fff78533"
+   ],
+   [
+    "--ds-yellow-500",
+    "#fff78540"
+   ],
+   [
+    "--ds-yellow-600",
+    "#fff78580"
+   ],
+   [
+    "--ds-yellow-700",
+    "#fefbcf"
+   ],
+   [
+    "--ds-yellow-800",
+    "#fff785"
+   ],
+   [
+    "--ds-yellow-900",
+    "#ffe771"
+   ],
+   [
+    "--ds-scrim",
+    "#f2f2f2"
+   ],
+   [
+    "--ds-timeline-scrim",
+    "#fdfbe8"
+   ],
+   [
+    "--ds-timeline-scrim-accent",
+    "#efecff"
+   ],
+   [
+    "--ds-trim-selection",
+    "#ffe771"
+   ],
+   [
+    "--ds-trim-playhead",
+    "#f99045"
+   ],
+   [
+    "--ds-promo-flow-ink",
+    "#4a3f6e 16%, #5a4468 24%, #6a4a6e 32%, #4e4a72 40%, #5a506a 48%"
+   ],
+   [
+    "--ds-promo-flow-light",
+    "#b8a9e8 16%, #c4a8d8 24%, #d0ace0 32%, #b0aee5 40%, #c8b4da 48%"
+   ],
+   [
+    "--ds-promo-flow",
+    "#4a3f6e 16%, #5a4468 24%, #6a4a6e 32%, #4e4a72 40%, #5a506a 48%"
+   ],
+   [
+    "--ds-icon-muted",
+    "#8d8d8d"
+   ],
+   [
+    "--ds-alert",
+    "#de0000"
+   ],
+   [
+    "--ds-success",
+    "#0d7b03"
+   ],
+   [
+    "--ds-attention",
+    "#806eca"
+   ],
+   [
+    "--ds-attention-ring",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-attention-surface",
+    "#f8f8f8"
+   ],
+   [
+    "--ds-brand",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-brand-foreground",
+    "#111"
+   ],
+   [
+    "--ds-destructive",
+    "#de0000"
+   ],
+   [
+    "--ds-destructive-foreground",
+    "#fff"
+   ],
+   [
+    "--ds-radius-xs",
+    "8px"
+   ],
+   [
+    "--ds-radius-sm",
+    "12px"
+   ],
+   [
+    "--ds-radius-row",
+    "6px"
+   ],
+   [
+    "--ds-radius-dialog",
+    "16px"
+   ],
+   [
+    "--ds-radius-md",
+    "16px"
+   ],
+   [
+    "--ds-radius-lg",
+    "18px"
+   ],
+   [
+    "--ds-radius-xl",
+    "24px"
+   ],
+   [
+    "--ds-radius-xxl",
+    "44px"
+   ],
+   [
+    "--ds-control-bg",
+    "#efefef"
+   ],
+   [
+    "--ds-control-bg-hover",
+    "#e5e5e5"
+   ],
+   [
+    "--ds-control-bg-pressed",
+    "#dcdcdc"
+   ],
+   [
+    "--ds-shadow-1",
+    "0 1px 4px #0d0d0d06, 0 4px 12px -3px #0d0d0d0d"
+   ],
+   [
+    "--ds-shadow-2",
+    "0 1px 2px #0d0d0d0a, 0 4px 12px -2px #0d0d0d14, 0 8px 20px -8px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-3",
+    "0 1px 2px #0d0d0d0a, 0 4px 10px #0d0d0d0f, 0 12px 28px -6px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-4",
+    "0 2px 4px #0d0d0d0a, 0 8px 20px -4px #0d0d0d1a, 0 24px 48px -12px #0d0d0d2e"
+   ],
+   [
+    "--ds-shadow-graphic",
+    "0 1px 2px #0d0d0d0a, 0 4px 12px -2px #0d0d0d14, 0 8px 20px -8px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-pop",
+    "0 2px 4px #0d0d0d0a, 0 8px 20px -4px #0d0d0d1a, 0 24px 48px -12px #0d0d0d2e"
+   ],
+   [
+    "--ds-shadow-field",
+    "0 8px 64px #0000000d"
+   ],
+   [
+    "--ds-shadow-toggle-thumb",
+    "0 4px 4px #0000000d"
+   ],
+   [
+    "--ds-shadow-glow-accent",
+    "0 0 0 1px #cfc3ff59, 0 8px 32px -8px #cfc3ff8c"
+   ],
+   [
+    "--ds-drop-shadow-1",
+    "drop-shadow(0 1px 4px #0d0d0d06) drop-shadow(0 4px 9px #0d0d0d0d)"
+   ],
+   [
+    "--ds-font-sans",
+    "\"Telka\", ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--ds-font-display",
+    "\"Telka Extended\", ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--ds-type-heading-xl",
+    "400px"
+   ],
+   [
+    "--ds-type-heading-xl-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-heading-lg",
+    "240px"
+   ],
+   [
+    "--ds-type-heading-lg-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-heading-md",
+    "120px"
+   ],
+   [
+    "--ds-type-heading-md-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-heading-sm",
+    "56px"
+   ],
+   [
+    "--ds-type-heading-sm-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-sub-lg",
+    "48px"
+   ],
+   [
+    "--ds-type-sub-md",
+    "40px"
+   ],
+   [
+    "--ds-type-sub-sm",
+    "32px"
+   ],
+   [
+    "--ds-type-sub-xs",
+    "24px"
+   ],
+   [
+    "--ds-type-sub-xxs",
+    "20px"
+   ],
+   [
+    "--ds-type-copy-36",
+    "36px"
+   ],
+   [
+    "--ds-type-copy-24",
+    "24px"
+   ],
+   [
+    "--ds-type-copy-24-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-20",
+    "20px"
+   ],
+   [
+    "--ds-type-copy-20-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-16",
+    "16px"
+   ],
+   [
+    "--ds-type-copy-16-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-14",
+    "14px"
+   ],
+   [
+    "--ds-type-copy-14-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-link-16",
+    "16px"
+   ],
+   [
+    "--ds-type-link-16-leading",
+    "15px"
+   ],
+   [
+    "--ds-type-link-16-tracking",
+    ".1em"
+   ],
+   [
+    "--ds-type-caption-12",
+    "12px"
+   ],
+   [
+    "--ds-label-tertiary",
+    "#3c3c434d"
+   ],
+   [
+    "--ds-text-primary",
+    "#111"
+   ],
+   [
+    "--ds-text-secondary",
+    "#0d0d0d99"
+   ],
+   [
+    "--ds-text-disabled",
+    "#0d0d0d59"
+   ],
+   [
+    "--ds-text-inverse",
+    "#fcfaf7"
+   ],
+   [
+    "--ds-bg-secondary",
+    "#fefefc"
+   ],
+   [
+    "--ds-bg-tertiary",
+    "#f3efe9"
+   ],
+   [
+    "--ds-bg-inverse",
+    "#111"
+   ],
+   [
+    "--ds-bg-white",
+    "#fff"
+   ],
+   [
+    "--ds-app-control-surface",
+    "#f8f8f8"
+   ],
+   [
+    "--ds-app-control-surface-hover",
+    "#f1f1f1"
+   ],
+   [
+    "--ds-app-control-surface-selected",
+    "#eee"
+   ],
+   [
+    "--ds-border-primary",
+    "#0d0d0d12"
+   ],
+   [
+    "--ds-border-strong",
+    "#0d0d0d1f"
+   ],
+   [
+    "--ds-border-accent",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-accent-strong",
+    "#806eca"
+   ],
+   [
+    "--ds-accent-muted",
+    "#cfc3ff59"
+   ],
+   [
+    "--ds-accent-primary",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-surface-6",
+    "#0d0d0d0d"
+   ],
+   [
+    "--ds-popover",
+    "#fefefc"
+   ],
+   [
+    "--ds-popover-foreground",
+    "#111"
+   ],
+   [
+    "--ds-pika-disabled",
+    "#aeaeae"
+   ],
+   [
+    "--ds-pika-disabled-fg",
+    "#f2f2f2b3"
+   ],
+   [
+    "--pika-loader-glint",
+    "color-mix(in srgb, #fff 70%, transparent)"
+   ]
+  ],
+  "text": [
+   [
+    "#fcfaf7@0.70",
+    3007
+   ],
+   [
+    "#ffffff",
+    972
+   ],
+   [
+    "#222222@0.60",
+    909
+   ],
+   [
+    "#fdfcfa",
+    350
+   ],
+   [
+    "#fcfaf7",
+    323
+   ],
+   [
+    "#ffffff@0.90",
+    243
+   ],
+   [
+    "#111111",
+    182
+   ],
+   [
+    "#fcf9f6@0.70",
+    151
+   ],
+   [
+    "#2e2e2e",
+    127
+   ],
+   [
+    "#ffffff@0.70",
+    62
+   ],
+   [
+    "#222222",
+    59
+   ],
+   [
+    "#ffffff@0.65",
+    43
+   ],
+   [
+    "#ffffff@0.50",
+    36
+   ],
+   [
+    "#fcfaf7@0.50",
+    33
+   ]
+  ],
+  "bg": [
+   [
+    "#faf8f4",
+    899
+   ],
+   [
+    "#111111",
+    444
+   ],
+   [
+    "#222222",
+    243
+   ],
+   [
+    "#101010@0.25",
+    65
+   ],
+   [
+    "#0d0d0d@0.15",
+    64
+   ],
+   [
+    "#0f0f0f@0.20",
+    43
+   ],
+   [
+    "#111111@0.30",
+    29
+   ],
+   [
+    "#fcfaf7@0.05",
+    29
+   ],
+   [
+    "#fdf7ef",
+    28
+   ],
+   [
+    "#0e0e0e@0.35",
+    7
+   ],
+   [
+    "#ffffff",
+    6
+   ],
+   [
+    "#222222@0.50",
+    5
+   ],
+   [
+    "#ffffff@0.10",
+    5
+   ],
+   [
+    "#0a0a0a@0.10",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "2px #fcfaf7",
+    19
+   ],
+   [
+    "1px null",
+    6
+   ],
+   [
+    "2px #2e2e2e",
+    3
+   ],
+   [
+    "1px #222222",
+    3
+   ],
+   [
+    "1px #fdfcfa",
+    2
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "2px #222222@0.60",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Telka, ui-sans-serif, system-ui",
+    6291
+   ],
+   [
+    "\"Telka Extended\", ui-sans-serif, system-ui",
+    253
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/400",
+    2851
+   ],
+   [
+    "16px/400",
+    877
+   ],
+   [
+    "14px/500",
+    521
+   ],
+   [
+    "16px/500",
+    425
+   ],
+   [
+    "12px/400",
+    322
+   ],
+   [
+    "14px/400",
+    274
+   ],
+   [
+    "17px/400",
+    253
+   ],
+   [
+    "20px/500",
+    195
+   ],
+   [
+    "27px/400",
+    137
+   ],
+   [
+    "26px/400",
+    123
+   ],
+   [
+    "24px/400",
+    102
+   ],
+   [
+    "28px/400",
+    100
+   ],
+   [
+    "24px/500",
+    81
+   ],
+   [
+    "54px/500",
+    67
+   ],
+   [
+    "36px/500",
+    58
+   ],
+   [
+    "72.288px/500",
+    36
+   ],
+   [
+    "15px/500",
+    33
+   ],
+   [
+    "14.84px/400",
+    24
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    119
+   ],
+   [
+    "3.35544e+07px",
+    96
+   ],
+   [
+    "8px",
+    44
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(17, 17, 17) 0px 0px 0px 4px, rgb(255, 255, 255) 0px 0px 0px 6px, rgba(0, 0, 0, 0) 0px 0p",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(13, 13, 13, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.18) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.45) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2000px",
+    10
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "828px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "36.144px/36.144px",
+   "108px/108px",
+   "108px/108px",
+   "112px/112px",
+   "48px/48px",
+   "150.048px/108px",
+   "0px/0px",
+   "112px/112px",
+   "108px/108px",
+   "112px/112px",
+   "0px/0px",
+   "16px/16px"
+  ],
+  "nav": {
+   "h": 48,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #111111"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI Creative ToolsBuilt for Creatives",
+    "size": "72.288px",
+    "weight": "500",
+    "lh": "72.288px",
+    "ls": "2.16864px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 211
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new on Pika",
+    "size": "16px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1013
+   },
+   {
+    "tag": "h3",
+    "text": "3D Studio",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1264
+   },
+   {
+    "tag": "h3",
+    "text": "Pika iOS App",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1264
+   },
+   {
+    "tag": "h3",
+    "text": "ChatGPT Plugin",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1264
+   },
+   {
+    "tag": "h3",
+    "text": "Pika H3 Flex",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1264
+   },
+   {
+    "tag": "h3",
+    "text": "Pika API Club",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1264
+   },
+   {
+    "tag": "h2",
+    "text": "An app for Every Creative NeedMaking VideosColor GradingExtending Foot",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56.16px",
+    "ls": "0.54px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 1656
+   },
+   {
+    "tag": "h3",
+    "text": "Video Studio",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2287
+   },
+   {
+    "tag": "h3",
+    "text": "Color Grade",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2540
+   },
+   {
+    "tag": "h3",
+    "text": "Extend Video",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2735
+   },
+   {
+    "tag": "h3",
+    "text": "Pika Soundtrack",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2930
+   },
+   {
+    "tag": "h3",
+    "text": "Edit Image",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3125
+   },
+   {
+    "tag": "h3",
+    "text": "Character Studio",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3320
+   },
+   {
+    "tag": "h3",
+    "text": "Image Studio",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3515
+   },
+   {
+    "tag": "h3",
+    "text": "Product Shot",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "0.56px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3710
+   },
+   {
+    "tag": "h2",
+    "text": "Where creativity goes to work Where creativity goes to work",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56.16px",
+    "ls": "0.54px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 4867
+   },
+   {
+    "tag": "h3",
+    "text": "Craft the exact image you need",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5444
+   },
+   {
+    "tag": "h3",
+    "text": "Give footage your look",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5444
+   },
+   {
+    "tag": "h3",
+    "text": "Add VO for social",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5816
+   },
+   {
+    "tag": "h3",
+    "text": "Create short clips or full videos from your references",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5816
+   },
+   {
+    "tag": "h2",
+    "text": "Make your look.Make it yours.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6241
+   },
+   {
+    "tag": "h2",
+    "text": "Made with Pika",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56.16px",
+    "ls": "0.54px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 7169
+   },
+   {
+    "tag": "h2",
+    "text": "Same shot.A whole new mood.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8340
+   },
+   {
+    "tag": "h2",
+    "text": "Make It Real",
+    "size": "90px",
+    "weight": "500",
+    "lh": "90px",
+    "ls": "2.7px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 9025
+   },
+   {
+    "tag": "h2",
+    "text": "FAQ",
+    "size": "54px",
+    "weight": "500",
+    "lh": "56.16px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 9733
+   },
+   {
+    "tag": "h3",
+    "text": "What is Pika?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9734
+   },
+   {
+    "tag": "h3",
+    "text": "Where should I start?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9808
+   },
+   {
+    "tag": "h3",
+    "text": "How do I keep using the same character or product?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9882
+   },
+   {
+    "tag": "h3",
+    "text": "Can I use what I make commercially?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9956
+   },
+   {
+    "tag": "h3",
+    "text": "Do you have an API?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10030
+   },
+   {
+    "tag": "h3",
+    "text": "What’s the difference between the plans?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10104
+   },
+   {
+    "tag": "h2",
+    "text": "Research",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 10456
+   },
+   {
+    "tag": "h3",
+    "text": "Research Preview: Pika Enact",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 10885
+   },
+   {
+    "tag": "h3",
+    "text": "Pika H3 Flex Technical Deep Dive",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11030
+   },
+   {
+    "tag": "h3",
+    "text": "Everything You Want to Hear",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11176
+   },
+   {
+    "tag": "h3",
+    "text": "Get Your Product Out There",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11322
+   },
+   {
+    "tag": "h2",
+    "text": "Latest News",
+    "size": "16px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11599
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Pika H3 Flex",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "0.48px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12145
+   },
+   {
+    "tag": "h3",
+    "text": "Pika Is Now Inside ChatGPT",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "0.48px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12145
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Create and edit videos, images, and sound — all in one creative worksp",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 363
+   },
+   {
+    "tag": "p",
+    "text": "Turn a prompt or a photo into a textured 3D model you can spin, inspec",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.28px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fcfaf7@0.70",
+    "transform": "none",
+    "y": 1301
+   },
+   {
+    "tag": "p",
+    "text": "Designed to be intuitive, not overwhelming. Pika is built around self-",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 1792
+   },
+   {
+    "tag": "p",
+    "text": "Generate anything from a short clip to a 30-second multi-shot masterpi",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 2322
+   },
+   {
+    "tag": "p",
+    "text": "Make any clip longer than its original by generating extra frames",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 2770
+   },
+   {
+    "tag": "p",
+    "text": "Scores any clip to picture—music, ambience and foley matched to the ac",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 2965
+   },
+   {
+    "tag": "p",
+    "text": "Customize a character who can be repeatedly used in your creations.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 3355
+   },
+   {
+    "tag": "p",
+    "text": "Generate professional level imagery with maximum creative control.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 3550
+   }
+  ],
+  "btns": [
+   {
+    "text": "Language English",
+    "bg": "#fffff8@0.15",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Login",
+    "bg": "#fffff8@0.15",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Try Pika",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Try 3D Studio",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1363
+   },
+   {
+    "text": "Get the iOS App",
+    "bg": "#000000@0.05",
+    "color": "#222222",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1363
+   },
+   {
+    "text": "Explore Pika for ChatGPT",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1363
+   },
+   {
+    "text": "Try Pika H3 Flex",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1363
+   },
+   {
+    "text": "Explore the API",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1363
+   },
+   {
+    "text": "Explore all Apps",
+    "bg": "#2e2e2e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3817
+   },
+   {
+    "text": "Start Creating",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4345
+   },
+   {
+    "text": "Create with Styles",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6200
+   },
+   {
+    "text": "Explore styles",
+    "bg": "#ffffff@0.10",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6200
+   },
+   {
+    "text": "See all community templates",
+    "bg": null,
+    "color": "#2e2e2e",
+    "border": "1px #222222",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7177
+   },
+   {
+    "text": "Try Relight",
+    "bg": "#ffffff@0.05",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8552
+   },
+   {
+    "text": "Start Creating",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9277
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#faf8f4",
+    "border": "1px #fdfcfa",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10682
+   },
+   {
+    "text": "See our Blog",
+    "bg": null,
+    "color": "#faf8f4",
+    "border": "1px #fdfcfa",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11630
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(250, 248, 244)",
+ "mobile": {
+  "title": "Pika: AI Creative Tools for Video, Image & Audio",
+  "lang": "en",
+  "pageHeight": 15725,
+  "bodyBg": "#faf8f4",
+  "tokenVars": [
+   [
+    "--ds-black",
+    "#111"
+   ],
+   [
+    "--ds-slate",
+    "#222"
+   ],
+   [
+    "--ds-almond",
+    "#e2dacf"
+   ],
+   [
+    "--ds-ivory",
+    "#fdf7ef"
+   ],
+   [
+    "--ds-eggshell",
+    "#fcfaf7"
+   ],
+   [
+    "--ds-white",
+    "#fff"
+   ],
+   [
+    "--ds-grape",
+    "#806eca"
+   ],
+   [
+    "--ds-haze",
+    "#b8a8f5"
+   ],
+   [
+    "--ds-lilac",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-banana",
+    "#fff785"
+   ],
+   [
+    "--ds-butter",
+    "#fefbcf"
+   ],
+   [
+    "--ds-sakura",
+    "#ffd2fd"
+   ],
+   [
+    "--ds-lava",
+    "#f62121"
+   ],
+   [
+    "--ds-pink",
+    "#fb3c83"
+   ],
+   [
+    "--ds-watermelon",
+    "#ff4c62"
+   ],
+   [
+    "--ds-pepper",
+    "#de0000"
+   ],
+   [
+    "--ds-mint",
+    "#b7f699"
+   ],
+   [
+    "--ds-neon-green",
+    "#15cb74"
+   ],
+   [
+    "--ds-forest",
+    "#0d7b03"
+   ],
+   [
+    "--ds-orange",
+    "#ff7a29"
+   ],
+   [
+    "--ds-promo-grape",
+    "color-mix(in oklab, #806eca 88%, #222)"
+   ],
+   [
+    "--ds-glow-sky",
+    "#8fbcf7"
+   ],
+   [
+    "--ds-glow-blush",
+    "#f7d2dd"
+   ],
+   [
+    "--ds-glow-honey",
+    "#fce1a0"
+   ],
+   [
+    "--ds-glow-violet",
+    "#bdb2f6"
+   ],
+   [
+    "--ds-beam-violet",
+    "#9664ff"
+   ],
+   [
+    "--ds-beam-magenta",
+    "#e63cc8"
+   ],
+   [
+    "--ds-beam-indigo",
+    "#5f5aff"
+   ],
+   [
+    "--ds-beam-iris",
+    "#7846ff"
+   ],
+   [
+    "--ds-beam-electric",
+    "#4682ff"
+   ],
+   [
+    "--ds-beam-rose",
+    "#ff50b4"
+   ],
+   [
+    "--ds-beam-orchid",
+    "#af3cff"
+   ],
+   [
+    "--ds-beam-spark",
+    "#ffde46"
+   ],
+   [
+    "--ds-like",
+    "#ff5955"
+   ],
+   [
+    "--ds-primary-100",
+    "#0d0d0d08"
+   ],
+   [
+    "--ds-primary-200",
+    "#0d0d0d0d"
+   ],
+   [
+    "--ds-primary-300",
+    "#0d0d0d1a"
+   ],
+   [
+    "--ds-primary-400",
+    "#0d0d0d40"
+   ],
+   [
+    "--ds-primary-500",
+    "#22222280"
+   ],
+   [
+    "--ds-primary-600",
+    "#2229"
+   ],
+   [
+    "--ds-primary-700",
+    "#2e2e2e"
+   ],
+   [
+    "--ds-primary-800",
+    "#222"
+   ],
+   [
+    "--ds-primary-900",
+    "#111"
+   ],
+   [
+    "--ds-invert-100",
+    "#fcfaf708"
+   ],
+   [
+    "--ds-invert-200",
+    "#fcfaf70d"
+   ],
+   [
+    "--ds-invert-300",
+    "#fcfaf71a"
+   ],
+   [
+    "--ds-invert-400",
+    "#fcfaf740"
+   ],
+   [
+    "--ds-invert-500",
+    "#fcfaf780"
+   ],
+   [
+    "--ds-invert-600",
+    "#fcfaf7b3"
+   ],
+   [
+    "--ds-invert-700",
+    "#faf8f4"
+   ],
+   [
+    "--ds-invert-800",
+    "#fdfcfa"
+   ],
+   [
+    "--ds-invert-900",
+    "#fff"
+   ],
+   [
+    "--ds-accent-100",
+    "#cfc3ff08"
+   ],
+   [
+    "--ds-accent-200",
+    "#cfc3ff0d"
+   ],
+   [
+    "--ds-accent-300",
+    "#cfc3ff1a"
+   ],
+   [
+    "--ds-accent-400",
+    "#cfc3ff33"
+   ],
+   [
+    "--ds-accent-500",
+    "#cfc3ff40"
+   ],
+   [
+    "--ds-accent-600",
+    "#cfc3ff80"
+   ],
+   [
+    "--ds-accent-700",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-accent-800",
+    "#b8a8f5"
+   ],
+   [
+    "--ds-accent-900",
+    "#806eca"
+   ],
+   [
+    "--ds-yellow-100",
+    "#fff78508"
+   ],
+   [
+    "--ds-yellow-200",
+    "#fff7850d"
+   ],
+   [
+    "--ds-yellow-300",
+    "#fff7851a"
+   ],
+   [
+    "--ds-yellow-400",
+    "#fff78533"
+   ],
+   [
+    "--ds-yellow-500",
+    "#fff78540"
+   ],
+   [
+    "--ds-yellow-600",
+    "#fff78580"
+   ],
+   [
+    "--ds-yellow-700",
+    "#fefbcf"
+   ],
+   [
+    "--ds-yellow-800",
+    "#fff785"
+   ],
+   [
+    "--ds-yellow-900",
+    "#ffe771"
+   ],
+   [
+    "--ds-scrim",
+    "#f2f2f2"
+   ],
+   [
+    "--ds-timeline-scrim",
+    "#fdfbe8"
+   ],
+   [
+    "--ds-timeline-scrim-accent",
+    "#efecff"
+   ],
+   [
+    "--ds-trim-selection",
+    "#ffe771"
+   ],
+   [
+    "--ds-trim-playhead",
+    "#f99045"
+   ],
+   [
+    "--ds-promo-flow-ink",
+    "#4a3f6e 16%, #5a4468 24%, #6a4a6e 32%, #4e4a72 40%, #5a506a 48%"
+   ],
+   [
+    "--ds-promo-flow-light",
+    "#b8a9e8 16%, #c4a8d8 24%, #d0ace0 32%, #b0aee5 40%, #c8b4da 48%"
+   ],
+   [
+    "--ds-promo-flow",
+    "#4a3f6e 16%, #5a4468 24%, #6a4a6e 32%, #4e4a72 40%, #5a506a 48%"
+   ],
+   [
+    "--ds-icon-muted",
+    "#8d8d8d"
+   ],
+   [
+    "--ds-alert",
+    "#de0000"
+   ],
+   [
+    "--ds-success",
+    "#0d7b03"
+   ],
+   [
+    "--ds-attention",
+    "#806eca"
+   ],
+   [
+    "--ds-attention-ring",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-attention-surface",
+    "#f8f8f8"
+   ],
+   [
+    "--ds-brand",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-brand-foreground",
+    "#111"
+   ],
+   [
+    "--ds-destructive",
+    "#de0000"
+   ],
+   [
+    "--ds-destructive-foreground",
+    "#fff"
+   ],
+   [
+    "--ds-radius-xs",
+    "8px"
+   ],
+   [
+    "--ds-radius-sm",
+    "12px"
+   ],
+   [
+    "--ds-radius-row",
+    "6px"
+   ],
+   [
+    "--ds-radius-dialog",
+    "16px"
+   ],
+   [
+    "--ds-radius-md",
+    "16px"
+   ],
+   [
+    "--ds-radius-lg",
+    "18px"
+   ],
+   [
+    "--ds-radius-xl",
+    "24px"
+   ],
+   [
+    "--ds-radius-xxl",
+    "44px"
+   ],
+   [
+    "--ds-control-bg",
+    "#efefef"
+   ],
+   [
+    "--ds-control-bg-hover",
+    "#e5e5e5"
+   ],
+   [
+    "--ds-control-bg-pressed",
+    "#dcdcdc"
+   ],
+   [
+    "--ds-shadow-1",
+    "0 1px 4px #0d0d0d06, 0 4px 12px -3px #0d0d0d0d"
+   ],
+   [
+    "--ds-shadow-2",
+    "0 1px 2px #0d0d0d0a, 0 4px 12px -2px #0d0d0d14, 0 8px 20px -8px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-3",
+    "0 1px 2px #0d0d0d0a, 0 4px 10px #0d0d0d0f, 0 12px 28px -6px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-4",
+    "0 2px 4px #0d0d0d0a, 0 8px 20px -4px #0d0d0d1a, 0 24px 48px -12px #0d0d0d2e"
+   ],
+   [
+    "--ds-shadow-graphic",
+    "0 1px 2px #0d0d0d0a, 0 4px 12px -2px #0d0d0d14, 0 8px 20px -8px #0d0d0d1a"
+   ],
+   [
+    "--ds-shadow-pop",
+    "0 2px 4px #0d0d0d0a, 0 8px 20px -4px #0d0d0d1a, 0 24px 48px -12px #0d0d0d2e"
+   ],
+   [
+    "--ds-shadow-field",
+    "0 8px 64px #0000000d"
+   ],
+   [
+    "--ds-shadow-toggle-thumb",
+    "0 4px 4px #0000000d"
+   ],
+   [
+    "--ds-shadow-glow-accent",
+    "0 0 0 1px #cfc3ff59, 0 8px 32px -8px #cfc3ff8c"
+   ],
+   [
+    "--ds-drop-shadow-1",
+    "drop-shadow(0 1px 4px #0d0d0d06) drop-shadow(0 4px 9px #0d0d0d0d)"
+   ],
+   [
+    "--ds-font-sans",
+    "\"Telka\", ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--ds-font-display",
+    "\"Telka Extended\", ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--ds-type-heading-xl",
+    "400px"
+   ],
+   [
+    "--ds-type-heading-xl-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-heading-lg",
+    "240px"
+   ],
+   [
+    "--ds-type-heading-lg-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-heading-md",
+    "120px"
+   ],
+   [
+    "--ds-type-heading-md-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-heading-sm",
+    "56px"
+   ],
+   [
+    "--ds-type-heading-sm-tracking",
+    ".03em"
+   ],
+   [
+    "--ds-type-sub-lg",
+    "48px"
+   ],
+   [
+    "--ds-type-sub-md",
+    "40px"
+   ],
+   [
+    "--ds-type-sub-sm",
+    "32px"
+   ],
+   [
+    "--ds-type-sub-xs",
+    "24px"
+   ],
+   [
+    "--ds-type-sub-xxs",
+    "20px"
+   ],
+   [
+    "--ds-type-copy-36",
+    "36px"
+   ],
+   [
+    "--ds-type-copy-24",
+    "24px"
+   ],
+   [
+    "--ds-type-copy-24-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-20",
+    "20px"
+   ],
+   [
+    "--ds-type-copy-20-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-16",
+    "16px"
+   ],
+   [
+    "--ds-type-copy-16-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-copy-14",
+    "14px"
+   ],
+   [
+    "--ds-type-copy-14-tracking",
+    ".02em"
+   ],
+   [
+    "--ds-type-link-16",
+    "16px"
+   ],
+   [
+    "--ds-type-link-16-leading",
+    "15px"
+   ],
+   [
+    "--ds-type-link-16-tracking",
+    ".1em"
+   ],
+   [
+    "--ds-type-caption-12",
+    "12px"
+   ],
+   [
+    "--ds-label-tertiary",
+    "#3c3c434d"
+   ],
+   [
+    "--ds-text-primary",
+    "#111"
+   ],
+   [
+    "--ds-text-secondary",
+    "#0d0d0d99"
+   ],
+   [
+    "--ds-text-disabled",
+    "#0d0d0d59"
+   ],
+   [
+    "--ds-text-inverse",
+    "#fcfaf7"
+   ],
+   [
+    "--ds-bg-secondary",
+    "#fefefc"
+   ],
+   [
+    "--ds-bg-tertiary",
+    "#f3efe9"
+   ],
+   [
+    "--ds-bg-inverse",
+    "#111"
+   ],
+   [
+    "--ds-bg-white",
+    "#fff"
+   ],
+   [
+    "--ds-app-control-surface",
+    "#f8f8f8"
+   ],
+   [
+    "--ds-app-control-surface-hover",
+    "#f1f1f1"
+   ],
+   [
+    "--ds-app-control-surface-selected",
+    "#eee"
+   ],
+   [
+    "--ds-border-primary",
+    "#0d0d0d12"
+   ],
+   [
+    "--ds-border-strong",
+    "#0d0d0d1f"
+   ],
+   [
+    "--ds-border-accent",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-accent-strong",
+    "#806eca"
+   ],
+   [
+    "--ds-accent-muted",
+    "#cfc3ff59"
+   ],
+   [
+    "--ds-accent-primary",
+    "#cfc3ff"
+   ],
+   [
+    "--ds-surface-6",
+    "#0d0d0d0d"
+   ],
+   [
+    "--ds-popover",
+    "#fefefc"
+   ],
+   [
+    "--ds-popover-foreground",
+    "#111"
+   ],
+   [
+    "--ds-pika-disabled",
+    "#aeaeae"
+   ],
+   [
+    "--ds-pika-disabled-fg",
+    "#f2f2f2b3"
+   ],
+   [
+    "--pika-loader-glint",
+    "color-mix(in srgb, #fff 70%, transparent)"
+   ]
+  ],
+  "text": [
+   [
+    "#fcfaf7@0.70",
+    2947
+   ],
+   [
+    "#ffffff",
+    1456
+   ],
+   [
+    "#222222@0.60",
+    909
+   ],
+   [
+    "#fdfcfa",
+    350
+   ],
+   [
+    "#fcfaf7",
+    311
+   ],
+   [
+    "#2e2e2e",
+    259
+   ],
+   [
+    "#ffffff@0.90",
+    243
+   ],
+   [
+    "#111111",
+    197
+   ],
+   [
+    "#fcf9f6@0.70",
+    151
+   ],
+   [
+    "#fcfaf7@0.50",
+    103
+   ],
+   [
+    "#ffffff@0.70",
+    70
+   ],
+   [
+    "#222222",
+    59
+   ],
+   [
+    "#ffffff@0.65",
+    43
+   ],
+   [
+    "#101010@0.50",
+    42
+   ]
+  ],
+  "bg": [
+   [
+    "#faf8f4",
+    1089
+   ],
+   [
+    "#111111",
+    566
+   ],
+   [
+    "#222222",
+    188
+   ],
+   [
+    "#fdf7ef",
+    99
+   ],
+   [
+    "#0f0f0f@0.20",
+    78
+   ],
+   [
+    "#fcfaf7@0.05",
+    68
+   ],
+   [
+    "#0d0d0d@0.15",
+    54
+   ],
+   [
+    "#101010@0.25",
+    33
+   ],
+   [
+    "#ffffff",
+    26
+   ],
+   [
+    "#111111@0.30",
+    23
+   ],
+   [
+    "#ffffff@0.10",
+    14
+   ],
+   [
+    "#0a0a0a@0.10",
+    11
+   ],
+   [
+    "#0e0e0e@0.35",
+    11
+   ],
+   [
+    "#2e2e2e",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "2px #fcfaf7",
+    19
+   ],
+   [
+    "1px #fcfaf7",
+    15
+   ],
+   [
+    "1px null",
+    14
+   ],
+   [
+    "2px #2e2e2e",
+    4
+   ],
+   [
+    "1px #222222",
+    4
+   ],
+   [
+    "2px #222222@0.50",
+    2
+   ],
+   [
+    "1px #fdfcfa",
+    2
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Telka, ui-sans-serif, system-ui",
+    6924
+   ],
+   [
+    "\"Telka Extended\", ui-sans-serif, system-ui",
+    268
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4514
+   ],
+   [
+    "16px/500",
+    613
+   ],
+   [
+    "14px/500",
+    589
+   ],
+   [
+    "24px/400",
+    262
+   ],
+   [
+    "20px/400",
+    255
+   ],
+   [
+    "17px/400",
+    253
+   ],
+   [
+    "26px/400",
+    123
+   ],
+   [
+    "14px/400",
+    118
+   ],
+   [
+    "12px/400",
+    102
+   ],
+   [
+    "24px/500",
+    96
+   ],
+   [
+    "32px/500",
+    58
+   ],
+   [
+    "34.515px/500",
+    41
+   ],
+   [
+    "38px/500",
+    36
+   ],
+   [
+    "12px/500",
+    30
+   ],
+   [
+    "10px/500",
+    27
+   ],
+   [
+    "24.3243px/500",
+    22
+   ],
+   [
+    "20px/500",
+    17
+   ],
+   [
+    "40px/500",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    118
+   ],
+   [
+    "8px",
+    98
+   ],
+   [
+    "3.35544e+07px",
+    87
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(250, 248, 244) 0px 0px 0px 1px, rgba(0, 0, 0, 0.267) 0",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(17, 17, 17) 0px 0px 0px 4px, rgb(255, 255, 255) 0px 0px 0px 6px, rgba(0, 0, 0, 0) 0px 0p",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.45) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2000px",
+    10
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "1120px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "24px/24px",
+   "64px/64px",
+   "88px/80px",
+   "64px/64px",
+   "24px/24px",
+   "88px/80px",
+   "0px/0px",
+   "64px/64px",
+   "88px/80px",
+   "64px/64px",
+   "0px/0px",
+   "12px/12px"
+  ],
+  "nav": {
+   "h": 44,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #111111"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI Creative ToolsBuilt for Creatives",
+    "size": "38px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "1.14px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 392
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new on Pika",
+    "size": "16px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1172
+   },
+   {
+    "tag": "h3",
+    "text": "3D Studio",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1421
+   },
+   {
+    "tag": "h3",
+    "text": "Pika iOS App",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1442
+   },
+   {
+    "tag": "h3",
+    "text": "ChatGPT Plugin",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1442
+   },
+   {
+    "tag": "h3",
+    "text": "Pika H3 Flex",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1442
+   },
+   {
+    "tag": "h3",
+    "text": "Pika API Club",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1442
+   },
+   {
+    "tag": "h2",
+    "text": "An app for Every Creative NeedMaking VideosColor GradingExtending Foot",
+    "size": "24.3243px",
+    "weight": "500",
+    "lh": "25.2973px",
+    "ls": "0.243243px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 1775
+   },
+   {
+    "tag": "h3",
+    "text": "Video Studio",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2257
+   },
+   {
+    "tag": "h3",
+    "text": "Color Grade",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 2693
+   },
+   {
+    "tag": "h3",
+    "text": "Extend Video",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3130
+   },
+   {
+    "tag": "h3",
+    "text": "Pika Soundtrack",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 3566
+   },
+   {
+    "tag": "h3",
+    "text": "Edit Image",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 4024
+   },
+   {
+    "tag": "h3",
+    "text": "Character Studio",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 4460
+   },
+   {
+    "tag": "h3",
+    "text": "Image Studio",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 4897
+   },
+   {
+    "tag": "h3",
+    "text": "Product Shot",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#2e2e2e",
+    "transform": "none",
+    "y": 5333
+   },
+   {
+    "tag": "h2",
+    "text": "Where creativity goes to work Where creativity goes to work",
+    "size": "34.515px",
+    "weight": "500",
+    "lh": "35.8956px",
+    "ls": "0.34515px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 6273
+   },
+   {
+    "tag": "h3",
+    "text": "Craft the exact image you need",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6850
+   },
+   {
+    "tag": "h3",
+    "text": "Give footage your look",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6850
+   },
+   {
+    "tag": "h3",
+    "text": "Add VO for social",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6881
+   },
+   {
+    "tag": "h3",
+    "text": "Create short clips or full videos from your references",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6850
+   },
+   {
+    "tag": "h2",
+    "text": "Make your look.Make it yours.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7258
+   },
+   {
+    "tag": "h2",
+    "text": "Made with Pika",
+    "size": "34.515px",
+    "weight": "500",
+    "lh": "35.8956px",
+    "ls": "0.34515px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#111111",
+    "transform": "uppercase",
+    "y": 8064
+   },
+   {
+    "tag": "h2",
+    "text": "Same shot.A whole new mood.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8973
+   },
+   {
+    "tag": "h2",
+    "text": "Make It Real",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "1.2px",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 9878
+   },
+   {
+    "tag": "h2",
+    "text": "FAQ",
+    "size": "40px",
+    "weight": "500",
+    "lh": "41.6px",
+    "ls": "normal",
+    "family": "\"Telka Extended\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 10308
+   },
+   {
+    "tag": "h3",
+    "text": "What is Pika?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10398
+   },
+   {
+    "tag": "h3",
+    "text": "Where should I start?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10469
+   },
+   {
+    "tag": "h3",
+    "text": "How do I keep using the same character or product?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10540
+   },
+   {
+    "tag": "h3",
+    "text": "Can I use what I make commercially?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10632
+   },
+   {
+    "tag": "h3",
+    "text": "Do you have an API?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10702
+   },
+   {
+    "tag": "h3",
+    "text": "What’s the difference between the plans?",
+    "size": "15px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10773
+   },
+   {
+    "tag": "h2",
+    "text": "Research",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11537
+   },
+   {
+    "tag": "h3",
+    "text": "Research Preview: Pika Enact",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 11884
+   },
+   {
+    "tag": "h3",
+    "text": "Pika H3 Flex Technical Deep Dive",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12030
+   },
+   {
+    "tag": "h3",
+    "text": "Everything You Want to Hear",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12177
+   },
+   {
+    "tag": "h3",
+    "text": "Get Your Product Out There",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.4px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12324
+   },
+   {
+    "tag": "h2",
+    "text": "Latest News",
+    "size": "16px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 12541
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Pika H3 Flex",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "0.48px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 13071
+   },
+   {
+    "tag": "h3",
+    "text": "Pika Is Now Inside ChatGPT",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "0.48px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fdfcfa",
+    "transform": "none",
+    "y": 13601
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Create and edit videos, images, and sound — all in one creative worksp",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.28px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 556
+   },
+   {
+    "tag": "p",
+    "text": "Turn a prompt or a photo into a textured 3D model you can spin, inspec",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#fcfaf7@0.70",
+    "transform": "none",
+    "y": 1457
+   },
+   {
+    "tag": "p",
+    "text": "Designed to be intuitive, not overwhelming. Pika is built around self-",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 1842
+   },
+   {
+    "tag": "p",
+    "text": "Generate anything from a short clip to a 30-second multi-shot masterpi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 2293
+   },
+   {
+    "tag": "p",
+    "text": "Make any clip longer than its original by generating extra frames",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 3166
+   },
+   {
+    "tag": "p",
+    "text": "Scores any clip to picture—music, ambience and foley matched to the ac",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 3603
+   },
+   {
+    "tag": "p",
+    "text": "Customize a character who can be repeatedly used in your creations.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 4497
+   },
+   {
+    "tag": "p",
+    "text": "Generate professional level imagery with maximum creative control.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.32px",
+    "family": "Telka, ui-sans-serif",
+    "color": "#222222@0.60",
+    "transform": "none",
+    "y": 4933
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Pika",
+    "bg": "#2e2e2e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Try 3D Studio",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1546
+   },
+   {
+    "text": "Get the iOS App",
+    "bg": "#000000@0.05",
+    "color": "#222222",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1546
+   },
+   {
+    "text": "Explore Pika for ChatGPT",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1546
+   },
+   {
+    "text": "Try Pika H3 Flex",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1546
+   },
+   {
+    "text": "Explore the API",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1546
+   },
+   {
+    "text": "Explore all Apps",
+    "bg": "#2e2e2e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5509
+   },
+   {
+    "text": "Start Creating",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6025
+   },
+   {
+    "text": "Create with Styles",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7410
+   },
+   {
+    "text": "Explore styles",
+    "bg": "#ffffff@0.10",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7410
+   },
+   {
+    "text": "See all community templates",
+    "bg": null,
+    "color": "#2e2e2e",
+    "border": "1px #222222",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8688
+   },
+   {
+    "text": "Try Relight",
+    "bg": "#ffffff@0.05",
+    "color": "#fcfaf7",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9156
+   },
+   {
+    "text": "Start Creating",
+    "bg": "#ffffff",
+    "color": "#111111",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10041
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#faf8f4",
+    "border": "1px #fdfcfa",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11725
+   },
+   {
+    "text": "See our Blog",
+    "bg": null,
+    "color": "#faf8f4",
+    "border": "1px #fdfcfa",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12668
+   }
+  ]
+ }
+}

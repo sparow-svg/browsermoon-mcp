@@ -1,0 +1,2173 @@
+{
+ "url": "https://launchdarkly.com",
+ "slug": "launchdarkly",
+ "measuredAt": "2026-12-21T10:18:11.009Z",
+ "desktop": {
+  "title": "Runtime Control for AI-Era Software | Feature Flags & AI Agent Control | LaunchDarkly",
+  "lang": "en-US",
+  "pageHeight": 11600,
+  "bodyBg": "#191919",
+  "tokenVars": [],
+  "text": [
+   [
+    "#191919",
+    1017
+   ],
+   [
+    "#d1d6d9",
+    999
+   ],
+   [
+    "#414042",
+    909
+   ],
+   [
+    "#58595b",
+    556
+   ],
+   [
+    "#f8f8f8",
+    345
+   ],
+   [
+    "#abadb0",
+    334
+   ],
+   [
+    "#0c0c0c",
+    279
+   ],
+   [
+    "#ffffff",
+    237
+   ],
+   [
+    "#939598",
+    138
+   ],
+   [
+    "#405bff",
+    30
+   ],
+   [
+    "#0073e6",
+    28
+   ],
+   [
+    "#e75fa4",
+    27
+   ],
+   [
+    "#212121",
+    26
+   ],
+   [
+    "#000000",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#191919",
+    2283
+   ],
+   [
+    "#f8f8f8",
+    641
+   ],
+   [
+    "#000000",
+    90
+   ],
+   [
+    "#212121",
+    58
+   ],
+   [
+    "#ffffff@0.04",
+    40
+   ],
+   [
+    "#ddff46",
+    25
+   ],
+   [
+    "#101010",
+    21
+   ],
+   [
+    "#ffffff",
+    15
+   ],
+   [
+    "#d8dde6",
+    11
+   ],
+   [
+    "#2e2e2e",
+    3
+   ],
+   [
+    "#2c2c2c",
+    3
+   ],
+   [
+    "#405bff",
+    2
+   ],
+   [
+    "#ff9d29",
+    1
+   ],
+   [
+    "#939598",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #2c2c2c",
+    35
+   ],
+   [
+    "1px #191919",
+    22
+   ],
+   [
+    "1px null",
+    12
+   ],
+   [
+    "2px null",
+    3
+   ],
+   [
+    "1px #2e2e2e",
+    2
+   ],
+   [
+    "1px #f8f8f8",
+    2
+   ],
+   [
+    "1px #d1d6d9",
+    1
+   ],
+   [
+    "1px #3d3c3e",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "bodyFont, \"bodyFont Fallback\", sans-serif",
+    3850
+   ],
+   [
+    "headingFont3, \"headingFont3 Fallback\", sans-serif",
+    513
+   ],
+   [
+    "Sohne, sans-serif",
+    501
+   ],
+   [
+    "monoFont, \"monoFont Fallback\", monospace",
+    122
+   ],
+   [
+    "Arial",
+    6
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1661
+   ],
+   [
+    "14px/400",
+    1007
+   ],
+   [
+    "20px/500",
+    465
+   ],
+   [
+    "18px/500",
+    283
+   ],
+   [
+    "32px/500",
+    220
+   ],
+   [
+    "9px/400",
+    126
+   ],
+   [
+    "20px/400",
+    122
+   ],
+   [
+    "22px/500",
+    121
+   ],
+   [
+    "64px/700",
+    101
+   ],
+   [
+    "80px/700",
+    97
+   ],
+   [
+    "24px/500",
+    96
+   ],
+   [
+    "40px/600",
+    94
+   ],
+   [
+    "14px/500",
+    90
+   ],
+   [
+    "112px/600",
+    90
+   ],
+   [
+    "40px/700",
+    71
+   ],
+   [
+    "56px/600",
+    57
+   ],
+   [
+    "16px/500",
+    48
+   ],
+   [
+    "13px/400",
+    48
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    39
+   ],
+   [
+    "8px",
+    34
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "24px",
+    23
+   ],
+   [
+    "20px",
+    19
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "999px",
+    12
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "2px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 2px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    16
+   ],
+   [
+    "1200px",
+    2
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "1236px",
+    1
+   ],
+   [
+    "608px",
+    1
+   ],
+   [
+    "864px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "6px/6px",
+   "0px/0px",
+   "0px/0px",
+   "120px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "88px/131px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 24,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Move at AI speed. Release on autopilot.",
+    "size": "80px",
+    "weight": "700",
+    "lh": "80px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 216
+   },
+   {
+    "tag": "h2",
+    "text": "Releases thatrun themselves.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "42px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1278
+   },
+   {
+    "tag": "h2",
+    "text": "Your AI softwarefactory control center.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "42px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1278
+   },
+   {
+    "tag": "h2",
+    "text": "Control every change in production.",
+    "size": "56px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1831
+   },
+   {
+    "tag": "h3",
+    "text": "Ship AI-built code with confidence.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1862
+   },
+   {
+    "tag": "h3",
+    "text": "Control and govern AI agents in production.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2371
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize AI performance and cost.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2880
+   },
+   {
+    "tag": "h3",
+    "text": "Enable self-healing systems.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3389
+   },
+   {
+    "tag": "h3",
+    "text": "Experiment continuously.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3898
+   },
+   {
+    "tag": "h2",
+    "text": "Ship with AI that does what you expect—however you build.",
+    "size": "80px",
+    "weight": "700",
+    "lh": "80px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 4661
+   },
+   {
+    "tag": "h2",
+    "text": "Control your code in production.",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-3.2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 5510
+   },
+   {
+    "tag": "h2",
+    "text": "Control your agents in production.",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-3.2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 6398
+   },
+   {
+    "tag": "h2",
+    "text": "Release Autopilot Demo",
+    "size": "56px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-2.8px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 7251
+   },
+   {
+    "tag": "h2",
+    "text": "Built for developers and their agents.",
+    "size": "64px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "-3.2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7786
+   },
+   {
+    "tag": "h3",
+    "text": "Dive into best practices.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7994
+   },
+   {
+    "tag": "h3",
+    "text": "Go agent-native.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7994
+   },
+   {
+    "tag": "h3",
+    "text": "Copy, paste, go.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "35.2px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 8349
+   },
+   {
+    "tag": "h2",
+    "text": "Savage X Fenty keeps shoppers engaged with rapid, reliable experiments",
+    "size": "40px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 8876
+   },
+   {
+    "tag": "h3",
+    "text": "Resources to get started.",
+    "size": "40px",
+    "weight": "600",
+    "lh": "42px",
+    "ls": "-1px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 9737
+   },
+   {
+    "tag": "h3",
+    "text": "Check out the blog.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10027
+   },
+   {
+    "tag": "h3",
+    "text": "Explore our docs.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10027
+   },
+   {
+    "tag": "h3",
+    "text": "Watch on demand.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10027
+   },
+   {
+    "tag": "h3",
+    "text": "Connect at events.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10027
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We use cookies to personalise content and ads, to provide social media",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Sohne, sans-serif",
+    "color": "#58595b",
+    "transform": "none",
+    "y": 757
+   },
+   {
+    "tag": "p",
+    "text": "For more information about our cookies, please see our privacy policy.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Sohne, sans-serif",
+    "color": "#58595b",
+    "transform": "none",
+    "y": 835
+   },
+   {
+    "tag": "p",
+    "text": "[Live workshop] Hands-on with Automated Releases, Dec 17 — Save my sea",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 18
+   },
+   {
+    "tag": "p",
+    "text": "The runtime control layer for AI development, de-risking releases, and",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31px",
+    "ls": "-0.6px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 407
+   },
+   {
+    "tag": "p",
+    "text": "Automate flagging, rollouts, rollbacks, and cleanup for every change—w",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 1378
+   },
+   {
+    "tag": "p",
+    "text": "This resource center is for teams looking to build and run an AI softw",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 1378
+   },
+   {
+    "tag": "p",
+    "text": "Progressively release changes and roll back instantly based on real-ti",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 1953
+   },
+   {
+    "tag": "p",
+    "text": "Automatically keep agents on track, mitigating bad behavior and steeri",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 2462
+   }
+  ],
+  "btns": [
+   {
+    "text": "OK",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 767
+   },
+   {
+    "text": "Deny all",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 825
+   },
+   {
+    "text": "Home",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 35,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -41
+   },
+   {
+    "text": "Content",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 35,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -41
+   },
+   {
+    "text": "Footer navigation",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 35,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -41
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 24px",
+    "h": 45,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 528
+   },
+   {
+    "text": "Config",
+    "bg": null,
+    "color": "#abadb0",
+    "border": "1px #2e2e2e",
+    "radius": "8px",
+    "pad": "10px 12px",
+    "h": 46,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1086
+   },
+   {
+    "text": "Trends",
+    "bg": null,
+    "color": "#abadb0",
+    "border": "1px #2e2e2e",
+    "radius": "8px",
+    "pad": "10px 12px",
+    "h": 46,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1142
+   },
+   {
+    "text": "last 7d",
+    "bg": "#212121",
+    "color": "#abadb0",
+    "border": null,
+    "radius": "6px",
+    "pad": "5px 8px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 848
+   },
+   {
+    "text": "All variations ⌄",
+    "bg": "#212121",
+    "color": "#abadb0",
+    "border": null,
+    "radius": "6px",
+    "pad": "7px 10px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 910
+   },
+   {
+    "text": "last 7d",
+    "bg": "#212121",
+    "color": "#abadb0",
+    "border": null,
+    "radius": "6px",
+    "pad": "5px 8px",
+    "h": 22,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1089
+   },
+   {
+    "text": "Explore Release Autopilot",
+    "bg": "#191919",
+    "color": "#f8f8f8",
+    "border": "1px #f8f8f8",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1461
+   },
+   {
+    "text": "Explore the hub",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1461
+   },
+   {
+    "text": "01",
+    "bg": "#c7fa4c",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2023
+   },
+   {
+    "text": "02",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "90px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2023
+   },
+   {
+    "text": "03",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "8px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2023
+   },
+   {
+    "text": "04",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "8px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2023
+   },
+   {
+    "text": "05",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "90px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2023
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2049
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2558
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3067
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3576
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4085
+   },
+   {
+    "text": "Learn about CodeControl",
+    "bg": "#ff9d29",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6012
+   },
+   {
+    "text": "Learn about AgentControl",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6900
+   },
+   {
+    "text": "Browse tutorials",
+    "bg": "#ff9d29",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8227
+   },
+   {
+    "text": "View agent integrations",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8227
+   },
+   {
+    "text": "Copy to clipboard",
+    "bg": null,
+    "color": "#f8f8f8",
+    "border": "1px #f8f8f8",
+    "radius": "0px",
+    "pad": "10px 12px",
+    "h": 64,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8558
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(25, 25, 25)",
+ "mobile": {
+  "title": "Runtime Control for AI-Era Software | Feature Flags & AI Agent Control | LaunchDarkly",
+  "lang": "en-US",
+  "pageHeight": 13533,
+  "bodyBg": "#191919",
+  "tokenVars": [],
+  "text": [
+   [
+    "#d1d6d9",
+    999
+   ],
+   [
+    "#191919",
+    910
+   ],
+   [
+    "#414042",
+    909
+   ],
+   [
+    "#58595b",
+    556
+   ],
+   [
+    "#f8f8f8",
+    340
+   ],
+   [
+    "#0c0c0c",
+    279
+   ],
+   [
+    "#ffffff",
+    187
+   ],
+   [
+    "#405bff",
+    30
+   ],
+   [
+    "#0073e6",
+    28
+   ],
+   [
+    "#e75fa4",
+    27
+   ],
+   [
+    "#212121",
+    26
+   ],
+   [
+    "#000000",
+    20
+   ],
+   [
+    "#7084ff",
+    12
+   ],
+   [
+    "#333333",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#191919",
+    2318
+   ],
+   [
+    "#f8f8f8",
+    678
+   ],
+   [
+    "#212121",
+    123
+   ],
+   [
+    "#000000",
+    63
+   ],
+   [
+    "#ddff46",
+    46
+   ],
+   [
+    "#101010",
+    37
+   ],
+   [
+    "#d8dde6",
+    19
+   ],
+   [
+    "#ffffff",
+    19
+   ],
+   [
+    "#405bff",
+    8
+   ],
+   [
+    "#ff9d29",
+    5
+   ],
+   [
+    "#2c2c2c",
+    4
+   ],
+   [
+    "#c7fa4c",
+    0
+   ],
+   [
+    "#a34fde",
+    0
+   ],
+   [
+    "#3dd6f5",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #2c2c2c",
+    35
+   ],
+   [
+    "1px #191919",
+    23
+   ],
+   [
+    "2px null",
+    3
+   ],
+   [
+    "1px #f8f8f8",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #d1d6d9",
+    1
+   ],
+   [
+    "1px #3d3c3e",
+    1
+   ],
+   [
+    "1px #000000",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "bodyFont, \"bodyFont Fallback\", sans-serif",
+    3429
+   ],
+   [
+    "Sohne, sans-serif",
+    501
+   ],
+   [
+    "headingFont3, \"headingFont3 Fallback\", sans-serif",
+    405
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1526
+   ],
+   [
+    "16px/500",
+    528
+   ],
+   [
+    "10px/400",
+    465
+   ],
+   [
+    "12px/400",
+    314
+   ],
+   [
+    "18px/500",
+    257
+   ],
+   [
+    "24px/500",
+    220
+   ],
+   [
+    "14px/400",
+    212
+   ],
+   [
+    "22px/500",
+    191
+   ],
+   [
+    "14px/500",
+    116
+   ],
+   [
+    "30px/700",
+    101
+   ],
+   [
+    "26px/600",
+    94
+   ],
+   [
+    "34px/700",
+    92
+   ],
+   [
+    "24px/700",
+    71
+   ],
+   [
+    "28px/600",
+    57
+   ],
+   [
+    "13px/400",
+    31
+   ],
+   [
+    "12px/500",
+    20
+   ],
+   [
+    "22px/400",
+    16
+   ],
+   [
+    "18px/400",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    38
+   ],
+   [
+    "12px",
+    28
+   ],
+   [
+    "8px",
+    26
+   ],
+   [
+    "24px",
+    19
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "90px",
+    2
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    15
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "1200px",
+    1
+   ],
+   [
+    "1140px",
+    1
+   ],
+   [
+    "608px",
+    1
+   ],
+   [
+    "864px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "6px/6px",
+   "0px/0px",
+   "0px/0px",
+   "80px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/120px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 48,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Move at AI speed. Stay in control.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "37.4px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 106
+   },
+   {
+    "tag": "h2",
+    "text": "Releases thatrun themselves.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "28.6px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1035
+   },
+   {
+    "tag": "h2",
+    "text": "Your AI softwarefactory control center.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "28.6px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1627
+   },
+   {
+    "tag": "h2",
+    "text": "Control every change in production.",
+    "size": "28px",
+    "weight": "600",
+    "lh": "30.8px",
+    "ls": "-1.4px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2191
+   },
+   {
+    "tag": "h3",
+    "text": "Ship AI-built code with confidence.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2389
+   },
+   {
+    "tag": "h3",
+    "text": "Control and govern AI agents in production.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2966
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize AI performance and cost.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3567
+   },
+   {
+    "tag": "h3",
+    "text": "Enable self-healing systems.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4144
+   },
+   {
+    "tag": "h3",
+    "text": "Experiment continuously.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4745
+   },
+   {
+    "tag": "h2",
+    "text": "Ship with AI that does what you expect—however you build.",
+    "size": "34px",
+    "weight": "700",
+    "lh": "37.4px",
+    "ls": "-2px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 5500
+   },
+   {
+    "tag": "h2",
+    "text": "Control your code in production.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "33px",
+    "ls": "-1.5px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 5917
+   },
+   {
+    "tag": "h2",
+    "text": "Control your agents in production.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "33px",
+    "ls": "-1.5px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 6509
+   },
+   {
+    "tag": "h2",
+    "text": "Release Autopilot Demo",
+    "size": "28px",
+    "weight": "600",
+    "lh": "30.8px",
+    "ls": "-1.4px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 7042
+   },
+   {
+    "tag": "h2",
+    "text": "Built for developers and their agents.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "33px",
+    "ls": "-1.5px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7409
+   },
+   {
+    "tag": "h3",
+    "text": "Dive into best practices.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7555
+   },
+   {
+    "tag": "h3",
+    "text": "Go agent-native.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 7910
+   },
+   {
+    "tag": "h3",
+    "text": "Copy, paste, go.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.65px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 8265
+   },
+   {
+    "tag": "h2",
+    "text": "Savage X Fenty keeps shoppers engaged with rapid, reliable experiments",
+    "size": "24px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 8842
+   },
+   {
+    "tag": "h3",
+    "text": "Resources to get started.",
+    "size": "26px",
+    "weight": "600",
+    "lh": "28.6px",
+    "ls": "-1px",
+    "family": "headingFont3, \"headingFont3 Fallback\"",
+    "color": "#f8f8f8",
+    "transform": "none",
+    "y": 9962
+   },
+   {
+    "tag": "h3",
+    "text": "Check out the blog.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10233
+   },
+   {
+    "tag": "h3",
+    "text": "Explore our docs.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10609
+   },
+   {
+    "tag": "h3",
+    "text": "Watch on demand.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10985
+   },
+   {
+    "tag": "h3",
+    "text": "Connect at events.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11360
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We use cookies to personalise content and ads, to provide social media",
+    "size": "10px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "normal",
+    "family": "Sohne, sans-serif",
+    "color": "#58595b",
+    "transform": "none",
+    "y": 628
+   },
+   {
+    "tag": "p",
+    "text": "For more information about our cookies, please see our privacy policy.",
+    "size": "10px",
+    "weight": "400",
+    "lh": "12px",
+    "ls": "normal",
+    "family": "Sohne, sans-serif",
+    "color": "#58595b",
+    "transform": "none",
+    "y": 696
+   },
+   {
+    "tag": "p",
+    "text": "[Live workshop] Hands-on with Automated Releases, Dec 17 — Save my sea",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 18
+   },
+   {
+    "tag": "p",
+    "text": "The runtime control layer for AI development, de-risking releases, and",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.8px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 212
+   },
+   {
+    "tag": "p",
+    "text": "Automate flagging, rollouts, rollbacks, and cleanup for every change—w",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 1108
+   },
+   {
+    "tag": "p",
+    "text": "This resource center is for teams looking to build and run an AI softw",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#d1d6d9",
+    "transform": "none",
+    "y": 1700
+   },
+   {
+    "tag": "p",
+    "text": "Progressively release changes and roll back instantly based on real-ti",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 2734
+   },
+   {
+    "tag": "p",
+    "text": "Automatically keep agents on track, mitigating bad behavior and steeri",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "bodyFont, \"bodyFont Fallback\"",
+    "color": "#414042",
+    "transform": "none",
+    "y": 3310
+   }
+  ],
+  "btns": [
+   {
+    "text": "OK",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 738
+   },
+   {
+    "text": "Deny all",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 788
+   },
+   {
+    "text": "Home",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 35,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -65
+   },
+   {
+    "text": "Content",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 35,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -65
+   },
+   {
+    "text": "Footer navigation",
+    "bg": null,
+    "color": "#0073e6",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "5px 10px",
+    "h": 59,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": -65
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 411
+   },
+   {
+    "text": "Explore Release Autopilot",
+    "bg": "#191919",
+    "color": "#f8f8f8",
+    "border": "1px #f8f8f8",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1204
+   },
+   {
+    "text": "Explore the hub",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1796
+   },
+   {
+    "text": "01",
+    "bg": "#c7fa4c",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "0px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2277
+   },
+   {
+    "text": "02",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "90px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2277
+   },
+   {
+    "text": "03",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "8px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2277
+   },
+   {
+    "text": "04",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "8px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2277
+   },
+   {
+    "text": "05",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "90px",
+    "pad": "16px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2277
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2806
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3406
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3983
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4584
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5161
+   },
+   {
+    "text": "Learn about CodeControl",
+    "bg": "#ff9d29",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6105
+   },
+   {
+    "text": "Learn about AgentControl",
+    "bg": "#405bff",
+    "color": "#ffffff",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6673
+   },
+   {
+    "text": "Browse tutorials",
+    "bg": "#ff9d29",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7788
+   },
+   {
+    "text": "View agent integrations",
+    "bg": "#ddff46",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8143
+   },
+   {
+    "text": "Copy to clipboard",
+    "bg": null,
+    "color": "#f8f8f8",
+    "border": "1px #f8f8f8",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8557
+   },
+   {
+    "text": "Read story",
+    "bg": "#f8f8f8",
+    "color": "#191919",
+    "border": "1px #191919",
+    "radius": "12px",
+    "pad": "10px 12px",
+    "h": 50,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9276
+   }
+  ]
+ }
+}

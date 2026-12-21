@@ -1,0 +1,1340 @@
+{
+ "url": "https://www.deepgram.com",
+ "slug": "deepgram",
+ "measuredAt": "2026-12-21T10:06:47.998Z",
+ "desktop": {
+  "title": "Enterprise voice AI: STT, TTS & agent APIs | Deepgram",
+  "lang": "en",
+  "pageHeight": 9874,
+  "bodyBg": "#fcfaf8",
+  "tokenVars": [
+   [
+    "--navbar-height",
+    "4.5rem"
+   ],
+   [
+    "--mobile-nav-top",
+    "4.5rem"
+   ],
+   [
+    "--anchor-offset",
+    "calc(4.5rem + 24px)"
+   ],
+   [
+    "--grid-padding",
+    "48px"
+   ],
+   [
+    "--grid-gap",
+    "24px"
+   ],
+   [
+    "--container-max",
+    "1440px"
+   ],
+   [
+    "--content-max",
+    "calc(1440px - 2 * 48px)"
+   ],
+   [
+    "--page-margin",
+    "max(0px, calc((100vw - 1440px) / 2))"
+   ],
+   [
+    "--full-bleed-inset",
+    "calc(max(0px, calc((100vw - 1440px) / 2)) + 48px)"
+   ],
+   [
+    "--grid-inner",
+    "calc(100vw - 2 * max(0px, calc((100vw - 1440px) / 2)) - 2 * 48px)"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2002
+   ],
+   [
+    "#1d1d1d",
+    1401
+   ],
+   [
+    "#1c1c1c@0.70",
+    591
+   ],
+   [
+    "#ffffff@0.70",
+    308
+   ],
+   [
+    "#ffffff@0.50",
+    109
+   ],
+   [
+    "#1a1a1a@0.30",
+    87
+   ]
+  ],
+  "bg": [
+   [
+    "#1d1d1d",
+    155
+   ],
+   [
+    "#000000@0.30",
+    86
+   ],
+   [
+    "#ffffff",
+    83
+   ],
+   [
+    "#ffffff@0.05",
+    81
+   ],
+   [
+    "#000000@0.20",
+    61
+   ],
+   [
+    "#ffffff@0.70",
+    61
+   ],
+   [
+    "#eeeeee",
+    28
+   ],
+   [
+    "#141414@0.05",
+    2
+   ],
+   [
+    "#e042ff",
+    1
+   ],
+   [
+    "#ffffff@0.07",
+    0
+   ],
+   [
+    "#7cd941",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #1d1d1d@0.10",
+    16
+   ],
+   [
+    "1px #ffffff@0.05",
+    3
+   ],
+   [
+    "1px #ffffff@0.10",
+    3
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Work Sans\", \"Work Sans Fallback\"",
+    2158
+   ],
+   [
+    "perfektta, \"perfektta Fallback\"",
+    1828
+   ],
+   [
+    "\"Azeret Mono\", \"Roboto Mono\", \"Azeret Mono Fallback\"",
+    512
+   ]
+  ],
+  "sizes": [
+   [
+    "24px/600",
+    1429
+   ],
+   [
+    "16px/500",
+    1001
+   ],
+   [
+    "16px/400",
+    620
+   ],
+   [
+    "12px/400",
+    512
+   ],
+   [
+    "20px/500",
+    406
+   ],
+   [
+    "56px/600",
+    175
+   ],
+   [
+    "14px/400",
+    99
+   ],
+   [
+    "72px/600",
+    75
+   ],
+   [
+    "40px/600",
+    72
+   ],
+   [
+    "100px/600",
+    40
+   ],
+   [
+    "28px/600",
+    37
+   ],
+   [
+    "14px/500",
+    32
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    44
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 19.0016px 4.75039px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 0px 0.96px 0.24px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 16.3992px 4.0998px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 0px 3.2px 0.8px inset",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    15
+   ],
+   [
+    "1116px",
+    2
+   ],
+   [
+    "661px",
+    1
+   ],
+   [
+    "1344px",
+    1
+   ],
+   [
+    "632px",
+    1
+   ],
+   [
+    "660px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "79px/116px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build voice agents for real conversation.",
+    "size": "100px",
+    "weight": "600",
+    "lh": "90px",
+    "ls": "-2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 224
+   },
+   {
+    "tag": "h2",
+    "text": "See what happened at Deepgram Speak",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 1030
+   },
+   {
+    "tag": "h2",
+    "text": "Leading voice teams build with Deepgram",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1c1c1c@0.70",
+    "transform": "uppercase",
+    "y": 1456
+   },
+   {
+    "tag": "h2",
+    "text": "The whole voice AI stack in one platform.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1d1d1d",
+    "transform": "uppercase",
+    "y": 1779
+   },
+   {
+    "tag": "h2",
+    "text": "Build in minutes",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1d1d1d",
+    "transform": "uppercase",
+    "y": 4121
+   },
+   {
+    "tag": "h3",
+    "text": "Compare voices side by side",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4193
+   },
+   {
+    "tag": "h3",
+    "text": "Give your chatbot a voice",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4193
+   },
+   {
+    "tag": "h3",
+    "text": "Stream voice from your LLM",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4193
+   },
+   {
+    "tag": "h3",
+    "text": "Book appointments by voice",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4193
+   },
+   {
+    "tag": "h2",
+    "text": "Unfiltered feedback",
+    "size": "56px",
+    "weight": "600",
+    "lh": "61.6px",
+    "ls": "-1.12px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4693
+   },
+   {
+    "tag": "h2",
+    "text": "We’re building over here",
+    "size": "72px",
+    "weight": "600",
+    "lh": "79.2px",
+    "ls": "-1.44px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 5230
+   },
+   {
+    "tag": "h2",
+    "text": "Talk shop with people who get it",
+    "size": "56px",
+    "weight": "600",
+    "lh": "61.6px",
+    "ls": "-1.12px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 6223
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing built for real ROI",
+    "size": "56px",
+    "weight": "600",
+    "lh": "56px",
+    "ls": "-1.12px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6768
+   },
+   {
+    "tag": "h3",
+    "text": "Pay as you go",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-0.4px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6942
+   },
+   {
+    "tag": "h3",
+    "text": "Growth",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-0.4px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6942
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "-0.4px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6942
+   },
+   {
+    "tag": "h2",
+    "text": "Articles",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.4px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7391
+   },
+   {
+    "tag": "h3",
+    "text": "The real-time voice AI stack for agents: An architecture guide",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7813
+   },
+   {
+    "tag": "h3",
+    "text": "Top voice AI providers compared for 2026",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7813
+   },
+   {
+    "tag": "h3",
+    "text": "Text-to-speech comes of age: Deepgram launches conversation-native spe",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7813
+   },
+   {
+    "tag": "h3",
+    "text": "Deepgram is acquiring Daily, makers of Pipecat, to offer the first com",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7813
+   },
+   {
+    "tag": "h2",
+    "text": "Speak with a voice AI expert",
+    "size": "72px",
+    "weight": "600",
+    "lh": "79.2px",
+    "ls": "-1.44px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 8068
+   },
+   {
+    "tag": "h3",
+    "text": "See Deepgram in action",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 8326
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Get natural, context-aware voice experiences into production with Deep",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "ls": "-0.6px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 428
+   },
+   {
+    "tag": "p",
+    "text": "Build a web page that reads one script aloud in five Deepgram Flux TTS",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "p",
+    "text": "Add spoken replies to my existing chatbot: send each LLM message to De",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "p",
+    "text": "Build a Python app that streams LLM replies into Deepgram Flux TTS ove",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "p",
+    "text": "Build a receptionist on the Deepgram Voice Agent API that books appoin",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "p",
+    "text": "Hear how teams are putting Deepgram to work, in their own words.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4779
+   },
+   {
+    "tag": "p",
+    "text": "We’ve relied on Deepgram’s speech recognition to power real-time voice",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4690
+   },
+   {
+    "tag": "p",
+    "text": "At Cloudflare, we understand what it takes to deliver real-time experi",
+    "size": "24px",
+    "weight": "600",
+    "lh": "26.4px",
+    "ls": "-0.24px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4690
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgb(252, 250, 248)",
+ "mobile": {
+  "title": "Enterprise voice AI: STT, TTS & agent APIs | Deepgram",
+  "lang": "en",
+  "pageHeight": 9733,
+  "bodyBg": "#fcfaf8",
+  "tokenVars": [
+   [
+    "--navbar-height",
+    "3.5rem"
+   ],
+   [
+    "--mobile-nav-top",
+    "3.5rem"
+   ],
+   [
+    "--anchor-offset",
+    "calc(3.5rem + 24px)"
+   ],
+   [
+    "--grid-padding",
+    "16px"
+   ],
+   [
+    "--grid-gap",
+    "16px"
+   ],
+   [
+    "--container-max",
+    "1440px"
+   ],
+   [
+    "--content-max",
+    "calc(1440px - 2 * 16px)"
+   ],
+   [
+    "--page-margin",
+    "max(0px, calc((100vw - 1440px) / 2))"
+   ],
+   [
+    "--full-bleed-inset",
+    "calc(max(0px, calc((100vw - 1440px) / 2)) + 16px)"
+   ],
+   [
+    "--grid-inner",
+    "calc(100vw - 2 * max(0px, calc((100vw - 1440px) / 2)) - 2 * 16px)"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1952
+   ],
+   [
+    "#1d1d1d",
+    1350
+   ],
+   [
+    "#1c1c1c@0.70",
+    632
+   ],
+   [
+    "#ffffff@0.70",
+    308
+   ],
+   [
+    "#ffffff@0.50",
+    109
+   ],
+   [
+    "#1a1a1a@0.30",
+    87
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    252
+   ],
+   [
+    "#1d1d1d",
+    210
+   ],
+   [
+    "#ffffff@0.05",
+    171
+   ],
+   [
+    "#000000@0.30",
+    163
+   ],
+   [
+    "#ffffff@0.70",
+    100
+   ],
+   [
+    "#eeeeee",
+    74
+   ],
+   [
+    "#141414@0.05",
+    9
+   ],
+   [
+    "#e042ff",
+    5
+   ],
+   [
+    "#ffffff@0.07",
+    1
+   ],
+   [
+    "#7cd941",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #1d1d1d@0.10",
+    16
+   ],
+   [
+    "1px #ffffff@0.05",
+    3
+   ],
+   [
+    "1px #ffffff@0.10",
+    3
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Work Sans\", \"Work Sans Fallback\"",
+    2158
+   ],
+   [
+    "perfektta, \"perfektta Fallback\"",
+    1827
+   ],
+   [
+    "\"Azeret Mono\", \"Roboto Mono\", \"Azeret Mono Fallback\"",
+    453
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/600",
+    1401
+   ],
+   [
+    "16px/500",
+    1120
+   ],
+   [
+    "14px/400",
+    719
+   ],
+   [
+    "12px/400",
+    453
+   ],
+   [
+    "20px/500",
+    199
+   ],
+   [
+    "28px/600",
+    198
+   ],
+   [
+    "14px/500",
+    120
+   ],
+   [
+    "35px/600",
+    77
+   ],
+   [
+    "42px/600",
+    75
+   ],
+   [
+    "56px/600",
+    39
+   ],
+   [
+    "22px/600",
+    37
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    44
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "3px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "9px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.03) 0px 0px 3.2px 0.8px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 16.2px 4.05px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 0px 0.96px 0.24px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 11.7804px 2.94511px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 13.5602px 3.39004px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.008) 0px 0px 11.7203px 2.93007px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    2
+   ],
+   [
+    "1408px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build voice agents for real conversation.",
+    "size": "56px",
+    "weight": "600",
+    "lh": "50.4px",
+    "ls": "-1.12px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h2",
+    "text": "See what happened at Deepgram Speak",
+    "size": "28px",
+    "weight": "600",
+    "lh": "30.8px",
+    "ls": "-0.28px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 1253
+   },
+   {
+    "tag": "h2",
+    "text": "Leading voice teams build with Deepgram",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1c1c1c@0.70",
+    "transform": "uppercase",
+    "y": 1515
+   },
+   {
+    "tag": "h2",
+    "text": "The whole voice AI stack in one platform.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1c1c1c@0.70",
+    "transform": "uppercase",
+    "y": 1788
+   },
+   {
+    "tag": "h2",
+    "text": "Build in minutes",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "0.36px",
+    "family": "\"Azeret Mono\", \"Roboto Mono\"",
+    "color": "#1d1d1d",
+    "transform": "uppercase",
+    "y": 3032
+   },
+   {
+    "tag": "h3",
+    "text": "Compare voices side by side",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3088
+   },
+   {
+    "tag": "h3",
+    "text": "Give your chatbot a voice",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3088
+   },
+   {
+    "tag": "h3",
+    "text": "Stream voice from your LLM",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3088
+   },
+   {
+    "tag": "h3",
+    "text": "Book appointments by voice",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3088
+   },
+   {
+    "tag": "h2",
+    "text": "Unfiltered feedback",
+    "size": "35px",
+    "weight": "600",
+    "lh": "38.5px",
+    "ls": "-0.35px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3463
+   },
+   {
+    "tag": "h2",
+    "text": "We’re building over here",
+    "size": "42px",
+    "weight": "600",
+    "lh": "46.2px",
+    "ls": "-0.42px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4202
+   },
+   {
+    "tag": "h2",
+    "text": "Talk shop with people who get it",
+    "size": "35px",
+    "weight": "600",
+    "lh": "38.5px",
+    "ls": "-0.35px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 5383
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing built for real ROI",
+    "size": "35px",
+    "weight": "600",
+    "lh": "35px",
+    "ls": "-0.35px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5822
+   },
+   {
+    "tag": "h3",
+    "text": "Pay as you go",
+    "size": "28px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.28px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5983
+   },
+   {
+    "tag": "h3",
+    "text": "Growth",
+    "size": "28px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.28px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6236
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise",
+    "size": "28px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.28px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6525
+   },
+   {
+    "tag": "h2",
+    "text": "Articles",
+    "size": "28px",
+    "weight": "600",
+    "lh": "30.8px",
+    "ls": "-0.28px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 6841
+   },
+   {
+    "tag": "h3",
+    "text": "The real-time voice AI stack for agents: An architecture guide",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7177
+   },
+   {
+    "tag": "h3",
+    "text": "Top voice AI providers compared for 2026",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7177
+   },
+   {
+    "tag": "h3",
+    "text": "Text-to-speech comes of age: Deepgram launches conversation-native spe",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7177
+   },
+   {
+    "tag": "h3",
+    "text": "Deepgram is acquiring Daily, makers of Pipecat, to offer the first com",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7177
+   },
+   {
+    "tag": "h2",
+    "text": "Speak with a voice AI expert",
+    "size": "42px",
+    "weight": "600",
+    "lh": "46.2px",
+    "ls": "-0.42px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7366
+   },
+   {
+    "tag": "h3",
+    "text": "See Deepgram in action",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 7602
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Get natural, context-aware voice experiences into production with Deep",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "ls": "-0.6px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 280
+   },
+   {
+    "tag": "p",
+    "text": "Build a web page that reads one script aloud in five Deepgram Flux TTS",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3148
+   },
+   {
+    "tag": "p",
+    "text": "Add spoken replies to my existing chatbot: send each LLM message to De",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3148
+   },
+   {
+    "tag": "p",
+    "text": "Build a Python app that streams LLM replies into Deepgram Flux TTS ove",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3148
+   },
+   {
+    "tag": "p",
+    "text": "Build a receptionist on the Deepgram Voice Agent API that books appoin",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 3148
+   },
+   {
+    "tag": "p",
+    "text": "Hear how teams are putting Deepgram to work, in their own words.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.48px",
+    "family": "\"Work Sans\", \"Work Sans Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3517
+   },
+   {
+    "tag": "p",
+    "text": "We’ve relied on Deepgram’s speech recognition to power real-time voice",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3720
+   },
+   {
+    "tag": "p",
+    "text": "At Cloudflare, we understand what it takes to deliver real-time experi",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "perfektta, \"perfektta Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3720
+   }
+  ],
+  "btns": []
+ }
+}

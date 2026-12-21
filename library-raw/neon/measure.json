@@ -1,0 +1,1524 @@
+{
+ "url": "https://www.neon.tech",
+ "slug": "neon",
+ "measuredAt": "2026-12-21T10:18:39.153Z",
+ "desktop": {
+  "title": "Neon — Postgres backends for apps and agents",
+  "lang": "en",
+  "pageHeight": 10510,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#94979e",
+    1294
+   ],
+   [
+    "#ffffff",
+    1291
+   ],
+   [
+    "#797d86",
+    784
+   ],
+   [
+    "#c9cbcf",
+    577
+   ],
+   [
+    "#61646b",
+    481
+   ],
+   [
+    "#afb1b6",
+    361
+   ],
+   [
+    "#000000",
+    319
+   ],
+   [
+    "#303236",
+    279
+   ],
+   [
+    "#cae6dc",
+    233
+   ],
+   [
+    "#feffff@0.90",
+    75
+   ],
+   [
+    "#acacac",
+    42
+   ],
+   [
+    "#e4e5e7",
+    38
+   ],
+   [
+    "#1a1a1a",
+    28
+   ],
+   [
+    "#0c0d0d",
+    21
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    713
+   ],
+   [
+    "#e4f1eb",
+    212
+   ],
+   [
+    "#18191b",
+    152
+   ],
+   [
+    "#151617",
+    67
+   ],
+   [
+    "#cddfd7",
+    29
+   ],
+   [
+    "#111315",
+    17
+   ],
+   [
+    "#131415",
+    15
+   ],
+   [
+    "#0d221a",
+    13
+   ],
+   [
+    "#ffffff",
+    6
+   ],
+   [
+    "#242628",
+    4
+   ],
+   [
+    "#303236",
+    3
+   ],
+   [
+    "#0a0a0b",
+    1
+   ],
+   [
+    "#34d59a",
+    1
+   ],
+   [
+    "#00e293@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #303236",
+    4
+   ],
+   [
+    "1px #494b50",
+    3
+   ],
+   [
+    "1px #61646b",
+    3
+   ],
+   [
+    "1px #242628",
+    3
+   ],
+   [
+    "1px #18191b",
+    2
+   ],
+   [
+    "2px #61646b",
+    1
+   ],
+   [
+    "2px #94979e",
+    1
+   ],
+   [
+    "1px #797d86",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", ui-sans-serif",
+    5364
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    476
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    1102
+   ],
+   [
+    "16px/400",
+    930
+   ],
+   [
+    "18px/400",
+    610
+   ],
+   [
+    "15px/400",
+    572
+   ],
+   [
+    "18px/500",
+    403
+   ],
+   [
+    "36px/400",
+    388
+   ],
+   [
+    "20px/400",
+    339
+   ],
+   [
+    "44px/400",
+    250
+   ],
+   [
+    "52px/400",
+    220
+   ],
+   [
+    "24px/400",
+    130
+   ],
+   [
+    "16px/500",
+    114
+   ],
+   [
+    "12px/500",
+    104
+   ],
+   [
+    "14px/500",
+    93
+   ],
+   [
+    "32px/400",
+    87
+   ],
+   [
+    "64px/400",
+    81
+   ],
+   [
+    "16px/600",
+    78
+   ],
+   [
+    "56px/400",
+    70
+   ],
+   [
+    "28px/400",
+    65
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    69
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(100 -0.0000298023 0.0000119209 / 0.05) 0px 0px 0px 1px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(48, 50, 54) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0p",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 8",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1600px",
+    9
+   ],
+   [
+    "1856px",
+    7
+   ],
+   [
+    "1184px",
+    2
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "960px",
+    2
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "128px/96px",
+   "96px/96px",
+   "0px/128px",
+   "128px/128px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The backend for apps and agents, built to scale on Lakebase Postgres.",
+    "size": "56px",
+    "weight": "400",
+    "lh": "63px",
+    "ls": "-2.24px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 230
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for coding agents. Create and branch environments the way you wo",
+    "size": "44px",
+    "weight": "400",
+    "lh": "49.5px",
+    "ls": "-1.76px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1183
+   },
+   {
+    "tag": "h3",
+    "text": "Instant operations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1475
+   },
+   {
+    "tag": "h3",
+    "text": "Branch everything",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1631
+   },
+   {
+    "tag": "h3",
+    "text": "Safe automation",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1787
+   },
+   {
+    "tag": "h2",
+    "text": "Scale from your first users to the Fortune 500. Startups ship on the s",
+    "size": "44px",
+    "weight": "400",
+    "lh": "49.5px",
+    "ls": "-1.76px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 2312
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE STARTUPSSTART",
+    "size": "52px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 2535
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE AGENTPLATFORMS DEPLOY",
+    "size": "52px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 3512
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE THE FORTUNE500 SCALES",
+    "size": "52px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 4560
+   },
+   {
+    "tag": "h2",
+    "text": "The way we build software is changing, but the fundamentals remain the",
+    "size": "52px",
+    "weight": "400",
+    "lh": "58.5px",
+    "ls": "-2.08px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5715
+   },
+   {
+    "tag": "h2",
+    "text": "Autoscaling scales compute in real-time following your application. Op",
+    "size": "36px",
+    "weight": "400",
+    "lh": "40.5px",
+    "ls": "-1.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 6869
+   },
+   {
+    "tag": "h2",
+    "text": "Backed by giants. First founded by Postgres hackers with decades of ex",
+    "size": "36px",
+    "weight": "400",
+    "lh": "40.5px",
+    "ls": "-1.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 7624
+   },
+   {
+    "tag": "h2",
+    "text": "Pay for what you use, not for the infrastructure you might need.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-2.56px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8471
+   },
+   {
+    "tag": "h3",
+    "text": "Powerful Free Tier",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "-0.56px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9045
+   },
+   {
+    "tag": "h3",
+    "text": "Starts at $0",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "-0.56px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9080
+   },
+   {
+    "tag": "h3",
+    "text": "Efficient dev/test",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "-0.56px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9080
+   },
+   {
+    "tag": "h3",
+    "text": "No-Fee AI Gateway",
+    "size": "28px",
+    "weight": "400",
+    "lh": "35px",
+    "ls": "-0.56px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9067
+   },
+   {
+    "tag": "h2",
+    "text": "The world's most advanced backend platform.",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-2.88px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9405
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Database. Lakebase Postgres autoscales and branches with your app.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.36px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 556
+   },
+   {
+    "tag": "p",
+    "text": "Authentication. Fully-managed user auth in every database for free, bu",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.36px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 619
+   },
+   {
+    "tag": "p",
+    "text": "Compute. Functions without timeouts running close to your database.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.36px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 681
+   },
+   {
+    "tag": "p",
+    "text": "Storage. S3-compatible object storage that branches with your projects",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.36px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 512
+   },
+   {
+    "tag": "p",
+    "text": "AI Gateway. One API for all frontier & open-source models, powered by ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.36px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 717
+   },
+   {
+    "tag": "p",
+    "text": "Infrastructure that responds instantly. Agents don't wait for servers,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1503
+   },
+   {
+    "tag": "p",
+    "text": "Give every idea its own environment. Agents can work in isolated copie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1659
+   },
+   {
+    "tag": "p",
+    "text": "Fast development requires fast recovery. Every change can be isolated,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1815
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 16px",
+    "h": 35,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": -35
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #61646b",
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 50
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 50
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 388
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #61646b",
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 388
+   },
+   {
+    "text": "Avoid outages",
+    "bg": "#303236",
+    "color": "#ffffff",
+    "border": "1px #494b50",
+    "radius": "0px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7058
+   },
+   {
+    "text": "Save costs",
+    "bg": "#18191b",
+    "color": "#ffffff@0.60",
+    "border": "1px #494b50",
+    "radius": "0px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7058
+   },
+   {
+    "text": "View Pricing",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8713
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9969
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #61646b",
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9969
+   },
+   {
+    "text": "$ npx neon init",
+    "bg": "#34d59a",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 28px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9969
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Neon — Postgres backends for apps and agents",
+  "lang": "en",
+  "pageHeight": 10645,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    901
+   ],
+   [
+    "#797d86",
+    632
+   ],
+   [
+    "#c9cbcf",
+    577
+   ],
+   [
+    "#61646b",
+    481
+   ],
+   [
+    "#94979e",
+    368
+   ],
+   [
+    "#000000",
+    291
+   ],
+   [
+    "#303236",
+    279
+   ],
+   [
+    "#cae6dc",
+    233
+   ],
+   [
+    "#afb1b6",
+    104
+   ],
+   [
+    "#feffff@0.90",
+    75
+   ],
+   [
+    "#acacac",
+    42
+   ],
+   [
+    "#1a1a1a",
+    28
+   ],
+   [
+    "#0c0d0d",
+    21
+   ],
+   [
+    "#ffffff@0.60",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    467
+   ],
+   [
+    "#e4f1eb",
+    250
+   ],
+   [
+    "#18191b",
+    204
+   ],
+   [
+    "#cddfd7",
+    108
+   ],
+   [
+    "#111315",
+    75
+   ],
+   [
+    "#151617",
+    61
+   ],
+   [
+    "#484848",
+    61
+   ],
+   [
+    "#131415",
+    23
+   ],
+   [
+    "#0d221a",
+    18
+   ],
+   [
+    "#242628",
+    9
+   ],
+   [
+    "#303236",
+    7
+   ],
+   [
+    "#ffffff",
+    5
+   ],
+   [
+    "#34d59a",
+    3
+   ],
+   [
+    "#61646b",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #303236",
+    3
+   ],
+   [
+    "1px #242628",
+    3
+   ],
+   [
+    "1px #61646b",
+    2
+   ],
+   [
+    "1px #494b50",
+    2
+   ],
+   [
+    "2px #61646b",
+    1
+   ],
+   [
+    "2px #94979e",
+    1
+   ],
+   [
+    "1px #797d86",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", ui-sans-serif",
+    3570
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    476
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    982
+   ],
+   [
+    "15px/400",
+    766
+   ],
+   [
+    "28px/400",
+    397
+   ],
+   [
+    "14px/400",
+    267
+   ],
+   [
+    "18px/400",
+    249
+   ],
+   [
+    "13px/400",
+    221
+   ],
+   [
+    "24px/400",
+    195
+   ],
+   [
+    "22px/400",
+    187
+   ],
+   [
+    "32px/400",
+    177
+   ],
+   [
+    "14px/500",
+    152
+   ],
+   [
+    "20px/400",
+    144
+   ],
+   [
+    "10px/500",
+    104
+   ],
+   [
+    "14px/600",
+    78
+   ],
+   [
+    "16px/500",
+    56
+   ],
+   [
+    "12px/500",
+    42
+   ],
+   [
+    "44px/400",
+    17
+   ],
+   [
+    "64px/400",
+    8
+   ],
+   [
+    "80px/400",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(100 -0.0000298023 0.0000119209 / 0.05) 0px 0px 0px 1px",
+    5
+   ]
+  ],
+  "widths": [
+   [
+    "1184px",
+    2
+   ],
+   [
+    "960px",
+    2
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "1182px",
+    1
+   ],
+   [
+    "1920px",
+    1
+   ],
+   [
+    "704px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "56px/56px",
+   "0px/80px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "relative",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The backend for apps and agents, built to scale on Lakebase Postgres.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-1.28px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 170
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for coding agents. Create and branch environments the way you wo",
+    "size": "28px",
+    "weight": "400",
+    "lh": "31.5px",
+    "ls": "-1.12px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1165
+   },
+   {
+    "tag": "h3",
+    "text": "Instant operations",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1386
+   },
+   {
+    "tag": "h3",
+    "text": "Branch everything",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1506
+   },
+   {
+    "tag": "h3",
+    "text": "Safe automation",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1626
+   },
+   {
+    "tag": "h2",
+    "text": "Scale from your first users to the Fortune 500. Startups ship on the s",
+    "size": "28px",
+    "weight": "400",
+    "lh": "31.5px",
+    "ls": "-1.12px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 2721
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE STARTUPSSTART",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 2943
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE AGENTPLATFORMS DEPLOY",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 3663
+   },
+   {
+    "tag": "h3",
+    "text": "WHERE THE FORTUNE500 SCALES",
+    "size": "24px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistMono, ui-monospace",
+    "color": "#cae6dc",
+    "transform": "none",
+    "y": 4363
+   },
+   {
+    "tag": "h2",
+    "text": "The way we build software is changing, but the fundamentals remain the",
+    "size": "28px",
+    "weight": "400",
+    "lh": "31.5px",
+    "ls": "-1.12px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5027
+   },
+   {
+    "tag": "h2",
+    "text": "Autoscaling scales compute in real-time following your application. Op",
+    "size": "22px",
+    "weight": "400",
+    "lh": "24.75px",
+    "ls": "-0.88px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 5855
+   },
+   {
+    "tag": "h2",
+    "text": "Backed by giants. First founded by Postgres hackers with decades of ex",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.96px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 6877
+   },
+   {
+    "tag": "h2",
+    "text": "Pay for what you use, not for the infrastructure you might need.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7954
+   },
+   {
+    "tag": "h3",
+    "text": "Powerful Free Tier",
+    "size": "22px",
+    "weight": "400",
+    "lh": "27.5px",
+    "ls": "-0.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8482
+   },
+   {
+    "tag": "h3",
+    "text": "Starts at $0",
+    "size": "22px",
+    "weight": "400",
+    "lh": "27.5px",
+    "ls": "-0.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8814
+   },
+   {
+    "tag": "h3",
+    "text": "Efficient dev/test",
+    "size": "22px",
+    "weight": "400",
+    "lh": "27.5px",
+    "ls": "-0.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9146
+   },
+   {
+    "tag": "h3",
+    "text": "No-Fee AI Gateway",
+    "size": "22px",
+    "weight": "400",
+    "lh": "27.5px",
+    "ls": "-0.44px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9478
+   },
+   {
+    "tag": "h2",
+    "text": "The world's most advanced backend platform.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9711
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Database. Lakebase Postgres autoscales and branches with your app.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 402
+   },
+   {
+    "tag": "p",
+    "text": "Authentication. Fully-managed user auth in every database for free, bu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 402
+   },
+   {
+    "tag": "p",
+    "text": "Compute. Functions without timeouts running close to your database.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 402
+   },
+   {
+    "tag": "p",
+    "text": "Storage. S3-compatible object storage that branches with your projects",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 402
+   },
+   {
+    "tag": "p",
+    "text": "AI Gateway. One API for all frontier & open-source models, powered by ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#94979e",
+    "transform": "none",
+    "y": 402
+   },
+   {
+    "tag": "p",
+    "text": "Infrastructure that responds instantly. Agents don't wait for servers,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1414
+   },
+   {
+    "tag": "p",
+    "text": "Give every idea its own environment. Agents can work in isolated copie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1534
+   },
+   {
+    "tag": "p",
+    "text": "Fast development requires fast recovery. Every change can be isolated,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.32px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#797d86",
+    "transform": "none",
+    "y": 1654
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 16px",
+    "h": 35,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": -35
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 306
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #61646b",
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 306
+   },
+   {
+    "text": "Avoid outages",
+    "bg": "#303236",
+    "color": "#ffffff",
+    "border": "1px #494b50",
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6022
+   },
+   {
+    "text": "Save costs",
+    "bg": "#18191b",
+    "color": "#ffffff@0.60",
+    "border": "1px #494b50",
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6022
+   },
+   {
+    "text": "View Pricing",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8179
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10153
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #61646b",
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10201
+   },
+   {
+    "text": "$ npx neon init",
+    "bg": "#34d59a",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 18px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10249
+   }
+  ]
+ }
+}

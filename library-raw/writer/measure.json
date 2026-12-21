@@ -1,0 +1,3395 @@
+{
+ "url": "https://www.writer.com",
+ "slug": "writer",
+ "measuredAt": "2026-12-21T10:12:21.714Z",
+ "desktop": {
+  "title": "WRITER - Reach the frontier of enterprise growth",
+  "lang": "en-US",
+  "pageHeight": 8923,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--wp-block-synced-color",
+    "#7a00df"
+   ],
+   [
+    "--wp-block-synced-color--rgb",
+    "122,0,223"
+   ],
+   [
+    "--wp-bound-block-color",
+    "#7a00df"
+   ],
+   [
+    "--wp-editor-canvas-background",
+    "#ddd"
+   ],
+   [
+    "--wp-admin-theme-color",
+    "#3858e9"
+   ],
+   [
+    "--wp-admin-theme-color--rgb",
+    "56,88,233"
+   ],
+   [
+    "--wp-admin-theme-color-darker-10",
+    "#2145e6"
+   ],
+   [
+    "--wp-admin-theme-color-darker-10--rgb",
+    "33.0384615385,68.7307692308,230.4615384615"
+   ],
+   [
+    "--wp-admin-theme-color-darker-20",
+    "#183ad6"
+   ],
+   [
+    "--wp-admin-theme-color-darker-20--rgb",
+    "23.6923076923,58.1538461538,214.3076923077"
+   ],
+   [
+    "--wp-admin-border-width-focus",
+    "2px"
+   ],
+   [
+    "--wp--preset--font-size--normal",
+    "16px"
+   ],
+   [
+    "--wp--preset--font-size--huge",
+    "88px"
+   ],
+   [
+    "--wp--preset--color--black",
+    "#000000"
+   ],
+   [
+    "--wp--preset--color--cyan-bluish-gray",
+    "#abb8c3"
+   ],
+   [
+    "--wp--preset--color--white",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--pale-pink",
+    "#f78da7"
+   ],
+   [
+    "--wp--preset--color--vivid-red",
+    "#cf2e2e"
+   ],
+   [
+    "--wp--preset--color--luminous-vivid-orange",
+    "#ff6900"
+   ],
+   [
+    "--wp--preset--color--luminous-vivid-amber",
+    "#fcb900"
+   ],
+   [
+    "--wp--preset--color--light-green-cyan",
+    "#7bdcb5"
+   ],
+   [
+    "--wp--preset--color--vivid-green-cyan",
+    "#00d084"
+   ],
+   [
+    "--wp--preset--color--pale-cyan-blue",
+    "#8ed1fc"
+   ],
+   [
+    "--wp--preset--color--vivid-cyan-blue",
+    "#0693e3"
+   ],
+   [
+    "--wp--preset--color--vivid-purple",
+    "#9b51e0"
+   ],
+   [
+    "--wp--preset--color--background",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--muted-background",
+    "#fafafa"
+   ],
+   [
+    "--wp--preset--color--control",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--control-hover",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--control-selected",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--control-track",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--preset--color--control-disabled",
+    "#e4e7ed"
+   ],
+   [
+    "--wp--preset--color--control-on-muted-background",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--card",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--overlay",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--primary",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--primary-hover",
+    "#4a46da"
+   ],
+   [
+    "--wp--preset--color--muted-primary",
+    "#d6deff"
+   ],
+   [
+    "--wp--preset--color--muted-primary-hover",
+    "#e8ebff"
+   ],
+   [
+    "--wp--preset--color--muted-primary-selected",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--preset--color--secondary",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--secondary-hover",
+    "#424245"
+   ],
+   [
+    "--wp--preset--color--muted-secondary-hover",
+    "#27272a"
+   ],
+   [
+    "--wp--preset--color--muted-secondary-selected",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--tertiary",
+    "#ebeeff"
+   ],
+   [
+    "--wp--preset--color--tertiary-hover",
+    "#d6deff"
+   ],
+   [
+    "--wp--preset--color--destructive",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--destructive-hover",
+    "#ff8866"
+   ],
+   [
+    "--wp--preset--color--destructive-subtle",
+    "#ffe7e0"
+   ],
+   [
+    "--wp--preset--color--success",
+    "#e0fff6"
+   ],
+   [
+    "--wp--preset--color--discovery",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--color--discovery-subtle",
+    "#f6effd"
+   ],
+   [
+    "--wp--preset--color--discovery-strong",
+    "#721cc9"
+   ],
+   [
+    "--wp--preset--color--warning",
+    "#fff6d6"
+   ],
+   [
+    "--wp--preset--color--accent-blue",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--preset--color--accent-pink",
+    "#ffe3fa"
+   ],
+   [
+    "--wp--preset--color--accent-yellow",
+    "#fff3d1"
+   ],
+   [
+    "--wp--preset--color--accent-green",
+    "#d4fff2"
+   ],
+   [
+    "--wp--preset--color--accent-mint",
+    "#e6f5f2"
+   ],
+   [
+    "--wp--preset--color--accent-cyan",
+    "#d3f1f3"
+   ],
+   [
+    "--wp--preset--color--accent-orange",
+    "#ffdbd1"
+   ],
+   [
+    "--wp--preset--color--accent-gray",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--accent-purple",
+    "#ede2ff"
+   ],
+   [
+    "--wp--preset--color--accent-white",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--blue-100",
+    "#f3f5ff"
+   ],
+   [
+    "--wp--preset--color--charcoal",
+    "#333333"
+   ],
+   [
+    "--wp--preset--color--gray-600",
+    "#55555b"
+   ],
+   [
+    "--wp--preset--color--foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--muted-foreground",
+    "#72727c"
+   ],
+   [
+    "--wp--preset--color--subtle-foreground",
+    "#4f4f4f"
+   ],
+   [
+    "--wp--preset--color--blog-byline",
+    "#4f4f4f"
+   ],
+   [
+    "--wp--preset--color--blog-category",
+    "#8847da"
+   ],
+   [
+    "--wp--preset--color--case-study-blue",
+    "rgba(173, 222, 255, 0.5)"
+   ],
+   [
+    "--wp--preset--color--band-sage",
+    "#bfdad0"
+   ],
+   [
+    "--wp--preset--color--band-sage-light",
+    "#ecf4f1"
+   ],
+   [
+    "--wp--preset--color--link-text",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--primary-foreground",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--secondary-foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--destructive-foreground",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--warning-foreground",
+    "#bb890a"
+   ],
+   [
+    "--wp--preset--color--success-foreground",
+    "#078660"
+   ],
+   [
+    "--wp--preset--color--discovery-foreground",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--color--border-default",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--preset--color--border-subtle",
+    "#e0e2e7"
+   ],
+   [
+    "--wp--preset--color--border-strong",
+    "#a1a1a8"
+   ],
+   [
+    "--wp--preset--color--ring",
+    "#6985ff"
+   ],
+   [
+    "--wp--preset--color--border-control-hover",
+    "#a1a1a8"
+   ],
+   [
+    "--wp--preset--color--border-active",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--border-destructive",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--border-discovery",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple",
+    "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan",
+    "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange",
+    "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red",
+    "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray",
+    "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--blush-light-purple",
+    "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--electric-grass",
+    "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--midnight",
+    "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--brand",
+    "linear-gradient(90deg, #9A7EFF 0%, #EAAFFF 100%)"
+   ],
+   [
+    "--wp--preset--gradient--white-to-blue-100",
+    "linear-gradient(180deg, #ffffff 0%, #f3f5ff 100%)"
+   ],
+   [
+    "--wp--preset--font-size--small",
+    "13px"
+   ],
+   [
+    "--wp--preset--font-size--medium",
+    "20px"
+   ],
+   [
+    "--wp--preset--font-size--large",
+    "36px"
+   ],
+   [
+    "--wp--preset--font-size--x-large",
+    "42px"
+   ],
+   [
+    "--wp--preset--font-size--h-1",
+    "64px"
+   ],
+   [
+    "--wp--preset--font-size--guide-title",
+    "60px"
+   ],
+   [
+    "--wp--preset--font-size--h-2",
+    "40px"
+   ],
+   [
+    "--wp--preset--font-size--card-title",
+    "32px"
+   ],
+   [
+    "--wp--preset--font-size--cta-title",
+    "44px"
+   ],
+   [
+    "--wp--preset--font-size--h-3",
+    "24px"
+   ],
+   [
+    "--wp--preset--font-size--body-1",
+    "20px"
+   ],
+   [
+    "--wp--preset--font-size--h-4",
+    "18px"
+   ],
+   [
+    "--wp--preset--font-size--body-2",
+    "16px"
+   ],
+   [
+    "--wp--preset--font-size--body-3",
+    "14px"
+   ],
+   [
+    "--wp--preset--font-size--body-4",
+    "12px"
+   ],
+   [
+    "--wp--preset--font-family--poppins",
+    "Poppins, sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--graphik",
+    "Graphik, sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--formula-condensed",
+    "\"Formula Condensed\", sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--mono",
+    "\"SF Mono\", monospace"
+   ],
+   [
+    "--wp--preset--font-family--canela-deck",
+    "CanelaDeck, serif"
+   ],
+   [
+    "--wp--preset--text-shadow--light",
+    "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)"
+   ],
+   [
+    "--wp--preset--text-shadow--strong",
+    "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)"
+   ],
+   [
+    "--wp--preset--spacing--20",
+    "10px"
+   ],
+   [
+    "--wp--preset--spacing--30",
+    "20px"
+   ],
+   [
+    "--wp--preset--spacing--40",
+    "30px"
+   ],
+   [
+    "--wp--preset--spacing--50",
+    "clamp(30px, 5vw, 50px)"
+   ],
+   [
+    "--wp--preset--spacing--60",
+    "clamp(30px, 7vw, 70px)"
+   ],
+   [
+    "--wp--preset--spacing--70",
+    "clamp(50px, 7vw, 90px)"
+   ],
+   [
+    "--wp--preset--spacing--80",
+    "clamp(70px, 10vw, 140px)"
+   ],
+   [
+    "--wp--preset--spacing--25",
+    "16px"
+   ],
+   [
+    "--wp--preset--shadow--natural",
+    "6px 6px 9px rgba(0, 0, 0, 0.2)"
+   ],
+   [
+    "--wp--preset--shadow--deep",
+    "12px 12px 50px rgba(0, 0, 0, 0.4)"
+   ],
+   [
+    "--wp--preset--shadow--sharp",
+    "6px 6px 0px rgba(0, 0, 0, 0.2)"
+   ],
+   [
+    "--wp--preset--shadow--outlined",
+    "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)"
+   ],
+   [
+    "--wp--preset--shadow--crisp",
+    "6px 6px 0px rgb(0, 0, 0)"
+   ],
+   [
+    "--wp--preset--shadow--wds-box",
+    "0 2px 0 0 #f5f5f9"
+   ],
+   [
+    "--wp--preset--shadow--wds-menu",
+    "0 2px 4px 0 #f3f3f3"
+   ],
+   [
+    "--wp--preset--shadow--wds-large",
+    "0 3px 40px 0 rgba(172, 185, 220, 0.4)"
+   ],
+   [
+    "--wp--preset--shadow--wds-card",
+    "0 2.47px 13.15px 0 #ebeefa"
+   ],
+   [
+    "--wp--preset--shadow--screenshot-offset",
+    "-5px 5px 0 0 rgba(190, 104, 238, 0.1)"
+   ],
+   [
+    "--wp--preset--border-radius--small",
+    "8px"
+   ],
+   [
+    "--wp--preset--border-radius--medium",
+    "16px"
+   ],
+   [
+    "--wp--preset--border-radius--large",
+    "32px"
+   ],
+   [
+    "--wp--preset--dimension--icon",
+    "24px"
+   ],
+   [
+    "--wp--preset--dimension--icon-large",
+    "33px"
+   ],
+   [
+    "--wp--preset--dimension--touch-target",
+    "48px"
+   ],
+   [
+    "--wp--custom--header--height",
+    "80px"
+   ],
+   [
+    "--wp--custom--header--bar",
+    "83px"
+   ],
+   [
+    "--wp--custom--header--overlay-item-padding",
+    "14.3px"
+   ],
+   [
+    "--wp--custom--header--banner--height",
+    "58px"
+   ],
+   [
+    "--wp--custom--header--clearance",
+    "calc(80px + 58px)"
+   ],
+   [
+    "--wp--custom--header--caret-gap",
+    "4px"
+   ],
+   [
+    "--wp--custom--header--cta-padding-inline",
+    "17px"
+   ],
+   [
+    "--wp--custom--header--padding",
+    "25px"
+   ],
+   [
+    "--wp--custom--header--collapsed--height",
+    "76px"
+   ],
+   [
+    "--wp--custom--header--collapsed--wordmark",
+    "98px"
+   ],
+   [
+    "--wp--custom--header--collapsed--try-font-size",
+    "17.0212px"
+   ],
+   [
+    "--wp--custom--header--collapsed--try-gap",
+    "24px"
+   ],
+   [
+    "--wp--custom--header--collapsed--menu-button",
+    "36px"
+   ],
+   [
+    "--wp--custom--header--phone--try-font-size",
+    "3.5417vw"
+   ],
+   [
+    "--wp--custom--header--color--foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--header--color--background",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--header--color--dark-background",
+    "#000000"
+   ],
+   [
+    "--wp--custom--blog-header--padding-top",
+    "27px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-bottom",
+    "34px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-inline",
+    "15px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-inline-wide",
+    "40px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-scrolled",
+    "14px"
+   ],
+   [
+    "--wp--custom--blog-header--menu-inset",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-gap",
+    "34px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-gap-narrow",
+    "8px"
+   ],
+   [
+    "--wp--custom--blog-header--search-button-space",
+    "76px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-padding",
+    "75px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-item-padding",
+    "12px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-button-padding",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--form-field-padding",
+    "15px"
+   ],
+   [
+    "--wp--custom--blog-header--form-field-button-space",
+    "26px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-font-size-narrow",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-font-size-smallest",
+    "10.5px"
+   ],
+   [
+    "--wp--custom--blog-header--search-font-size",
+    "21px"
+   ],
+   [
+    "--wp--custom--blog-header--consent-font-size",
+    "13px"
+   ],
+   [
+    "--wp--custom--footer--padding",
+    "80px"
+   ],
+   [
+    "--wp--custom--footer--newsletter-padding",
+    "35px"
+   ],
+   [
+    "--wp--custom--footer--bottom-row-padding",
+    "40px"
+   ],
+   [
+    "--wp--custom--footer--badge-padding",
+    "14px"
+   ],
+   [
+    "--wp--custom--blog--gap",
+    "32px"
+   ],
+   [
+    "--wp--custom--blog--section-gap",
+    "64px"
+   ],
+   [
+    "--wp--custom--blog--gutter",
+    "clamp(20px, 5vw, 50px)"
+   ],
+   [
+    "--wp--custom--blog--list-indent",
+    "clamp(20px, 5vw, 60px)"
+   ],
+   [
+    "--wp--custom--button--padding-inline",
+    "32px"
+   ],
+   [
+    "--wp--custom--button--primary-background",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--primary-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--primary-hover-background",
+    "#424245"
+   ],
+   [
+    "--wp--custom--button--primary-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--secondary-background",
+    "#e4e7ed"
+   ],
+   [
+    "--wp--custom--button--secondary-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--secondary-hover-background",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--custom--button--secondary-hover-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--focus-ring",
+    "#6985ff"
+   ],
+   [
+    "--wp--custom--button--radius",
+    "60px"
+   ],
+   [
+    "--wp--custom--button--outline-width",
+    "2px"
+   ],
+   [
+    "--wp--custom--button--thin-outline",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--thin-outline-width",
+    "1px"
+   ],
+   [
+    "--wp--custom--button--thin-outline-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--thin-outline-hover-background",
+    "#f5f5f9"
+   ],
+   [
+    "--wp--custom--button--light-blue-background",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--custom--button--light-blue-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--light-blue-hover-background",
+    "#d6deff"
+   ],
+   [
+    "--wp--custom--button--light-blue-hover-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--outline-hover-background",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--outline-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--divider-gap",
+    "6px"
+   ],
+   [
+    "--wp--custom--button--icon-gap",
+    "5px"
+   ],
+   [
+    "--wp--custom--button--black-background",
+    "#000000"
+   ],
+   [
+    "--wp--custom--button--black-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--black-hover-background",
+    "#424245"
+   ],
+   [
+    "--wp--custom--button--black-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--large-padding-block",
+    "16px"
+   ],
+   [
+    "--wp--custom--button--large-font-weight",
+    "500"
+   ],
+   [
+    "--wp--custom--link-icon--size",
+    "1.333em"
+   ]
+  ],
+  "text": [
+   [
+    "#e4e7ed",
+    1489
+   ],
+   [
+    "#ffffff",
+    1440
+   ],
+   [
+    "#ccccd1",
+    1112
+   ],
+   [
+    "#fbfafa",
+    1025
+   ],
+   [
+    "#a1a1a8",
+    367
+   ],
+   [
+    "#09090b",
+    118
+   ],
+   [
+    "#c7c7c7",
+    36
+   ],
+   [
+    "#000000",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    645
+   ],
+   [
+    "#09090b",
+    311
+   ],
+   [
+    "#18181b",
+    239
+   ],
+   [
+    "#1b1b1d",
+    64
+   ],
+   [
+    "#ffffff",
+    7
+   ],
+   [
+    "#5551ff",
+    3
+   ],
+   [
+    "#27272a",
+    2
+   ],
+   [
+    "#78797b",
+    2
+   ],
+   [
+    "#f3f5ff",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #27272a",
+    6
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "1px #e4e9ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins, sans-serif",
+    5594
+   ],
+   [
+    "Arial",
+    4
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3271
+   ],
+   [
+    "12px/400",
+    690
+   ],
+   [
+    "24px/500",
+    310
+   ],
+   [
+    "40px/500",
+    281
+   ],
+   [
+    "32px/500",
+    183
+   ],
+   [
+    "20px/400",
+    178
+   ],
+   [
+    "16px/500",
+    146
+   ],
+   [
+    "14px/600",
+    104
+   ],
+   [
+    "12px/600",
+    86
+   ],
+   [
+    "16px/600",
+    84
+   ],
+   [
+    "20px/600",
+    72
+   ],
+   [
+    "22px/400",
+    65
+   ],
+   [
+    "44px/500",
+    44
+   ],
+   [
+    "64px/500",
+    39
+   ],
+   [
+    "14px/500",
+    12
+   ],
+   [
+    "35px/500",
+    12
+   ],
+   [
+    "16px/700",
+    10
+   ],
+   [
+    "15px/600",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "60px",
+    16
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "31px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(244, 244, 245) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(60, 100, 250, 0.1) 0px 0px 30px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "700px",
+    36
+   ],
+   [
+    "1050px",
+    19
+   ],
+   [
+    "673px",
+    4
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "706px",
+    1
+   ],
+   [
+    "685px",
+    1
+   ]
+  ],
+  "sections": [
+   "16px/16px",
+   "0px/0px",
+   "100px/100px",
+   "90px/90px",
+   "90px/90px",
+   "90px/90px",
+   "90px/90px",
+   "90px/90px",
+   "90px/60px",
+   "90px/90px",
+   "86px/105px"
+  ],
+  "nav": {
+   "h": 141,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Reach the frontierof enterprise growth",
+    "size": "64px",
+    "weight": "500",
+    "lh": "64px",
+    "ls": "-1.28px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 238
+   },
+   {
+    "tag": "h2",
+    "text": "Turn on agentic customer journeys",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 870
+   },
+   {
+    "tag": "h3",
+    "text": "Real-time signals power continuous campaign execution",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1278
+   },
+   {
+    "tag": "h3",
+    "text": "Make everyseller yourbest seller",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1266
+   },
+   {
+    "tag": "h3",
+    "text": "Ship compliantassets at scale",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1284
+   },
+   {
+    "tag": "h2",
+    "text": "Measurable outcomes from enterprise growth leaders",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1842
+   },
+   {
+    "tag": "h2",
+    "text": "Your top performer’s process becomes a team workflow",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2614
+   },
+   {
+    "tag": "h3",
+    "text": "Playbooks",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h3",
+    "text": "Skills",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h3",
+    "text": "Projects",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3682
+   },
+   {
+    "tag": "h3",
+    "text": "Connectors",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3682
+   },
+   {
+    "tag": "h2",
+    "text": "Own your advantage",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4045
+   },
+   {
+    "tag": "h2",
+    "text": "Experience fiduciary-grade control",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5091
+   },
+   {
+    "tag": "h3",
+    "text": "AI governanceat scale",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5327
+   },
+   {
+    "tag": "h3",
+    "text": "AI spend made predictable",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5327
+   },
+   {
+    "tag": "h3",
+    "text": "AI research built for enterprises",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5327
+   },
+   {
+    "tag": "h2",
+    "text": "Build a frontiermarketing and revenue org",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5987
+   },
+   {
+    "tag": "h3",
+    "text": "Manage and scaleAI across your team",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6246
+   },
+   {
+    "tag": "h3",
+    "text": "Get partners in transformation",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6265
+   },
+   {
+    "tag": "h2",
+    "text": "Everything your marketing team needs to go AI native",
+    "size": "40px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 6846
+   },
+   {
+    "tag": "h3",
+    "text": "WRITER Academy",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 7226
+   },
+   {
+    "tag": "h3",
+    "text": "How to create an AI-native marketing engine",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 6922
+   },
+   {
+    "tag": "h3",
+    "text": "Product launch: Build the system behind the customer journey",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 7107
+   },
+   {
+    "tag": "h3",
+    "text": "The three pillars of AI-native marketing",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 7305
+   },
+   {
+    "tag": "h3",
+    "text": "How to maintain and scale your brand DNA",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 7475
+   },
+   {
+    "tag": "h2",
+    "text": "Your AI transformationjourney starts today.",
+    "size": "44px",
+    "weight": "500",
+    "lh": "55px",
+    "ls": "-0.88px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7790
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8181
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8181
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8181
+   },
+   {
+    "tag": "h2",
+    "text": "Support",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8181
+   },
+   {
+    "tag": "h2",
+    "text": "Get the latest updates about enterprise AI",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8672
+   },
+   {
+    "tag": "h2",
+    "text": "Best of 2026",
+    "size": "35px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 503
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Leader in The Forrester Wave™: Content Creation And Optimization Solut",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#09090b",
+    "transform": "none",
+    "y": 16
+   },
+   {
+    "tag": "p",
+    "text": "The AI platform that turns market signals andenterprise intelligence i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 382
+   },
+   {
+    "tag": "p",
+    "text": "WRITER puts signals and insights to work across the customer journey. ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 932
+   },
+   {
+    "tag": "p",
+    "text": "Activate agents that identify insights from the field and continuously",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1397
+   },
+   {
+    "tag": "p",
+    "text": "Transform insights and knowledge into personalized outreach with just ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1384
+   },
+   {
+    "tag": "p",
+    "text": "Produce on-brand, compliant content from the first draft — fewer revie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1366
+   },
+   {
+    "tag": "p",
+    "text": "WRITER is designed for marketing and revenue to scale work together, n",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 2722
+   },
+   {
+    "tag": "p",
+    "text": "Enterprise Brain, the universal context layer, grounds agents in your ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#e4e7ed",
+    "transform": "none",
+    "y": 4107
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for free",
+    "bg": "#5551ff",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "60px",
+    "pad": "10px 17px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 77
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#5551ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "10px 28px",
+    "h": 54,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 459
+   },
+   {
+    "text": "Try for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "17px 32px",
+    "h": 60,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7936
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#09090b",
+    "border": null,
+    "radius": "60px",
+    "pad": "17px 32px",
+    "h": 60,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7936
+   },
+   {
+    "text": "Explore",
+    "bg": "#f3f5ff",
+    "color": "#000000",
+    "border": null,
+    "radius": "31px",
+    "pad": "0px 0px",
+    "h": 42,
+    "size": "15px",
+    "weight": "600",
+    "shadow": null,
+    "y": 644
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "WRITER - Reach the frontier of enterprise growth",
+  "lang": "en-US",
+  "pageHeight": 11892,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--wp-block-synced-color",
+    "#7a00df"
+   ],
+   [
+    "--wp-block-synced-color--rgb",
+    "122,0,223"
+   ],
+   [
+    "--wp-bound-block-color",
+    "#7a00df"
+   ],
+   [
+    "--wp-editor-canvas-background",
+    "#ddd"
+   ],
+   [
+    "--wp-admin-theme-color",
+    "#3858e9"
+   ],
+   [
+    "--wp-admin-theme-color--rgb",
+    "56,88,233"
+   ],
+   [
+    "--wp-admin-theme-color-darker-10",
+    "#2145e6"
+   ],
+   [
+    "--wp-admin-theme-color-darker-10--rgb",
+    "33.0384615385,68.7307692308,230.4615384615"
+   ],
+   [
+    "--wp-admin-theme-color-darker-20",
+    "#183ad6"
+   ],
+   [
+    "--wp-admin-theme-color-darker-20--rgb",
+    "23.6923076923,58.1538461538,214.3076923077"
+   ],
+   [
+    "--wp-admin-border-width-focus",
+    "1.5px"
+   ],
+   [
+    "--wp--preset--font-size--normal",
+    "16px"
+   ],
+   [
+    "--wp--preset--font-size--huge",
+    "88px"
+   ],
+   [
+    "--wp--preset--color--black",
+    "#000000"
+   ],
+   [
+    "--wp--preset--color--cyan-bluish-gray",
+    "#abb8c3"
+   ],
+   [
+    "--wp--preset--color--white",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--pale-pink",
+    "#f78da7"
+   ],
+   [
+    "--wp--preset--color--vivid-red",
+    "#cf2e2e"
+   ],
+   [
+    "--wp--preset--color--luminous-vivid-orange",
+    "#ff6900"
+   ],
+   [
+    "--wp--preset--color--luminous-vivid-amber",
+    "#fcb900"
+   ],
+   [
+    "--wp--preset--color--light-green-cyan",
+    "#7bdcb5"
+   ],
+   [
+    "--wp--preset--color--vivid-green-cyan",
+    "#00d084"
+   ],
+   [
+    "--wp--preset--color--pale-cyan-blue",
+    "#8ed1fc"
+   ],
+   [
+    "--wp--preset--color--vivid-cyan-blue",
+    "#0693e3"
+   ],
+   [
+    "--wp--preset--color--vivid-purple",
+    "#9b51e0"
+   ],
+   [
+    "--wp--preset--color--background",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--muted-background",
+    "#fafafa"
+   ],
+   [
+    "--wp--preset--color--control",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--control-hover",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--control-selected",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--control-track",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--preset--color--control-disabled",
+    "#e4e7ed"
+   ],
+   [
+    "--wp--preset--color--control-on-muted-background",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--card",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--overlay",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--primary",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--primary-hover",
+    "#4a46da"
+   ],
+   [
+    "--wp--preset--color--muted-primary",
+    "#d6deff"
+   ],
+   [
+    "--wp--preset--color--muted-primary-hover",
+    "#e8ebff"
+   ],
+   [
+    "--wp--preset--color--muted-primary-selected",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--preset--color--secondary",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--secondary-hover",
+    "#424245"
+   ],
+   [
+    "--wp--preset--color--muted-secondary-hover",
+    "#27272a"
+   ],
+   [
+    "--wp--preset--color--muted-secondary-selected",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--tertiary",
+    "#ebeeff"
+   ],
+   [
+    "--wp--preset--color--tertiary-hover",
+    "#d6deff"
+   ],
+   [
+    "--wp--preset--color--destructive",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--destructive-hover",
+    "#ff8866"
+   ],
+   [
+    "--wp--preset--color--destructive-subtle",
+    "#ffe7e0"
+   ],
+   [
+    "--wp--preset--color--success",
+    "#e0fff6"
+   ],
+   [
+    "--wp--preset--color--discovery",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--color--discovery-subtle",
+    "#f6effd"
+   ],
+   [
+    "--wp--preset--color--discovery-strong",
+    "#721cc9"
+   ],
+   [
+    "--wp--preset--color--warning",
+    "#fff6d6"
+   ],
+   [
+    "--wp--preset--color--accent-blue",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--preset--color--accent-pink",
+    "#ffe3fa"
+   ],
+   [
+    "--wp--preset--color--accent-yellow",
+    "#fff3d1"
+   ],
+   [
+    "--wp--preset--color--accent-green",
+    "#d4fff2"
+   ],
+   [
+    "--wp--preset--color--accent-mint",
+    "#e6f5f2"
+   ],
+   [
+    "--wp--preset--color--accent-cyan",
+    "#d3f1f3"
+   ],
+   [
+    "--wp--preset--color--accent-orange",
+    "#ffdbd1"
+   ],
+   [
+    "--wp--preset--color--accent-gray",
+    "#efeff0"
+   ],
+   [
+    "--wp--preset--color--accent-purple",
+    "#ede2ff"
+   ],
+   [
+    "--wp--preset--color--accent-white",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--blue-100",
+    "#f3f5ff"
+   ],
+   [
+    "--wp--preset--color--charcoal",
+    "#333333"
+   ],
+   [
+    "--wp--preset--color--gray-600",
+    "#55555b"
+   ],
+   [
+    "--wp--preset--color--foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--muted-foreground",
+    "#72727c"
+   ],
+   [
+    "--wp--preset--color--subtle-foreground",
+    "#4f4f4f"
+   ],
+   [
+    "--wp--preset--color--blog-byline",
+    "#4f4f4f"
+   ],
+   [
+    "--wp--preset--color--blog-category",
+    "#8847da"
+   ],
+   [
+    "--wp--preset--color--case-study-blue",
+    "rgba(173, 222, 255, 0.5)"
+   ],
+   [
+    "--wp--preset--color--band-sage",
+    "#bfdad0"
+   ],
+   [
+    "--wp--preset--color--band-sage-light",
+    "#ecf4f1"
+   ],
+   [
+    "--wp--preset--color--link-text",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--primary-foreground",
+    "#ffffff"
+   ],
+   [
+    "--wp--preset--color--secondary-foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--preset--color--destructive-foreground",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--warning-foreground",
+    "#bb890a"
+   ],
+   [
+    "--wp--preset--color--success-foreground",
+    "#078660"
+   ],
+   [
+    "--wp--preset--color--discovery-foreground",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--color--border-default",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--preset--color--border-subtle",
+    "#e0e2e7"
+   ],
+   [
+    "--wp--preset--color--border-strong",
+    "#a1a1a8"
+   ],
+   [
+    "--wp--preset--color--ring",
+    "#6985ff"
+   ],
+   [
+    "--wp--preset--color--border-control-hover",
+    "#a1a1a8"
+   ],
+   [
+    "--wp--preset--color--border-active",
+    "#5551ff"
+   ],
+   [
+    "--wp--preset--color--border-destructive",
+    "#ff643c"
+   ],
+   [
+    "--wp--preset--color--border-discovery",
+    "#a95ef8"
+   ],
+   [
+    "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple",
+    "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan",
+    "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange",
+    "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red",
+    "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray",
+    "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--blush-light-purple",
+    "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--electric-grass",
+    "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--midnight",
+    "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)"
+   ],
+   [
+    "--wp--preset--gradient--brand",
+    "linear-gradient(90deg, #9A7EFF 0%, #EAAFFF 100%)"
+   ],
+   [
+    "--wp--preset--gradient--white-to-blue-100",
+    "linear-gradient(180deg, #ffffff 0%, #f3f5ff 100%)"
+   ],
+   [
+    "--wp--preset--font-size--small",
+    "13px"
+   ],
+   [
+    "--wp--preset--font-size--medium",
+    "20px"
+   ],
+   [
+    "--wp--preset--font-size--large",
+    "36px"
+   ],
+   [
+    "--wp--preset--font-size--x-large",
+    "42px"
+   ],
+   [
+    "--wp--preset--font-size--h-1",
+    "64px"
+   ],
+   [
+    "--wp--preset--font-size--guide-title",
+    "60px"
+   ],
+   [
+    "--wp--preset--font-size--h-2",
+    "40px"
+   ],
+   [
+    "--wp--preset--font-size--card-title",
+    "32px"
+   ],
+   [
+    "--wp--preset--font-size--cta-title",
+    "44px"
+   ],
+   [
+    "--wp--preset--font-size--h-3",
+    "24px"
+   ],
+   [
+    "--wp--preset--font-size--body-1",
+    "20px"
+   ],
+   [
+    "--wp--preset--font-size--h-4",
+    "18px"
+   ],
+   [
+    "--wp--preset--font-size--body-2",
+    "16px"
+   ],
+   [
+    "--wp--preset--font-size--body-3",
+    "14px"
+   ],
+   [
+    "--wp--preset--font-size--body-4",
+    "12px"
+   ],
+   [
+    "--wp--preset--font-family--poppins",
+    "Poppins, sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--graphik",
+    "Graphik, sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--formula-condensed",
+    "\"Formula Condensed\", sans-serif"
+   ],
+   [
+    "--wp--preset--font-family--mono",
+    "\"SF Mono\", monospace"
+   ],
+   [
+    "--wp--preset--font-family--canela-deck",
+    "CanelaDeck, serif"
+   ],
+   [
+    "--wp--preset--text-shadow--light",
+    "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)"
+   ],
+   [
+    "--wp--preset--text-shadow--strong",
+    "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)"
+   ],
+   [
+    "--wp--preset--spacing--20",
+    "10px"
+   ],
+   [
+    "--wp--preset--spacing--30",
+    "20px"
+   ],
+   [
+    "--wp--preset--spacing--40",
+    "30px"
+   ],
+   [
+    "--wp--preset--spacing--50",
+    "clamp(30px, 5vw, 50px)"
+   ],
+   [
+    "--wp--preset--spacing--60",
+    "clamp(30px, 7vw, 70px)"
+   ],
+   [
+    "--wp--preset--spacing--70",
+    "clamp(50px, 7vw, 90px)"
+   ],
+   [
+    "--wp--preset--spacing--80",
+    "clamp(70px, 10vw, 140px)"
+   ],
+   [
+    "--wp--preset--spacing--25",
+    "16px"
+   ],
+   [
+    "--wp--preset--shadow--natural",
+    "6px 6px 9px rgba(0, 0, 0, 0.2)"
+   ],
+   [
+    "--wp--preset--shadow--deep",
+    "12px 12px 50px rgba(0, 0, 0, 0.4)"
+   ],
+   [
+    "--wp--preset--shadow--sharp",
+    "6px 6px 0px rgba(0, 0, 0, 0.2)"
+   ],
+   [
+    "--wp--preset--shadow--outlined",
+    "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)"
+   ],
+   [
+    "--wp--preset--shadow--crisp",
+    "6px 6px 0px rgb(0, 0, 0)"
+   ],
+   [
+    "--wp--preset--shadow--wds-box",
+    "0 2px 0 0 #f5f5f9"
+   ],
+   [
+    "--wp--preset--shadow--wds-menu",
+    "0 2px 4px 0 #f3f3f3"
+   ],
+   [
+    "--wp--preset--shadow--wds-large",
+    "0 3px 40px 0 rgba(172, 185, 220, 0.4)"
+   ],
+   [
+    "--wp--preset--shadow--wds-card",
+    "0 2.47px 13.15px 0 #ebeefa"
+   ],
+   [
+    "--wp--preset--shadow--screenshot-offset",
+    "-5px 5px 0 0 rgba(190, 104, 238, 0.1)"
+   ],
+   [
+    "--wp--preset--border-radius--small",
+    "8px"
+   ],
+   [
+    "--wp--preset--border-radius--medium",
+    "16px"
+   ],
+   [
+    "--wp--preset--border-radius--large",
+    "32px"
+   ],
+   [
+    "--wp--preset--dimension--icon",
+    "24px"
+   ],
+   [
+    "--wp--preset--dimension--icon-large",
+    "33px"
+   ],
+   [
+    "--wp--preset--dimension--touch-target",
+    "48px"
+   ],
+   [
+    "--wp--custom--header--height",
+    "80px"
+   ],
+   [
+    "--wp--custom--header--bar",
+    "83px"
+   ],
+   [
+    "--wp--custom--header--overlay-item-padding",
+    "14.3px"
+   ],
+   [
+    "--wp--custom--header--banner--height",
+    "109px"
+   ],
+   [
+    "--wp--custom--header--clearance",
+    "calc(80px + 109px)"
+   ],
+   [
+    "--wp--custom--header--caret-gap",
+    "4px"
+   ],
+   [
+    "--wp--custom--header--cta-padding-inline",
+    "17px"
+   ],
+   [
+    "--wp--custom--header--padding",
+    "25px"
+   ],
+   [
+    "--wp--custom--header--collapsed--height",
+    "76px"
+   ],
+   [
+    "--wp--custom--header--collapsed--wordmark",
+    "98px"
+   ],
+   [
+    "--wp--custom--header--collapsed--try-font-size",
+    "17.0212px"
+   ],
+   [
+    "--wp--custom--header--collapsed--try-gap",
+    "24px"
+   ],
+   [
+    "--wp--custom--header--collapsed--menu-button",
+    "36px"
+   ],
+   [
+    "--wp--custom--header--phone--try-font-size",
+    "3.5417vw"
+   ],
+   [
+    "--wp--custom--header--color--foreground",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--header--color--background",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--header--color--dark-background",
+    "#000000"
+   ],
+   [
+    "--wp--custom--blog-header--padding-top",
+    "27px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-bottom",
+    "34px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-inline",
+    "15px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-inline-wide",
+    "40px"
+   ],
+   [
+    "--wp--custom--blog-header--padding-scrolled",
+    "14px"
+   ],
+   [
+    "--wp--custom--blog-header--menu-inset",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-gap",
+    "34px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-gap-narrow",
+    "8px"
+   ],
+   [
+    "--wp--custom--blog-header--search-button-space",
+    "76px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-padding",
+    "75px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-item-padding",
+    "12px"
+   ],
+   [
+    "--wp--custom--blog-header--overlay-button-padding",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--form-field-padding",
+    "15px"
+   ],
+   [
+    "--wp--custom--blog-header--form-field-button-space",
+    "26px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-font-size-narrow",
+    "13px"
+   ],
+   [
+    "--wp--custom--blog-header--nav-font-size-smallest",
+    "10.5px"
+   ],
+   [
+    "--wp--custom--blog-header--search-font-size",
+    "21px"
+   ],
+   [
+    "--wp--custom--blog-header--consent-font-size",
+    "13px"
+   ],
+   [
+    "--wp--custom--footer--padding",
+    "80px"
+   ],
+   [
+    "--wp--custom--footer--newsletter-padding",
+    "35px"
+   ],
+   [
+    "--wp--custom--footer--bottom-row-padding",
+    "40px"
+   ],
+   [
+    "--wp--custom--footer--badge-padding",
+    "14px"
+   ],
+   [
+    "--wp--custom--blog--gap",
+    "32px"
+   ],
+   [
+    "--wp--custom--blog--section-gap",
+    "64px"
+   ],
+   [
+    "--wp--custom--blog--gutter",
+    "clamp(20px, 5vw, 50px)"
+   ],
+   [
+    "--wp--custom--blog--list-indent",
+    "clamp(20px, 5vw, 60px)"
+   ],
+   [
+    "--wp--custom--button--padding-inline",
+    "32px"
+   ],
+   [
+    "--wp--custom--button--primary-background",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--primary-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--primary-hover-background",
+    "#424245"
+   ],
+   [
+    "--wp--custom--button--primary-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--secondary-background",
+    "#e4e7ed"
+   ],
+   [
+    "--wp--custom--button--secondary-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--secondary-hover-background",
+    "#d5d5d7"
+   ],
+   [
+    "--wp--custom--button--secondary-hover-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--focus-ring",
+    "#6985ff"
+   ],
+   [
+    "--wp--custom--button--radius",
+    "60px"
+   ],
+   [
+    "--wp--custom--button--outline-width",
+    "2px"
+   ],
+   [
+    "--wp--custom--button--thin-outline",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--thin-outline-width",
+    "1px"
+   ],
+   [
+    "--wp--custom--button--thin-outline-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--thin-outline-hover-background",
+    "#f5f5f9"
+   ],
+   [
+    "--wp--custom--button--light-blue-background",
+    "#e4e9ff"
+   ],
+   [
+    "--wp--custom--button--light-blue-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--light-blue-hover-background",
+    "#d6deff"
+   ],
+   [
+    "--wp--custom--button--light-blue-hover-text",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--outline-hover-background",
+    "#09090b"
+   ],
+   [
+    "--wp--custom--button--outline-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--divider-gap",
+    "6px"
+   ],
+   [
+    "--wp--custom--button--icon-gap",
+    "5px"
+   ],
+   [
+    "--wp--custom--button--black-background",
+    "#000000"
+   ],
+   [
+    "--wp--custom--button--black-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--black-hover-background",
+    "#424245"
+   ],
+   [
+    "--wp--custom--button--black-hover-text",
+    "#ffffff"
+   ],
+   [
+    "--wp--custom--button--large-padding-block",
+    "16px"
+   ],
+   [
+    "--wp--custom--button--large-font-weight",
+    "500"
+   ],
+   [
+    "--wp--custom--link-icon--size",
+    "1.333em"
+   ]
+  ],
+  "text": [
+   [
+    "#e4e7ed",
+    1489
+   ],
+   [
+    "#ffffff",
+    1372
+   ],
+   [
+    "#ccccd1",
+    1112
+   ],
+   [
+    "#fbfafa",
+    1025
+   ],
+   [
+    "#a1a1a8",
+    367
+   ],
+   [
+    "#09090b",
+    118
+   ],
+   [
+    "#c7c7c7",
+    36
+   ],
+   [
+    "#000000",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    628
+   ],
+   [
+    "#09090b",
+    326
+   ],
+   [
+    "#18181b",
+    289
+   ],
+   [
+    "#1b1b1d",
+    157
+   ],
+   [
+    "#ffffff",
+    12
+   ],
+   [
+    "#5551ff",
+    8
+   ],
+   [
+    "#27272a",
+    5
+   ],
+   [
+    "#78797b",
+    3
+   ],
+   [
+    "#f3f5ff",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #27272a",
+    6
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px #e4e9ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins, sans-serif",
+    5524
+   ],
+   [
+    "Arial",
+    6
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3413
+   ],
+   [
+    "12px/400",
+    690
+   ],
+   [
+    "36px/500",
+    229
+   ],
+   [
+    "20px/500",
+    197
+   ],
+   [
+    "26px/500",
+    183
+   ],
+   [
+    "16px/500",
+    146
+   ],
+   [
+    "14px/600",
+    118
+   ],
+   [
+    "24px/500",
+    113
+   ],
+   [
+    "12px/600",
+    86
+   ],
+   [
+    "20px/600",
+    72
+   ],
+   [
+    "22px/400",
+    65
+   ],
+   [
+    "32px/500",
+    52
+   ],
+   [
+    "44px/500",
+    44
+   ],
+   [
+    "40px/500",
+    39
+   ],
+   [
+    "13px/400",
+    36
+   ],
+   [
+    "13.8126px/600",
+    12
+   ],
+   [
+    "35px/500",
+    12
+   ],
+   [
+    "16px/700",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "60px",
+    15
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "31px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(244, 244, 245) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(60, 100, 250, 0.1) 0px 0px 30px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "700px",
+    36
+   ],
+   [
+    "1050px",
+    19
+   ],
+   [
+    "673px",
+    4
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "706px",
+    1
+   ],
+   [
+    "685px",
+    1
+   ]
+  ],
+  "sections": [
+   "16px/16px",
+   "0px/0px",
+   "20px/50px",
+   "50px/50px",
+   "50px/50px",
+   "50px/50px",
+   "40px/50px",
+   "50px/50px",
+   "54px/60px",
+   "50px/50px",
+   "86px/105px"
+  ],
+  "nav": {
+   "h": 185,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Reach the frontierof enterprise growth",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.6px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 209
+   },
+   {
+    "tag": "h2",
+    "text": "Turn on agentic customer journeys",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 851
+   },
+   {
+    "tag": "h3",
+    "text": "Real-time signals power continuous campaign execution",
+    "size": "26px",
+    "weight": "500",
+    "lh": "29.9px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1501
+   },
+   {
+    "tag": "h3",
+    "text": "Make everyseller yourbest seller",
+    "size": "26px",
+    "weight": "500",
+    "lh": "29.9px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1482
+   },
+   {
+    "tag": "h3",
+    "text": "Ship compliantassets at scale",
+    "size": "26px",
+    "weight": "500",
+    "lh": "29.9px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1524
+   },
+   {
+    "tag": "h2",
+    "text": "Measurable outcomes from enterprise growth leaders",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1878
+   },
+   {
+    "tag": "h2",
+    "text": "Your top performer’s process becomes a team workflow",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2595
+   },
+   {
+    "tag": "h3",
+    "text": "Playbooks",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3309
+   },
+   {
+    "tag": "h3",
+    "text": "Skills",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3527
+   },
+   {
+    "tag": "h3",
+    "text": "Projects",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3744
+   },
+   {
+    "tag": "h3",
+    "text": "Connectors",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3961
+   },
+   {
+    "tag": "h2",
+    "text": "Own your advantage",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4216
+   },
+   {
+    "tag": "h2",
+    "text": "Experience fiduciary-grade control",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4953
+   },
+   {
+    "tag": "h3",
+    "text": "AI governanceat scale",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5289
+   },
+   {
+    "tag": "h3",
+    "text": "AI spend made predictable",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5710
+   },
+   {
+    "tag": "h3",
+    "text": "AI research built for enterprises",
+    "size": "24px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6131
+   },
+   {
+    "tag": "h2",
+    "text": "Build a frontiermarketing and revenue org",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6653
+   },
+   {
+    "tag": "h3",
+    "text": "Manage and scaleAI across your team",
+    "size": "26px",
+    "weight": "500",
+    "lh": "29.9px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7212
+   },
+   {
+    "tag": "h3",
+    "text": "Get partners in transformation",
+    "size": "26px",
+    "weight": "500",
+    "lh": "29.9px",
+    "ls": "-0.64px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7241
+   },
+   {
+    "tag": "h2",
+    "text": "Everything your marketing team needs to go AI native",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36.8px",
+    "ls": "-0.8px",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 7758
+   },
+   {
+    "tag": "h3",
+    "text": "WRITER Academy",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 8116
+   },
+   {
+    "tag": "h3",
+    "text": "How to create an AI-native marketing engine",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 8474
+   },
+   {
+    "tag": "h3",
+    "text": "Product launch: Build the system behind the customer journey",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 8853
+   },
+   {
+    "tag": "h3",
+    "text": "The three pillars of AI-native marketing",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 9231
+   },
+   {
+    "tag": "h3",
+    "text": "How to maintain and scale your brand DNA",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#fbfafa",
+    "transform": "none",
+    "y": 9609
+   },
+   {
+    "tag": "h2",
+    "text": "Your AI transformationjourney starts today.",
+    "size": "44px",
+    "weight": "500",
+    "lh": "55px",
+    "ls": "-0.88px",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9875
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10560
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10560
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10981
+   },
+   {
+    "tag": "h2",
+    "text": "Support",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10981
+   },
+   {
+    "tag": "h2",
+    "text": "Get the latest updates about enterprise AI",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11392
+   },
+   {
+    "tag": "h2",
+    "text": "Best of 2026",
+    "size": "35px",
+    "weight": "500",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 447
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Leader in The Forrester Wave™: Content Creation And Optimization Solut",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#09090b",
+    "transform": "none",
+    "y": 16
+   },
+   {
+    "tag": "p",
+    "text": "The AI platform that turns market signals andenterprise intelligence i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 345
+   },
+   {
+    "tag": "p",
+    "text": "WRITER puts signals and insights to work across the customer journey. ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 949
+   },
+   {
+    "tag": "p",
+    "text": "Activate agents that identify insights from the field and continuously",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1599
+   },
+   {
+    "tag": "p",
+    "text": "Transform insights and knowledge into personalized outreach with just ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1580
+   },
+   {
+    "tag": "p",
+    "text": "Produce on-brand, compliant content from the first draft — fewer revie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 1592
+   },
+   {
+    "tag": "p",
+    "text": "WRITER is designed for marketing and revenue to scale work together, n",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#ccccd1",
+    "transform": "none",
+    "y": 2735
+   },
+   {
+    "tag": "p",
+    "text": "Enterprise Brain, the universal context layer, grounds agents in your ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, sans-serif",
+    "color": "#e4e7ed",
+    "transform": "none",
+    "y": 4315
+   }
+  ],
+  "btns": [
+   {
+    "text": "Request a demo",
+    "bg": "#5551ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "10px 28px",
+    "h": 54,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 537
+   },
+   {
+    "text": "Try for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "60px",
+    "pad": "17px 32px",
+    "h": 60,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10131
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#09090b",
+    "border": null,
+    "radius": "60px",
+    "pad": "17px 32px",
+    "h": 60,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10203
+   },
+   {
+    "text": "Explore",
+    "bg": "#f3f5ff",
+    "color": "#000000",
+    "border": null,
+    "radius": "31px",
+    "pad": "0px 0px",
+    "h": 42,
+    "size": "15px",
+    "weight": "600",
+    "shadow": null,
+    "y": 588
+   }
+  ]
+ }
+}

@@ -1,0 +1,1792 @@
+{
+ "url": "https://www.cerebras.ai",
+ "slug": "cerebras",
+ "measuredAt": "2026-12-21T10:06:09.332Z",
+ "desktop": {
+  "title": "Cerebras",
+  "lang": "en",
+  "pageHeight": 7974,
+  "bodyBg": "#2e2e2e",
+  "tokenVars": [
+   [
+    "--graph-bg",
+    "hsl(0 0% 15%)"
+   ],
+   [
+    "--graph-fg",
+    "hsl(0 0% 100%)"
+   ],
+   [
+    "--graph-fg-secondary",
+    "#807e7d"
+   ],
+   [
+    "--graph-label",
+    "#ece8e4"
+   ],
+   [
+    "--graph-border",
+    "#ffffff14"
+   ],
+   [
+    "--graph-brand",
+    "#f15a29"
+   ],
+   [
+    "--graph-brand-2",
+    "#fd962e"
+   ],
+   [
+    "--graph-cerebras-fill",
+    "linear-gradient(180deg, #fd962e 0%, #f15a29 95.19%)"
+   ],
+   [
+    "--graph-cerebras-fill-h",
+    "linear-gradient(90deg, #f15a29 4.8%, #fd962e 100%)"
+   ],
+   [
+    "--graph-competitor-fill",
+    "linear-gradient(180deg, #694939 32.79%, #69493900 100%)"
+   ],
+   [
+    "--graph-competitor-fill-h",
+    "linear-gradient(270deg, #694939 32.79%, #69493900 100%)"
+   ],
+   [
+    "--graph-level-1",
+    "#ddbdad"
+   ],
+   [
+    "--graph-level-2",
+    "#a98573"
+   ],
+   [
+    "--graph-level-3",
+    "#6a4a3a"
+   ],
+   [
+    "--graph-line-secondary",
+    "#a98573"
+   ],
+   [
+    "--graph-meta-fill",
+    "#ffffff14"
+   ],
+   [
+    "--graph-grid-dot",
+    "#ffffff24"
+   ],
+   [
+    "--graph-panel-radius",
+    "0"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4c",
+    3270
+   ],
+   [
+    "#000000",
+    1928
+   ],
+   [
+    "#ffffff",
+    1053
+   ],
+   [
+    "#ffffff@0.50",
+    370
+   ],
+   [
+    "#212121",
+    210
+   ],
+   [
+    "#f15a27",
+    185
+   ],
+   [
+    "#000000@0.70",
+    118
+   ],
+   [
+    "#ece8e4",
+    97
+   ],
+   [
+    "#1a1a1a",
+    72
+   ],
+   [
+    "#1863dc",
+    44
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1116
+   ],
+   [
+    "#262626",
+    388
+   ],
+   [
+    "#f7f5f2",
+    280
+   ],
+   [
+    "#1a1a1a",
+    229
+   ],
+   [
+    "#f4eee6",
+    82
+   ],
+   [
+    "#000000@0.50",
+    3
+   ],
+   [
+    "#f15a27",
+    2
+   ],
+   [
+    "#ece8e4@0.15",
+    1
+   ],
+   [
+    "#000000",
+    0
+   ],
+   [
+    "#ccc9c7",
+    0
+   ],
+   [
+    "#ffffff@0.20",
+    0
+   ],
+   [
+    "#ffffff@0.08",
+    0
+   ],
+   [
+    "#ece8e4@0.50",
+    0
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.05",
+    4
+   ],
+   [
+    "1px #f4f4f4",
+    1
+   ],
+   [
+    "1px #343332",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope, Manrope, sans-serif",
+    6802
+   ],
+   [
+    "\"Sometype Mono\", Sometype, sans-serif",
+    555
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/500",
+    5106
+   ],
+   [
+    "13px/600",
+    555
+   ],
+   [
+    "14px/500",
+    414
+   ],
+   [
+    "36px/400",
+    375
+   ],
+   [
+    "20px/500",
+    243
+   ],
+   [
+    "16px/600",
+    240
+   ],
+   [
+    "14px/400",
+    189
+   ],
+   [
+    "14px/600",
+    163
+   ],
+   [
+    "36px/600",
+    30
+   ],
+   [
+    "18px/700",
+    21
+   ],
+   [
+    "64px/300",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    36
+   ],
+   [
+    "9999px",
+    16
+   ],
+   [
+    "6px",
+    11
+   ],
+   [
+    "4px",
+    11
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "5px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    13
+   ],
+   [
+    "1152px",
+    12
+   ],
+   [
+    "600px",
+    4
+   ],
+   [
+    "768px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #343332"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The World's Fastest AI",
+    "size": "64px",
+    "weight": "300",
+    "lh": "58.88px",
+    "ls": "-1.28px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 300
+   },
+   {
+    "tag": "h2",
+    "text": "INKLING 2 SMALL:UP TO 2,000 TOKENS PER SECOND",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1033
+   },
+   {
+    "tag": "h2",
+    "text": "Cerebras + NVIDIA",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1108
+   },
+   {
+    "tag": "h4",
+    "text": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1171
+   },
+   {
+    "tag": "h2",
+    "text": "Transforming neighborhood experiences",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1041
+   },
+   {
+    "tag": "h2",
+    "text": "Cerebras is coming to Oracle Cloud Infrastructure.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1063
+   },
+   {
+    "tag": "h3",
+    "text": "The fastest inference for the Agentic AI era.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1206
+   },
+   {
+    "tag": "h2",
+    "text": "The Cerebras Advantage",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2438
+   },
+   {
+    "tag": "h2",
+    "text": "Build Products that Others Can't",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2490
+   },
+   {
+    "tag": "h3",
+    "text": "Code at the speed of thought​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2976
+   },
+   {
+    "tag": "h3",
+    "text": "Agents that never stall ​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2976
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Answers",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2976
+   },
+   {
+    "tag": "h3",
+    "text": "Conversations that flow​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2976
+   },
+   {
+    "tag": "h2",
+    "text": "Unmatched Speed & Quality",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3338
+   },
+   {
+    "tag": "h2",
+    "text": "LeadingPrice-Performance",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3958
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-Grade, Developer-Friendly",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4521
+   },
+   {
+    "tag": "h2",
+    "text": "Train, Fine-tune, Serve - on one platform",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5059
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy AI anywhere.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5575
+   },
+   {
+    "tag": "h3",
+    "text": "Cloud",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5750
+   },
+   {
+    "tag": "h3",
+    "text": "Cloud",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5750
+   },
+   {
+    "tag": "h3",
+    "text": "Serve open models in seconds",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 5792
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5947
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5947
+   },
+   {
+    "tag": "h3",
+    "text": "On-Prem",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6022
+   },
+   {
+    "tag": "h3",
+    "text": "On-Prem",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6022
+   },
+   {
+    "tag": "h2",
+    "text": "What customers are saying",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6230
+   },
+   {
+    "tag": "h2",
+    "text": "Build the Best AI-powered Apps",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6970
+   },
+   {
+    "tag": "h3",
+    "text": "Start with a free trial on the Cerebras Inference Cloud.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7057
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website or its third-party tools process personal data. You can o",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#212121",
+    "transform": "none",
+    "y": 691
+   },
+   {
+    "tag": "p",
+    "text": "Powered by the world's biggest chip. Delivering industry-leading speed",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 442
+   },
+   {
+    "tag": "p",
+    "text": "A top American open-weight model built for complex, real-time agents, ",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1216
+   },
+   {
+    "tag": "p",
+    "text": "Cerebras’ high-speed AI will power Bilt Concierge and Neighborhood OS,",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1184
+   },
+   {
+    "tag": "p",
+    "text": "Code, debug, and refactor instantly so developers never lose their flo",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3018
+   },
+   {
+    "tag": "p",
+    "text": "Complex reasoning in under a second — perfect for deep search, copilot",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3018
+   },
+   {
+    "tag": "p",
+    "text": "Instant, accurate voice responses for higher quality interactions.",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3018
+   },
+   {
+    "tag": "p",
+    "text": "Deploy frontier models at production scale with world-record speeds. F",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3465
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact us",
+    "bg": "#000000",
+    "color": "#ece8e4",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 34
+   },
+   {
+    "text": "Get Started",
+    "bg": "#f15a27",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 34
+   },
+   {
+    "text": "Learn More",
+    "bg": "#f15a27",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 538
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1312
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1237
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1304
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1282
+   },
+   {
+    "text": "Inkling 2 Small",
+    "bg": "#ffffff@0.20",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 12px",
+    "h": 25,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3671
+   },
+   {
+    "text": "Get started",
+    "bg": "#f15a27",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7157
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(46, 46, 46)",
+ "mobile": {
+  "title": "Cerebras",
+  "lang": "en",
+  "pageHeight": 8187,
+  "bodyBg": "#2e2e2e",
+  "tokenVars": [
+   [
+    "--graph-bg",
+    "hsl(0 0% 15%)"
+   ],
+   [
+    "--graph-fg",
+    "hsl(0 0% 100%)"
+   ],
+   [
+    "--graph-fg-secondary",
+    "#807e7d"
+   ],
+   [
+    "--graph-label",
+    "#ece8e4"
+   ],
+   [
+    "--graph-border",
+    "#ffffff14"
+   ],
+   [
+    "--graph-brand",
+    "#f15a29"
+   ],
+   [
+    "--graph-brand-2",
+    "#fd962e"
+   ],
+   [
+    "--graph-cerebras-fill",
+    "linear-gradient(180deg, #fd962e 0%, #f15a29 95.19%)"
+   ],
+   [
+    "--graph-cerebras-fill-h",
+    "linear-gradient(90deg, #f15a29 4.8%, #fd962e 100%)"
+   ],
+   [
+    "--graph-competitor-fill",
+    "linear-gradient(180deg, #694939 32.79%, #69493900 100%)"
+   ],
+   [
+    "--graph-competitor-fill-h",
+    "linear-gradient(270deg, #694939 32.79%, #69493900 100%)"
+   ],
+   [
+    "--graph-level-1",
+    "#ddbdad"
+   ],
+   [
+    "--graph-level-2",
+    "#a98573"
+   ],
+   [
+    "--graph-level-3",
+    "#6a4a3a"
+   ],
+   [
+    "--graph-line-secondary",
+    "#a98573"
+   ],
+   [
+    "--graph-meta-fill",
+    "#ffffff14"
+   ],
+   [
+    "--graph-grid-dot",
+    "#ffffff24"
+   ],
+   [
+    "--graph-panel-radius",
+    "0"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4c",
+    3270
+   ],
+   [
+    "#000000",
+    1617
+   ],
+   [
+    "#ffffff",
+    985
+   ],
+   [
+    "#ffffff@0.50",
+    423
+   ],
+   [
+    "#212121",
+    210
+   ],
+   [
+    "#f15a27",
+    185
+   ],
+   [
+    "#000000@0.70",
+    118
+   ],
+   [
+    "#ece8e4",
+    87
+   ],
+   [
+    "#1a1a1a",
+    61
+   ],
+   [
+    "#1863dc",
+    44
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1504
+   ],
+   [
+    "#262626",
+    527
+   ],
+   [
+    "#f7f5f2",
+    271
+   ],
+   [
+    "#1a1a1a",
+    180
+   ],
+   [
+    "#f4eee6",
+    95
+   ],
+   [
+    "#000000@0.30",
+    78
+   ],
+   [
+    "#f15a27",
+    11
+   ],
+   [
+    "#343332",
+    4
+   ],
+   [
+    "#ccc9c7",
+    2
+   ],
+   [
+    "#ffffff@0.20",
+    2
+   ],
+   [
+    "#ffffff@0.08",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.05",
+    4
+   ],
+   [
+    "1px #f4f4f4",
+    1
+   ],
+   [
+    "1px #343332",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope, Manrope, sans-serif",
+    6476
+   ],
+   [
+    "\"Sometype Mono\", Sometype, sans-serif",
+    534
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/500",
+    3513
+   ],
+   [
+    "16px/500",
+    1570
+   ],
+   [
+    "13px/600",
+    534
+   ],
+   [
+    "14px/500",
+    414
+   ],
+   [
+    "28px/400",
+    375
+   ],
+   [
+    "14px/400",
+    189
+   ],
+   [
+    "16px/600",
+    180
+   ],
+   [
+    "14px/600",
+    163
+   ],
+   [
+    "28px/600",
+    30
+   ],
+   [
+    "18px/700",
+    21
+   ],
+   [
+    "40px/300",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    33
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "9999px",
+    12
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "5px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    14
+   ],
+   [
+    "1152px",
+    12
+   ],
+   [
+    "600px",
+    4
+   ],
+   [
+    "768px",
+    2
+   ],
+   [
+    "750px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #343332"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The World's Fastest AI",
+    "size": "40px",
+    "weight": "300",
+    "lh": "36.8px",
+    "ls": "-0.8px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 192
+   },
+   {
+    "tag": "h2",
+    "text": "INKLING 2 SMALL:UP TO 2,000 TOKENS PER SECOND",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 929
+   },
+   {
+    "tag": "h2",
+    "text": "Cerebras + NVIDIA",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 929
+   },
+   {
+    "tag": "h4",
+    "text": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 983
+   },
+   {
+    "tag": "h2",
+    "text": "Transforming neighborhood experiences",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 929
+   },
+   {
+    "tag": "h2",
+    "text": "Cerebras is coming to Oracle Cloud Infrastructure.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 929
+   },
+   {
+    "tag": "h3",
+    "text": "The fastest inference for the Agentic AI era.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1045
+   },
+   {
+    "tag": "h2",
+    "text": "The Cerebras Advantage",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1625
+   },
+   {
+    "tag": "h2",
+    "text": "Build Products that Others Can't",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1668
+   },
+   {
+    "tag": "h3",
+    "text": "Code at the speed of thought​",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1778
+   },
+   {
+    "tag": "h3",
+    "text": "Code at the speed of thought​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1778
+   },
+   {
+    "tag": "h3",
+    "text": "Agents that never stall ​",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2191
+   },
+   {
+    "tag": "h3",
+    "text": "Agents that never stall ​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2191
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Answers",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2266
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Answers",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2266
+   },
+   {
+    "tag": "h3",
+    "text": "Conversations that flow​",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2341
+   },
+   {
+    "tag": "h3",
+    "text": "Conversations that flow​",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2341
+   },
+   {
+    "tag": "h2",
+    "text": "Unmatched Speed & Quality",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2752
+   },
+   {
+    "tag": "h2",
+    "text": "LeadingPrice-Performance",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3317
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-Grade, Developer-Friendly",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3830
+   },
+   {
+    "tag": "h2",
+    "text": "Train, Fine-tune, Serve - on one platform",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4361
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy AI anywhere.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4700
+   },
+   {
+    "tag": "h3",
+    "text": "Cloud",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5108
+   },
+   {
+    "tag": "h3",
+    "text": "Cloud",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5108
+   },
+   {
+    "tag": "h3",
+    "text": "Serve open models in seconds",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 5150
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5329
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5329
+   },
+   {
+    "tag": "h3",
+    "text": "On-Prem",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5404
+   },
+   {
+    "tag": "h3",
+    "text": "On-Prem",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5404
+   },
+   {
+    "tag": "h2",
+    "text": "What customers are saying",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5550
+   },
+   {
+    "tag": "h2",
+    "text": "Build the Best AI-powered Apps",
+    "size": "28px",
+    "weight": "400",
+    "lh": "30.8px",
+    "ls": "-0.56px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6394
+   },
+   {
+    "tag": "h3",
+    "text": "Start with a free trial on the Cerebras Inference Cloud.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6503
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website or its third-party tools process personal data. You can o",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#212121",
+    "transform": "none",
+    "y": 688
+   },
+   {
+    "tag": "p",
+    "text": "Powered by the world's biggest chip. Delivering industry-leading speed",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 290
+   },
+   {
+    "tag": "p",
+    "text": "A top American open-weight model built for complex, real-time agents, ",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1045
+   },
+   {
+    "tag": "p",
+    "text": "Cerebras’ high-speed AI will power Bilt Concierge and Neighborhood OS,",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1045
+   },
+   {
+    "tag": "p",
+    "text": "Code, debug, and refactor instantly so developers never lose their flo",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1828
+   },
+   {
+    "tag": "p",
+    "text": "Deploy frontier models at production scale with world-record speeds. F",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "p",
+    "text": "Slash AI infrastructure costs compared to GPU clouds while achieving u",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3419
+   },
+   {
+    "tag": "p",
+    "text": "Battle-tested at scale by leading cloud service providers and enterpri",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Manrope, Manrope",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3932
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn More",
+    "bg": "#f15a27",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 410
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1189
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1189
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1189
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1189
+   },
+   {
+    "text": "Inkling 2 Small",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 12px",
+    "h": 25,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2695
+   },
+   {
+    "text": "Get started",
+    "bg": "#f15a27",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "2px",
+    "pad": "8px 20px",
+    "h": 44,
+    "size": "13px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6602
+   }
+  ]
+ }
+}

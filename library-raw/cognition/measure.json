@@ -1,0 +1,766 @@
+{
+ "url": "https://www.cognition.ai",
+ "slug": "cognition",
+ "measuredAt": "2026-12-21T10:09:26.799Z",
+ "desktop": {
+  "title": "Cognition",
+  "lang": "en",
+  "pageHeight": 2426,
+  "bodyBg": "#f7f6f5",
+  "tokenVars": [
+   [
+    "--container-padding",
+    "64px"
+   ],
+   [
+    "--sidebar-offset",
+    "18px"
+   ],
+   [
+    "--form-input-bg",
+    "#00000008"
+   ],
+   [
+    "--form-input-bg-hover",
+    "#0000000d"
+   ],
+   [
+    "--form-input-padding",
+    "6px 8px"
+   ],
+   [
+    "--form-input-font-size",
+    "14px"
+   ],
+   [
+    "--form-button-padding",
+    "6px 10px"
+   ],
+   [
+    "--form-label-font-size",
+    "13px"
+   ],
+   [
+    "--form-label-margin-bottom",
+    "6px"
+   ],
+   [
+    "--form-error-font-size",
+    "12px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2643
+   ],
+   [
+    "#191919@0.56",
+    533
+   ],
+   [
+    "#61686f@0.80",
+    128
+   ],
+   [
+    "#f7f6f5",
+    22
+   ],
+   [
+    "#2200ff",
+    20
+   ],
+   [
+    "#171717@0.39",
+    18
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f6f5",
+    196
+   ],
+   [
+    "#191919",
+    2
+   ],
+   [
+    "#000000@0.05",
+    1
+   ],
+   [
+    "#edeceb",
+    1
+   ],
+   [
+    "#ec6442@0.85",
+    0
+   ],
+   [
+    "#6fc986@0.85",
+    0
+   ],
+   [
+    "#d1a700@0.85",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000",
+    2
+   ],
+   [
+    "1px #000000@0.06",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    2775
+   ],
+   [
+    "skandia, \"skandia Fallback\"",
+    316
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    273
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    2720
+   ],
+   [
+    "12px/400",
+    273
+   ],
+   [
+    "16px/400",
+    128
+   ],
+   [
+    "36px/400",
+    66
+   ],
+   [
+    "13px/400",
+    56
+   ],
+   [
+    "20px/400",
+    37
+   ],
+   [
+    "13px/500",
+    30
+   ],
+   [
+    "10px/400",
+    20
+   ],
+   [
+    "11.5px/400",
+    18
+   ],
+   [
+    "15px/500",
+    16
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/48px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Cognition operates Devin, the first autonomous software engineer.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 180
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing FrontierCode",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1086
+   },
+   {
+    "tag": "h4",
+    "text": "FrontierCode 2.0",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1288
+   },
+   {
+    "tag": "h2",
+    "text": "Join the team",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1562
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We believe the purpose of technology is to expand human capacity — not",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 279
+   },
+   {
+    "tag": "p",
+    "text": "Devin plans, writes, tests, and ships production code on its own, work",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 434
+   },
+   {
+    "tag": "p",
+    "text": "FrontierCode is our benchmark to measure whether a model writes code t",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1116
+   },
+   {
+    "tag": "p",
+    "text": "We're defining the biggest shift in computing since the invention of s",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1592
+   },
+   {
+    "tag": "p",
+    "text": "Cognition at $78B: Building and Securing the World’s Software",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2039
+   },
+   {
+    "tag": "p",
+    "text": "Devin Security: Find and fix your most dangerous vulnerabilities",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2039
+   },
+   {
+    "tag": "p",
+    "text": "Estimating the Productivity of an Autonomous AI Software Engineer",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2039
+   },
+   {
+    "tag": "p",
+    "text": "AI should earn its keep: Introducing the AI Productivity Guarantee",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2039
+   }
+  ],
+  "btns": [
+   {
+    "text": "Devin",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 8px",
+    "h": 28,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "Try Devin",
+    "bg": "#191919",
+    "color": "#f7f6f5",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 526
+   },
+   {
+    "text": "Download apps",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 526
+   },
+   {
+    "text": "Explore roles",
+    "bg": "#191919",
+    "color": "#f7f6f5",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1706
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(247, 246, 245)",
+ "mobile": {
+  "title": "Cognition",
+  "lang": "en",
+  "pageHeight": 2830,
+  "bodyBg": "#f7f6f5",
+  "tokenVars": [
+   [
+    "--container-padding",
+    "20px"
+   ],
+   [
+    "--sidebar-offset",
+    "18px"
+   ],
+   [
+    "--form-input-bg",
+    "#00000008"
+   ],
+   [
+    "--form-input-bg-hover",
+    "#0000000d"
+   ],
+   [
+    "--form-input-padding",
+    "6px 8px"
+   ],
+   [
+    "--form-input-font-size",
+    "16px"
+   ],
+   [
+    "--form-button-padding",
+    "6px 10px"
+   ],
+   [
+    "--form-label-font-size",
+    "13px"
+   ],
+   [
+    "--form-label-margin-bottom",
+    "6px"
+   ],
+   [
+    "--form-error-font-size",
+    "12px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2609
+   ],
+   [
+    "#191919@0.56",
+    521
+   ],
+   [
+    "#61686f@0.80",
+    116
+   ],
+   [
+    "#f7f6f5",
+    22
+   ],
+   [
+    "#171717@0.39",
+    18
+   ],
+   [
+    "#2200ff",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f6f5",
+    233
+   ],
+   [
+    "#191919",
+    5
+   ],
+   [
+    "#edeceb",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.06",
+    2
+   ],
+   [
+    "1px #000000",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    2751
+   ],
+   [
+    "skandia, \"skandia Fallback\"",
+    278
+   ],
+   [
+    "GeistMono, ui-monospace, SFMono-Regular",
+    273
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    2682
+   ],
+   [
+    "12px/400",
+    273
+   ],
+   [
+    "16px/400",
+    116
+   ],
+   [
+    "24px/400",
+    66
+   ],
+   [
+    "13px/400",
+    56
+   ],
+   [
+    "18px/400",
+    37
+   ],
+   [
+    "13px/500",
+    30
+   ],
+   [
+    "11.5px/400",
+    18
+   ],
+   [
+    "15px/500",
+    16
+   ],
+   [
+    "10px/400",
+    8
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "1440px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/48px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Cognition operates Devin, the first autonomous software engineer.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.48px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 88
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing FrontierCode",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1140
+   },
+   {
+    "tag": "h4",
+    "text": "FrontierCode 2.0",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1448
+   },
+   {
+    "tag": "h2",
+    "text": "Join the team",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1717
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We believe the purpose of technology is to expand human capacity — not",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 158
+   },
+   {
+    "tag": "p",
+    "text": "Devin plans, writes, tests, and ships production code on its own, work",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 417
+   },
+   {
+    "tag": "p",
+    "text": "FrontierCode is our benchmark to measure whether a model writes code t",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1168
+   },
+   {
+    "tag": "p",
+    "text": "We're defining the biggest shift in computing since the invention of s",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1745
+   },
+   {
+    "tag": "p",
+    "text": "Cognition at $78B: Building and Securing the World’s Software",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "p",
+    "text": "Devin Security: Find and fix your most dangerous vulnerabilities",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "p",
+    "text": "Estimating the Productivity of an Autonomous AI Software Engineer",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "p",
+    "text": "AI should earn its keep: Introducing the AI Productivity Guarantee",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "stkBureauSerif, \"stkBureauSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2206
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Devin",
+    "bg": "#191919",
+    "color": "#f7f6f5",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 546
+   },
+   {
+    "text": "Download apps",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 546
+   },
+   {
+    "text": "Explore roles",
+    "bg": "#191919",
+    "color": "#f7f6f5",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1904
+   }
+  ]
+ }
+}

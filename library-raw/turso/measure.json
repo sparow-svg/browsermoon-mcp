@@ -1,0 +1,1744 @@
+{
+ "url": "https://turso.tech",
+ "slug": "turso",
+ "measuredAt": "2026-12-21T10:18:52.674Z",
+ "desktop": {
+  "title": "Turso - Millions of Databases. One Architecture.",
+  "lang": "en",
+  "pageHeight": 8258,
+  "bodyBg": "#0d1318",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff@0.50",
+    3925
+   ],
+   [
+    "#ffffff",
+    1495
+   ],
+   [
+    "#4ff8d2",
+    464
+   ],
+   [
+    "#ffffff@0.35",
+    296
+   ],
+   [
+    "#c5cace",
+    266
+   ],
+   [
+    "#ffffff@0.90",
+    237
+   ],
+   [
+    "#ffffff@0.40",
+    163
+   ],
+   [
+    "#000000",
+    148
+   ],
+   [
+    "#0d1318",
+    111
+   ],
+   [
+    "#34d399",
+    74
+   ],
+   [
+    "#ffffff@0.60",
+    57
+   ],
+   [
+    "#e879f9",
+    50
+   ],
+   [
+    "#7dd3fc",
+    36
+   ],
+   [
+    "#ffffff@0.20",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#101317",
+    1000
+   ],
+   [
+    "#0f1317",
+    292
+   ],
+   [
+    "#0d1318@0.50",
+    130
+   ],
+   [
+    "#0d1318",
+    50
+   ],
+   [
+    "#0d1318@0.70",
+    15
+   ],
+   [
+    "#152029",
+    7
+   ],
+   [
+    "#4ff8d2",
+    6
+   ],
+   [
+    "#7ffade",
+    5
+   ],
+   [
+    "#d946ef",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #283945@0.60",
+    23
+   ],
+   [
+    "1px #3a4e5c",
+    11
+   ],
+   [
+    "1px #283945",
+    9
+   ],
+   [
+    "1px #283945@0.80",
+    2
+   ],
+   [
+    "2px #3a4e5c",
+    1
+   ],
+   [
+    "1px #d946ef@0.70",
+    1
+   ],
+   [
+    "1px #4ff8d2@0.70",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    6587
+   ],
+   [
+    "monospace",
+    691
+   ],
+   [
+    "__GeistMono_46451f, ui-monospace, SFMono-Regular",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2674
+   ],
+   [
+    "16px/400",
+    1588
+   ],
+   [
+    "13px/400",
+    691
+   ],
+   [
+    "36px/700",
+    504
+   ],
+   [
+    "18px/600",
+    489
+   ],
+   [
+    "14px/600",
+    354
+   ],
+   [
+    "16px/600",
+    262
+   ],
+   [
+    "18px/400",
+    211
+   ],
+   [
+    "12px/400",
+    162
+   ],
+   [
+    "14px/500",
+    127
+   ],
+   [
+    "20px/600",
+    72
+   ],
+   [
+    "18px/500",
+    70
+   ],
+   [
+    "10px/400",
+    64
+   ],
+   [
+    "60px/800",
+    39
+   ],
+   [
+    "12px/500",
+    20
+   ],
+   [
+    "14px/700",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    23
+   ],
+   [
+    "8px",
+    19
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "12px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    12
+   ],
+   [
+    "672px",
+    4
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 84,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #283945"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Millions of Databases.One Architecture.",
+    "size": "60px",
+    "weight": "800",
+    "lh": "60px",
+    "ls": "-1.5px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 208
+   },
+   {
+    "tag": "h2",
+    "text": "The database wasn't built for a world where every agent wants its own.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 939
+   },
+   {
+    "tag": "h3",
+    "text": "Centralized Model",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1342
+   },
+   {
+    "tag": "h2",
+    "text": "Five properties of the architecture, not features layered on top.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1903
+   },
+   {
+    "tag": "h3",
+    "text": "A database per agent, user, or tenant",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2113
+   },
+   {
+    "tag": "h3",
+    "text": "Lightweight as a file, scalable as a cloud",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2113
+   },
+   {
+    "tag": "h3",
+    "text": "Economics that scale with you",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2113
+   },
+   {
+    "tag": "h3",
+    "text": "Private by design",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2113
+   },
+   {
+    "tag": "h3",
+    "text": "From local to global, one platform",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2113
+   },
+   {
+    "tag": "h2",
+    "text": "From zero to a database per entity in under a minute.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2672
+   },
+   {
+    "tag": "h2",
+    "text": "Replicate to the device. Sync to the cloud. One database, everywhere i",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3187
+   },
+   {
+    "tag": "h2",
+    "text": "The pattern is the same. The use cases are everywhere.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3677
+   },
+   {
+    "tag": "h3",
+    "text": "Tens of thousands of AI agent teams, each coordinating through its own",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3911
+   },
+   {
+    "tag": "h3",
+    "text": "Over 2 million databases created, one for every prompt and every versi",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3911
+   },
+   {
+    "tag": "h3",
+    "text": "A full website from a single text message, each one shipping with its ",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3911
+   },
+   {
+    "tag": "h2",
+    "text": "Built for modern enterprise architecture.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4515
+   },
+   {
+    "tag": "h2",
+    "text": "Start where you already are. Scale to where you're going.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4993
+   },
+   {
+    "tag": "h3",
+    "text": "Open-source Turso",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5150
+   },
+   {
+    "tag": "h3",
+    "text": "Turso Cloud",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5150
+   },
+   {
+    "tag": "h2",
+    "text": "Built in the open.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5967
+   },
+   {
+    "tag": "h3",
+    "text": "Contribute",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6224
+   },
+   {
+    "tag": "h4",
+    "text": "Contribute Code",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6533
+   },
+   {
+    "tag": "h4",
+    "text": "Report Issues",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6533
+   },
+   {
+    "tag": "h4",
+    "text": "Documentation",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6706
+   },
+   {
+    "tag": "h4",
+    "text": "Show Support",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6706
+   },
+   {
+    "tag": "h3",
+    "text": "Discord",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6224
+   },
+   {
+    "tag": "h4",
+    "text": "Community Support",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6509
+   },
+   {
+    "tag": "h4",
+    "text": "Share ideas",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6509
+   },
+   {
+    "tag": "h4",
+    "text": "Show your work",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6682
+   },
+   {
+    "tag": "h4",
+    "text": "Stay updated",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6682
+   },
+   {
+    "tag": "h2",
+    "text": "Build with the database you'll never outgrow.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7021
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Built on SQLite. Fast and lightweight to multiply and run anywhere. Sp",
+    "size": "18px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 412
+   },
+   {
+    "tag": "p",
+    "text": "For decades, the default has been one big database per application. On",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "p",
+    "text": "Turso is an architecture designed from the ground up for many database",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 1195
+   },
+   {
+    "tag": "p",
+    "text": "Spin up thousands or millions of isolated databases programmatically, ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 2213
+   },
+   {
+    "tag": "p",
+    "text": "Built on SQLite. Engineered for cloud scale. A lightweight and fast da",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 2213
+   },
+   {
+    "tag": "p",
+    "text": "When a database is as lightweight as a file, creating one takes almost",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 2185
+   },
+   {
+    "tag": "p",
+    "text": "Per-database encryption with customer-held keys. Bring-your-own-cloud ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 2157
+   },
+   {
+    "tag": "p",
+    "text": "Start with SQLite in your machine. Scale to production across the Clou",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 2213
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 60
+   },
+   {
+    "text": "Start for free now",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 540
+   },
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2888
+   },
+   {
+    "text": "How embedded replication works",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3463
+   },
+   {
+    "text": "See all customer stories",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4272
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4751
+   },
+   {
+    "text": "Fork Repository",
+    "bg": "#d946ef",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6384
+   },
+   {
+    "text": "Join Discord",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6360
+   },
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7205
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(13, 19, 24)",
+ "mobile": {
+  "title": "Turso - Millions of Databases. One Architecture.",
+  "lang": "en",
+  "pageHeight": 12702,
+  "bodyBg": "#0d1318",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff@0.50",
+    3925
+   ],
+   [
+    "#ffffff",
+    1437
+   ],
+   [
+    "#4ff8d2",
+    464
+   ],
+   [
+    "#ffffff@0.35",
+    296
+   ],
+   [
+    "#c5cace",
+    266
+   ],
+   [
+    "#ffffff@0.90",
+    237
+   ],
+   [
+    "#ffffff@0.40",
+    163
+   ],
+   [
+    "#000000",
+    148
+   ],
+   [
+    "#0d1318",
+    111
+   ],
+   [
+    "#34d399",
+    74
+   ],
+   [
+    "#ffffff@0.60",
+    57
+   ],
+   [
+    "#e879f9",
+    50
+   ],
+   [
+    "#7dd3fc",
+    36
+   ],
+   [
+    "#ffffff@0.20",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#101317",
+    1000
+   ],
+   [
+    "#0f1317",
+    288
+   ],
+   [
+    "#0d1318@0.50",
+    273
+   ],
+   [
+    "#0d1318",
+    70
+   ],
+   [
+    "#4ff8d2",
+    16
+   ],
+   [
+    "#0d1318@0.70",
+    13
+   ],
+   [
+    "#152029",
+    9
+   ],
+   [
+    "#7ffade",
+    6
+   ],
+   [
+    "#d946ef",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #283945@0.60",
+    23
+   ],
+   [
+    "1px #3a4e5c",
+    11
+   ],
+   [
+    "1px #283945",
+    9
+   ],
+   [
+    "1px #283945@0.80",
+    2
+   ],
+   [
+    "2px #3a4e5c",
+    1
+   ],
+   [
+    "1px #d946ef@0.70",
+    1
+   ],
+   [
+    "1px #4ff8d2@0.70",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    6529
+   ],
+   [
+    "monospace",
+    691
+   ],
+   [
+    "__GeistMono_46451f, ui-monospace, SFMono-Regular",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2674
+   ],
+   [
+    "16px/400",
+    1588
+   ],
+   [
+    "13px/400",
+    691
+   ],
+   [
+    "18px/600",
+    489
+   ],
+   [
+    "30px/700",
+    487
+   ],
+   [
+    "14px/600",
+    296
+   ],
+   [
+    "16px/600",
+    262
+   ],
+   [
+    "18px/400",
+    211
+   ],
+   [
+    "12px/400",
+    162
+   ],
+   [
+    "14px/500",
+    127
+   ],
+   [
+    "20px/600",
+    72
+   ],
+   [
+    "18px/500",
+    70
+   ],
+   [
+    "10px/400",
+    64
+   ],
+   [
+    "36px/800",
+    39
+   ],
+   [
+    "12px/500",
+    20
+   ],
+   [
+    "36px/700",
+    17
+   ],
+   [
+    "14px/700",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    19
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "9999px",
+    15
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    12
+   ],
+   [
+    "672px",
+    4
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 84,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #283945"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Millions of Databases.One Architecture.",
+    "size": "36px",
+    "weight": "800",
+    "lh": "40px",
+    "ls": "-0.9px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 189
+   },
+   {
+    "tag": "h2",
+    "text": "The database wasn't built for a world where every agent wants its own.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1300
+   },
+   {
+    "tag": "h3",
+    "text": "Centralized Model",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1937
+   },
+   {
+    "tag": "h2",
+    "text": "Five properties of the architecture, not features layered on top.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2840
+   },
+   {
+    "tag": "h3",
+    "text": "A database per agent, user, or tenant",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3078
+   },
+   {
+    "tag": "h3",
+    "text": "Lightweight as a file, scalable as a cloud",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3078
+   },
+   {
+    "tag": "h3",
+    "text": "Economics that scale with you",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3078
+   },
+   {
+    "tag": "h3",
+    "text": "Private by design",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3078
+   },
+   {
+    "tag": "h3",
+    "text": "From local to global, one platform",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3078
+   },
+   {
+    "tag": "h2",
+    "text": "From zero to a database per entity in under a minute.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3392
+   },
+   {
+    "tag": "h2",
+    "text": "Replicate to the device. Sync to the cloud. One database, everywhere i",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4220
+   },
+   {
+    "tag": "h2",
+    "text": "The pattern is the same. The use cases are everywhere.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5152
+   },
+   {
+    "tag": "h3",
+    "text": "Tens of thousands of AI agent teams, each coordinating through its own",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5414
+   },
+   {
+    "tag": "h3",
+    "text": "Over 2 million databases created, one for every prompt and every versi",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5881
+   },
+   {
+    "tag": "h3",
+    "text": "A full website from a single text message, each one shipping with its ",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6324
+   },
+   {
+    "tag": "h2",
+    "text": "Built for modern enterprise architecture.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6843
+   },
+   {
+    "tag": "h2",
+    "text": "Start where you already are. Scale to where you're going.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7766
+   },
+   {
+    "tag": "h3",
+    "text": "Open-source Turso",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7951
+   },
+   {
+    "tag": "h3",
+    "text": "Turso Cloud",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8262
+   },
+   {
+    "tag": "h2",
+    "text": "Built in the open.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8794
+   },
+   {
+    "tag": "h3",
+    "text": "Contribute",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9079
+   },
+   {
+    "tag": "h4",
+    "text": "Contribute Code",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9404
+   },
+   {
+    "tag": "h4",
+    "text": "Report Issues",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9576
+   },
+   {
+    "tag": "h4",
+    "text": "Documentation",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9748
+   },
+   {
+    "tag": "h4",
+    "text": "Show Support",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9920
+   },
+   {
+    "tag": "h3",
+    "text": "Discord",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10126
+   },
+   {
+    "tag": "h4",
+    "text": "Community Support",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10427
+   },
+   {
+    "tag": "h4",
+    "text": "Share ideas",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10599
+   },
+   {
+    "tag": "h4",
+    "text": "Show your work",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10771
+   },
+   {
+    "tag": "h4",
+    "text": "Stay updated",
+    "size": "16px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10943
+   },
+   {
+    "tag": "h2",
+    "text": "Build with the database you'll never outgrow.",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.75px",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11178
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Built on SQLite. Fast and lightweight to multiply and run anywhere. Sp",
+    "size": "18px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 333
+   },
+   {
+    "tag": "p",
+    "text": "For decades, the default has been one big database per application. On",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 1476
+   },
+   {
+    "tag": "p",
+    "text": "Turso is an architecture designed from the ground up for many database",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 1820
+   },
+   {
+    "tag": "p",
+    "text": "Spin up thousands or millions of isolated databases programmatically, ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3150
+   },
+   {
+    "tag": "p",
+    "text": "Built on SQLite. Engineered for cloud scale. A lightweight and fast da",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3150
+   },
+   {
+    "tag": "p",
+    "text": "When a database is as lightweight as a file, creating one takes almost",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3150
+   },
+   {
+    "tag": "p",
+    "text": "Per-database encryption with customer-held keys. Bring-your-own-cloud ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3122
+   },
+   {
+    "tag": "p",
+    "text": "Start with SQLite in your machine. Scale to production across the Clou",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "__Inter_7c7bf3, __Inter_Fallback_7c7bf3",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3150
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 100
+   },
+   {
+    "text": "Start for free now",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 493
+   },
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3616
+   },
+   {
+    "text": "How embedded replication works",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 64,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4692
+   },
+   {
+    "text": "See all customer stories",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6709
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7187
+   },
+   {
+    "text": "Fork Repository",
+    "bg": "#d946ef",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9263
+   },
+   {
+    "text": "Join Discord",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10286
+   },
+   {
+    "text": "Try Cloud free",
+    "bg": "#4ff8d2",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 11430
+   }
+  ]
+ }
+}

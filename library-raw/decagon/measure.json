@@ -1,0 +1,1451 @@
+{
+ "url": "https://www.decagon.ai",
+ "slug": "decagon",
+ "measuredAt": "2026-12-21T10:12:57.081Z",
+ "desktop": {
+  "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n"
+ },
+ "mobile": {
+  "title": "Decagon | The AI concierge for every customer",
+  "lang": "en",
+  "pageHeight": 9370,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_typography---font-family--body",
+    "\"FK Grotesk Neue\", Arial, sans-serif"
+   ],
+   [
+    "--_colors---text--dark",
+    "#131313"
+   ],
+   [
+    "--_cl-typography---font-family--body",
+    "Circularxx, Arial, sans-serif"
+   ],
+   [
+    "--_cl-primitives---color--primary--black",
+    "#0a0a0b"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-800",
+    "#4e4e56"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-600",
+    "#5754ff"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-800",
+    "#443dda"
+   ],
+   [
+    "--button-active-color",
+    "#5754ffbf"
+   ],
+   [
+    "--style--primary-color",
+    "#2c2c2c"
+   ],
+   [
+    "--heading-color",
+    "#111"
+   ],
+   [
+    "--border-color",
+    "#2c2c2c"
+   ],
+   [
+    "--primary-bg",
+    "#111"
+   ],
+   [
+    "--color--grey",
+    "#858586"
+   ],
+   [
+    "--alt-bg",
+    "#131313"
+   ],
+   [
+    "--_typography---font-family--heading",
+    "\"FK Grotesk Neue\", Arial, sans-serif"
+   ],
+   [
+    "--_sizes---heading--h3",
+    "2.5rem"
+   ],
+   [
+    "--_typography---font-weight--regular",
+    "400"
+   ],
+   [
+    "--_primitives---rem-sizes--3rem",
+    "3rem"
+   ],
+   [
+    "--_primitives---rem-sizes--2rem",
+    "2rem"
+   ],
+   [
+    "--color--light-purple",
+    "#818cf8"
+   ],
+   [
+    "--color--purple",
+    "#5754ff"
+   ],
+   [
+    "--_sizes---heading--h1",
+    "4.375rem"
+   ],
+   [
+    "--_colors---fill--dark",
+    "#111"
+   ],
+   [
+    "--_sizes---spacing--custom--left-right-default",
+    "2.5rem"
+   ],
+   [
+    "--_primitives---rem-sizes--0rem",
+    "0rem"
+   ],
+   [
+    "--_sizes---spacing--large",
+    "3rem"
+   ],
+   [
+    "--_cl-sizes---spacing--none",
+    "0rem"
+   ],
+   [
+    "--_primitives---color--grey--950-50",
+    "#13131380"
+   ],
+   [
+    "--_sizes---text--regular",
+    "1rem"
+   ],
+   [
+    "--_sizes---text--small",
+    ".875rem"
+   ],
+   [
+    "--_primitives---color--white--white-70",
+    "#ffffffb3"
+   ],
+   [
+    "--_primitives---color--white--white-50",
+    "#fffefe80"
+   ],
+   [
+    "--_primitives---color--grey--950-75",
+    "#131313bf"
+   ],
+   [
+    "--_primitives---color--black--black-60",
+    "#1119"
+   ],
+   [
+    "--_sizes---heading--h4",
+    "1.875rem"
+   ],
+   [
+    "--_primitives---color--grey--950-40",
+    "#13131366"
+   ],
+   [
+    "--_sizes---text--large",
+    "1.25rem"
+   ],
+   [
+    "--_sizes---heading--h5",
+    "1.5rem"
+   ],
+   [
+    "--secondary-bg",
+    "#fffefe80"
+   ],
+   [
+    "--button-color",
+    "#5754ff"
+   ],
+   [
+    "--_primitives---color--dark<deleted|variable-847fe9c7-c40f-53df-f49b-2db951a7e168>",
+    "#131313"
+   ],
+   [
+    "--text-font",
+    "\"DM Sans\", Arial, sans-serif"
+   ],
+   [
+    "--button-hover-color",
+    "#5754ffbf"
+   ],
+   [
+    "--_sizes---heading--h2",
+    "3.125rem"
+   ],
+   [
+    "--_colors---text--light-grey",
+    "#e0e1e0"
+   ],
+   [
+    "--text-color",
+    "#111"
+   ],
+   [
+    "--radius-12px",
+    ".75rem"
+   ],
+   [
+    "--_button-styles---filled--purple--border",
+    "#5754ff"
+   ],
+   [
+    "--_sizes---radius--round",
+    "100vh"
+   ],
+   [
+    "--_button-styles---filled--purple--surface",
+    "#5754ff"
+   ],
+   [
+    "--_button-styles---filled--purple--shadow",
+    "#5754ff26"
+   ],
+   [
+    "--_button-styles---filledwhite--content",
+    "#5754ff"
+   ],
+   [
+    "--_button-styles---filledwhite--shadow",
+    "#ffffff26"
+   ],
+   [
+    "--_primitives---color--white--white-0",
+    "#fff0"
+   ],
+   [
+    "--_colors---text--purple",
+    "#5754ff"
+   ],
+   [
+    "--_button-styles---outline--black--surface",
+    "#fff0"
+   ],
+   [
+    "--_button-styles---outline--black--border",
+    "#131313"
+   ],
+   [
+    "--_button-styles---filled--black--content-light<deleted|variable-e3d77726-6eb1-5790-cfb0-da5d33eb6601>",
+    "#131313"
+   ],
+   [
+    "--_button-styles---outline--purple--border",
+    "#5754ff"
+   ],
+   [
+    "--_button-styles---outline--purple--surface",
+    "#5754ff0d"
+   ],
+   [
+    "--_button-styles---outline--purple--content",
+    "#5754ff"
+   ],
+   [
+    "--_button-styles---outline--purple--shadow",
+    "#5754ff26"
+   ],
+   [
+    "--_button-styles---outline--white--surface",
+    "#ffffff0d"
+   ],
+   [
+    "--_button-styles---outline--white--shadow",
+    "#ffffff26"
+   ],
+   [
+    "--_sizes---text--medium",
+    "1.125rem"
+   ],
+   [
+    "--_sizes---spacing--small",
+    "1rem"
+   ],
+   [
+    "--_sizes---spacing--regular",
+    "1.5rem"
+   ],
+   [
+    "--_sizes---spacing--xxsmall",
+    ".5rem"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-700",
+    "#6b6b76"
+   ],
+   [
+    "--_sizes---heading--h6",
+    "1.25rem"
+   ],
+   [
+    "--_primitives---color--black--black-100",
+    "#111"
+   ],
+   [
+    "--_sizes---spacing--medium",
+    "2rem"
+   ],
+   [
+    "--_sizes---spacing--xlarge",
+    "4rem"
+   ],
+   [
+    "--_colors---background--surface--purple-light",
+    "#bebdff"
+   ],
+   [
+    "--_cl-color-treatments---text--primary",
+    "#0a0a0b"
+   ],
+   [
+    "--_primitives---color--white--white-75",
+    "#ffffffbf"
+   ],
+   [
+    "--radius-20px",
+    "1.25rem"
+   ],
+   [
+    "--_primitives---rem-sizes--0-75rem",
+    ".75rem"
+   ],
+   [
+    "--color--light-gray",
+    "#eeeef4"
+   ],
+   [
+    "--radius-16px",
+    "1rem"
+   ],
+   [
+    "--_colors---background--dark",
+    "#131313"
+   ],
+   [
+    "--size--h4",
+    "1.5rem"
+   ],
+   [
+    "--_primitives---color--grey--100",
+    "#e0e1e0"
+   ],
+   [
+    "--_cl-sizes---spacing--xtiny",
+    ".25rem"
+   ],
+   [
+    "--_cl-radius---xtiny",
+    ".125rem"
+   ],
+   [
+    "--heading-font",
+    "\"PP Fragment\", Arial, sans-serif"
+   ],
+   [
+    "--font--pp-fragment",
+    "\"PP Fragment\", Arial, sans-serif"
+   ],
+   [
+    "--_colors---background--grey-light",
+    "#e8e8e8"
+   ],
+   [
+    "--_primitives---color--grey--200",
+    "#c4c4c4"
+   ],
+   [
+    "--_primitives---color--grey--950",
+    "#131313"
+   ],
+   [
+    "--_primitives---color--black<deleted|variable-0c223caf>",
+    "#111"
+   ],
+   [
+    "--_colors---brand--purple",
+    "#5754ff"
+   ],
+   [
+    "--_colors---background--purple",
+    "#5754ff"
+   ],
+   [
+    "--_colors---background--grey",
+    "#e0e1e0"
+   ],
+   [
+    "--_primitives---color--grey--50",
+    "#e8e8e8"
+   ],
+   [
+    "--_primitives---color--grey--400",
+    "#949494"
+   ],
+   [
+    "--_colors---border--purple",
+    "#5754ff"
+   ],
+   [
+    "--_colors---background--surface--purple",
+    "#5754ff"
+   ],
+   [
+    "--_colors---text--light-secondary",
+    "#636363"
+   ],
+   [
+    "--_primitives---color--transparent--purple-500-5",
+    "#5754ff0d"
+   ],
+   [
+    "--_sizes---radius--regular",
+    "1rem"
+   ],
+   [
+    "--_sizes---radius--small",
+    ".75rem"
+   ],
+   [
+    "--_sizes---spacing--huge",
+    "6rem"
+   ],
+   [
+    "--_sizes---spacing--xhuge",
+    "8rem"
+   ],
+   [
+    "--_sizes---spacing--tiny",
+    ".25rem"
+   ],
+   [
+    "--_colors---background--purple-light",
+    "#bebdff"
+   ],
+   [
+    "--_sizes---spacing--xxlarge",
+    "5rem"
+   ],
+   [
+    "--_sizes---spacing--none",
+    "0rem"
+   ],
+   [
+    "--_sizes---spacing--xtiny",
+    ".125rem"
+   ],
+   [
+    "--_sizes---spacing--xsmall",
+    ".75rem"
+   ],
+   [
+    "--_sizes---spacing--xxhuge",
+    "12rem"
+   ],
+   [
+    "--_sizes---spacing--custom--top-bottom-large",
+    "6rem"
+   ],
+   [
+    "--_sizes---spacing--custom--top-bottom-medium",
+    "5rem"
+   ],
+   [
+    "--_sizes---spacing--custom--top-bottom-default",
+    "2.5rem"
+   ],
+   [
+    "--_sizes---spacing--custom--top-bottom-huge",
+    "8rem"
+   ],
+   [
+    "--_sizes---radius--medium",
+    "1.5rem"
+   ],
+   [
+    "--_sizes---spacing--custom--section-gap",
+    "4rem"
+   ],
+   [
+    "--_colors---background--surface--grey-light",
+    "#e8e8e8"
+   ],
+   [
+    "--_primitives---rem-sizes--1-5rem",
+    "1.5rem"
+   ],
+   [
+    "--_colors---border--grey",
+    "#ababab"
+   ],
+   [
+    "--_primitives---rem-sizes--2-5rem",
+    "2.5rem"
+   ],
+   [
+    "--_primitives---rem-sizes--1rem",
+    "1rem"
+   ],
+   [
+    "--_primitives---color--grey--300",
+    "#ababab"
+   ],
+   [
+    "--_colors---border--dark",
+    "#131313"
+   ],
+   [
+    "--_colors---border--orange",
+    "#ff6f22"
+   ],
+   [
+    "--_colors---text--orange",
+    "#ff6f22"
+   ],
+   [
+    "--_colors---border--cyan",
+    "#087277"
+   ],
+   [
+    "--_colors---text--cyan",
+    "#087277"
+   ],
+   [
+    "--_colors---lilac",
+    "#d499fe"
+   ],
+   [
+    "--_primitives---color--cyan--400",
+    "#89f1f7"
+   ],
+   [
+    "--_primitives---color--orange--500",
+    "#ff6f22"
+   ],
+   [
+    "--_primitives---rem-sizes--1-125rem",
+    "1.125rem"
+   ],
+   [
+    "--_sizes---spacing--custom--top-bottom-xsmall",
+    "2rem"
+   ],
+   [
+    "--_primitives---color--cyan--800",
+    "#087277"
+   ],
+   [
+    "--_primitives---color--purple--600",
+    "#4643cc"
+   ],
+   [
+    "--_primitives---color--purple--500",
+    "#5754ff"
+   ],
+   [
+    "--_sizes---radius--tiny",
+    ".5rem"
+   ],
+   [
+    "--_primitives---rem-sizes--4rem",
+    "4rem"
+   ],
+   [
+    "--_cl-color-treatments---text--secondary",
+    "#4e4e56"
+   ],
+   [
+    "--_primitives---rem-sizes--0-5rem",
+    ".5rem"
+   ],
+   [
+    "--_primitives---white-60",
+    "#fff9"
+   ],
+   [
+    "--_primitives---rem-sizes--1-25rem",
+    "1.25rem"
+   ],
+   [
+    "--_primitives---rem-sizes--1-875rem",
+    "1.875rem"
+   ],
+   [
+    "--_primitives---rem-sizes--0-25rem",
+    ".25rem"
+   ],
+   [
+    "--_primitives---rem-sizes--3-5rem",
+    "3.5rem"
+   ],
+   [
+    "--_primitives---rem-sizes--5rem",
+    "5rem"
+   ],
+   [
+    "--_primitives---color--purple--50",
+    "#f0f0ff"
+   ],
+   [
+    "--_primitives---color--grey--700",
+    "#4d4d4d"
+   ],
+   [
+    "--_colors---dark-grey",
+    "#111"
+   ],
+   [
+    "--_colors---grey-2",
+    "#bcbcbc"
+   ],
+   [
+    "--_primitives---color--orange--50",
+    "#fff2eb"
+   ],
+   [
+    "--_primitives---color--grey--500",
+    "#7d7d7d"
+   ],
+   [
+    "--_cl-color-treatments---fill--tertiary",
+    "#eaeaec"
+   ],
+   [
+    "--_cl-radius---round",
+    "624.938rem"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-500",
+    "#ff8847"
+   ],
+   [
+    "--_cl-primitives---color--accent--violet-600",
+    "#d770ff"
+   ],
+   [
+    "--_cl-primitives---color--transparent--white-0",
+    "#fff0"
+   ],
+   [
+    "--_cl-typography---font-weight--medium",
+    "500"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-500",
+    "#7370ff"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-300",
+    "#d4d4d8"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-200",
+    "#eaeaec"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-300",
+    "#c3c2ff"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-400",
+    "#9b99ff"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-200",
+    "#d7d6ff"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-100",
+    "#eef"
+   ],
+   [
+    "--_cl-primitives---color--transparent--white-25",
+    "#ffffff40"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-900",
+    "#303036"
+   ],
+   [
+    "--_cl-primitives---color--transparent--black-5",
+    "#0a0a0b0d"
+   ],
+   [
+    "--_cl-primitives---color--transparent--black-15",
+    "#0a0a0b26"
+   ],
+   [
+    "--_cl-primitives---color--transparent--platinum-300-25",
+    "#d4d4d840"
+   ],
+   [
+    "--_cl-primitives---color--transparent--platinum-200-15",
+    "#eaeaec26"
+   ],
+   [
+    "--_cl-primitives---color--transparent--platinum-400-50",
+    "#bfbfc580"
+   ],
+   [
+    "--_cl-button-styles---fill--secondary-hover",
+    "#0a0a0b26"
+   ],
+   [
+    "--_cl-text-styles---font-family",
+    "Circularxx, Arial, sans-serif"
+   ],
+   [
+    "--_cl-text-styles---font-weight",
+    "400"
+   ],
+   [
+    "--_cl-typography---font-weight--regular",
+    "400"
+   ],
+   [
+    "--_cl-text-styles---letter-spacing",
+    "0px"
+   ],
+   [
+    "--_cl-typography---letter-spacing--2",
+    "-.025em"
+   ],
+   [
+    "--_cl-color-treatments---text--disabled",
+    "#0a0a0b40"
+   ],
+   [
+    "--_cl-typography---font-family--book",
+    "\"Circularxx Book\", Arial, sans-serif"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-600",
+    "#898994"
+   ],
+   [
+    "--_cl-typography---font-weight--book",
+    "450"
+   ],
+   [
+    "--_cl-color-treatments---text--tertiary",
+    "#6b6b76"
+   ],
+   [
+    "--_cl-typography---font-weight--bold",
+    "700"
+   ],
+   [
+    "--_cl-typography---font-family--heading",
+    "\"Circularxx Book\", Arial, sans-serif"
+   ],
+   [
+    "--_cl-typography---font-weight--light",
+    "300"
+   ],
+   [
+    "--_cl-sizes---spacing--xxtiny",
+    ".125rem"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-100",
+    "#f4f4f5"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-400",
+    "#bfbfc5"
+   ],
+   [
+    "--_cl-primitives---color--transparent--indigo-100-50",
+    "#eeeeff80"
+   ],
+   [
+    "--_cl-primitives---color--accent--violet-800",
+    "#cb47ff"
+   ],
+   [
+    "--_cl-primitives---color--transparent--platinum-900-50",
+    "#30303680"
+   ],
+   [
+    "--_cl-primitives---color--accent--violet-500",
+    "#de89ff"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-400",
+    "#ffa270"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-100",
+    "#fff2eb"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-200",
+    "#ffe4d6"
+   ],
+   [
+    "--_cl-primitives---color--transparent--black-50",
+    "#0a0a0b80"
+   ],
+   [
+    "--_cl-primitives---color--transparent--black-25",
+    "#0a0a0b40"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-50",
+    "#fff2eb"
+   ],
+   [
+    "--_cl-primitives---color--accent--purple-50",
+    "#f0f0ff"
+   ],
+   [
+    "--_cl-sizes---icon--64",
+    "4rem"
+   ],
+   [
+    "--_cl-sizes---icon--48",
+    "3rem"
+   ],
+   [
+    "--_cl-sizes---icon--32",
+    "2rem"
+   ],
+   [
+    "--_cl-sizes---icon--28",
+    "1.75rem"
+   ],
+   [
+    "--_cl-sizes---icon--24",
+    "1.5rem"
+   ],
+   [
+    "--_cl-sizes---icon--20",
+    "1.25rem"
+   ],
+   [
+    "--_cl-sizes---icon--16",
+    "1rem"
+   ],
+   [
+    "--_cl-sizes---icon--12",
+    ".75rem"
+   ],
+   [
+    "--_cl-primitives---color--primary--platinum-500",
+    "#a9a9b1"
+   ],
+   [
+    "--_cl-primitives---color--transparent--white-50",
+    "#ffffff80"
+   ],
+   [
+    "--_cl-color-treatments---fill--button-hover",
+    "#d4d4d8"
+   ],
+   [
+    "--_sizes---icon--xxtiny",
+    ".5rem"
+   ],
+   [
+    "--_cl-color-treatments---stroke--tertiary",
+    "#6b6b76"
+   ],
+   [
+    "--_cl-primitives---color--primary--indigo-1000",
+    "#3a35a7"
+   ],
+   [
+    "--_cl-color-treatments---status--error",
+    "#d00"
+   ],
+   [
+    "--_cl-primitives---color--accent--violet-200",
+    "#f3d6ff"
+   ],
+   [
+    "--_cl-primitives---color--accent--cyan-1000",
+    "#0c7183"
+   ],
+   [
+    "--_cl-primitives---color--accent--orange-1000",
+    "#b84000"
+   ],
+   [
+    "--_primitives---color--orange--200",
+    "#ffc7a8"
+   ],
+   [
+    "--_cl-button-styles---fill--primary",
+    "#0a0a0b"
+   ]
+  ],
+  "text": [
+   [
+    "#0a0a0b",
+    1089
+   ],
+   [
+    "#ffffff",
+    641
+   ],
+   [
+    "#bfbfc5",
+    640
+   ],
+   [
+    "#4e4e56",
+    399
+   ],
+   [
+    "#131313",
+    226
+   ],
+   [
+    "#5754ff",
+    68
+   ],
+   [
+    "#a9a9b1",
+    68
+   ],
+   [
+    "#6b6b76",
+    48
+   ],
+   [
+    "#7370ff",
+    40
+   ],
+   [
+    "#eaeaec",
+    30
+   ],
+   [
+    "#0a0a0b@0.25",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#f4f4f5",
+    2173
+   ],
+   [
+    "#0a0a0b",
+    268
+   ],
+   [
+    "#111111",
+    146
+   ],
+   [
+    "#303036@0.50",
+    72
+   ],
+   [
+    "#ffffff",
+    41
+   ],
+   [
+    "#1ec677",
+    11
+   ],
+   [
+    "#0055ff",
+    11
+   ],
+   [
+    "#ef8200",
+    11
+   ],
+   [
+    "#4a4741",
+    11
+   ],
+   [
+    "#58cc02",
+    11
+   ],
+   [
+    "#6f5cff",
+    11
+   ],
+   [
+    "#ffad15",
+    11
+   ],
+   [
+    "#4f2d3d",
+    11
+   ],
+   [
+    "#ffffff@0.18",
+    8
+   ]
+  ],
+  "border": [
+   [
+    "1px #d4d4d8",
+    8
+   ],
+   [
+    "1px #0a0a0b",
+    5
+   ],
+   [
+    "1px #ffffff@0.15",
+    1
+   ],
+   [
+    "1px #9b99ff",
+    1
+   ],
+   [
+    "1px #4e4e56",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "1px #0a0a0b@0.25",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Circularxx, Arial, sans-serif",
+    2283
+   ],
+   [
+    "\"Circularxx Book\", Arial, sans-serif",
+    918
+   ],
+   [
+    "\"FK Grotesk Neue\", Arial, sans-serif",
+    57
+   ]
+  ],
+  "sizes": [
+   [
+    "14.0909px/400",
+    1782
+   ],
+   [
+    "20.1818px/450",
+    398
+   ],
+   [
+    "30.4545px/450",
+    192
+   ],
+   [
+    "14.0909px/450",
+    172
+   ],
+   [
+    "12.0909px/500",
+    129
+   ],
+   [
+    "14.0909px/500",
+    126
+   ],
+   [
+    "24.2727px/400",
+    95
+   ],
+   [
+    "16.1818px/400",
+    81
+   ],
+   [
+    "37.0909px/450",
+    75
+   ],
+   [
+    "12.0909px/450",
+    48
+   ],
+   [
+    "17.6px/400",
+    38
+   ],
+   [
+    "41.4545px/500",
+    35
+   ],
+   [
+    "12px/400",
+    35
+   ],
+   [
+    "20.1818px/400",
+    33
+   ],
+   [
+    "16px/400",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "2.09091px",
+    53
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "12.3636px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "4.18182px",
+    2
+   ],
+   [
+    "100%",
+    1
+   ],
+   [
+    "4.36364px",
+    1
+   ],
+   [
+    "8.36364px",
+    1
+   ],
+   [
+    "16.3636px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1160px",
+    10
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "950px",
+    2
+   ],
+   [
+    "624px",
+    2
+   ],
+   [
+    "1360px",
+    1
+   ],
+   [
+    "808px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #131313"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The AI concierge for every customer",
+    "size": "41.4545px",
+    "weight": "500",
+    "lh": "41.4545px",
+    "ls": "-1.65818px",
+    "family": "Circularxx, Arial",
+    "color": "#131313",
+    "transform": "none",
+    "y": 221
+   },
+   {
+    "tag": "h2",
+    "text": "Powering concierge experiences for the world’s leading enterprises.",
+    "size": "30.4545px",
+    "weight": "450",
+    "lh": "36.5455px",
+    "ls": "-0.761364px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 1600
+   },
+   {
+    "tag": "h3",
+    "text": "Build your agent",
+    "size": "24.2727px",
+    "weight": "400",
+    "lh": "29.1273px",
+    "ls": "-0.242727px",
+    "family": "Circularxx, Arial",
+    "color": "#eaeaec",
+    "transform": "none",
+    "y": 3293
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize your agent",
+    "size": "24.2727px",
+    "weight": "400",
+    "lh": "29.1273px",
+    "ls": "-0.242727px",
+    "family": "Circularxx, Arial",
+    "color": "#eaeaec",
+    "transform": "none",
+    "y": 3757
+   },
+   {
+    "tag": "h3",
+    "text": "Scale your agent",
+    "size": "24.2727px",
+    "weight": "400",
+    "lh": "29.1273px",
+    "ls": "-0.242727px",
+    "family": "Circularxx, Arial",
+    "color": "#eaeaec",
+    "transform": "none",
+    "y": 4220
+   },
+   {
+    "tag": "h3",
+    "text": "Your business evolves.Your AI agent should too.",
+    "size": "24.2727px",
+    "weight": "400",
+    "lh": "29.1273px",
+    "ls": "-0.242727px",
+    "family": "Circularxx, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5080
+   },
+   {
+    "tag": "h2",
+    "text": "Build once.Deploy everywhere.",
+    "size": "30.4545px",
+    "weight": "450",
+    "lh": "36.5455px",
+    "ls": "-0.761364px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#131313",
+    "transform": "none",
+    "y": 5569
+   },
+   {
+    "tag": "h2",
+    "text": "Instant ROI on the metrics that matter.",
+    "size": "30.4545px",
+    "weight": "450",
+    "lh": "36.5455px",
+    "ls": "-0.761364px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 6574
+   },
+   {
+    "tag": "h2",
+    "text": "⁨⁨⁨The latest research, news, and insights from Decagon.",
+    "size": "30.4545px",
+    "weight": "450",
+    "lh": "36.5455px",
+    "ls": "-0.761364px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 7431
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "-0.140909px",
+    "family": "Circularxx, Arial",
+    "color": "#a9a9b1",
+    "transform": "none",
+    "y": 8048
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "-0.140909px",
+    "family": "Circularxx, Arial",
+    "color": "#a9a9b1",
+    "transform": "none",
+    "y": 8506
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "-0.140909px",
+    "family": "Circularxx, Arial",
+    "color": "#a9a9b1",
+    "transform": "none",
+    "y": 8803
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "-0.140909px",
+    "family": "Circularxx, Arial",
+    "color": "#a9a9b1",
+    "transform": "none",
+    "y": 8970
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build, optimize, and scale AI agents that treat every customer like th",
+    "size": "16.1818px",
+    "weight": "400",
+    "lh": "21.0364px",
+    "ls": "normal",
+    "family": "Circularxx, Arial",
+    "color": "#4e4e56",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "See how leading brands go beyond traditional support with an AI concie",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "normal",
+    "family": "Circularxx, Arial",
+    "color": "#4e4e56",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "I wanted a partner who was going to sit side by side with us and both ",
+    "size": "20.1818px",
+    "weight": "450",
+    "lh": "24.2182px",
+    "ls": "-0.201818px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 2007
+   },
+   {
+    "tag": "p",
+    "text": "Move past complex configuration languages that slow iteration, inflate",
+    "size": "20.1818px",
+    "weight": "450",
+    "lh": "24.2182px",
+    "ls": "-0.201818px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 2456
+   },
+   {
+    "tag": "p",
+    "text": "Agent Operating Procedures (AOPs) let you define agent workflows in na",
+    "size": "20.1818px",
+    "weight": "450",
+    "lh": "24.2182px",
+    "ls": "-0.201818px",
+    "family": "\"Circularxx Book\", Arial",
+    "color": "#0a0a0b",
+    "transform": "none",
+    "y": 2553
+   },
+   {
+    "tag": "p",
+    "text": "Define your workflows with natural-language AOPs that deliver faster t",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "normal",
+    "family": "Circularxx, Arial",
+    "color": "#bfbfc5",
+    "transform": "none",
+    "y": 3331
+   },
+   {
+    "tag": "p",
+    "text": "Validate and iterate on AI logic with robust testing, observability, a",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "normal",
+    "family": "Circularxx, Arial",
+    "color": "#bfbfc5",
+    "transform": "none",
+    "y": 3794
+   },
+   {
+    "tag": "p",
+    "text": "Unlock critical insights with an analytics suite that turns every conv",
+    "size": "14.0909px",
+    "weight": "400",
+    "lh": "18.3182px",
+    "ls": "normal",
+    "family": "Circularxx, Arial",
+    "color": "#bfbfc5",
+    "transform": "none",
+    "y": 4257
+   }
+  ],
+  "btns": []
+ }
+}

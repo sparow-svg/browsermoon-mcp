@@ -1,0 +1,1930 @@
+{
+ "url": "https://www.anyscale.com",
+ "slug": "anyscale",
+ "measuredAt": "2026-12-21T10:05:42.978Z",
+ "desktop": {
+  "title": "Production-scale AI with Ray | Anyscale",
+  "lang": "en-US",
+  "pageHeight": 9030,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--font-serif",
+    "serif"
+   ],
+   [
+    "--font-body",
+    "sans-serif"
+   ],
+   [
+    "--font-size-h1",
+    "72px"
+   ],
+   [
+    "--font-size-h2",
+    "36px"
+   ],
+   [
+    "--font-size-h3",
+    "36px"
+   ],
+   [
+    "--font-size-h4",
+    "36px"
+   ],
+   [
+    "--font-size-h1-mobile",
+    "48px"
+   ],
+   [
+    "--font-size-h2-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h3-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h4-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h5",
+    "1.125rem"
+   ],
+   [
+    "--font-size-base",
+    "16px"
+   ],
+   [
+    "--font-size-smaller",
+    "0.75rem"
+   ],
+   [
+    "--font-size-body",
+    "1.5rem"
+   ],
+   [
+    "--light-indigo-color",
+    "#4377ff"
+   ],
+   [
+    "--light-text-color",
+    "#b2b2b2"
+   ],
+   [
+    "--cool-blue-color",
+    "#f9fafb"
+   ],
+   [
+    "--gray-color",
+    "#f9fafb"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--font-color",
+    "#333"
+   ],
+   [
+    "--summit-light-blue-color",
+    "#4377ff"
+   ],
+   [
+    "--summit-blue-color",
+    "#3736ac"
+   ],
+   [
+    "--summit-dark-blue-color",
+    "#171749"
+   ],
+   [
+    "--max-page-width",
+    "1600px"
+   ],
+   [
+    "--max-blog-width",
+    "1300px"
+   ],
+   [
+    "--max-summit-width",
+    "1250px"
+   ],
+   [
+    "--gutter",
+    "25px"
+   ],
+   [
+    "--gutter-lg",
+    "50px"
+   ],
+   [
+    "--navbar-height",
+    "100px"
+   ],
+   [
+    "--navbar-height-mobile",
+    "65px"
+   ],
+   [
+    "--max-container-width",
+    "calc(1088px)"
+   ],
+   [
+    "--revamp_bg_primary",
+    "#3736ac"
+   ],
+   [
+    "--revamp_bg_secondary",
+    "#171749"
+   ],
+   [
+    "--revamp_bg_tritory",
+    "#4377ff"
+   ],
+   [
+    "--revamp_bg_forthy",
+    "#f9fafb"
+   ],
+   [
+    "--revamp_text_primary",
+    "#020202"
+   ],
+   [
+    "--revamp_text_primary_hover",
+    "#4377ff"
+   ],
+   [
+    "--revamp_text_secondary",
+    "#333"
+   ],
+   [
+    "--revamp_text_tritory",
+    "#fff"
+   ],
+   [
+    "--revamp_text_quaternary",
+    "#e9e9f2"
+   ],
+   [
+    "--revamp_border_primary",
+    "#66669b"
+   ],
+   [
+    "--revamp_border_secondary",
+    "#b2b2b2"
+   ],
+   [
+    "--ac-gradient-color",
+    "#00bfe5"
+   ],
+   [
+    "--radius",
+    "0.5rem"
+   ]
+  ],
+  "text": [
+   [
+    "#2f2f2f",
+    2103
+   ],
+   [
+    "#4d4d4d",
+    1990
+   ],
+   [
+    "#222222",
+    816
+   ],
+   [
+    "#db2777",
+    585
+   ],
+   [
+    "#0a0a0a",
+    582
+   ],
+   [
+    "#16a34a",
+    366
+   ],
+   [
+    "#2563eb",
+    327
+   ],
+   [
+    "#727272",
+    288
+   ],
+   [
+    "#777472",
+    212
+   ],
+   [
+    "#a0a0a0",
+    186
+   ],
+   [
+    "#ffffff",
+    128
+   ],
+   [
+    "#0066ff",
+    125
+   ],
+   [
+    "#000000",
+    105
+   ],
+   [
+    "#626262",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    253
+   ],
+   [
+    "#fafafa",
+    202
+   ],
+   [
+    "#cde1ff",
+    15
+   ],
+   [
+    "#0a0a3e",
+    6
+   ],
+   [
+    "#161616",
+    2
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#0066ff",
+    0
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ],
+   [
+    "#0066ff@0.12",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    16
+   ],
+   [
+    "1px #e6e6e6",
+    5
+   ],
+   [
+    "1px #d4d4d4",
+    1
+   ],
+   [
+    "1px #e5e7eb",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, \"Geist Fallback\", ui-sans-serif",
+    4294
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\", monospace",
+    3591
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\", ui-sans-serif",
+    86
+   ]
+  ],
+  "sizes": [
+   [
+    "10px/400",
+    3285
+   ],
+   [
+    "18px/400",
+    1383
+   ],
+   [
+    "16px/400",
+    931
+   ],
+   [
+    "20px/500",
+    409
+   ],
+   [
+    "10px/700",
+    306
+   ],
+   [
+    "28px/600",
+    270
+   ],
+   [
+    "14px/400",
+    220
+   ],
+   [
+    "40px/600",
+    184
+   ],
+   [
+    "18px/500",
+    180
+   ],
+   [
+    "20px/600",
+    159
+   ],
+   [
+    "16px/500",
+    150
+   ],
+   [
+    "33px/600",
+    144
+   ],
+   [
+    "13px/400",
+    86
+   ],
+   [
+    "52px/600",
+    73
+   ],
+   [
+    "12px/500",
+    45
+   ],
+   [
+    "15px/500",
+    42
+   ],
+   [
+    "12px/400",
+    39
+   ],
+   [
+    "14px/500",
+    33
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    5
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgb(250, 250",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1220px",
+    23
+   ],
+   [
+    "740px",
+    2
+   ],
+   [
+    "900px",
+    2
+   ],
+   [
+    "720px",
+    1
+   ],
+   [
+    "710px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 114,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Foundation Model builders scale distributed trainingmultimodal data cu",
+    "size": "52px",
+    "weight": "600",
+    "lh": "55px",
+    "ls": "-2.002px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 312
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workloads",
+    "size": "13px",
+    "weight": "400",
+    "lh": "9px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 1108
+   },
+   {
+    "tag": "h2",
+    "text": "Anyscale powers the data-intensive workloads required to build and sca",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1159
+   },
+   {
+    "tag": "h3",
+    "text": "Multimodal data curation",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1362
+   },
+   {
+    "tag": "h3",
+    "text": "Distributed model training",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1947
+   },
+   {
+    "tag": "h3",
+    "text": "Batch embedding generation",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2500
+   },
+   {
+    "tag": "h3",
+    "text": "Post-training",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 3053
+   },
+   {
+    "tag": "h4",
+    "text": "Why Anyscale",
+    "size": "13px",
+    "weight": "400",
+    "lh": "9px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 4259
+   },
+   {
+    "tag": "h3",
+    "text": "Build, run and optimize data-intensive training and inference pipeline",
+    "size": "33px",
+    "weight": "600",
+    "lh": "35px",
+    "ls": "-1.03125px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 4318
+   },
+   {
+    "tag": "h3",
+    "text": "Scale data-intensive AI workloads",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4473
+   },
+   {
+    "tag": "h3",
+    "text": "Fine-grained machine control",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4705
+   },
+   {
+    "tag": "h3",
+    "text": "Seamless agent-first experience",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4777
+   },
+   {
+    "tag": "h3",
+    "text": "Multi-cloud orchestration",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4849
+   },
+   {
+    "tag": "h3",
+    "text": "Price-performance optimized Ray workloads",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4921
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced observability",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 4993
+   },
+   {
+    "tag": "h4",
+    "text": "Built on Open Source",
+    "size": "13px",
+    "weight": "400",
+    "lh": "9px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 5195
+   },
+   {
+    "tag": "h2",
+    "text": "Anyscale is Built on Ray by the Creators of Ray",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 5254
+   },
+   {
+    "tag": "h3",
+    "text": "500M+",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 5480
+   },
+   {
+    "tag": "h3",
+    "text": "41K+",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 5645
+   },
+   {
+    "tag": "h3",
+    "text": "1.2k+",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 5810
+   },
+   {
+    "tag": "h3",
+    "text": "Unify and govern every team’s AI workloads across clouds",
+    "size": "33px",
+    "weight": "600",
+    "lh": "35px",
+    "ls": "-1.03125px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 6281
+   },
+   {
+    "tag": "h4",
+    "text": "Customers",
+    "size": "13px",
+    "weight": "400",
+    "lh": "9px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 6977
+   },
+   {
+    "tag": "h2",
+    "text": "AI builders choose Anyscale",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 7036
+   },
+   {
+    "tag": "h2",
+    "text": "13x",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#cde1ff",
+    "transform": "none",
+    "y": 7547
+   },
+   {
+    "tag": "h2",
+    "text": "4x",
+    "size": "40px",
+    "weight": "600",
+    "lh": "46px",
+    "ls": "-1.5px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 7223
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 8338
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 8338
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 8338
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Powered by Ray, the world’s most widely adopted AI compute engine.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23px",
+    "ls": "-0.18px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 501
+   },
+   {
+    "tag": "p",
+    "text": "Large-scale pipelines for curating and preparing multimodal data acros",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1399
+   },
+   {
+    "tag": "p",
+    "text": "Orchestrate model training across GPU clusters with elastic scaling, l",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1984
+   },
+   {
+    "tag": "p",
+    "text": "Process and generate embeddings at scale for downstream search, retrie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2537
+   },
+   {
+    "tag": "p",
+    "text": "Run LLM inference and training on post-training frameworks like SkyRL ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3090
+   },
+   {
+    "tag": "p",
+    "text": "Optimize distributed training, data curation, and batch inference pipe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4512
+   },
+   {
+    "tag": "p",
+    "text": "Scale existing AI libraries like PyTorch, vLLM, SGLang, and XGBoost wi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4592
+   },
+   {
+    "tag": "p",
+    "text": "Ray is the world’s most trusted AI compute engine for building, runnin",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23px",
+    "ls": "-0.18px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5370
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d4d4d4",
+    "radius": "0px",
+    "pad": "9px 16px",
+    "h": 37,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 57
+   },
+   {
+    "text": "$500 in Credits for KubeRay",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "9px 16px",
+    "h": 35,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 58
+   },
+   {
+    "text": "Start for Free",
+    "bg": "#0066ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 596
+   },
+   {
+    "text": "Learn More",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1503
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2088
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2641
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3194
+   },
+   {
+    "text": "13x Faster model loading",
+    "bg": "#0a0a3e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "32px 32px",
+    "h": 300,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7515
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(250, 250, 250)",
+ "mobile": {
+  "title": "Production-scale AI with Ray | Anyscale",
+  "lang": "en-US",
+  "pageHeight": 13781,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--font-serif",
+    "serif"
+   ],
+   [
+    "--font-body",
+    "sans-serif"
+   ],
+   [
+    "--font-size-h1",
+    "72px"
+   ],
+   [
+    "--font-size-h2",
+    "36px"
+   ],
+   [
+    "--font-size-h3",
+    "36px"
+   ],
+   [
+    "--font-size-h4",
+    "36px"
+   ],
+   [
+    "--font-size-h1-mobile",
+    "48px"
+   ],
+   [
+    "--font-size-h2-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h3-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h4-mobile",
+    "24px"
+   ],
+   [
+    "--font-size-h5",
+    "1.125rem"
+   ],
+   [
+    "--font-size-base",
+    "16px"
+   ],
+   [
+    "--font-size-smaller",
+    "0.75rem"
+   ],
+   [
+    "--font-size-body",
+    "1.5rem"
+   ],
+   [
+    "--light-indigo-color",
+    "#4377ff"
+   ],
+   [
+    "--light-text-color",
+    "#b2b2b2"
+   ],
+   [
+    "--cool-blue-color",
+    "#f9fafb"
+   ],
+   [
+    "--gray-color",
+    "#f9fafb"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--font-color",
+    "#333"
+   ],
+   [
+    "--summit-light-blue-color",
+    "#4377ff"
+   ],
+   [
+    "--summit-blue-color",
+    "#3736ac"
+   ],
+   [
+    "--summit-dark-blue-color",
+    "#171749"
+   ],
+   [
+    "--max-page-width",
+    "1600px"
+   ],
+   [
+    "--max-blog-width",
+    "1300px"
+   ],
+   [
+    "--max-summit-width",
+    "1250px"
+   ],
+   [
+    "--gutter",
+    "25px"
+   ],
+   [
+    "--gutter-lg",
+    "50px"
+   ],
+   [
+    "--navbar-height",
+    "100px"
+   ],
+   [
+    "--navbar-height-mobile",
+    "65px"
+   ],
+   [
+    "--max-container-width",
+    "calc(1088px)"
+   ],
+   [
+    "--revamp_bg_primary",
+    "#3736ac"
+   ],
+   [
+    "--revamp_bg_secondary",
+    "#171749"
+   ],
+   [
+    "--revamp_bg_tritory",
+    "#4377ff"
+   ],
+   [
+    "--revamp_bg_forthy",
+    "#f9fafb"
+   ],
+   [
+    "--revamp_text_primary",
+    "#020202"
+   ],
+   [
+    "--revamp_text_primary_hover",
+    "#4377ff"
+   ],
+   [
+    "--revamp_text_secondary",
+    "#333"
+   ],
+   [
+    "--revamp_text_tritory",
+    "#fff"
+   ],
+   [
+    "--revamp_text_quaternary",
+    "#e9e9f2"
+   ],
+   [
+    "--revamp_border_primary",
+    "#66669b"
+   ],
+   [
+    "--revamp_border_secondary",
+    "#b2b2b2"
+   ],
+   [
+    "--ac-gradient-color",
+    "#00bfe5"
+   ],
+   [
+    "--radius",
+    "0.5rem"
+   ]
+  ],
+  "text": [
+   [
+    "#2f2f2f",
+    2103
+   ],
+   [
+    "#4d4d4d",
+    1990
+   ],
+   [
+    "#222222",
+    792
+   ],
+   [
+    "#db2777",
+    585
+   ],
+   [
+    "#0a0a0a",
+    582
+   ],
+   [
+    "#16a34a",
+    366
+   ],
+   [
+    "#2563eb",
+    327
+   ],
+   [
+    "#727272",
+    222
+   ],
+   [
+    "#777472",
+    212
+   ],
+   [
+    "#a0a0a0",
+    186
+   ],
+   [
+    "#0066ff",
+    125
+   ],
+   [
+    "#ffffff",
+    101
+   ],
+   [
+    "#000000",
+    57
+   ],
+   [
+    "#626262",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    273
+   ],
+   [
+    "#fafafa",
+    236
+   ],
+   [
+    "#cde1ff",
+    34
+   ],
+   [
+    "#0a0a3e",
+    11
+   ],
+   [
+    "#161616",
+    4
+   ],
+   [
+    "#0066ff",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#0066ff@0.12",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    12
+   ],
+   [
+    "1px #e6e6e6",
+    5
+   ],
+   [
+    "1px #e5e7eb",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, \"Geist Fallback\", ui-sans-serif",
+    4129
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\", monospace",
+    3591
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\", ui-sans-serif",
+    86
+   ]
+  ],
+  "sizes": [
+   [
+    "10px/400",
+    3285
+   ],
+   [
+    "16px/400",
+    2147
+   ],
+   [
+    "18px/500",
+    454
+   ],
+   [
+    "10px/700",
+    306
+   ],
+   [
+    "14px/400",
+    297
+   ],
+   [
+    "24px/600",
+    270
+   ],
+   [
+    "32px/600",
+    184
+   ],
+   [
+    "18px/600",
+    159
+   ],
+   [
+    "16px/500",
+    150
+   ],
+   [
+    "28px/600",
+    144
+   ],
+   [
+    "20px/500",
+    135
+   ],
+   [
+    "11px/400",
+    86
+   ],
+   [
+    "38px/600",
+    73
+   ],
+   [
+    "12px/500",
+    45
+   ],
+   [
+    "12px/400",
+    39
+   ],
+   [
+    "22px/600",
+    32
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    5
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgb(250, 250",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1220px",
+    22
+   ],
+   [
+    "710px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 114,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Foundation Model builders scale distributed trainingmultimodal data cu",
+    "size": "38px",
+    "weight": "600",
+    "lh": "42px",
+    "ls": "-1.463px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 232
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workloads",
+    "size": "11px",
+    "weight": "400",
+    "lh": "8px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 1260
+   },
+   {
+    "tag": "h2",
+    "text": "Anyscale powers the data-intensive workloads required to build and sca",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1310
+   },
+   {
+    "tag": "h3",
+    "text": "Multimodal data curation",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 1563
+   },
+   {
+    "tag": "h3",
+    "text": "Distributed model training",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 2318
+   },
+   {
+    "tag": "h3",
+    "text": "Batch embedding generation",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 3065
+   },
+   {
+    "tag": "h3",
+    "text": "Post-training",
+    "size": "20px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 3788
+   },
+   {
+    "tag": "h4",
+    "text": "Why Anyscale",
+    "size": "11px",
+    "weight": "400",
+    "lh": "8px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 5348
+   },
+   {
+    "tag": "h3",
+    "text": "Build, run and optimize data-intensive training and inference pipeline",
+    "size": "28px",
+    "weight": "600",
+    "lh": "33px",
+    "ls": "-0.875px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 5398
+   },
+   {
+    "tag": "h3",
+    "text": "Scale data-intensive AI workloads",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 5603
+   },
+   {
+    "tag": "h3",
+    "text": "Fine-grained machine control",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 6438
+   },
+   {
+    "tag": "h3",
+    "text": "Seamless agent-first experience",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 6510
+   },
+   {
+    "tag": "h3",
+    "text": "Multi-cloud orchestration",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 6582
+   },
+   {
+    "tag": "h3",
+    "text": "Price-performance optimized Ray workloads",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 6654
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced observability",
+    "size": "16px",
+    "weight": "600",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0a0a0a",
+    "transform": "none",
+    "y": 6749
+   },
+   {
+    "tag": "h4",
+    "text": "Built on Open Source",
+    "size": "11px",
+    "weight": "400",
+    "lh": "8px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 6926
+   },
+   {
+    "tag": "h2",
+    "text": "Anyscale is Built on Ray by the Creators of Ray",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 6984
+   },
+   {
+    "tag": "h3",
+    "text": "500M+",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 7243
+   },
+   {
+    "tag": "h3",
+    "text": "41K+",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 7396
+   },
+   {
+    "tag": "h3",
+    "text": "1.2k+",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 7549
+   },
+   {
+    "tag": "h3",
+    "text": "Unify and govern every team’s AI workloads across clouds",
+    "size": "28px",
+    "weight": "600",
+    "lh": "33px",
+    "ls": "-0.875px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 8714
+   },
+   {
+    "tag": "h4",
+    "text": "Customers",
+    "size": "11px",
+    "weight": "400",
+    "lh": "8px",
+    "ls": "normal",
+    "family": "\"Geist Mono\", \"Geist Mono Fallback\"",
+    "color": "#222222",
+    "transform": "uppercase",
+    "y": 10125
+   },
+   {
+    "tag": "h2",
+    "text": "AI builders choose Anyscale",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#222222",
+    "transform": "none",
+    "y": 10175
+   },
+   {
+    "tag": "h2",
+    "text": "13x",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#cde1ff",
+    "transform": "none",
+    "y": 10868
+   },
+   {
+    "tag": "h2",
+    "text": "4x",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-1.2px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#0066ff",
+    "transform": "none",
+    "y": 11271
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 12911
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 13121
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#2f2e2d",
+    "transform": "none",
+    "y": 13418
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Powered by Ray, the world’s most widely adopted AI compute engine.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 550
+   },
+   {
+    "tag": "p",
+    "text": "Large-scale pipelines for curating and preparing multimodal data acros",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 1600
+   },
+   {
+    "tag": "p",
+    "text": "Orchestrate model training across GPU clusters with elastic scaling, l",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 2355
+   },
+   {
+    "tag": "p",
+    "text": "Process and generate embeddings at scale for downstream search, retrie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3102
+   },
+   {
+    "tag": "p",
+    "text": "Run LLM inference and training on post-training frameworks like SkyRL ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3825
+   },
+   {
+    "tag": "p",
+    "text": "Optimize distributed training, data curation, and batch inference pipe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5642
+   },
+   {
+    "tag": "p",
+    "text": "Scale existing AI libraries like PyTorch, vLLM, SGLang, and XGBoost wi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5746
+   },
+   {
+    "tag": "p",
+    "text": "Ray is the world’s most trusted AI compute engine for building, runnin",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.16px",
+    "family": "Geist, \"Geist Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 7116
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for Free",
+    "bg": "#0066ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 664
+   },
+   {
+    "text": "Learn More",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1704
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2483
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3206
+   },
+   {
+    "text": "Learn more",
+    "bg": "#161616",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "11px 18px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3929
+   },
+   {
+    "text": "13x Faster model loading",
+    "bg": "#0a0a3e",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "24px 24px",
+    "h": 206,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10844
+   }
+  ]
+ }
+}

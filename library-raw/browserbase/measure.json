@@ -1,0 +1,3288 @@
+{
+ "url": "https://www.browserbase.com",
+ "slug": "browserbase",
+ "measuredAt": "2026-12-21T10:19:44.842Z",
+ "desktop": {
+  "title": "Browserbase",
+  "lang": "en",
+  "pageHeight": 8615,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--bdrs-xxs",
+    ".125rem"
+   ],
+   [
+    "--bdrs-xs",
+    ".25rem"
+   ],
+   [
+    "--bdrs-sm",
+    ".375rem"
+   ],
+   [
+    "--bdrs-md",
+    ".5rem"
+   ],
+   [
+    "--bdrs-lg",
+    ".625rem"
+   ],
+   [
+    "--bdrs-xl",
+    ".75rem"
+   ],
+   [
+    "--bdrs-2xl",
+    "1rem"
+   ],
+   [
+    "--bdrs-3xl",
+    "1.25rem"
+   ],
+   [
+    "--bdrs-4xl",
+    "1.5rem"
+   ],
+   [
+    "--bdrs-full",
+    "62.4375rem"
+   ],
+   [
+    "--breakpoint-maw",
+    "100em"
+   ],
+   [
+    "--breakpoint-xxl",
+    "80em"
+   ],
+   [
+    "--breakpoint-xl",
+    "80em"
+   ],
+   [
+    "--breakpoint-l",
+    "60em"
+   ],
+   [
+    "--breakpoint-m",
+    "37.5em"
+   ],
+   [
+    "--breakpoint-s",
+    "30.0625em"
+   ],
+   [
+    "--breakpoint-min",
+    "20em"
+   ],
+   [
+    "--breakpoint-nav",
+    "62.5em"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-blue",
+    "#5956ff"
+   ],
+   [
+    "--color-orange",
+    "#ff5e19"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-grey-25",
+    "#fcfcfc"
+   ],
+   [
+    "--color-grey-50",
+    "#f8f8f8"
+   ],
+   [
+    "--color-grey-100",
+    "#f2f2f2"
+   ],
+   [
+    "--color-grey-200",
+    "#e5e5e5"
+   ],
+   [
+    "--color-grey-300",
+    "#d4d4d4"
+   ],
+   [
+    "--color-grey-400",
+    "#a9a9a9"
+   ],
+   [
+    "--color-grey-500",
+    "#7d7d7d"
+   ],
+   [
+    "--color-grey-600",
+    "#5f5f5f"
+   ],
+   [
+    "--color-grey-700",
+    "#444"
+   ],
+   [
+    "--color-grey-800",
+    "#2c2c2c"
+   ],
+   [
+    "--color-grey-900",
+    "#1a1a1a"
+   ],
+   [
+    "--color-grey-950",
+    "#0f0f0f"
+   ],
+   [
+    "--color-blue-50",
+    "#f6f6ff"
+   ],
+   [
+    "--color-blue-100",
+    "#e0e0ff"
+   ],
+   [
+    "--color-blue-200",
+    "#c1c1ff"
+   ],
+   [
+    "--color-blue-300",
+    "#a3a2ff"
+   ],
+   [
+    "--color-blue-400",
+    "#7d7cff"
+   ],
+   [
+    "--color-blue-500",
+    "#5956ff"
+   ],
+   [
+    "--color-blue-600",
+    "#382bea"
+   ],
+   [
+    "--color-blue-700",
+    "#2623c1"
+   ],
+   [
+    "--color-blue-800",
+    "#181499"
+   ],
+   [
+    "--color-blue-900",
+    "#050085"
+   ],
+   [
+    "--space-0-5",
+    ".125rem"
+   ],
+   [
+    "--space-1",
+    ".25rem"
+   ],
+   [
+    "--space-1-5",
+    ".375rem"
+   ],
+   [
+    "--space-2",
+    ".5rem"
+   ],
+   [
+    "--space-3",
+    ".75rem"
+   ],
+   [
+    "--space-4",
+    "1rem"
+   ],
+   [
+    "--space-5",
+    "1.25rem"
+   ],
+   [
+    "--space-6",
+    "1.5rem"
+   ],
+   [
+    "--space-8",
+    "2rem"
+   ],
+   [
+    "--space-9",
+    "2.25rem"
+   ],
+   [
+    "--space-10",
+    "2.5rem"
+   ],
+   [
+    "--space-12",
+    "3rem"
+   ],
+   [
+    "--space-14",
+    "3.5rem"
+   ],
+   [
+    "--space-16",
+    "4rem"
+   ],
+   [
+    "--space-20",
+    "5rem"
+   ],
+   [
+    "--space-24",
+    "6rem"
+   ],
+   [
+    "--space-32",
+    "8rem"
+   ],
+   [
+    "--space-40",
+    "10rem"
+   ],
+   [
+    "--space-48",
+    "12rem"
+   ],
+   [
+    "--space-56",
+    "14rem"
+   ],
+   [
+    "--space-width-2xs",
+    "15rem"
+   ],
+   [
+    "--space-width-xs",
+    "20rem"
+   ],
+   [
+    "--space-width-sm",
+    "30rem"
+   ],
+   [
+    "--space-width-md",
+    "35rem"
+   ],
+   [
+    "--space-width-lg",
+    "48rem"
+   ],
+   [
+    "--space-width-xl",
+    "64rem"
+   ],
+   [
+    "--space-width-2xl",
+    "80rem"
+   ],
+   [
+    "--space-width-3xl",
+    "90rem"
+   ],
+   [
+    "--space-width-4xl",
+    "100rem"
+   ],
+   [
+    "--space-width-5xl",
+    "110rem"
+   ],
+   [
+    "--space-width-6xl",
+    "120rem"
+   ],
+   [
+    "--size-display-xl",
+    "3.75rem"
+   ],
+   [
+    "--size-display-lg",
+    "3rem"
+   ],
+   [
+    "--size-display-md",
+    "2.25rem"
+   ],
+   [
+    "--size-display-sm",
+    "1.875rem"
+   ],
+   [
+    "--size-display-xs",
+    "1.5rem"
+   ],
+   [
+    "--size-text-xl",
+    "1.25rem"
+   ],
+   [
+    "--size-text-lg",
+    "1.125rem"
+   ],
+   [
+    "--size-text-md",
+    "1rem"
+   ],
+   [
+    "--size-text-sm",
+    ".875rem"
+   ],
+   [
+    "--size-text-xs",
+    ".75rem"
+   ],
+   [
+    "--size-text-2xs",
+    ".625rem"
+   ],
+   [
+    "--lts-tighter",
+    "-.05em"
+   ],
+   [
+    "--lts-tight",
+    "-.025em"
+   ],
+   [
+    "--lts-wide",
+    ".025em"
+   ],
+   [
+    "--lts-wider",
+    ".05em"
+   ],
+   [
+    "--fw-semibold",
+    "600"
+   ],
+   [
+    "--ff-primary",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-tertiary",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading-base",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading-display",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-subheading",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-text",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--color-primary-browserbase-red",
+    "#ff4500"
+   ],
+   [
+    "--color-primary-black",
+    "#000"
+   ],
+   [
+    "--color-primary-white",
+    "#fff"
+   ],
+   [
+    "--color-primary-gray",
+    "#c5d3e8"
+   ],
+   [
+    "--color-primary-director-blue",
+    "#00b0ff"
+   ],
+   [
+    "--color-primary-stagehand-green",
+    "#00c851"
+   ],
+   [
+    "--color-primary-yellow",
+    "#fffacd"
+   ],
+   [
+    "--color-primary-magenta",
+    "#f0f"
+   ],
+   [
+    "--color-primary-lime",
+    "#c4d600"
+   ],
+   [
+    "--color-primary-navy",
+    "#0000cd"
+   ],
+   [
+    "--color-primary-gold",
+    "#cb9915"
+   ],
+   [
+    "--color-extra-pale-magenta",
+    "#ffbaff"
+   ],
+   [
+    "--color-pale-red",
+    "#ffeae3"
+   ],
+   [
+    "--color-pale-green",
+    "#a4f9c6"
+   ],
+   [
+    "--color-pale-blue",
+    "#c4edff"
+   ],
+   [
+    "--color-pale-gray",
+    "#e2e9f3"
+   ],
+   [
+    "--color-pale-yellow",
+    "#fffde6"
+   ],
+   [
+    "--color-pale-pink",
+    "#ffdfe5"
+   ],
+   [
+    "--color-pale-magenta",
+    "#ff80ff"
+   ],
+   [
+    "--color-pale-lime",
+    "#e1eb80"
+   ],
+   [
+    "--color-pale-navy",
+    "#8080e6"
+   ],
+   [
+    "--color-snippet-pale-red",
+    "#fff8f6"
+   ],
+   [
+    "--color-selection-red",
+    "#ff2f00"
+   ],
+   [
+    "--color-cool-gray-100",
+    "#f8fafc"
+   ],
+   [
+    "--color-cool-gray-200",
+    "#f0f4f8"
+   ],
+   [
+    "--color-cool-gray-300",
+    "#e1e9f2"
+   ],
+   [
+    "--color-cool-gray-400",
+    "#d3deed"
+   ],
+   [
+    "--color-cool-gray-500",
+    "#c5d3e8"
+   ],
+   [
+    "--color-cool-gray-600",
+    "#98afd3"
+   ],
+   [
+    "--color-cool-gray-700",
+    "#7591c0"
+   ],
+   [
+    "--color-cool-gray-800",
+    "#5a78af"
+   ],
+   [
+    "--color-cool-gray-900",
+    "#46639f"
+   ],
+   [
+    "--color-warm-gray-25",
+    "#fcfcfa"
+   ],
+   [
+    "--color-warm-gray-50",
+    "#f8f7f4"
+   ],
+   [
+    "--color-warm-gray-75",
+    "#f4f3f0"
+   ],
+   [
+    "--color-warm-gray-100",
+    "#f1f0ec"
+   ],
+   [
+    "--color-warm-gray-200",
+    "#e5e4e2"
+   ],
+   [
+    "--color-warm-gray-300",
+    "#d0c9c3"
+   ],
+   [
+    "--color-warm-gray-400",
+    "#9b9895"
+   ],
+   [
+    "--color-warm-gray-500",
+    "#7f7c79"
+   ],
+   [
+    "--color-warm-gray-600",
+    "#686562"
+   ],
+   [
+    "--color-warm-gray-700",
+    "#54514f"
+   ],
+   [
+    "--color-warm-gray-800",
+    "#444240"
+   ],
+   [
+    "--color-warm-gray-900",
+    "#333132"
+   ],
+   [
+    "--bdw",
+    "2px"
+   ],
+   [
+    "--bd",
+    "2px solid #d3deed"
+   ],
+   [
+    "--bdrs",
+    ".25rem"
+   ],
+   [
+    "--grid",
+    "repeat(12, minmax(10px, 1fr))"
+   ],
+   [
+    "--grid-width",
+    "80em"
+   ],
+   [
+    "--grid-col-width",
+    "calc((80em - 11 * 1.5rem) / 12)"
+   ],
+   [
+    "--space-outer-effective",
+    "calc((100vw - 80em) / 2)"
+   ],
+   [
+    "--maw",
+    "80em"
+   ],
+   [
+    "--maw-w",
+    "80em"
+   ],
+   [
+    "--maw-n",
+    "60em"
+   ],
+   [
+    "--maw-xn",
+    "37.5em"
+   ],
+   [
+    "--space-fluid-xs",
+    "clamp(.25rem, .0294118rem + 1.10294vw, 1rem)"
+   ],
+   [
+    "--space-fluid-sm",
+    "clamp(.5rem, .205882rem + 1.47059vw, 1.5rem)"
+   ],
+   [
+    "--space-fluid-md",
+    "clamp(1rem, .705882rem + 1.47059vw, 2rem)"
+   ],
+   [
+    "--space-fluid-lg",
+    "clamp(1.5rem, 1.20588rem + 1.47059vw, 2.5rem)"
+   ],
+   [
+    "--space-fluid-xl",
+    "clamp(2rem, 1.41176rem + 2.94118vw, 4rem)"
+   ],
+   [
+    "--space-fluid-2xl",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-fluid-3xl",
+    "clamp(6rem, 4.23529rem + 8.82353vw, 12rem)"
+   ],
+   [
+    "--space-gutter",
+    "1.5rem"
+   ],
+   [
+    "--space-gutter-s",
+    "calc(1.5rem / 2)"
+   ],
+   [
+    "--space-gutter-v",
+    "1.5rem"
+   ],
+   [
+    "--wrapper-popout",
+    "1rem"
+   ],
+   [
+    "--region-space-fallback",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-outer",
+    "clamp(1.5rem, 6vw, 3rem)"
+   ],
+   [
+    "--space-outer-v",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-inner",
+    "1rem"
+   ],
+   [
+    "--space-inner-v",
+    "2rem"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-dark",
+    "#000"
+   ],
+   [
+    "--color-brand",
+    "#ff4500"
+   ],
+   [
+    "--color-bg",
+    "#fff"
+   ],
+   [
+    "--color-text",
+    "#000"
+   ],
+   [
+    "--color-text-soft",
+    "#686562"
+   ],
+   [
+    "--color-secondary-body",
+    "#686562"
+   ],
+   [
+    "--color-secondary-title",
+    "#7591c0"
+   ],
+   [
+    "--color-bd",
+    "#d3deed"
+   ],
+   [
+    "--color-divider",
+    "#e5e4e2"
+   ],
+   [
+    "--color-visual-grid",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-white-background",
+    "#fff"
+   ],
+   [
+    "--color-button-white-background-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-white-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-black-background",
+    "#000"
+   ],
+   [
+    "--color-button-black-background-hover",
+    "#333132"
+   ],
+   [
+    "--color-button-black-foreground",
+    "#fff"
+   ],
+   [
+    "--color-button-gray-background",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-gray-background-hover",
+    "#d3deed"
+   ],
+   [
+    "--color-button-gray-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-primary-background",
+    "#000"
+   ],
+   [
+    "--color-button-primary-background-hover",
+    "#333132"
+   ],
+   [
+    "--color-button-primary-foreground",
+    "#fff"
+   ],
+   [
+    "--color-button-primary-foreground-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-secondary-background",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-secondary-background-hover",
+    "#d3deed"
+   ],
+   [
+    "--color-button-secondary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-secondary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-button-tertiary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-tertiary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-button-quaternary-background",
+    "#e1e9f2"
+   ],
+   [
+    "--color-button-quaternary-background-hover",
+    "#f0f4f8"
+   ],
+   [
+    "--color-button-quaternary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-quaternary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-text-link",
+    "#000"
+   ],
+   [
+    "--color-text-link-hover",
+    "#ff4500"
+   ],
+   [
+    "--color-text-link-soft",
+    "#686562"
+   ],
+   [
+    "--color-text-link-soft-hover",
+    "#000"
+   ],
+   [
+    "--color-bg-btn-control-inactive",
+    "#fff"
+   ],
+   [
+    "--color-text-btn-control-inactive",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-border-hover",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-color",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-color-disabled",
+    "#686562"
+   ],
+   [
+    "--color-button-ghost-current-background",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-current-color",
+    "#fff"
+   ],
+   [
+    "--color-card-background",
+    "#fff"
+   ],
+   [
+    "--color-card-foreground",
+    "#000"
+   ],
+   [
+    "--color-code-snippet-background",
+    "#fff8f6"
+   ],
+   [
+    "--color-code-snippet-foreground",
+    "#000"
+   ],
+   [
+    "--color-code-snippet-border",
+    "#ff4500"
+   ],
+   [
+    "--color-code-snippet-divider",
+    "#ffeae3"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2337
+   ],
+   [
+    "#686562",
+    876
+   ],
+   [
+    "#ffffff",
+    127
+   ],
+   [
+    "#9b9895",
+    47
+   ],
+   [
+    "#ff4500",
+    36
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1546
+   ],
+   [
+    "#c5d3e8",
+    88
+   ],
+   [
+    "#ff4500",
+    72
+   ],
+   [
+    "#f8fafc",
+    64
+   ],
+   [
+    "#f8f7f4",
+    9
+   ],
+   [
+    "#f0f4f8",
+    4
+   ],
+   [
+    "#c4edff",
+    3
+   ],
+   [
+    "#ffc0cb",
+    3
+   ],
+   [
+    "#e2e9f3",
+    3
+   ],
+   [
+    "#fffde6",
+    3
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#e1e9f2",
+    1
+   ],
+   [
+    "#5a78af",
+    1
+   ],
+   [
+    "#00b0ff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #5a78af",
+    13
+   ],
+   [
+    "1px null",
+    11
+   ],
+   [
+    "1px #c5d3e8",
+    5
+   ],
+   [
+    "2px #d3deed",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "plain, \"plain Fallback\", system-ui",
+    2509
+   ],
+   [
+    "gtStandardMono, \"gtStandardMono Fallback\", ui-monospace",
+    560
+   ],
+   [
+    "gtPlanar, \"gtPlanar Fallback\", system-ui",
+    354
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1211
+   ],
+   [
+    "16px/500",
+    986
+   ],
+   [
+    "14px/500",
+    340
+   ],
+   [
+    "20px/500",
+    312
+   ],
+   [
+    "36px/500",
+    249
+   ],
+   [
+    "14px/400",
+    120
+   ],
+   [
+    "13.9152px/400",
+    100
+   ],
+   [
+    "45px/500",
+    41
+   ],
+   [
+    "36px/400",
+    24
+   ],
+   [
+    "19.8788px/500",
+    21
+   ],
+   [
+    "101.764px/500",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "99px",
+    5
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "11.9273px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 3.97576px 7.95152px 0px",
+    4
+   ],
+   [
+    "rgb(197, 211, 232) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "46px/60px",
+   "80px/80px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "80px/0px",
+   "80px/80px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 52,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Give your agents access to the whole web.",
+    "size": "45px",
+    "weight": "500",
+    "lh": "51.75px",
+    "ls": "-0.9px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 132
+   },
+   {
+    "tag": "h2",
+    "text": "See what agents can do on the web.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1122
+   },
+   {
+    "tag": "h3",
+    "text": "Search API",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1302
+   },
+   {
+    "tag": "h3",
+    "text": "Fetch API",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1961
+   },
+   {
+    "tag": "h3",
+    "text": "Browser-as-a-Service",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2619
+   },
+   {
+    "tag": "h2",
+    "text": "Use the whole web like it’s an API.Usethewholeweblikeit’sanAPI.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "41.4px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3250
+   },
+   {
+    "tag": "h3",
+    "text": "Your BRIDGE between AI and the DIGITAL WORLD",
+    "size": "14px",
+    "weight": "500",
+    "lh": "16.8px",
+    "ls": "0.42px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3447
+   },
+   {
+    "tag": "h2",
+    "text": "Anything you can do in a browser, your agent can too.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3805
+   },
+   {
+    "tag": "h3",
+    "text": "Build agents that never sleep",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4244
+   },
+   {
+    "tag": "h3",
+    "text": "Access the 85% APIs can’t reach",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4244
+   },
+   {
+    "tag": "h3",
+    "text": "Catch broken flows before your users do",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4244
+   },
+   {
+    "tag": "h3",
+    "text": "Research at a scale no human could",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4244
+   },
+   {
+    "tag": "h3",
+    "text": "Unblock agents that get stuck",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4710
+   },
+   {
+    "tag": "h3",
+    "text": "Let agents fill in the blanks",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4710
+   },
+   {
+    "tag": "h3",
+    "text": "Watch the whole web at once",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4710
+   },
+   {
+    "tag": "h3",
+    "text": "Move data at agent speed",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4710
+   },
+   {
+    "tag": "h2",
+    "text": "Build agents that use the web as humans do.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4995
+   },
+   {
+    "tag": "h2",
+    "text": "Zero setup. Real results.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5779
+   },
+   {
+    "tag": "h3",
+    "text": "Create a browser session",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6402
+   },
+   {
+    "tag": "h3",
+    "text": "Choose your model",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6402
+   },
+   {
+    "tag": "h3",
+    "text": "Execute your first task",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6402
+   },
+   {
+    "tag": "h2",
+    "text": "100% of the web at production scale.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6623
+   },
+   {
+    "tag": "h3",
+    "text": "Don’t use the web. Scale it.Don’tusetheweb.Scaleit.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7096
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted by",
+    "size": "36px",
+    "weight": "500",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7836
+   },
+   {
+    "tag": "h3",
+    "text": "Primitives",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 8140
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 8140
+   },
+   {
+    "tag": "h3",
+    "text": "Developers",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 8140
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 8140
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Browserbase makes the web as reliable and programmable as APIs",
+    "size": "20px",
+    "weight": "500",
+    "lh": "23.2px",
+    "ls": "0.4px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 274
+   },
+   {
+    "tag": "p",
+    "text": "From login to task completion, Browserbase powers agents that reliably",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1176
+   },
+   {
+    "tag": "p",
+    "text": "Web search, built for agents. Let your Agent quickly find relevant web",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1337
+   },
+   {
+    "tag": "p",
+    "text": "Quickly fetch web context for your agent by converting any URL into HT",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1996
+   },
+   {
+    "tag": "p",
+    "text": "Give your agent a real browser to use the web like a human. Navigating",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2655
+   },
+   {
+    "tag": "p",
+    "text": "Now your agents can use it seamlessly to deliver new possibilities.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.56px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 3362
+   },
+   {
+    "tag": "p",
+    "text": "Send your agent to search, organize, and act on data while you do lite",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 4279
+   },
+   {
+    "tag": "p",
+    "text": "Your agent logs in, navigates, and pulls data from any website, login ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 4279
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4
+   },
+   {
+    "text": "Get API key",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 356
+   },
+   {
+    "text": "Setup for agents",
+    "bg": "#e1e9f2",
+    "color": "#000000",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 39,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 358
+   },
+   {
+    "text": "Try for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6786
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#c5d3e8",
+    "color": "#000000",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6786
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Browserbase",
+  "lang": "en",
+  "pageHeight": 11299,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--bdrs-xxs",
+    ".125rem"
+   ],
+   [
+    "--bdrs-xs",
+    ".25rem"
+   ],
+   [
+    "--bdrs-sm",
+    ".375rem"
+   ],
+   [
+    "--bdrs-md",
+    ".5rem"
+   ],
+   [
+    "--bdrs-lg",
+    ".625rem"
+   ],
+   [
+    "--bdrs-xl",
+    ".75rem"
+   ],
+   [
+    "--bdrs-2xl",
+    "1rem"
+   ],
+   [
+    "--bdrs-3xl",
+    "1.25rem"
+   ],
+   [
+    "--bdrs-4xl",
+    "1.5rem"
+   ],
+   [
+    "--bdrs-full",
+    "62.4375rem"
+   ],
+   [
+    "--breakpoint-maw",
+    "100em"
+   ],
+   [
+    "--breakpoint-xxl",
+    "80em"
+   ],
+   [
+    "--breakpoint-xl",
+    "80em"
+   ],
+   [
+    "--breakpoint-l",
+    "60em"
+   ],
+   [
+    "--breakpoint-m",
+    "37.5em"
+   ],
+   [
+    "--breakpoint-s",
+    "30.0625em"
+   ],
+   [
+    "--breakpoint-min",
+    "20em"
+   ],
+   [
+    "--breakpoint-nav",
+    "62.5em"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-blue",
+    "#5956ff"
+   ],
+   [
+    "--color-orange",
+    "#ff5e19"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-grey-25",
+    "#fcfcfc"
+   ],
+   [
+    "--color-grey-50",
+    "#f8f8f8"
+   ],
+   [
+    "--color-grey-100",
+    "#f2f2f2"
+   ],
+   [
+    "--color-grey-200",
+    "#e5e5e5"
+   ],
+   [
+    "--color-grey-300",
+    "#d4d4d4"
+   ],
+   [
+    "--color-grey-400",
+    "#a9a9a9"
+   ],
+   [
+    "--color-grey-500",
+    "#7d7d7d"
+   ],
+   [
+    "--color-grey-600",
+    "#5f5f5f"
+   ],
+   [
+    "--color-grey-700",
+    "#444"
+   ],
+   [
+    "--color-grey-800",
+    "#2c2c2c"
+   ],
+   [
+    "--color-grey-900",
+    "#1a1a1a"
+   ],
+   [
+    "--color-grey-950",
+    "#0f0f0f"
+   ],
+   [
+    "--color-blue-50",
+    "#f6f6ff"
+   ],
+   [
+    "--color-blue-100",
+    "#e0e0ff"
+   ],
+   [
+    "--color-blue-200",
+    "#c1c1ff"
+   ],
+   [
+    "--color-blue-300",
+    "#a3a2ff"
+   ],
+   [
+    "--color-blue-400",
+    "#7d7cff"
+   ],
+   [
+    "--color-blue-500",
+    "#5956ff"
+   ],
+   [
+    "--color-blue-600",
+    "#382bea"
+   ],
+   [
+    "--color-blue-700",
+    "#2623c1"
+   ],
+   [
+    "--color-blue-800",
+    "#181499"
+   ],
+   [
+    "--color-blue-900",
+    "#050085"
+   ],
+   [
+    "--space-0-5",
+    ".125rem"
+   ],
+   [
+    "--space-1",
+    ".25rem"
+   ],
+   [
+    "--space-1-5",
+    ".375rem"
+   ],
+   [
+    "--space-2",
+    ".5rem"
+   ],
+   [
+    "--space-3",
+    ".75rem"
+   ],
+   [
+    "--space-4",
+    "1rem"
+   ],
+   [
+    "--space-5",
+    "1.25rem"
+   ],
+   [
+    "--space-6",
+    "1.5rem"
+   ],
+   [
+    "--space-8",
+    "2rem"
+   ],
+   [
+    "--space-9",
+    "2.25rem"
+   ],
+   [
+    "--space-10",
+    "2.5rem"
+   ],
+   [
+    "--space-12",
+    "3rem"
+   ],
+   [
+    "--space-14",
+    "3.5rem"
+   ],
+   [
+    "--space-16",
+    "4rem"
+   ],
+   [
+    "--space-20",
+    "5rem"
+   ],
+   [
+    "--space-24",
+    "6rem"
+   ],
+   [
+    "--space-32",
+    "8rem"
+   ],
+   [
+    "--space-40",
+    "10rem"
+   ],
+   [
+    "--space-48",
+    "12rem"
+   ],
+   [
+    "--space-56",
+    "14rem"
+   ],
+   [
+    "--space-width-2xs",
+    "15rem"
+   ],
+   [
+    "--space-width-xs",
+    "20rem"
+   ],
+   [
+    "--space-width-sm",
+    "30rem"
+   ],
+   [
+    "--space-width-md",
+    "35rem"
+   ],
+   [
+    "--space-width-lg",
+    "48rem"
+   ],
+   [
+    "--space-width-xl",
+    "64rem"
+   ],
+   [
+    "--space-width-2xl",
+    "80rem"
+   ],
+   [
+    "--space-width-3xl",
+    "90rem"
+   ],
+   [
+    "--space-width-4xl",
+    "100rem"
+   ],
+   [
+    "--space-width-5xl",
+    "110rem"
+   ],
+   [
+    "--space-width-6xl",
+    "120rem"
+   ],
+   [
+    "--size-display-xl",
+    "3.75rem"
+   ],
+   [
+    "--size-display-lg",
+    "3rem"
+   ],
+   [
+    "--size-display-md",
+    "2.25rem"
+   ],
+   [
+    "--size-display-sm",
+    "1.875rem"
+   ],
+   [
+    "--size-display-xs",
+    "1.5rem"
+   ],
+   [
+    "--size-text-xl",
+    "1.25rem"
+   ],
+   [
+    "--size-text-lg",
+    "1.125rem"
+   ],
+   [
+    "--size-text-md",
+    "1rem"
+   ],
+   [
+    "--size-text-sm",
+    ".875rem"
+   ],
+   [
+    "--size-text-xs",
+    ".75rem"
+   ],
+   [
+    "--size-text-2xs",
+    ".625rem"
+   ],
+   [
+    "--lts-tighter",
+    "-.05em"
+   ],
+   [
+    "--lts-tight",
+    "-.025em"
+   ],
+   [
+    "--lts-wide",
+    ".025em"
+   ],
+   [
+    "--lts-wider",
+    ".05em"
+   ],
+   [
+    "--fw-semibold",
+    "600"
+   ],
+   [
+    "--ff-primary",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-tertiary",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading-base",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading-display",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-heading",
+    "\"gtPlanar\", \"gtPlanar Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-subheading",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--ff-text",
+    "\"plain\", \"plain Fallback\", system-ui, Arial, sans-serif"
+   ],
+   [
+    "--color-primary-browserbase-red",
+    "#ff4500"
+   ],
+   [
+    "--color-primary-black",
+    "#000"
+   ],
+   [
+    "--color-primary-white",
+    "#fff"
+   ],
+   [
+    "--color-primary-gray",
+    "#c5d3e8"
+   ],
+   [
+    "--color-primary-director-blue",
+    "#00b0ff"
+   ],
+   [
+    "--color-primary-stagehand-green",
+    "#00c851"
+   ],
+   [
+    "--color-primary-yellow",
+    "#fffacd"
+   ],
+   [
+    "--color-primary-magenta",
+    "#f0f"
+   ],
+   [
+    "--color-primary-lime",
+    "#c4d600"
+   ],
+   [
+    "--color-primary-navy",
+    "#0000cd"
+   ],
+   [
+    "--color-primary-gold",
+    "#cb9915"
+   ],
+   [
+    "--color-extra-pale-magenta",
+    "#ffbaff"
+   ],
+   [
+    "--color-pale-red",
+    "#ffeae3"
+   ],
+   [
+    "--color-pale-green",
+    "#a4f9c6"
+   ],
+   [
+    "--color-pale-blue",
+    "#c4edff"
+   ],
+   [
+    "--color-pale-gray",
+    "#e2e9f3"
+   ],
+   [
+    "--color-pale-yellow",
+    "#fffde6"
+   ],
+   [
+    "--color-pale-pink",
+    "#ffdfe5"
+   ],
+   [
+    "--color-pale-magenta",
+    "#ff80ff"
+   ],
+   [
+    "--color-pale-lime",
+    "#e1eb80"
+   ],
+   [
+    "--color-pale-navy",
+    "#8080e6"
+   ],
+   [
+    "--color-snippet-pale-red",
+    "#fff8f6"
+   ],
+   [
+    "--color-selection-red",
+    "#ff2f00"
+   ],
+   [
+    "--color-cool-gray-100",
+    "#f8fafc"
+   ],
+   [
+    "--color-cool-gray-200",
+    "#f0f4f8"
+   ],
+   [
+    "--color-cool-gray-300",
+    "#e1e9f2"
+   ],
+   [
+    "--color-cool-gray-400",
+    "#d3deed"
+   ],
+   [
+    "--color-cool-gray-500",
+    "#c5d3e8"
+   ],
+   [
+    "--color-cool-gray-600",
+    "#98afd3"
+   ],
+   [
+    "--color-cool-gray-700",
+    "#7591c0"
+   ],
+   [
+    "--color-cool-gray-800",
+    "#5a78af"
+   ],
+   [
+    "--color-cool-gray-900",
+    "#46639f"
+   ],
+   [
+    "--color-warm-gray-25",
+    "#fcfcfa"
+   ],
+   [
+    "--color-warm-gray-50",
+    "#f8f7f4"
+   ],
+   [
+    "--color-warm-gray-75",
+    "#f4f3f0"
+   ],
+   [
+    "--color-warm-gray-100",
+    "#f1f0ec"
+   ],
+   [
+    "--color-warm-gray-200",
+    "#e5e4e2"
+   ],
+   [
+    "--color-warm-gray-300",
+    "#d0c9c3"
+   ],
+   [
+    "--color-warm-gray-400",
+    "#9b9895"
+   ],
+   [
+    "--color-warm-gray-500",
+    "#7f7c79"
+   ],
+   [
+    "--color-warm-gray-600",
+    "#686562"
+   ],
+   [
+    "--color-warm-gray-700",
+    "#54514f"
+   ],
+   [
+    "--color-warm-gray-800",
+    "#444240"
+   ],
+   [
+    "--color-warm-gray-900",
+    "#333132"
+   ],
+   [
+    "--bdw",
+    "2px"
+   ],
+   [
+    "--bd",
+    "2px solid #d3deed"
+   ],
+   [
+    "--bdrs",
+    ".25rem"
+   ],
+   [
+    "--grid",
+    "repeat(4, minmax(10px, 1fr))"
+   ],
+   [
+    "--grid-width",
+    "calc(100vw - 2 * clamp(1.5rem, 6vw, 3rem))"
+   ],
+   [
+    "--grid-col-width",
+    "calc((calc(100vw - 2 * clamp(1.5rem, 6vw, 3rem)) - 3 * 1rem) / 4)"
+   ],
+   [
+    "--space-outer-effective",
+    "clamp(1.5rem, 6vw, 3rem)"
+   ],
+   [
+    "--maw",
+    "80em"
+   ],
+   [
+    "--maw-w",
+    "80em"
+   ],
+   [
+    "--maw-n",
+    "60em"
+   ],
+   [
+    "--maw-xn",
+    "37.5em"
+   ],
+   [
+    "--space-fluid-xs",
+    "clamp(.25rem, .0294118rem + 1.10294vw, 1rem)"
+   ],
+   [
+    "--space-fluid-sm",
+    "clamp(.5rem, .205882rem + 1.47059vw, 1.5rem)"
+   ],
+   [
+    "--space-fluid-md",
+    "clamp(1rem, .705882rem + 1.47059vw, 2rem)"
+   ],
+   [
+    "--space-fluid-lg",
+    "clamp(1.5rem, 1.20588rem + 1.47059vw, 2.5rem)"
+   ],
+   [
+    "--space-fluid-xl",
+    "clamp(2rem, 1.41176rem + 2.94118vw, 4rem)"
+   ],
+   [
+    "--space-fluid-2xl",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-fluid-3xl",
+    "clamp(6rem, 4.23529rem + 8.82353vw, 12rem)"
+   ],
+   [
+    "--space-gutter",
+    "1rem"
+   ],
+   [
+    "--space-gutter-s",
+    "calc(1rem / 2)"
+   ],
+   [
+    "--space-gutter-v",
+    "1rem"
+   ],
+   [
+    "--wrapper-popout",
+    "1rem"
+   ],
+   [
+    "--region-space-fallback",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-outer",
+    "clamp(1.5rem, 6vw, 3rem)"
+   ],
+   [
+    "--space-outer-v",
+    "clamp(2.5rem, 1.76471rem + 3.67647vw, 5rem)"
+   ],
+   [
+    "--space-inner",
+    "1rem"
+   ],
+   [
+    "--space-inner-v",
+    "2rem"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-dark",
+    "#000"
+   ],
+   [
+    "--color-brand",
+    "#ff4500"
+   ],
+   [
+    "--color-bg",
+    "#fff"
+   ],
+   [
+    "--color-text",
+    "#000"
+   ],
+   [
+    "--color-text-soft",
+    "#686562"
+   ],
+   [
+    "--color-secondary-body",
+    "#686562"
+   ],
+   [
+    "--color-secondary-title",
+    "#7591c0"
+   ],
+   [
+    "--color-bd",
+    "#d3deed"
+   ],
+   [
+    "--color-divider",
+    "#e5e4e2"
+   ],
+   [
+    "--color-visual-grid",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-white-background",
+    "#fff"
+   ],
+   [
+    "--color-button-white-background-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-white-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-black-background",
+    "#000"
+   ],
+   [
+    "--color-button-black-background-hover",
+    "#333132"
+   ],
+   [
+    "--color-button-black-foreground",
+    "#fff"
+   ],
+   [
+    "--color-button-gray-background",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-gray-background-hover",
+    "#d3deed"
+   ],
+   [
+    "--color-button-gray-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-primary-background",
+    "#000"
+   ],
+   [
+    "--color-button-primary-background-hover",
+    "#333132"
+   ],
+   [
+    "--color-button-primary-foreground",
+    "#fff"
+   ],
+   [
+    "--color-button-primary-foreground-hover",
+    "#fff"
+   ],
+   [
+    "--color-button-secondary-background",
+    "#c5d3e8"
+   ],
+   [
+    "--color-button-secondary-background-hover",
+    "#d3deed"
+   ],
+   [
+    "--color-button-secondary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-secondary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-button-tertiary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-tertiary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-button-quaternary-background",
+    "#e1e9f2"
+   ],
+   [
+    "--color-button-quaternary-background-hover",
+    "#f0f4f8"
+   ],
+   [
+    "--color-button-quaternary-foreground",
+    "#000"
+   ],
+   [
+    "--color-button-quaternary-foreground-hover",
+    "#000"
+   ],
+   [
+    "--color-text-link",
+    "#000"
+   ],
+   [
+    "--color-text-link-hover",
+    "#ff4500"
+   ],
+   [
+    "--color-text-link-soft",
+    "#686562"
+   ],
+   [
+    "--color-text-link-soft-hover",
+    "#000"
+   ],
+   [
+    "--color-bg-btn-control-inactive",
+    "#fff"
+   ],
+   [
+    "--color-text-btn-control-inactive",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-border-hover",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-color",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-color-disabled",
+    "#686562"
+   ],
+   [
+    "--color-button-ghost-current-background",
+    "#000"
+   ],
+   [
+    "--color-button-ghost-current-color",
+    "#fff"
+   ],
+   [
+    "--color-card-background",
+    "#fff"
+   ],
+   [
+    "--color-card-foreground",
+    "#000"
+   ],
+   [
+    "--color-code-snippet-background",
+    "#fff8f6"
+   ],
+   [
+    "--color-code-snippet-foreground",
+    "#000"
+   ],
+   [
+    "--color-code-snippet-border",
+    "#ff4500"
+   ],
+   [
+    "--color-code-snippet-divider",
+    "#ffeae3"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2398
+   ],
+   [
+    "#686562",
+    876
+   ],
+   [
+    "#ffffff",
+    219
+   ],
+   [
+    "#8250df",
+    96
+   ],
+   [
+    "#ff4500",
+    77
+   ],
+   [
+    "#5a78af",
+    53
+   ],
+   [
+    "#46639f",
+    35
+   ],
+   [
+    "#cf222e",
+    5
+   ],
+   [
+    "#0550ae",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1298
+   ],
+   [
+    "#f8fafc",
+    98
+   ],
+   [
+    "#ff4500",
+    90
+   ],
+   [
+    "#c5d3e8",
+    38
+   ],
+   [
+    "#fff8f6",
+    16
+   ],
+   [
+    "#f8f7f4",
+    9
+   ],
+   [
+    "#c4edff",
+    7
+   ],
+   [
+    "#f0f4f8",
+    7
+   ],
+   [
+    "#5a78af",
+    6
+   ],
+   [
+    "#ffc0cb",
+    6
+   ],
+   [
+    "#e2e9f3",
+    6
+   ],
+   [
+    "#fffde6",
+    6
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#e1e9f2",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #5a78af",
+    22
+   ],
+   [
+    "1px #c5d3e8",
+    7
+   ],
+   [
+    "1px #d3deed",
+    6
+   ],
+   [
+    "1px #ff4500",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "plain, \"plain Fallback\", system-ui",
+    2484
+   ],
+   [
+    "gtStandardMono, \"gtStandardMono Fallback\", ui-monospace",
+    883
+   ],
+   [
+    "gtPlanar, \"gtPlanar Fallback\", system-ui",
+    394
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1211
+   ],
+   [
+    "16px/500",
+    904
+   ],
+   [
+    "14px/500",
+    613
+   ],
+   [
+    "21px/500",
+    290
+   ],
+   [
+    "10.2857px/400",
+    282
+   ],
+   [
+    "12px/400",
+    174
+   ],
+   [
+    "14px/400",
+    129
+   ],
+   [
+    "18px/500",
+    61
+   ],
+   [
+    "20px/500",
+    41
+   ],
+   [
+    "21px/400",
+    24
+   ],
+   [
+    "26.8323px/500",
+    19
+   ],
+   [
+    "6.85714px/400",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "99px",
+    4
+   ],
+   [
+    "8.57143px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 8px 0px",
+    10
+   ],
+   [
+    "rgb(197, 211, 232) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "46px/60px",
+   "42.5736px/42.5736px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "42.5736px/42.5736px",
+   "42.5736px/42.5736px",
+   "42.5736px/42.5736px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Give your agents access to the whole web.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.42px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 96
+   },
+   {
+    "tag": "h2",
+    "text": "See what agents can do on the web.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 821
+   },
+   {
+    "tag": "h3",
+    "text": "Search API",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1152
+   },
+   {
+    "tag": "h3",
+    "text": "Fetch API",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1492
+   },
+   {
+    "tag": "h3",
+    "text": "Browser-as-a-Service",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1831
+   },
+   {
+    "tag": "h2",
+    "text": "Use the whole web like it’s an API.Usethewholeweblikeit’sanAPI.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2147
+   },
+   {
+    "tag": "h3",
+    "text": "Your BRIDGE between AI and the DIGITAL WORLD",
+    "size": "14px",
+    "weight": "500",
+    "lh": "16.8px",
+    "ls": "0.42px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2351
+   },
+   {
+    "tag": "h2",
+    "text": "Anything you can do in a browser, your agent can too.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2747
+   },
+   {
+    "tag": "h3",
+    "text": "Build agents that never sleep",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3184
+   },
+   {
+    "tag": "h3",
+    "text": "Access the 85% APIs can’t reach",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3651
+   },
+   {
+    "tag": "h3",
+    "text": "Catch broken flows before your users do",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4117
+   },
+   {
+    "tag": "h3",
+    "text": "Research at a scale no human could",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4602
+   },
+   {
+    "tag": "h3",
+    "text": "Unblock agents that get stuck",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5069
+   },
+   {
+    "tag": "h3",
+    "text": "Let agents fill in the blanks",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5535
+   },
+   {
+    "tag": "h3",
+    "text": "Watch the whole web at once",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6001
+   },
+   {
+    "tag": "h3",
+    "text": "Move data at agent speed",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6467
+   },
+   {
+    "tag": "h2",
+    "text": "Build agents that use the web as humans do.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6678
+   },
+   {
+    "tag": "h2",
+    "text": "Zero setup. Real results.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7498
+   },
+   {
+    "tag": "h3",
+    "text": "Create a browser session",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7977
+   },
+   {
+    "tag": "h3",
+    "text": "Choose your model",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8468
+   },
+   {
+    "tag": "h3",
+    "text": "Execute your first task",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.24px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8958
+   },
+   {
+    "tag": "h2",
+    "text": "100% of the web at production scale.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9129
+   },
+   {
+    "tag": "h3",
+    "text": "Don’t use the web. Scale it.Don’tusetheweb.Scaleit.",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9431
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted by",
+    "size": "21px",
+    "weight": "500",
+    "lh": "22.05px",
+    "ls": "-0.21px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9883
+   },
+   {
+    "tag": "h3",
+    "text": "Primitives",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10381
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10381
+   },
+   {
+    "tag": "h3",
+    "text": "Developers",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10668
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10668
+   },
+   {
+    "tag": "h3",
+    "text": "Community",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.84px",
+    "family": "gtStandardMono, \"gtStandardMono Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10895
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Browserbase makes the web as reliable and programmable as APIs",
+    "size": "16px",
+    "weight": "500",
+    "lh": "18.56px",
+    "ls": "0.32px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 167
+   },
+   {
+    "tag": "p",
+    "text": "From login to task completion, Browserbase powers agents that reliably",
+    "size": "16px",
+    "weight": "500",
+    "lh": "19.2px",
+    "ls": "0.32px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 881
+   },
+   {
+    "tag": "p",
+    "text": "Web search, built for agents. Let your Agent quickly find relevant web",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1187
+   },
+   {
+    "tag": "p",
+    "text": "Quickly fetch web context for your agent by converting any URL into HT",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1527
+   },
+   {
+    "tag": "p",
+    "text": "Give your agent a real browser to use the web like a human. Navigating",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1867
+   },
+   {
+    "tag": "p",
+    "text": "Now your agents can use it seamlessly to deliver new possibilities.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.56px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 2281
+   },
+   {
+    "tag": "p",
+    "text": "Send your agent to search, organize, and act on data while you do lite",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 3220
+   },
+   {
+    "tag": "p",
+    "text": "Your agent logs in, navigates, and pulls data from any website, login ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "0.16px",
+    "family": "plain, \"plain Fallback\"",
+    "color": "#686562",
+    "transform": "none",
+    "y": 3686
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get API key",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 225
+   },
+   {
+    "text": "Setup for agents",
+    "bg": "#e1e9f2",
+    "color": "#000000",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 39,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 277
+   },
+   {
+    "text": "Research",
+    "bg": "#5a78af",
+    "color": "#ffffff",
+    "border": "1px #5a78af",
+    "radius": "0px",
+    "pad": "1px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6756
+   },
+   {
+    "text": "Extract",
+    "bg": "#ffffff",
+    "color": "#5a78af",
+    "border": "1px #d3deed",
+    "radius": "0px",
+    "pad": "1px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6756
+   },
+   {
+    "text": "Fill & submit",
+    "bg": "#ffffff",
+    "color": "#5a78af",
+    "border": "1px #d3deed",
+    "radius": "0px",
+    "pad": "1px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6800
+   },
+   {
+    "text": "Testing",
+    "bg": "#ffffff",
+    "color": "#5a78af",
+    "border": "1px #d3deed",
+    "radius": "0px",
+    "pad": "1px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6800
+   },
+   {
+    "text": "Browser agent",
+    "bg": "#ffffff",
+    "color": "#5a78af",
+    "border": "1px #d3deed",
+    "radius": "0px",
+    "pad": "1px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6844
+   },
+   {
+    "text": "Try for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9282
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#c5d3e8",
+    "color": "#000000",
+    "border": null,
+    "radius": "99px",
+    "pad": "14px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9282
+   }
+  ]
+ }
+}

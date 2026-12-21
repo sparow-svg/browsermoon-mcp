@@ -1,0 +1,2695 @@
+{
+ "url": "https://www.krea.ai",
+ "slug": "krea",
+ "measuredAt": "2026-12-21T10:08:43.705Z",
+ "desktop": {
+  "title": "Krea | Free AI video and image studio for Pros",
+  "lang": "en",
+  "pageHeight": 900,
+  "bodyBg": "#101010",
+  "tokenVars": [
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--background",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--card",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--card-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--popover",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--popover-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--primary",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(0% 0 0)"
+   ],
+   [
+    "--secondary",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--secondary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--muted",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--muted-foreground",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--accent",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--accent-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--destructive",
+    "oklch(70.4% .191 22.216)"
+   ],
+   [
+    "--warning",
+    "oklch(82.8% .189 84.429)"
+   ],
+   [
+    "--success",
+    "oklch(79.2% .209 151.711)"
+   ],
+   [
+    "--info",
+    "oklch(75% .14 250)"
+   ],
+   [
+    "--border",
+    "oklch(100% 0 0/.1)"
+   ],
+   [
+    "--input",
+    "oklch(100% 0 0/.15)"
+   ],
+   [
+    "--ring",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--chart-1",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--chart-2",
+    "oklch(69.6% .17 162.48)"
+   ],
+   [
+    "--chart-3",
+    "oklch(76.9% .188 70.08)"
+   ],
+   [
+    "--chart-4",
+    "oklch(62.7% .265 303.9)"
+   ],
+   [
+    "--chart-5",
+    "oklch(64.5% .246 16.439)"
+   ],
+   [
+    "--sidebar",
+    "oklch(0% 0 0)"
+   ],
+   [
+    "--sidebar-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-primary",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--sidebar-primary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-accent",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--sidebar-accent-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-border",
+    "oklch(100% 0 0/.1)"
+   ],
+   [
+    "--sidebar-ring",
+    "oklch(43.9% 0 0)"
+   ],
+   [
+    "--genius-divider",
+    "oklch(31.3167% 0 0)"
+   ],
+   [
+    "--overlay-chip",
+    "oklch(100% 0 0/.4)"
+   ],
+   [
+    "--overlay-chip-foreground",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--overlay-highlight",
+    "color-mix(in oklab,#fff/**/4.5%,transparent)"
+   ],
+   [
+    "--tooltip",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--tooltip-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--tooltip-skeleton",
+    "color-mix(in oklab,oklch(98.5% 0 0)10%,oklch(26.9% 0 0))"
+   ],
+   [
+    "--scan-beam",
+    "oklch(100% 0 0/.35)"
+   ],
+   [
+    "--scan-line",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--shadow-elevation-color",
+    "0deg 0% 0%"
+   ],
+   [
+    "--shiki-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--shiki-token-comment",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "#ff7b72"
+   ],
+   [
+    "--shiki-token-constant",
+    "#79c0ff"
+   ],
+   [
+    "--shiki-token-string",
+    "#a5d6ff"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "#7ee787"
+   ],
+   [
+    "--shiki-token-function",
+    "#d2a8ff"
+   ],
+   [
+    "--shiki-token-parameter",
+    "#ffa657"
+   ],
+   [
+    "--shiki-token-link",
+    "#a5d6ff"
+   ],
+   [
+    "--shiki-token-inserted",
+    "#7ee787"
+   ],
+   [
+    "--shiki-token-deleted",
+    "#ffa198"
+   ],
+   [
+    "--shiki-token-changed",
+    "#ffa657"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1070
+   ],
+   [
+    "#a3a3a3",
+    855
+   ],
+   [
+    "#000000",
+    518
+   ],
+   [
+    "#f7ffff",
+    517
+   ],
+   [
+    "#a1a1a1",
+    287
+   ],
+   [
+    "#fff6f5",
+    236
+   ],
+   [
+    "#fffddf",
+    201
+   ],
+   [
+    "#fffbeb",
+    194
+   ],
+   [
+    "#fff6de",
+    181
+   ],
+   [
+    "#fafafa",
+    154
+   ],
+   [
+    "#ffffff@0.70",
+    118
+   ],
+   [
+    "#fafdff",
+    112
+   ],
+   [
+    "#fff1e7",
+    109
+   ],
+   [
+    "#edffff",
+    108
+   ]
+  ],
+  "bg": [
+   [
+    "#262626",
+    17746
+   ],
+   [
+    "#101010",
+    10808
+   ],
+   [
+    "#000000",
+    3142
+   ],
+   [
+    "#0a0a0a",
+    1686
+   ],
+   [
+    "#000000@0.60",
+    1000
+   ],
+   [
+    "#171717",
+    458
+   ],
+   [
+    "#2d1616",
+    161
+   ],
+   [
+    "#62422f",
+    161
+   ],
+   [
+    "#4b3e25",
+    161
+   ],
+   [
+    "#2c1e13",
+    161
+   ],
+   [
+    "#39150f",
+    161
+   ],
+   [
+    "#476d90",
+    152
+   ],
+   [
+    "#3c6981",
+    152
+   ],
+   [
+    "#547537",
+    152
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    14
+   ],
+   [
+    "1px #ffffff@0.15",
+    1
+   ],
+   [
+    "1px #ffffff@0.25",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Suisse Intl\", ui-sans-serif, system-ui",
+    5152
+   ],
+   [
+    "\"Helvetica Neue\", Helvetica, Arial",
+    93
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    3040
+   ],
+   [
+    "16px/400",
+    565
+   ],
+   [
+    "14px/450",
+    389
+   ],
+   [
+    "24px/500",
+    306
+   ],
+   [
+    "12px/400",
+    215
+   ],
+   [
+    "16px/450",
+    138
+   ],
+   [
+    "24px/450",
+    105
+   ],
+   [
+    "11px/450",
+    82
+   ],
+   [
+    "14px/500",
+    79
+   ],
+   [
+    "30px/450",
+    75
+   ],
+   [
+    "48px/400",
+    58
+   ],
+   [
+    "12px/500",
+    56
+   ],
+   [
+    "30px/400",
+    30
+   ],
+   [
+    "18px/500",
+    26
+   ],
+   [
+    "48px/450",
+    21
+   ],
+   [
+    "16px/500",
+    16
+   ],
+   [
+    "9px/500",
+    15
+   ],
+   [
+    "10px/600",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    208
+   ],
+   [
+    "3.35544e+07px",
+    61
+   ],
+   [
+    "10px",
+    24
+   ],
+   [
+    "22.5%",
+    5
+   ],
+   [
+    "23%",
+    3
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.85) 0px ",
+    50
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(1 0 0 / 0.1) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.1) 0",
+    1
+   ],
+   [
+    "rgba(150, 190, 255, 0.7) 0px 0px 0px 0.5px inset, rgba(37, 99, 255, 0.7) 0px 0px 6px 1px inset, rgba(37, 99, 255, 0.3) 0px 0px 8px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0p",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.8) 0px 2",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.556 0 0 / 0.5) 0px 0px 0px 3px, rgba(0, 0, 0, 0) 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1792px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "48px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f5ffff@0.10"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Krea",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 26
+   },
+   {
+    "tag": "h3",
+    "text": "Krea Agent",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1197
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Seedance 2.6",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2049
+   },
+   {
+    "tag": "h2",
+    "text": "Get Krea into ChatGPT",
+    "size": "48px",
+    "weight": "450",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2842
+   },
+   {
+    "tag": "h2",
+    "text": "Create with Krea Agent",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3186
+   },
+   {
+    "tag": "h3",
+    "text": "Explainer Video",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#edffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "One Park, Four Seasons",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Skincare Texture Film",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Indoors to Outdoors",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Keyboard Packaging",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Watercolor Moon Landing",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fafdff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Werewolf Romance",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Bistro Moment",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Blueprint to Film",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h3",
+    "text": "Chrome Noir",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "h2",
+    "text": "Try video models",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3654
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.5",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff6f5",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h3",
+    "text": "MiniMax H3",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff6de",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h3",
+    "text": "Gemini Omni Flash",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffddf",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffbeb",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 3.0",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff1e7",
+    "transform": "none",
+    "y": 3928
+   },
+   {
+    "tag": "h2",
+    "text": "Explore image models",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4142
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Large",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e9ffc6",
+    "transform": "none",
+    "y": 4368
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Medium",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff77e",
+    "transform": "none",
+    "y": 4368
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Turbo",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffaec",
+    "transform": "none",
+    "y": 4368
+   },
+   {
+    "tag": "h3",
+    "text": "ChatGPT 2",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4368
+   },
+   {
+    "tag": "h3",
+    "text": "Nano Banana Pro",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4368
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4635
+   },
+   {
+    "tag": "h3",
+    "text": "Create",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11590
+   },
+   {
+    "tag": "h3",
+    "text": "Video Models",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 12034
+   },
+   {
+    "tag": "h3",
+    "text": "Edit",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11590
+   },
+   {
+    "tag": "h3",
+    "text": "Image Models",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 12068
+   },
+   {
+    "tag": "h3",
+    "text": "Enhance",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11590
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11932
+   },
+   {
+    "tag": "h3",
+    "text": "Krea",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11590
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 11864
+   },
+   {
+    "tag": "h3",
+    "text": "Ask AI about Krea",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 12394
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Turn an idea into images and videos. Agent plans, creates, and refines",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "p",
+    "text": "Get the world’s best image, video, and upscaling models in ChatGPT in ",
+    "size": "16px",
+    "weight": "450",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#a1a1a1",
+    "transform": "none",
+    "y": 2914
+   },
+   {
+    "tag": "p",
+    "text": "Turn a topic into a narrated explainer for your faceless channel, with",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#edffff",
+    "transform": "none",
+    "y": 3486
+   },
+   {
+    "tag": "p",
+    "text": "The same cinematic composition reimagined from spring through winter",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3486
+   },
+   {
+    "tag": "p",
+    "text": "Show texture and packaging in beauty ads for your next skincare launch",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3486
+   },
+   {
+    "tag": "p",
+    "text": "Take your product demo outdoors and get a fresh version from the foota",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3486
+   },
+   {
+    "tag": "p",
+    "text": "Turn history, science, or big ideas into watercolor explainers for you",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fafdff",
+    "transform": "none",
+    "y": 3486
+   },
+   {
+    "tag": "p",
+    "text": "Start a painterly anime werewolf romance series, with fated-mate tensi",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 3486
+   }
+  ],
+  "btns": [
+   {
+    "text": "Home",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "10px",
+    "pad": "8px 10px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 80
+   },
+   {
+    "text": "Claim offer Claim",
+    "bg": "#c5b5e3",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 48,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 8
+   },
+   {
+    "text": "Claim offer",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 48px",
+    "h": 48,
+    "size": "16px",
+    "weight": "450",
+    "shadow": null,
+    "y": 601
+   },
+   {
+    "text": "Previous slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2049
+   },
+   {
+    "text": "Next slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 2049
+   },
+   {
+    "text": "Explore models",
+    "bg": "#ffffff@0.04",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 48px",
+    "h": 48,
+    "size": "16px",
+    "weight": "450",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0",
+    "y": 2626
+   },
+   {
+    "text": "Previous slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 3186
+   },
+   {
+    "text": "Next slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 3186
+   },
+   {
+    "text": "Previous slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 3654
+   },
+   {
+    "text": "Next slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 3654
+   },
+   {
+    "text": "Previous slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 4142
+   },
+   {
+    "text": "Next slide",
+    "bg": "#262626",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 4142
+   },
+   {
+    "text": "See more",
+    "bg": "#006eff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 11385
+   },
+   {
+    "text": "Download on the App Store",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.25",
+    "radius": "10px",
+    "pad": "6px 14px",
+    "h": 38,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12542
+   },
+   {
+    "text": "Close",
+    "bg": "#0f0f0f@0.40",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.556 0 0 / ",
+    "y": 121
+   },
+   {
+    "text": "Claim offer",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 703
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(16, 16, 16)",
+ "mobile": {
+  "title": "Krea | Free AI video and image studio for Pros",
+  "lang": "en",
+  "pageHeight": 844,
+  "bodyBg": "#101010",
+  "tokenVars": [
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--background",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--card",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--card-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--popover",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--popover-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--primary",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(0% 0 0)"
+   ],
+   [
+    "--secondary",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--secondary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--muted",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--muted-foreground",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--accent",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--accent-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--destructive",
+    "oklch(70.4% .191 22.216)"
+   ],
+   [
+    "--warning",
+    "oklch(82.8% .189 84.429)"
+   ],
+   [
+    "--success",
+    "oklch(79.2% .209 151.711)"
+   ],
+   [
+    "--info",
+    "oklch(75% .14 250)"
+   ],
+   [
+    "--border",
+    "oklch(100% 0 0/.1)"
+   ],
+   [
+    "--input",
+    "oklch(100% 0 0/.15)"
+   ],
+   [
+    "--ring",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--chart-1",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--chart-2",
+    "oklch(69.6% .17 162.48)"
+   ],
+   [
+    "--chart-3",
+    "oklch(76.9% .188 70.08)"
+   ],
+   [
+    "--chart-4",
+    "oklch(62.7% .265 303.9)"
+   ],
+   [
+    "--chart-5",
+    "oklch(64.5% .246 16.439)"
+   ],
+   [
+    "--sidebar",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--sidebar-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-primary",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--sidebar-primary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-accent",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--sidebar-accent-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--sidebar-border",
+    "oklch(100% 0 0/.1)"
+   ],
+   [
+    "--sidebar-ring",
+    "oklch(43.9% 0 0)"
+   ],
+   [
+    "--genius-divider",
+    "oklch(31.3167% 0 0)"
+   ],
+   [
+    "--overlay-chip",
+    "oklch(100% 0 0/.4)"
+   ],
+   [
+    "--overlay-chip-foreground",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--overlay-highlight",
+    "color-mix(in oklab,#fff/**/4.5%,transparent)"
+   ],
+   [
+    "--tooltip",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--tooltip-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--tooltip-skeleton",
+    "color-mix(in oklab,oklch(98.5% 0 0)10%,oklch(26.9% 0 0))"
+   ],
+   [
+    "--scan-beam",
+    "oklch(100% 0 0/.35)"
+   ],
+   [
+    "--scan-line",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--shadow-elevation-color",
+    "0deg 0% 0%"
+   ],
+   [
+    "--shiki-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--shiki-token-comment",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "#ff7b72"
+   ],
+   [
+    "--shiki-token-constant",
+    "#79c0ff"
+   ],
+   [
+    "--shiki-token-string",
+    "#a5d6ff"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "#7ee787"
+   ],
+   [
+    "--shiki-token-function",
+    "#d2a8ff"
+   ],
+   [
+    "--shiki-token-parameter",
+    "#ffa657"
+   ],
+   [
+    "--shiki-token-link",
+    "#a5d6ff"
+   ],
+   [
+    "--shiki-token-inserted",
+    "#7ee787"
+   ],
+   [
+    "--shiki-token-deleted",
+    "#ffa198"
+   ],
+   [
+    "--shiki-token-changed",
+    "#ffa657"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1225
+   ],
+   [
+    "#000000",
+    682
+   ],
+   [
+    "#f7ffff",
+    517
+   ],
+   [
+    "#fff6f5",
+    236
+   ],
+   [
+    "#fffddf",
+    201
+   ],
+   [
+    "#fffbeb",
+    194
+   ],
+   [
+    "#fff6de",
+    181
+   ],
+   [
+    "#ffffff@0.70",
+    118
+   ],
+   [
+    "#fafdff",
+    112
+   ],
+   [
+    "#fff1e7",
+    109
+   ],
+   [
+    "#edffff",
+    108
+   ],
+   [
+    "#fffaec",
+    98
+   ],
+   [
+    "#fff77e",
+    95
+   ],
+   [
+    "#e9ffc6",
+    89
+   ]
+  ],
+  "bg": [
+   [
+    "#262626",
+    36552
+   ],
+   [
+    "#101010",
+    11162
+   ],
+   [
+    "#000000@0.50",
+    7095
+   ],
+   [
+    "#000000",
+    3341
+   ],
+   [
+    "#0a0a0a",
+    2000
+   ],
+   [
+    "#171717",
+    1000
+   ],
+   [
+    "#000000@0.60",
+    1000
+   ],
+   [
+    "#ffffff",
+    698
+   ],
+   [
+    "#2d1616",
+    331
+   ],
+   [
+    "#62422f",
+    331
+   ],
+   [
+    "#4b3e25",
+    331
+   ],
+   [
+    "#2c1e13",
+    331
+   ],
+   [
+    "#39150f",
+    331
+   ],
+   [
+    "#000600",
+    288
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    14
+   ],
+   [
+    "1px #ffffff@0.15",
+    1
+   ],
+   [
+    "1px #ffffff@0.25",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Suisse Intl\", ui-sans-serif, system-ui",
+    4259
+   ],
+   [
+    "\"Helvetica Neue\", Helvetica, Arial",
+    60
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2066
+   ],
+   [
+    "14px/450",
+    717
+   ],
+   [
+    "16px/400",
+    587
+   ],
+   [
+    "24px/500",
+    296
+   ],
+   [
+    "24px/450",
+    88
+   ],
+   [
+    "11px/450",
+    82
+   ],
+   [
+    "14px/500",
+    79
+   ],
+   [
+    "20px/450",
+    75
+   ],
+   [
+    "48px/400",
+    58
+   ],
+   [
+    "12px/500",
+    56
+   ],
+   [
+    "16px/450",
+    53
+   ],
+   [
+    "12px/400",
+    49
+   ],
+   [
+    "18px/400",
+    30
+   ],
+   [
+    "18px/500",
+    26
+   ],
+   [
+    "18px/450",
+    17
+   ],
+   [
+    "16px/500",
+    16
+   ],
+   [
+    "9px/500",
+    15
+   ],
+   [
+    "15px/600",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    203
+   ],
+   [
+    "3.35544e+07px",
+    88
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "9999px",
+    5
+   ],
+   [
+    "22.5%",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "23%",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.85) 0px ",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 0px 0px 0.5px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.6) 0px 12px 32px -8px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.32) 0px 0.5px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.08) 0px -0.5px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.22) 0px 0.5px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0p",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.14) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.25) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1792px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "24px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f5ffff@0.10"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Introducing Seedance 2.6",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1432
+   },
+   {
+    "tag": "h2",
+    "text": "Create with Krea Agent",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2082
+   },
+   {
+    "tag": "h3",
+    "text": "Explainer Video",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#edffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "One Park, Four Seasons",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2250
+   },
+   {
+    "tag": "h3",
+    "text": "Skincare Texture Film",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2250
+   },
+   {
+    "tag": "h3",
+    "text": "Indoors to Outdoors",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "Keyboard Packaging",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2250
+   },
+   {
+    "tag": "h3",
+    "text": "Watercolor Moon Landing",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fafdff",
+    "transform": "none",
+    "y": 2250
+   },
+   {
+    "tag": "h3",
+    "text": "Werewolf Romance",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "Bistro Moment",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "Blueprint to Film",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "Chrome Noir",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h2",
+    "text": "Try video models",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2550
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.5",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff6f5",
+    "transform": "none",
+    "y": 2756
+   },
+   {
+    "tag": "h3",
+    "text": "MiniMax H3",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff6de",
+    "transform": "none",
+    "y": 2756
+   },
+   {
+    "tag": "h3",
+    "text": "Gemini Omni Flash",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffddf",
+    "transform": "none",
+    "y": 2756
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffbeb",
+    "transform": "none",
+    "y": 2756
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 3.0",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff1e7",
+    "transform": "none",
+    "y": 2756
+   },
+   {
+    "tag": "h2",
+    "text": "Explore image models",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3038
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Large",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e9ffc6",
+    "transform": "none",
+    "y": 3224
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Medium",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fff77e",
+    "transform": "none",
+    "y": 3224
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2 Turbo",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fffaec",
+    "transform": "none",
+    "y": 3224
+   },
+   {
+    "tag": "h3",
+    "text": "ChatGPT 2",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3224
+   },
+   {
+    "tag": "h3",
+    "text": "Nano Banana Pro",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3224
+   },
+   {
+    "tag": "h3",
+    "text": "Krea 2",
+    "size": "24px",
+    "weight": "450",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3531
+   },
+   {
+    "tag": "h3",
+    "text": "Ask AI about Krea",
+    "size": "14px",
+    "weight": "450",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#e5e5e5",
+    "transform": "none",
+    "y": 8379
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Turn a topic into a narrated explainer for your faceless channel, with",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#edffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "The same cinematic composition reimagined from spring through winter",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Show texture and packaging in beauty ads for your next skincare launch",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Take your product demo outdoors and get a fresh version from the foota",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Turn history, science, or big ideas into watercolor explainers for you",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#fafdff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Start a painterly anime werewolf romance series, with fated-mate tensi",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Create warm food and lifestyle footage for restaurant promos or your n",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#f7ffff",
+    "transform": "none",
+    "y": 2314
+   },
+   {
+    "tag": "p",
+    "text": "Turn a blueprint into an architecture film to help clients picture the",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Suisse Intl\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2314
+   }
+  ],
+  "btns": [
+   {
+    "text": "Claim offer Claim",
+    "bg": "#c5b5e3",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 64,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Toggle Sidebar",
+    "bg": "#0f0f0f@0.40",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Claim offer",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 48px",
+    "h": 48,
+    "size": "16px",
+    "weight": "450",
+    "shadow": null,
+    "y": 468
+   },
+   {
+    "text": "Try Seedance 2.6 Flash",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Try Seedance 2.6",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Nano Banana 3",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Try Bots",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "View announcement",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Motion Editor",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "View announcement",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Video Swap",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "View announcement",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Video 2.0",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Open Ad Studio",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Announcement",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Try Krea 3",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 40px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Nano Banana 2.1",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Get the plugin",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Read more",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try Ideogram 4.5",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Read more",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Open Agent",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Read more",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Try GPT Image 2.5",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Open Agent",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   },
+   {
+    "text": "Read more",
+    "bg": "#0f0f0f@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "Open Seedance Studio",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Try Seedance 2.5",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Try MiniMax H3",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1212
+   },
+   {
+    "text": "Try Krea 2",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 40,
+    "size": "14px",
+    "weight": "450",
+    "shadow": null,
+    "y": 1184
+   }
+  ]
+ }
+}

@@ -1,0 +1,2274 @@
+{
+ "url": "https://zed.dev",
+ "slug": "zed",
+ "measuredAt": "2026-12-21T10:10:48.401Z",
+ "desktop": {
+  "title": "Zed — Your last next editor",
+  "lang": "en",
+  "pageHeight": 6032,
+  "bodyBg": "#d2cdc8@0.20",
+  "tokenVars": [
+   [
+    "--motif-subtle-1",
+    "#ff5500a6"
+   ],
+   [
+    "--motif-subtle-2",
+    "#ffd50059"
+   ],
+   [
+    "--motif-accent-1",
+    "#1e69f6"
+   ],
+   [
+    "--motif-accent-2",
+    "#93ccdc"
+   ],
+   [
+    "--dithering-back",
+    "#0751cf80"
+   ],
+   [
+    "--dithering-front",
+    "#0751cf"
+   ]
+  ],
+  "text": [
+   [
+    "#242529",
+    3861
+   ],
+   [
+    "#393b43",
+    2614
+   ],
+   [
+    "#000000",
+    1081
+   ],
+   [
+    "#58585a",
+    708
+   ],
+   [
+    "#c4bdc3",
+    336
+   ],
+   [
+    "#7c7e86",
+    311
+   ],
+   [
+    "#3882b7",
+    258
+   ],
+   [
+    "#5c606d",
+    120
+   ],
+   [
+    "#a449ab",
+    91
+   ],
+   [
+    "#d3604f",
+    84
+   ],
+   [
+    "#5b79e3",
+    81
+   ],
+   [
+    "#7e8086",
+    74
+   ],
+   [
+    "#b4b4bb",
+    48
+   ],
+   [
+    "#e5e1e2",
+    37
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff@0.60",
+    107
+   ],
+   [
+    "#0d0e11",
+    105
+   ],
+   [
+    "#f5f3f3",
+    76
+   ],
+   [
+    "#fafafa",
+    70
+   ],
+   [
+    "#f7f7f4",
+    44
+   ],
+   [
+    "#f0ece6",
+    35
+   ],
+   [
+    "#dcdcdd",
+    28
+   ],
+   [
+    "#e7e8e5",
+    26
+   ],
+   [
+    "#ebebec",
+    13
+   ],
+   [
+    "#ffffff@0.10",
+    9
+   ],
+   [
+    "#ecedea",
+    7
+   ],
+   [
+    "#f2f2ef",
+    7
+   ],
+   [
+    "#fcfcf9",
+    6
+   ],
+   [
+    "#ffffff",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e1e2",
+    246
+   ],
+   [
+    "1px #d2cbcf",
+    84
+   ],
+   [
+    "1px null",
+    69
+   ],
+   [
+    "1px #c9c9ca",
+    15
+   ],
+   [
+    "1px #dfe1dc",
+    15
+   ],
+   [
+    "1px #d1cacf@0.70",
+    12
+   ],
+   [
+    "1px #d2cbcf@0.60",
+    8
+   ],
+   [
+    "1px #d2cace@0.80",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "\"IBM Plex Sans\", ui-sans-serif, system-ui",
+    4305
+   ],
+   [
+    "writer, \"writer Fallback\"",
+    3346
+   ],
+   [
+    "zedMono, \"zedMono Fallback\", ui-monospace",
+    1313
+   ],
+   [
+    "plexSerif, \"plexSerif Fallback\"",
+    767
+   ],
+   [
+    "zedMono, \"zedMono Fallback\"",
+    185
+   ]
+  ],
+  "sizes": [
+   [
+    "11px/400",
+    4244
+   ],
+   [
+    "12px/400",
+    2460
+   ],
+   [
+    "14px/400",
+    870
+   ],
+   [
+    "13px/400",
+    670
+   ],
+   [
+    "15px/400",
+    602
+   ],
+   [
+    "16px/400",
+    554
+   ],
+   [
+    "25.6px/390",
+    231
+   ],
+   [
+    "10px/400",
+    130
+   ],
+   [
+    "16.8px/400",
+    53
+   ],
+   [
+    "15.2px/400",
+    45
+   ],
+   [
+    "44.8px/340",
+    36
+   ],
+   [
+    "24px/400",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    260
+   ],
+   [
+    "4px",
+    99
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(111, 123, 144, 0.1) 0px -2px 0px 0px inset",
+    20
+   ],
+   [
+    "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(236, 237, 234) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0",
+    16
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    5
+   ],
+   [
+    "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.569998 0.0012498",
+    2
+   ],
+   [
+    "rgba(23, 87, 207, 0.12) 0px -2px 0px 0px inset",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    10
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 57,
+   "pos": "sticky",
+   "bg": "#f5f3f3",
+   "blur": "none",
+   "border": "1px #e5e1e2"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Tools for building software together",
+    "size": "44.8px",
+    "weight": "340",
+    "lh": "53.76px",
+    "ls": "-0.896px",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by world-class developers & industry leading teams",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 840
+   },
+   {
+    "tag": "h2",
+    "text": "A code forge built for agents",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1127
+   },
+   {
+    "tag": "h3",
+    "text": "Share Agents Instead of Diffs",
+    "size": "16.8px",
+    "weight": "400",
+    "lh": "18.48px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1325
+   },
+   {
+    "tag": "h2",
+    "text": "Built with ultimate care",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1910
+   },
+   {
+    "tag": "h3",
+    "text": "Language Server Protocol",
+    "size": "16.8px",
+    "weight": "400",
+    "lh": "18.48px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2120
+   },
+   {
+    "tag": "h2",
+    "text": "Zed builds tools developers love",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2748
+   },
+   {
+    "tag": "h3",
+    "text": "Agent Client Protocol",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "h3",
+    "text": "GPUI",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "h3",
+    "text": "Tree-sitter",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "h2",
+    "text": "Growing extensions ecosystem",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3272
+   },
+   {
+    "tag": "h2",
+    "text": "The latest from Zed Industries",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4041
+   },
+   {
+    "tag": "h3",
+    "text": "This Month in GPUI: November 2026",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4469
+   },
+   {
+    "tag": "h3",
+    "text": "GPUI Has Its Own Repository",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4469
+   },
+   {
+    "tag": "h3",
+    "text": "Replace PRs with Delta – Now in Public Beta",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4469
+   },
+   {
+    "tag": "h3",
+    "text": "Pull Requests: The Good Parts",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4837
+   },
+   {
+    "tag": "h3",
+    "text": "The Diff: November 2026",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4837
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Agent Blame: Find the conversation behind the change",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4837
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with Zed and Delta",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5202
+   },
+   {
+    "tag": "h3",
+    "text": "Zed Industries © 2026",
+    "size": "15.2px",
+    "weight": "400",
+    "lh": "16.72px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#e5e1e2",
+    "transform": "none",
+    "y": 5424
+   },
+   {
+    "tag": "h3",
+    "text": "Zed",
+    "size": "15.2px",
+    "weight": "400",
+    "lh": "16.72px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5424
+   },
+   {
+    "tag": "h3",
+    "text": "Delta",
+    "size": "15.2px",
+    "weight": "400",
+    "lh": "16.72px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5424
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "15.2px",
+    "weight": "400",
+    "lh": "16.72px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5424
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "15.2px",
+    "weight": "400",
+    "lh": "16.72px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5424
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ship code with confidence again. Give your team the context behind you",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1167
+   },
+   {
+    "tag": "p",
+    "text": "Invite teammates into the same thread to review, comment, and work alo",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.375px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1355
+   },
+   {
+    "tag": "p",
+    "text": "Build and review agent work with your team in the native desktop app.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1725
+   },
+   {
+    "tag": "p",
+    "text": "A replicated database that keeps code and conversations together in a ",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1725
+   },
+   {
+    "tag": "p",
+    "text": "Zed is a minimal code editor crafted for speed and collaboration with ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1950
+   },
+   {
+    "tag": "p",
+    "text": "Use your language’s server for code completion, diagnostics, and navig",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.375px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2150
+   },
+   {
+    "tag": "p",
+    "text": "Moves the cursor to the first item at or past target. Returns whether ",
+    "size": "11px",
+    "weight": "400",
+    "lh": "17.875px",
+    "ls": "normal",
+    "family": "\"IBM Plex Sans\", ui-sans-serif",
+    "color": "#242529",
+    "transform": "none",
+    "y": 2266
+   },
+   {
+    "tag": "p",
+    "text": "We build and maintain open technologies that the wider developer ecosy",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2792
+   }
+  ],
+  "btns": [
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Extensions",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Docs",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "P",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign upS",
+    "bg": "#ffffff@0.50",
+    "color": "#000000",
+    "border": "1px #c3bdc3@0.50",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    "y": 12
+   },
+   {
+    "text": "zed",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 242
+   },
+   {
+    "text": "main",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 242
+   },
+   {
+    "text": "main",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 242
+   },
+   {
+    "text": "Stage All",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 259
+   },
+   {
+    "text": "zed.dev/",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 12,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 560
+   },
+   {
+    "text": "more-coffee",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 12,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 560
+   },
+   {
+    "text": "Fetch",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 12,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 560
+   },
+   {
+    "text": "Commit Tracked",
+    "bg": "#ebebec",
+    "color": "#7e8086",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 622
+   },
+   {
+    "text": "15",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "Rust",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "DownloadZ",
+    "bg": "#2680ff@0.08",
+    "color": "#1c398e",
+    "border": "1px #2c80ff@0.25",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(23, 87, 207, 0.12) 0px -2px 0px 0px inset",
+    "y": 693
+   },
+   {
+    "text": "Merge",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 242
+   },
+   {
+    "text": "Share",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 242
+   },
+   {
+    "text": "delta/main",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 12,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "High",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 12,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "Fable 5",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 12,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 658
+   },
+   {
+    "text": "DownloadD",
+    "bg": "#d94026@0.08",
+    "color": "#62291f",
+    "border": "1px #d7442c@0.25",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(190, 59, 39, 0.12) 0px -2px 0px 0px inset",
+    "y": 693
+   },
+   {
+    "text": "Learn about Delta",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d2cace@0.80",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    "y": 1140
+   },
+   {
+    "text": "Download DeltaD",
+    "bg": "#ffffff@0.50",
+    "color": "#000000",
+    "border": "1px #c3bdc3@0.50",
+    "radius": "4px",
+    "pad": "0px 6px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    "y": 1140
+   },
+   {
+    "text": "Merge",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Share",
+    "bg": "#dfe2dd",
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "View Releases",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d2cace@0.80",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    "y": 1924
+   },
+   {
+    "text": "Download ZedZ",
+    "bg": "#ffffff@0.50",
+    "color": "#000000",
+    "border": "1px #c3bdc3@0.50",
+    "radius": "4px",
+    "pad": "0px 6px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    "y": 1924
+   },
+   {
+    "text": "Create Extension",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d2cace@0.80",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    "y": 3310
+   }
+  ]
+ },
+ "darkBodyBg": "oklab(0.846996 0.00691324 0.00748357 / 0.2)",
+ "mobile": {
+  "title": "Zed — Your last next editor",
+  "lang": "en",
+  "pageHeight": 9411,
+  "bodyBg": "#d2cdc8@0.20",
+  "tokenVars": [
+   [
+    "--motif-subtle-1",
+    "#ff5500a6"
+   ],
+   [
+    "--motif-subtle-2",
+    "#ffd50059"
+   ],
+   [
+    "--motif-accent-1",
+    "#1e69f6"
+   ],
+   [
+    "--motif-accent-2",
+    "#93ccdc"
+   ],
+   [
+    "--dithering-back",
+    "#0751cf80"
+   ],
+   [
+    "--dithering-front",
+    "#0751cf"
+   ]
+  ],
+  "text": [
+   [
+    "#242529",
+    5878
+   ],
+   [
+    "#393b43",
+    3018
+   ],
+   [
+    "#000000",
+    1175
+   ],
+   [
+    "#58585a",
+    1162
+   ],
+   [
+    "#d3604f",
+    398
+   ],
+   [
+    "#3882b7",
+    366
+   ],
+   [
+    "#7c7e86",
+    355
+   ],
+   [
+    "#c4bdc3",
+    336
+   ],
+   [
+    "#a449ab",
+    275
+   ],
+   [
+    "#7e8086",
+    255
+   ],
+   [
+    "#5b79e3",
+    177
+   ],
+   [
+    "#5c606d",
+    120
+   ],
+   [
+    "#ad6e25",
+    77
+   ],
+   [
+    "#649f57",
+    63
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff@0.60",
+    496
+   ],
+   [
+    "#fafafa",
+    127
+   ],
+   [
+    "#0d0e11",
+    126
+   ],
+   [
+    "#f5f3f3",
+    88
+   ],
+   [
+    "#f0ece6",
+    78
+   ],
+   [
+    "#f7f7f4",
+    75
+   ],
+   [
+    "#dcdcdd",
+    27
+   ],
+   [
+    "#e7e8e5",
+    25
+   ],
+   [
+    "#ebebec",
+    22
+   ],
+   [
+    "#ffffff@0.10",
+    22
+   ],
+   [
+    "#f2f2ef",
+    15
+   ],
+   [
+    "#ebebec@0.75",
+    11
+   ],
+   [
+    "#fcfcf9",
+    10
+   ],
+   [
+    "#ffffff@0.50",
+    10
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e1e2",
+    248
+   ],
+   [
+    "1px null",
+    107
+   ],
+   [
+    "1px #d2cbcf",
+    52
+   ],
+   [
+    "1px #c9c9ca",
+    30
+   ],
+   [
+    "1px #dfe1dc",
+    23
+   ],
+   [
+    "1px #d2cbcf@0.60",
+    22
+   ],
+   [
+    "1px #d1cacf@0.70",
+    20
+   ],
+   [
+    "1px #e5e7eb",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "\"IBM Plex Sans\", ui-sans-serif, system-ui",
+    6638
+   ],
+   [
+    "writer, \"writer Fallback\"",
+    3685
+   ],
+   [
+    "zedMono, \"zedMono Fallback\", ui-monospace",
+    2629
+   ],
+   [
+    "plexSerif, \"plexSerif Fallback\"",
+    906
+   ],
+   [
+    "zedMono, \"zedMono Fallback\"",
+    185
+   ]
+  ],
+  "sizes": [
+   [
+    "11px/400",
+    6250
+   ],
+   [
+    "12px/400",
+    3773
+   ],
+   [
+    "13px/400",
+    1389
+   ],
+   [
+    "14px/400",
+    677
+   ],
+   [
+    "15px/400",
+    618
+   ],
+   [
+    "16px/400",
+    570
+   ],
+   [
+    "10px/400",
+    433
+   ],
+   [
+    "25.6px/390",
+    231
+   ],
+   [
+    "14.165px/400",
+    45
+   ],
+   [
+    "41.75px/340",
+    36
+   ],
+   [
+    "24px/400",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    253
+   ],
+   [
+    "4px",
+    128
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    33
+   ],
+   [
+    "rgba(111, 123, 144, 0.1) 0px -2px 0px 0px inset",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(236, 237, 234) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.03) 0px ",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    4
+   ],
+   [
+    "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.569998 0.0012498",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    10
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 57,
+   "pos": "sticky",
+   "bg": "#f5f3f3",
+   "blur": "none",
+   "border": "1px #e5e1e2"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Tools for building software together",
+    "size": "41.75px",
+    "weight": "340",
+    "lh": "50.1px",
+    "ls": "-0.835px",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by world-class developers & industry leading teams",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1159
+   },
+   {
+    "tag": "h2",
+    "text": "A code forge built for agents",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1473
+   },
+   {
+    "tag": "h2",
+    "text": "Built with ultimate care",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2536
+   },
+   {
+    "tag": "h2",
+    "text": "Zed builds tools developers love",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3984
+   },
+   {
+    "tag": "h3",
+    "text": "Agent Client Protocol",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4189
+   },
+   {
+    "tag": "h3",
+    "text": "GPUI",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4284
+   },
+   {
+    "tag": "h3",
+    "text": "Tree-sitter",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4398
+   },
+   {
+    "tag": "h2",
+    "text": "Growing extensions ecosystem",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4846
+   },
+   {
+    "tag": "h2",
+    "text": "The latest from Zed Industries",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5731
+   },
+   {
+    "tag": "h3",
+    "text": "This Month in GPUI: November 2026",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6146
+   },
+   {
+    "tag": "h3",
+    "text": "GPUI Has Its Own Repository",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6424
+   },
+   {
+    "tag": "h3",
+    "text": "Replace PRs with Delta – Now in Public Beta",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6703
+   },
+   {
+    "tag": "h3",
+    "text": "Pull Requests: The Good Parts",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7099
+   },
+   {
+    "tag": "h3",
+    "text": "The Diff: November 2026",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7359
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Agent Blame: Find the conversation behind the change",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20.625px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7618
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with Zed and Delta",
+    "size": "25.6px",
+    "weight": "390",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7970
+   },
+   {
+    "tag": "h3",
+    "text": "Zed Industries © 2026",
+    "size": "14.165px",
+    "weight": "400",
+    "lh": "15.5815px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#e5e1e2",
+    "transform": "none",
+    "y": 8241
+   },
+   {
+    "tag": "h3",
+    "text": "Zed",
+    "size": "14.165px",
+    "weight": "400",
+    "lh": "15.5815px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8465
+   },
+   {
+    "tag": "h3",
+    "text": "Delta",
+    "size": "14.165px",
+    "weight": "400",
+    "lh": "15.5815px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8465
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14.165px",
+    "weight": "400",
+    "lh": "15.5815px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8845
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14.165px",
+    "weight": "400",
+    "lh": "15.5815px",
+    "ls": "normal",
+    "family": "plexSerif, \"plexSerif Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8845
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ship code with confidence again. Give your team the context behind you",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1545
+   },
+   {
+    "tag": "p",
+    "text": "Invite teammates into the same thread to review, comment, and work alo",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1979
+   },
+   {
+    "tag": "p",
+    "text": "DeltaDB stores code and conversations together in a causal history, so",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2001
+   },
+   {
+    "tag": "p",
+    "text": "Comment on the conversation or any line of code. Your feedback stays a",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1979
+   },
+   {
+    "tag": "p",
+    "text": "Your thread stays synchronized as you move between desktop, web, and c",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 1979
+   },
+   {
+    "tag": "p",
+    "text": "Build and review agent work with your team in the native desktop app.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2189
+   },
+   {
+    "tag": "p",
+    "text": "A replicated database that keeps code and conversations together in a ",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2418
+   },
+   {
+    "tag": "p",
+    "text": "Zed is a minimal code editor crafted for speed and collaboration with ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "writer, \"writer Fallback\"",
+    "color": "#393b43",
+    "transform": "none",
+    "y": 2576
+   }
+  ],
+  "btns": [
+   {
+    "text": "zed",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 280
+   },
+   {
+    "text": "main",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 280
+   },
+   {
+    "text": "main",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 280
+   },
+   {
+    "text": "Stage All",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 292
+   },
+   {
+    "text": "zed.dev/",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 469
+   },
+   {
+    "text": "more-coffee",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 469
+   },
+   {
+    "text": "Fetch",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 469
+   },
+   {
+    "text": "Commit Tracked",
+    "bg": "#ebebec",
+    "color": "#7e8086",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 514
+   },
+   {
+    "text": "15",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 548
+   },
+   {
+    "text": "Rust",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 548
+   },
+   {
+    "text": "DownloadZ",
+    "bg": "#2680ff@0.08",
+    "color": "#1c398e",
+    "border": "1px #2c80ff@0.25",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(23, 87, 207, 0.12) 0px -2px 0px 0px inset",
+    "y": 646
+   },
+   {
+    "text": "Merge",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 709
+   },
+   {
+    "text": "Share",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 709
+   },
+   {
+    "text": "delta/main",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 977
+   },
+   {
+    "text": "High",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 977
+   },
+   {
+    "text": "Fable 5",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 977
+   },
+   {
+    "text": "DownloadD",
+    "bg": "#d94026@0.08",
+    "color": "#62291f",
+    "border": "1px #d7442c@0.25",
+    "radius": "4px",
+    "pad": "0px 4px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(190, 59, 39, 0.12) 0px -2px 0px 0px inset",
+    "y": 1060
+   },
+   {
+    "text": "Learn about Delta",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d2cace@0.80",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    "y": 1677
+   },
+   {
+    "text": "Download DeltaD",
+    "bg": "#ffffff@0.50",
+    "color": "#000000",
+    "border": "1px #c3bdc3@0.50",
+    "radius": "4px",
+    "pad": "0px 6px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    "y": 1633
+   },
+   {
+    "text": "Merge",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 14,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1759
+   },
+   {
+    "text": "Share",
+    "bg": "#dfe2dd",
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 14,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1759
+   },
+   {
+    "text": "High",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1911
+   },
+   {
+    "text": "/ 6.1 Sol",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 13,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1911
+   },
+   {
+    "text": "View Releases",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #d2cace@0.80",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.05) 0px -2px 0px 0px inset",
+    "y": 2708
+   },
+   {
+    "text": "Download ZedZ",
+    "bg": "#ffffff@0.50",
+    "color": "#000000",
+    "border": "1px #c3bdc3@0.50",
+    "radius": "4px",
+    "pad": "0px 6px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset",
+    "y": 2664
+   },
+   {
+    "text": "Restore",
+    "bg": "#ebebec",
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2899
+   },
+   {
+    "text": "Stage",
+    "bg": "#ebebec",
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2899
+   },
+   {
+    "text": "Stage All",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 9,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2789
+   },
+   {
+    "text": "zed.dev/",
+    "bg": null,
+    "color": "#58585a",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2905
+   },
+   {
+    "text": "more-coffee",
+    "bg": null,
+    "color": "#242529",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "1px 0px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2905
+   },
+   {
+    "text": "Fetch",
+    "bg": "#dcdcdd",
+    "color": "#242529",
+    "border": "1px #c9c9ca",
+    "radius": "4px",
+    "pad": "1px 4px",
+    "h": 8,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2905
+   }
+  ]
+ }
+}

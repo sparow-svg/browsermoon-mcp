@@ -1,0 +1,2198 @@
+{
+ "url": "https://www.langchain.com",
+ "slug": "langchain",
+ "measuredAt": "2026-12-21T10:04:37.877Z",
+ "desktop": {
+  "title": "LangChain: The open agent platform to own your intelligence",
+  "lang": "en",
+  "pageHeight": 6738,
+  "bodyBg": "#030710",
+  "tokenVars": [
+   [
+    "--colors--violet--violet-100",
+    "#f8f7ff"
+   ],
+   [
+    "--colors--green--green-400",
+    "#1d3d3c"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--300",
+    "#f2faff"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--900",
+    "#030710"
+   ],
+   [
+    "--font-family--mono",
+    "Aeonik, Tahoma, sans-serif"
+   ],
+   [
+    "--_v-2-colors---c-purple--700",
+    "#d5c3f7"
+   ],
+   [
+    "--dark--button-text",
+    "#1d3d3c"
+   ],
+   [
+    "--colors--blue--blue-500",
+    "#043e5d"
+   ],
+   [
+    "--colors--green--green-300",
+    "#8b9c9c"
+   ],
+   [
+    "--colors--violet--violet-400",
+    "#beb4fd"
+   ],
+   [
+    "--nav--button-text",
+    "#1d3d3c"
+   ],
+   [
+    "--colors--violet--violet-300",
+    "#cfc8fe"
+   ],
+   [
+    "--red--button-text",
+    "#772730"
+   ],
+   [
+    "--colors--green--green-100",
+    "#e9ecec"
+   ],
+   [
+    "--colors--red--red-400",
+    "#772730"
+   ],
+   [
+    "--colors--blue--blue-400",
+    "#076597"
+   ],
+   [
+    "--dark--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--colors--blue--blue-200",
+    "#b3d0df"
+   ],
+   [
+    "--light--button-text",
+    "#f8f7ff"
+   ],
+   [
+    "--red--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--nav--logo",
+    "#f8f7ff"
+   ],
+   [
+    "--colors--blue--blue-100",
+    "#e5f0f5"
+   ],
+   [
+    "--colors--violet--violet-200",
+    "#edeafdbf"
+   ],
+   [
+    "--colors--orange--orange-400",
+    "#d85522"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--400",
+    "#006ddd"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--700",
+    "#161f34"
+   ],
+   [
+    "--_v-2-colors---c-black--60-p",
+    "#03071099"
+   ],
+   [
+    "--colors--red--red-100",
+    "#f1e9ea"
+   ],
+   [
+    "--background-color--background-success",
+    "#ecfdf3"
+   ],
+   [
+    "--text-color--text-success",
+    "#027a48"
+   ],
+   [
+    "--background-color--background-error",
+    "#fef3f2"
+   ],
+   [
+    "--text-color--text-error",
+    "#b42318"
+   ],
+   [
+    "--colors--orange--orange-300",
+    "#eaa990"
+   ],
+   [
+    "--colors--orange--orange-200",
+    "#f3cdbe"
+   ],
+   [
+    "--colors--orange--orange-100",
+    "#fbeee9"
+   ],
+   [
+    "--colors--green--green-200",
+    "#bbc4c4"
+   ],
+   [
+    "--colors--blue--blue-300",
+    "#84b3cd"
+   ],
+   [
+    "--colors--red--red-300",
+    "#ba9195"
+   ],
+   [
+    "--colors--red--red-200",
+    "#d6bdc0"
+   ],
+   [
+    "--neutral--neutral-darker",
+    "#222"
+   ],
+   [
+    "--red--logo",
+    "#772730"
+   ],
+   [
+    "--light-grey-archive<deleted|variable-150a737e>",
+    "#f4f4f4"
+   ],
+   [
+    "--_v-2-colors---c-purple--800",
+    "#7e65ae"
+   ],
+   [
+    "--colors--violet--violet-200-full",
+    "#ebe8fe"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--500",
+    "#cce9ff"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--600",
+    "#b2deff"
+   ],
+   [
+    "--link-color--link-secondary",
+    "#aaa"
+   ],
+   [
+    "--_v-2-colors---c-black--16-p",
+    "#03071029"
+   ],
+   [
+    "--_v-2-colors---c-white--16-p",
+    "#ffffff29"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--600",
+    "#2f4b68"
+   ],
+   [
+    "--nav--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--colors--green--green-500",
+    "#132d2d"
+   ],
+   [
+    "--neutral--neutral",
+    "#666"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--900",
+    "#7fc8ff"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--500",
+    "#40668d"
+   ],
+   [
+    "--font-family--display",
+    "Twklausanne, Tahoma, sans-serif"
+   ],
+   [
+    "--_v-2-colors---ps--text-muted",
+    "#4e6075"
+   ],
+   [
+    "--_v-2-colors---c-white--60-p",
+    "#fff9"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--800",
+    "#0d1322"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--400",
+    "#e5f4ff"
+   ],
+   [
+    "--_v-2-colors---c-black--8p",
+    "#00000014"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--800",
+    "#99d3ff"
+   ],
+   [
+    "--neutral--neutral-darkest",
+    "#111"
+   ],
+   [
+    "--_sizes---stroke",
+    "2px"
+   ],
+   [
+    "--_v-2-colors---c-stroke-light",
+    "#dae1e6"
+   ],
+   [
+    "--_v-2-colors---c-cyan-malibu--c-cyan-malibu",
+    "#7dc8ff"
+   ],
+   [
+    "--_v-2-colors---c-white--4-p",
+    "#ffffff0a"
+   ],
+   [
+    "--_v-2-colors---c-white--8-p",
+    "#ffffff14"
+   ],
+   [
+    "--_v-2-colors---events-wip--type-border",
+    "#40668d40"
+   ],
+   [
+    "--_v-2-colors---events-wip--in-person-border",
+    "#6e890040"
+   ],
+   [
+    "--_v-2-colors---events-wip--in-person-text",
+    "#6e8900"
+   ],
+   [
+    "--_v-2-colors---events-wip--virtual-border",
+    "#643f5440"
+   ],
+   [
+    "--_v-2-colors---events-wip--virtual-text",
+    "#643f54"
+   ],
+   [
+    "--_v-2-colors---c-white--80-p",
+    "#fffc"
+   ],
+   [
+    "--background-color--background-secondary",
+    "#eee"
+   ],
+   [
+    "--background-color--background-tertiary",
+    "#aaa"
+   ],
+   [
+    "--border-color--border-secondary",
+    "#aaa"
+   ],
+   [
+    "--dark--logo",
+    "#f8f7ff"
+   ],
+   [
+    "--light--logo",
+    "#1d3d3c"
+   ],
+   [
+    "--light--button-bg",
+    "#1d3d3c"
+   ],
+   [
+    "--neutral--neutral-lightest",
+    "#eee"
+   ],
+   [
+    "--neutral--neutral-lighter",
+    "#ccc"
+   ],
+   [
+    "--neutral--neutral-light",
+    "#aaa"
+   ],
+   [
+    "--neutral--neutral-dark",
+    "#444"
+   ],
+   [
+    "--system--success-green",
+    "#027a48"
+   ],
+   [
+    "--system--success-green-light",
+    "#ecfdf3"
+   ],
+   [
+    "--system--error-red",
+    "#b42318"
+   ],
+   [
+    "--system--error-red-light",
+    "#fef3f2"
+   ],
+   [
+    "--font-from",
+    "16"
+   ],
+   [
+    "--font-to",
+    "16"
+   ]
+  ],
+  "text": [
+   [
+    "#030710",
+    1116
+   ],
+   [
+    "#ffffff@0.60",
+    785
+   ],
+   [
+    "#7fc8ff",
+    702
+   ],
+   [
+    "#ffffff",
+    574
+   ],
+   [
+    "#cce9ff",
+    374
+   ],
+   [
+    "#030710@0.60",
+    52
+   ],
+   [
+    "#e8edf5",
+    35
+   ],
+   [
+    "#8b96a8",
+    30
+   ],
+   [
+    "#7fc8ff@0.40",
+    23
+   ],
+   [
+    "#f2faff",
+    21
+   ]
+  ],
+  "bg": [
+   [
+    "#f2faff",
+    442
+   ],
+   [
+    "#05070b",
+    334
+   ],
+   [
+    "#030710",
+    107
+   ],
+   [
+    "#030710@0.70",
+    9
+   ],
+   [
+    "#006ddd",
+    6
+   ],
+   [
+    "#e5f4ff",
+    3
+   ],
+   [
+    "#0b1018",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #2f4b68",
+    16
+   ],
+   [
+    "1px #1a2231",
+    5
+   ],
+   [
+    "1px #2f4b68@0.16",
+    2
+   ],
+   [
+    "1px #262c36",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e0effe@0.16",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Twklausanne, Tahoma, sans-serif",
+    2692
+   ],
+   [
+    "Aeonik, Tahoma, sans-serif",
+    1020
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/300",
+    1015
+   ],
+   [
+    "24px/300",
+    902
+   ],
+   [
+    "14px/400",
+    874
+   ],
+   [
+    "18px/300",
+    231
+   ],
+   [
+    "14px/300",
+    130
+   ],
+   [
+    "32px/300",
+    130
+   ],
+   [
+    "56px/300",
+    126
+   ],
+   [
+    "16px/400",
+    71
+   ],
+   [
+    "64px/300",
+    48
+   ],
+   [
+    "32px/250",
+    46
+   ],
+   [
+    "48px/300",
+    35
+   ],
+   [
+    "12.5px/400",
+    30
+   ],
+   [
+    "18px/400",
+    28
+   ],
+   [
+    "72px/200",
+    21
+   ],
+   [
+    "22.4px/400",
+    17
+   ],
+   [
+    "80px/300",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    28
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(70, 125, 235, 0.1) 0px 0px 90px 0px inset",
+    1
+   ],
+   [
+    "rgba(90, 150, 240, 0.28) 0px 34px 90px -34px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    6
+   ],
+   [
+    "1456px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "809px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #cce9ff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Own your intelligence",
+    "size": "72px",
+    "weight": "200",
+    "lh": "79.2px",
+    "ls": "-2.16px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#f2faff",
+    "transform": "none",
+    "y": 325
+   },
+   {
+    "tag": "h2",
+    "text": "Accelerating the Agent Development Lifecycle",
+    "size": "56px",
+    "weight": "300",
+    "lh": "61.6px",
+    "ls": "-0.84px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 963
+   },
+   {
+    "tag": "h2",
+    "text": "Build",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1183
+   },
+   {
+    "tag": "h2",
+    "text": "Test",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1263
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1240
+   },
+   {
+    "tag": "h2",
+    "text": "Monitor",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1263
+   },
+   {
+    "tag": "h2",
+    "text": "Iterate",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1269
+   },
+   {
+    "tag": "h2",
+    "text": "Govern",
+    "size": "48px",
+    "weight": "300",
+    "lh": "50.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1269
+   },
+   {
+    "tag": "h3",
+    "text": "Build with our open source frameworks",
+    "size": "56px",
+    "weight": "300",
+    "lh": "61.6px",
+    "ls": "-1.68px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 3317
+   },
+   {
+    "tag": "h2",
+    "text": "Learn from teams running agents in production",
+    "size": "56px",
+    "weight": "300",
+    "lh": "61.6px",
+    "ls": "-1.68px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 4289
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by the largest builder community in AI",
+    "size": "64px",
+    "weight": "300",
+    "lh": "70.4px",
+    "ls": "-1.92px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 5120
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with LangSmith",
+    "size": "64px",
+    "weight": "300",
+    "lh": "70.4px",
+    "ls": "-1.92px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 5689
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build agents fast with or without code. Choose your model. Own your ha",
+    "size": "24px",
+    "weight": "300",
+    "lh": "34.8px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 1249
+   },
+   {
+    "tag": "p",
+    "text": "Validate behavior before you ship. Turn traces into realistic datasets",
+    "size": "24px",
+    "weight": "300",
+    "lh": "34.8px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 1329
+   },
+   {
+    "tag": "p",
+    "text": "Ship agents on infra built for long-running tasks, persistent state, a",
+    "size": "24px",
+    "weight": "300",
+    "lh": "34.8px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 1306
+   },
+   {
+    "tag": "p",
+    "text": "Catch issues in production with online evals, dashboards, and alerts b",
+    "size": "24px",
+    "weight": "300",
+    "lh": "34.8px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 1329
+   },
+   {
+    "tag": "p",
+    "text": "Enforce cost limits and detect sensitive data before damage happens.",
+    "size": "24px",
+    "weight": "300",
+    "lh": "34.8px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 1335
+   },
+   {
+    "tag": "p",
+    "text": "Build agents fast with any model provider. Choose the right framework ",
+    "size": "18px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 3341
+   },
+   {
+    "tag": "p",
+    "text": "Klarna’s AI assistant reduced case resolution time by 80% with LangSmi",
+    "size": "24px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.72px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 4677
+   },
+   {
+    "tag": "p",
+    "text": "Monday Service achieved 8.7x faster feedback loops for evals with Lang",
+    "size": "24px",
+    "weight": "300",
+    "lh": "26.4px",
+    "ls": "-0.72px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 4677
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try LangSmith",
+    "bg": "#e5f4ff",
+    "color": "#030710",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 60
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 60
+   },
+   {
+    "text": "Start building",
+    "bg": "#e5f4ff",
+    "color": "#030710",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 500
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 500
+   },
+   {
+    "text": "Deep Agents",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1545
+   },
+   {
+    "text": "LangGraph",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1545
+   },
+   {
+    "text": "LangChain",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1592
+   },
+   {
+    "text": "Fleet",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1592
+   },
+   {
+    "text": "Observability",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1593
+   },
+   {
+    "text": "Evaluation",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1593
+   },
+   {
+    "text": "Agent Server",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1570
+   },
+   {
+    "text": "Sandboxes",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1570
+   },
+   {
+    "text": "Context Hub",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1616
+   },
+   {
+    "text": "Observability",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1593
+   },
+   {
+    "text": "Evaluation",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1593
+   },
+   {
+    "text": "Engine",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1587
+   },
+   {
+    "text": "LLM Gateway",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1587
+   },
+   {
+    "text": "More customer stories",
+    "bg": "#030710",
+    "color": "#cce9ff",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4364
+   },
+   {
+    "text": "Start building",
+    "bg": "#e5f4ff",
+    "color": "#030710",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5862
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5862
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(3, 7, 16)",
+ "mobile": {
+  "title": "LangChain: The open agent platform to own your intelligence",
+  "lang": "en",
+  "pageHeight": 9844,
+  "bodyBg": "#030710",
+  "tokenVars": [
+   [
+    "--colors--violet--violet-100",
+    "#f8f7ff"
+   ],
+   [
+    "--colors--green--green-400",
+    "#1d3d3c"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--300",
+    "#f2faff"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--900",
+    "#030710"
+   ],
+   [
+    "--font-family--mono",
+    "Aeonik, Tahoma, sans-serif"
+   ],
+   [
+    "--_v-2-colors---c-purple--700",
+    "#d5c3f7"
+   ],
+   [
+    "--dark--button-text",
+    "#1d3d3c"
+   ],
+   [
+    "--colors--blue--blue-500",
+    "#043e5d"
+   ],
+   [
+    "--colors--green--green-300",
+    "#8b9c9c"
+   ],
+   [
+    "--colors--violet--violet-400",
+    "#beb4fd"
+   ],
+   [
+    "--nav--button-text",
+    "#1d3d3c"
+   ],
+   [
+    "--colors--violet--violet-300",
+    "#cfc8fe"
+   ],
+   [
+    "--red--button-text",
+    "#772730"
+   ],
+   [
+    "--colors--green--green-100",
+    "#e9ecec"
+   ],
+   [
+    "--colors--red--red-400",
+    "#772730"
+   ],
+   [
+    "--colors--blue--blue-400",
+    "#076597"
+   ],
+   [
+    "--dark--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--colors--blue--blue-200",
+    "#b3d0df"
+   ],
+   [
+    "--light--button-text",
+    "#f8f7ff"
+   ],
+   [
+    "--red--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--nav--logo",
+    "#f8f7ff"
+   ],
+   [
+    "--colors--blue--blue-100",
+    "#e5f0f5"
+   ],
+   [
+    "--colors--violet--violet-200",
+    "#edeafdbf"
+   ],
+   [
+    "--colors--orange--orange-400",
+    "#d85522"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--400",
+    "#006ddd"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--700",
+    "#161f34"
+   ],
+   [
+    "--_v-2-colors---c-black--60-p",
+    "#03071099"
+   ],
+   [
+    "--colors--red--red-100",
+    "#f1e9ea"
+   ],
+   [
+    "--background-color--background-success",
+    "#ecfdf3"
+   ],
+   [
+    "--text-color--text-success",
+    "#027a48"
+   ],
+   [
+    "--background-color--background-error",
+    "#fef3f2"
+   ],
+   [
+    "--text-color--text-error",
+    "#b42318"
+   ],
+   [
+    "--colors--orange--orange-300",
+    "#eaa990"
+   ],
+   [
+    "--colors--orange--orange-200",
+    "#f3cdbe"
+   ],
+   [
+    "--colors--orange--orange-100",
+    "#fbeee9"
+   ],
+   [
+    "--colors--green--green-200",
+    "#bbc4c4"
+   ],
+   [
+    "--colors--blue--blue-300",
+    "#84b3cd"
+   ],
+   [
+    "--colors--red--red-300",
+    "#ba9195"
+   ],
+   [
+    "--colors--red--red-200",
+    "#d6bdc0"
+   ],
+   [
+    "--neutral--neutral-darker",
+    "#222"
+   ],
+   [
+    "--red--logo",
+    "#772730"
+   ],
+   [
+    "--light-grey-archive<deleted|variable-150a737e>",
+    "#f4f4f4"
+   ],
+   [
+    "--_v-2-colors---c-purple--800",
+    "#7e65ae"
+   ],
+   [
+    "--colors--violet--violet-200-full",
+    "#ebe8fe"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--500",
+    "#cce9ff"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--600",
+    "#b2deff"
+   ],
+   [
+    "--link-color--link-secondary",
+    "#aaa"
+   ],
+   [
+    "--_v-2-colors---c-black--16-p",
+    "#03071029"
+   ],
+   [
+    "--_v-2-colors---c-white--16-p",
+    "#ffffff29"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--600",
+    "#2f4b68"
+   ],
+   [
+    "--nav--button-bg",
+    "#beb4fd"
+   ],
+   [
+    "--colors--green--green-500",
+    "#132d2d"
+   ],
+   [
+    "--neutral--neutral",
+    "#666"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--900",
+    "#7fc8ff"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--500",
+    "#40668d"
+   ],
+   [
+    "--font-family--display",
+    "Twklausanne, Tahoma, sans-serif"
+   ],
+   [
+    "--_v-2-colors---ps--text-muted",
+    "#4e6075"
+   ],
+   [
+    "--_v-2-colors---c-white--60-p",
+    "#fff9"
+   ],
+   [
+    "--_v-2-colors---c-blue-dark--800",
+    "#0d1322"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--400",
+    "#e5f4ff"
+   ],
+   [
+    "--_v-2-colors---c-black--8p",
+    "#00000014"
+   ],
+   [
+    "--_v-2-colors---c-blue-light--800",
+    "#99d3ff"
+   ],
+   [
+    "--neutral--neutral-darkest",
+    "#111"
+   ],
+   [
+    "--_sizes---stroke",
+    "2px"
+   ],
+   [
+    "--_v-2-colors---c-stroke-light",
+    "#dae1e6"
+   ],
+   [
+    "--_v-2-colors---c-cyan-malibu--c-cyan-malibu",
+    "#7dc8ff"
+   ],
+   [
+    "--_v-2-colors---c-white--4-p",
+    "#ffffff0a"
+   ],
+   [
+    "--_v-2-colors---c-white--8-p",
+    "#ffffff14"
+   ],
+   [
+    "--_v-2-colors---events-wip--type-border",
+    "#40668d40"
+   ],
+   [
+    "--_v-2-colors---events-wip--in-person-border",
+    "#6e890040"
+   ],
+   [
+    "--_v-2-colors---events-wip--in-person-text",
+    "#6e8900"
+   ],
+   [
+    "--_v-2-colors---events-wip--virtual-border",
+    "#643f5440"
+   ],
+   [
+    "--_v-2-colors---events-wip--virtual-text",
+    "#643f54"
+   ],
+   [
+    "--_v-2-colors---c-white--80-p",
+    "#fffc"
+   ],
+   [
+    "--background-color--background-secondary",
+    "#eee"
+   ],
+   [
+    "--background-color--background-tertiary",
+    "#aaa"
+   ],
+   [
+    "--border-color--border-secondary",
+    "#aaa"
+   ],
+   [
+    "--dark--logo",
+    "#f8f7ff"
+   ],
+   [
+    "--light--logo",
+    "#1d3d3c"
+   ],
+   [
+    "--light--button-bg",
+    "#1d3d3c"
+   ],
+   [
+    "--neutral--neutral-lightest",
+    "#eee"
+   ],
+   [
+    "--neutral--neutral-lighter",
+    "#ccc"
+   ],
+   [
+    "--neutral--neutral-light",
+    "#aaa"
+   ],
+   [
+    "--neutral--neutral-dark",
+    "#444"
+   ],
+   [
+    "--system--success-green",
+    "#027a48"
+   ],
+   [
+    "--system--success-green-light",
+    "#ecfdf3"
+   ],
+   [
+    "--system--error-red",
+    "#b42318"
+   ],
+   [
+    "--system--error-red-light",
+    "#fef3f2"
+   ],
+   [
+    "--font-from",
+    "16"
+   ],
+   [
+    "--font-to",
+    "16"
+   ]
+  ],
+  "text": [
+   [
+    "#030710",
+    1103
+   ],
+   [
+    "#ffffff",
+    476
+   ],
+   [
+    "#ffffff@0.60",
+    471
+   ],
+   [
+    "#cce9ff",
+    333
+   ],
+   [
+    "#7fc8ff",
+    254
+   ],
+   [
+    "#030710@0.60",
+    52
+   ],
+   [
+    "#e8edf5",
+    35
+   ],
+   [
+    "#f2faff",
+    21
+   ]
+  ],
+  "bg": [
+   [
+    "#f2faff",
+    462
+   ],
+   [
+    "#05070b",
+    341
+   ],
+   [
+    "#030710",
+    164
+   ],
+   [
+    "#e5f4ff",
+    11
+   ],
+   [
+    "#006ddd",
+    10
+   ],
+   [
+    "#030710@0.70",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #2f4b68",
+    15
+   ],
+   [
+    "1px #7fc8ff@0.30",
+    6
+   ],
+   [
+    "1px #2f4b68@0.16",
+    2
+   ],
+   [
+    "1px #262c36",
+    1
+   ],
+   [
+    "1px #2f4b68@0.25",
+    1
+   ],
+   [
+    "1px #e0effe@0.16",
+    1
+   ],
+   [
+    "1px #161f34",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Twklausanne, Tahoma, sans-serif",
+    1809
+   ],
+   [
+    "Aeonik, Tahoma, sans-serif",
+    936
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    807
+   ],
+   [
+    "14px/300",
+    733
+   ],
+   [
+    "18px/300",
+    431
+   ],
+   [
+    "16px/300",
+    231
+   ],
+   [
+    "20px/300",
+    130
+   ],
+   [
+    "32px/300",
+    82
+   ],
+   [
+    "16px/400",
+    77
+   ],
+   [
+    "40px/300",
+    48
+   ],
+   [
+    "22px/250",
+    46
+   ],
+   [
+    "28px/300",
+    44
+   ],
+   [
+    "14.08px/400",
+    35
+   ],
+   [
+    "24px/300",
+    35
+   ],
+   [
+    "44px/200",
+    21
+   ],
+   [
+    "22.4px/400",
+    17
+   ],
+   [
+    "80px/300",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    26
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "1600px",
+    6
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "14px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(90, 150, 240, 0.28) 0px 34px 90px -34px",
+    6
+   ],
+   [
+    "rgb(0, 0, 0) 0px 16px 16px 8px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    5
+   ],
+   [
+    "1456px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "809px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "64px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "absolute",
+   "bg": "#030710",
+   "blur": "none",
+   "border": "0px #cce9ff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Own your intelligence",
+    "size": "44px",
+    "weight": "200",
+    "lh": "48.4px",
+    "ls": "-1.32px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#f2faff",
+    "transform": "none",
+    "y": 438
+   },
+   {
+    "tag": "h2",
+    "text": "Accelerating the Agent Development Lifecycle",
+    "size": "28px",
+    "weight": "300",
+    "lh": "30.8px",
+    "ls": "-0.42px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 941
+   },
+   {
+    "tag": "h2",
+    "text": "Build",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1135
+   },
+   {
+    "tag": "h2",
+    "text": "Test",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 1670
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 2159
+   },
+   {
+    "tag": "h2",
+    "text": "Monitor",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 2693
+   },
+   {
+    "tag": "h2",
+    "text": "Iterate",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 3182
+   },
+   {
+    "tag": "h2",
+    "text": "Govern",
+    "size": "24px",
+    "weight": "300",
+    "lh": "25.2px",
+    "ls": "-0.48px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#e8edf5",
+    "transform": "none",
+    "y": 3670
+   },
+   {
+    "tag": "h3",
+    "text": "Build with our open source frameworks",
+    "size": "32px",
+    "weight": "300",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 4286
+   },
+   {
+    "tag": "h2",
+    "text": "Learn from teams running agents in production",
+    "size": "32px",
+    "weight": "300",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 6112
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by the largest builder community in AI",
+    "size": "40px",
+    "weight": "300",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 6808
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with LangSmith",
+    "size": "40px",
+    "weight": "300",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#7fc8ff",
+    "transform": "none",
+    "y": 7966
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build agents fast with or without code. Choose your model. Own your ha",
+    "size": "14px",
+    "weight": "300",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1177
+   },
+   {
+    "tag": "p",
+    "text": "Validate behavior before you ship. Turn traces into realistic datasets",
+    "size": "14px",
+    "weight": "300",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 1711
+   },
+   {
+    "tag": "p",
+    "text": "Ship agents on infra built for long-running tasks, persistent state, a",
+    "size": "14px",
+    "weight": "300",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2200
+   },
+   {
+    "tag": "p",
+    "text": "Catch issues in production with online evals, dashboards, and alerts b",
+    "size": "14px",
+    "weight": "300",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2734
+   },
+   {
+    "tag": "p",
+    "text": "Enforce cost limits and detect sensitive data before damage happens.",
+    "size": "14px",
+    "weight": "300",
+    "lh": "20.3px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 3711
+   },
+   {
+    "tag": "p",
+    "text": "Build agents fast with any model provider. Choose the right framework ",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 4395
+   },
+   {
+    "tag": "p",
+    "text": "Klarna’s AI assistant reduced case resolution time by 80% with LangSmi",
+    "size": "18px",
+    "weight": "300",
+    "lh": "21.6px",
+    "ls": "-0.54px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 6390
+   },
+   {
+    "tag": "p",
+    "text": "Monday Service achieved 8.7x faster feedback loops for evals with Lang",
+    "size": "18px",
+    "weight": "300",
+    "lh": "21.6px",
+    "ls": "-0.54px",
+    "family": "Twklausanne, Tahoma",
+    "color": "#030710",
+    "transform": "none",
+    "y": 6390
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start building",
+    "bg": "#e5f4ff",
+    "color": "#030710",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 643
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 643
+   },
+   {
+    "text": "Deep Agents",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1241
+   },
+   {
+    "text": "LangGraph",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1241
+   },
+   {
+    "text": "LangChain",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1287
+   },
+   {
+    "text": "Fleet",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1287
+   },
+   {
+    "text": "Observability",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1776
+   },
+   {
+    "text": "Evaluation",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1776
+   },
+   {
+    "text": "Agent Server",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2264
+   },
+   {
+    "text": "Sandboxes",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2264
+   },
+   {
+    "text": "Context Hub",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2310
+   },
+   {
+    "text": "Observability",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2799
+   },
+   {
+    "text": "Evaluation",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2799
+   },
+   {
+    "text": "Engine",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3287
+   },
+   {
+    "text": "LLM Gateway",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "10.08px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3776
+   },
+   {
+    "text": "More use cases",
+    "bg": "#030710",
+    "color": "#cce9ff",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6664
+   },
+   {
+    "text": "Start building",
+    "bg": "#e5f4ff",
+    "color": "#030710",
+    "border": null,
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8102
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#cce9ff",
+    "border": "1px #2f4b68",
+    "radius": "6px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8166
+   }
+  ]
+ }
+}

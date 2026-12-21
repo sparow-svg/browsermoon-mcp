@@ -1,0 +1,2564 @@
+{
+ "url": "https://e2b.dev",
+ "slug": "e2b",
+ "measuredAt": "2026-12-21T10:20:23.685Z",
+ "desktop": {
+  "title": "E2B | The Enterprise AI Agent Cloud",
+  "lang": "en",
+  "pageHeight": 17828,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--weight-semibold",
+    "580"
+   ],
+   [
+    "--space-subtext",
+    "24px"
+   ],
+   [
+    "--space-card-text",
+    "0px"
+   ],
+   [
+    "--space-eyebrow",
+    "16px"
+   ],
+   [
+    "--space-section",
+    "56px"
+   ],
+   [
+    "--space-section-tight",
+    "32px"
+   ],
+   [
+    "--space-intro",
+    "32px"
+   ],
+   [
+    "--layout-width",
+    "min(calc(100vw - (2 * 24px)), 1280px)"
+   ],
+   [
+    "--column-width",
+    "calc((min(calc(100vw - (2 * 24px)), 1280px) - (12 - 1) * 16px) / 12)"
+   ],
+   [
+    "--media-logo-shadow",
+    "#0000005c"
+   ],
+   [
+    "--gap",
+    "16px"
+   ],
+   [
+    "--safe",
+    "24px"
+   ],
+   [
+    "--content-max",
+    "1280px"
+   ],
+   [
+    "--safe-inline",
+    "max(24px, calc((100vw - 1280px) / 2))"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--announcement-banner-expanded-height",
+    "48px"
+   ],
+   [
+    "--announcement-banner-height",
+    "0px"
+   ],
+   [
+    "--space-xl",
+    "56px"
+   ],
+   [
+    "--link-hairline",
+    "1px"
+   ]
+  ],
+  "text": [
+   [
+    "#a6a6a6",
+    5911
+   ],
+   [
+    "#f4f4f4",
+    3548
+   ],
+   [
+    "#8a8a8a",
+    728
+   ],
+   [
+    "#e6e6e6",
+    580
+   ],
+   [
+    "#ffffff",
+    133
+   ],
+   [
+    "#585858",
+    98
+   ],
+   [
+    "#000000",
+    56
+   ],
+   [
+    "#e32a01",
+    43
+   ],
+   [
+    "#d4d4d4",
+    27
+   ],
+   [
+    "#f4f4f4@0.80",
+    26
+   ],
+   [
+    "#c2e6ff",
+    23
+   ],
+   [
+    "#70b8ff",
+    15
+   ],
+   [
+    "#b57cff",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1032
+   ],
+   [
+    "#2c2c2c",
+    110
+   ],
+   [
+    "#f4f4f4",
+    109
+   ],
+   [
+    "#232323",
+    77
+   ],
+   [
+    "#f0ede8",
+    40
+   ],
+   [
+    "#101010",
+    18
+   ],
+   [
+    "#e32a01",
+    2
+   ],
+   [
+    "#8a8a8a",
+    1
+   ],
+   [
+    "#585858",
+    0
+   ],
+   [
+    "#ffffff",
+    0
+   ],
+   [
+    "#e6e6e6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #2c2c2c",
+    59
+   ],
+   [
+    "1px #e6e6e6",
+    27
+   ],
+   [
+    "1px #585858",
+    19
+   ],
+   [
+    "1px #232323",
+    12
+   ],
+   [
+    "2px #000000",
+    2
+   ],
+   [
+    "1px #a6a6a6",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", sans-serif",
+    7621
+   ],
+   [
+    "\"Commit Mono\", ui-monospace, monospace",
+    2844
+   ],
+   [
+    "\"PP Supply Sans\", \"PP Supply Sans Fallback\", sans-serif",
+    730
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4675
+   ],
+   [
+    "14px/400",
+    1698
+   ],
+   [
+    "18px/400",
+    1358
+   ],
+   [
+    "24px/580",
+    1009
+   ],
+   [
+    "12px/400",
+    645
+   ],
+   [
+    "11px/400",
+    422
+   ],
+   [
+    "180px/600",
+    387
+   ],
+   [
+    "16px/520",
+    337
+   ],
+   [
+    "56px/300",
+    157
+   ],
+   [
+    "15px/400",
+    138
+   ],
+   [
+    "56px/600",
+    109
+   ],
+   [
+    "10px/400",
+    81
+   ],
+   [
+    "72px/600",
+    38
+   ],
+   [
+    "13px/400",
+    32
+   ],
+   [
+    "20px/400",
+    27
+   ],
+   [
+    "8px/400",
+    25
+   ],
+   [
+    "56px/580",
+    17
+   ],
+   [
+    "8.5px/400",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    69
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "1px",
+    2
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(227, 42, 1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0p",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(227, 42, 1, 0.5) 0p",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    27
+   ],
+   [
+    "1440px",
+    3
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "680px",
+    1
+   ],
+   [
+    "820px",
+    1
+   ],
+   [
+    "1160px",
+    1
+   ]
+  ],
+  "sections": [
+   "56px/56px",
+   "0px/0px",
+   "200px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/80px",
+   "56px/56px",
+   "0px/200px",
+   "0px/0px",
+   "200px/200px",
+   "200px/200px",
+   "200px/200px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "fixed",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #f4f4f4"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Every agent gets a machine",
+    "size": "72px",
+    "weight": "600",
+    "lh": "64px",
+    "ls": "-0.72px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 213
+   },
+   {
+    "tag": "h2",
+    "text": "Your agent is the product. E2B is where it runs.",
+    "size": "56px",
+    "weight": "300",
+    "lh": "52px",
+    "ls": "-0.56px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 1149
+   },
+   {
+    "tag": "h2",
+    "text": "Build and train any agent.",
+    "size": "56px",
+    "weight": "300",
+    "lh": "52px",
+    "ls": "-0.56px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 5221
+   },
+   {
+    "tag": "h3",
+    "text": "Agent applications",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 5397
+   },
+   {
+    "tag": "h4",
+    "text": "Turn prompts into running apps",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that work while the laptop is closed",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Analysis your compliance team can approve",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Every customer isolated, in your own cloud",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Sensitive data in, report out. Nothing leaves.",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that use apps like a person",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Turn prompts into running apps",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that work while the laptop is closed",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Analysis your compliance team can approve",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Every customer isolated, in your own cloud",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Sensitive data in, report out. Nothing leaves.",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that use apps like a person",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Turn prompts into running apps",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that work while the laptop is closed",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Analysis your compliance team can approve",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Every customer isolated, in your own cloud",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Sensitive data in, report out. Nothing leaves.",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h4",
+    "text": "Agents that use apps like a person",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h3",
+    "text": "Agent training and evaluation",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 6069
+   },
+   {
+    "tag": "h4",
+    "text": "Reinforcement learning",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "World model agentic simulations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent Evaluations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent benchmarks",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Reinforcement learning",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "World model agentic simulations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent Evaluations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent benchmarks",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Reinforcement learning",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "World model agentic simulations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent Evaluations",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h4",
+    "text": "Agent benchmarks",
+    "size": "24px",
+    "weight": "580",
+    "lh": "32px",
+    "ls": "-0.456px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 6142
+   },
+   {
+    "tag": "h2",
+    "text": "Everything your agent needs",
+    "size": "56px",
+    "weight": "300",
+    "lh": "52px",
+    "ls": "-0.56px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 6787
+   },
+   {
+    "tag": "h3",
+    "text": "Execution",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7288
+   },
+   {
+    "tag": "h3",
+    "text": "Network",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7288
+   },
+   {
+    "tag": "h3",
+    "text": "Storage",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7669
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7689
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "E2B runs the isolated machine your agent works on. You ship the agent.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.18px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 365
+   },
+   {
+    "tag": "p",
+    "text": "100K+ teams on E2B · 94 of the Fortune 100 signed up · top AI labs & s",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 684
+   },
+   {
+    "tag": "p",
+    "text": "You bring the model, prompts, and agent logic. E2B runs the machine un",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.18px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 1277
+   },
+   {
+    "tag": "p",
+    "text": "Agents that act, use tools, and write and run code in optimized enviro",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.18px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 5269
+   },
+   {
+    "tag": "p",
+    "text": "A prompt spins up coding sub-agents, builds the app, then serves it li",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 5502
+   },
+   {
+    "tag": "p",
+    "text": "One sandbox keeps using browser, CLI, and storage, scaling compute on ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 5534
+   },
+   {
+    "tag": "p",
+    "text": "Each customer's agent runs in its own microVM, inside your AWS, GCP, o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 5534
+   },
+   {
+    "tag": "p",
+    "text": "Genomes, compounds, and clinical data flow into secure compute; a repo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 5534
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign in",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Book a Demo",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Start building",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 453
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 453
+   },
+   {
+    "text": "See E2B for enterprise",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9184
+   },
+   {
+    "text": "Visit the trust center",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9724
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   },
+   {
+    "text": "Explore our open source",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13797
+   },
+   {
+    "text": "e2b-dev/E2B15.3K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13532
+   },
+   {
+    "text": "e2b-dev/fragments6.4K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13609
+   },
+   {
+    "text": "e2b-dev/code-interpreter2.4K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13640
+   },
+   {
+    "text": "e2b-dev/desktop1.6K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13710
+   },
+   {
+    "text": "e2b-dev/runtime2.0K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13735
+   },
+   {
+    "text": "e2b-dev/surf888 ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13796
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15079
+   },
+   {
+    "text": "Choose Pro",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15079
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15079
+   },
+   {
+    "text": "Explore pricing",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15537
+   },
+   {
+    "text": "Start Building",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 28px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16121
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 28px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16121
+   },
+   {
+    "text": "Dark",
+    "bg": "#e6e6e6",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 28,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16960
+   },
+   {
+    "text": "English",
+    "bg": "#e6e6e6",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16960
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "E2B | The Enterprise AI Agent Cloud",
+  "lang": "en",
+  "pageHeight": 17225,
+  "bodyBg": "#000000",
+  "tokenVars": [
+   [
+    "--weight-semibold",
+    "580"
+   ],
+   [
+    "--space-subtext",
+    "16px"
+   ],
+   [
+    "--space-card-text",
+    "0px"
+   ],
+   [
+    "--space-eyebrow",
+    "16px"
+   ],
+   [
+    "--space-section",
+    "56px"
+   ],
+   [
+    "--space-section-tight",
+    "32px"
+   ],
+   [
+    "--space-intro",
+    "32px"
+   ],
+   [
+    "--layout-width",
+    "min(calc(100vw - (2 * 24px)), 1280px)"
+   ],
+   [
+    "--column-width",
+    "calc((min(calc(100vw - (2 * 24px)), 1280px) - (12 - 1) * 16px) / 12)"
+   ],
+   [
+    "--media-logo-shadow",
+    "#0000005c"
+   ],
+   [
+    "--gap",
+    "16px"
+   ],
+   [
+    "--safe",
+    "24px"
+   ],
+   [
+    "--content-max",
+    "1280px"
+   ],
+   [
+    "--safe-inline",
+    "max(24px, calc((100vw - 1280px) / 2))"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--announcement-banner-expanded-height",
+    "48px"
+   ],
+   [
+    "--announcement-banner-height",
+    "0px"
+   ],
+   [
+    "--space-xl",
+    "56px"
+   ],
+   [
+    "--link-hairline",
+    ".5px"
+   ]
+  ],
+  "text": [
+   [
+    "#a6a6a6",
+    4628
+   ],
+   [
+    "#f4f4f4",
+    2028
+   ],
+   [
+    "#8a8a8a",
+    742
+   ],
+   [
+    "#e6e6e6",
+    580
+   ],
+   [
+    "#d4d4d4",
+    449
+   ],
+   [
+    "#ffffff",
+    125
+   ],
+   [
+    "#585858",
+    98
+   ],
+   [
+    "#e32a01",
+    98
+   ],
+   [
+    "#000000",
+    52
+   ],
+   [
+    "#f4f4f4@0.80",
+    24
+   ],
+   [
+    "#c2e6ff",
+    23
+   ],
+   [
+    "#70b8ff",
+    15
+   ],
+   [
+    "#b57cff",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1255
+   ],
+   [
+    "#2c2c2c",
+    149
+   ],
+   [
+    "#101010",
+    107
+   ],
+   [
+    "#f4f4f4",
+    66
+   ],
+   [
+    "#232323",
+    48
+   ],
+   [
+    "#f0ede8",
+    22
+   ],
+   [
+    "#e32a01",
+    12
+   ],
+   [
+    "#8a8a8a",
+    2
+   ],
+   [
+    "#e6e6e6",
+    1
+   ],
+   [
+    "#585858",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #2c2c2c",
+    81
+   ],
+   [
+    "1px #585858",
+    22
+   ],
+   [
+    "1px #232323",
+    15
+   ],
+   [
+    "1px #e6e6e6",
+    9
+   ],
+   [
+    "1px #e32a01",
+    2
+   ],
+   [
+    "2px #000000",
+    2
+   ],
+   [
+    "2px #e32a01",
+    1
+   ],
+   [
+    "1px #3d3d3d",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", sans-serif",
+    5828
+   ],
+   [
+    "\"Commit Mono\", ui-monospace, monospace",
+    2638
+   ],
+   [
+    "\"PP Supply Sans\", \"PP Supply Sans Fallback\", sans-serif",
+    403
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3495
+   ],
+   [
+    "14px/400",
+    2609
+   ],
+   [
+    "12px/400",
+    998
+   ],
+   [
+    "20px/580",
+    482
+   ],
+   [
+    "16px/520",
+    153
+   ],
+   [
+    "32px/300",
+    140
+   ],
+   [
+    "12.807px/400",
+    140
+   ],
+   [
+    "32px/600",
+    123
+   ],
+   [
+    "11px/400",
+    96
+   ],
+   [
+    "11.9532px/400",
+    89
+   ],
+   [
+    "9.39181px/400",
+    80
+   ],
+   [
+    "30.2px/400",
+    71
+   ],
+   [
+    "10.2456px/400",
+    57
+   ],
+   [
+    "12.9412px/400",
+    55
+   ],
+   [
+    "13.6608px/400",
+    43
+   ],
+   [
+    "48px/600",
+    38
+   ],
+   [
+    "11.0994px/400",
+    32
+   ],
+   [
+    "56px/600",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    31
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "3.35544e+07px",
+    7
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(227, 42, 1, 0.5) 0p",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    23
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "680px",
+    1
+   ],
+   [
+    "820px",
+    1
+   ]
+  ],
+  "sections": [
+   "56px/0px",
+   "32px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/32px",
+   "56px/56px",
+   "16px/16px",
+   "56px/56px",
+   "0px/0px",
+   "56px/56px",
+   "56px/0px",
+   "56px/56px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "fixed",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #f4f4f4"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Every agent gets a machine",
+    "size": "48px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.48px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 152
+   },
+   {
+    "tag": "h2",
+    "text": "Your agent is the product. E2B is where it runs.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 1421
+   },
+   {
+    "tag": "h3",
+    "text": "Any agent, any harness.",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 1992
+   },
+   {
+    "tag": "h3",
+    "text": "A full machine per agent session.",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 1992
+   },
+   {
+    "tag": "h3",
+    "text": "Any model, any tool, your data, your keys.",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 1992
+   },
+   {
+    "tag": "h3",
+    "text": "Our cloud, or inside yours.",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 1992
+   },
+   {
+    "tag": "h2",
+    "text": "Build and train any agent.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 2447
+   },
+   {
+    "tag": "h3",
+    "text": "Turn prompts into running apps",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Agents that work while the laptop is closed",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Analysis your compliance team can approve",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Every customer isolated, in your own cloud",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Sensitive data in, report out. Nothing leaves.",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Agents that use apps like a person",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Reinforcement learning",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "World model agentic simulations",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Agent Evaluations",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h3",
+    "text": "Agent benchmarks",
+    "size": "20px",
+    "weight": "580",
+    "lh": "28px",
+    "ls": "-0.34px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 2632
+   },
+   {
+    "tag": "h2",
+    "text": "Everything your agent needs",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 3247
+   },
+   {
+    "tag": "h3",
+    "text": "Execution",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 3710
+   },
+   {
+    "tag": "h3",
+    "text": "Network",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 4106
+   },
+   {
+    "tag": "h3",
+    "text": "Storage",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 4502
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 4898
+   },
+   {
+    "tag": "h3",
+    "text": "Secrets vault",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5294
+   },
+   {
+    "tag": "h3",
+    "text": "Lifecycle",
+    "size": "16px",
+    "weight": "520",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 5710
+   },
+   {
+    "tag": "h2",
+    "text": "Our cloud or yours. Same API. One standard.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 7148
+   },
+   {
+    "tag": "h3",
+    "text": "E2B CloudAvailableAvailable",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.176px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7333
+   },
+   {
+    "tag": "h3",
+    "text": "BYOCAvailableAvailable",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.176px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7857
+   },
+   {
+    "tag": "h3",
+    "text": "Private cloudIn developmentIn development",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.176px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7927
+   },
+   {
+    "tag": "h3",
+    "text": "E2B EmbedAvailableAvailable",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.176px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 7997
+   },
+   {
+    "tag": "h2",
+    "text": "Full isolation. Container speed.",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 8366
+   },
+   {
+    "tag": "h2",
+    "text": "In their words",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 9795
+   },
+   {
+    "tag": "h2",
+    "text": "Works with any agent stack.",
+    "size": "72px",
+    "weight": "600",
+    "lh": "64px",
+    "ls": "-1.44px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 10475
+   },
+   {
+    "tag": "h3",
+    "text": "Pre-built templates",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 10867
+   },
+   {
+    "tag": "h3",
+    "text": "SDKs and frameworks",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 11743
+   },
+   {
+    "tag": "h2",
+    "text": "Open at the core",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 11983
+   },
+   {
+    "tag": "h2",
+    "text": "Free to start. Billed by the second.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 12570
+   },
+   {
+    "tag": "h3",
+    "text": "Single sign-on (SSO)",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 14329
+   },
+   {
+    "tag": "h3",
+    "text": "Extra concurrency",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "none",
+    "y": 14553
+   },
+   {
+    "tag": "h2",
+    "text": "Give every agent a machine",
+    "size": "32px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"PP Supply Sans\", \"PP Supply Sans Fallback\"",
+    "color": "#f4f4f4",
+    "transform": "uppercase",
+    "y": 15110
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#8a8a8a",
+    "transform": "uppercase",
+    "y": 16090
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "E2B runs the isolated machine your agent works on. You ship the agent.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 264
+   },
+   {
+    "tag": "p",
+    "text": "100K+ teams on E2B94 of the Fortune 100 signed uptop AI labs & startup",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "\"Commit Mono\", ui-monospace",
+    "color": "#a6a6a6",
+    "transform": "uppercase",
+    "y": 913
+   },
+   {
+    "tag": "p",
+    "text": "You bring the model, prompts, and agent logic. E2B runs the machine un",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 1533
+   },
+   {
+    "tag": "p",
+    "text": "The sandbox reaches out under your egress policy, never around it",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.084px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 2048
+   },
+   {
+    "tag": "p",
+    "text": "Agents that act, use tools, and write and run code in optimized enviro",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 2527
+   },
+   {
+    "tag": "p",
+    "text": "A prompt spins up coding sub-agents, builds the app, then serves it li",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 2660
+   },
+   {
+    "tag": "p",
+    "text": "One sandbox keeps using browser, CLI, and storage, scaling compute on ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 2688
+   },
+   {
+    "tag": "p",
+    "text": "Each customer's agent runs in its own microVM, inside your AWS, GCP, o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#a6a6a6",
+    "transform": "none",
+    "y": 2688
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start building",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 368
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 420
+   },
+   {
+    "text": "See E2B for enterprise",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8178
+   },
+   {
+    "text": "Visit the trust center",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8846
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10190
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10190
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10190
+   },
+   {
+    "text": "Read the case study",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10190
+   },
+   {
+    "text": "Explore our open source",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12167
+   },
+   {
+    "text": "/E2B15.3K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12336
+   },
+   {
+    "text": "/fragments6.4K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12336
+   },
+   {
+    "text": "/code-interpreter2.4K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12374
+   },
+   {
+    "text": "/desktop1.6K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12374
+   },
+   {
+    "text": "/runtime2.0K ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12412
+   },
+   {
+    "text": "/surf888 ★",
+    "bg": "#000000",
+    "color": "#f4f4f4",
+    "border": "1px #2c2c2c",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12412
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13072
+   },
+   {
+    "text": "Choose Pro",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13593
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14093
+   },
+   {
+    "text": "Explore pricing",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14806
+   },
+   {
+    "text": "Start Building",
+    "bg": "#e32a01",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15206
+   },
+   {
+    "text": "Talk to an engineer",
+    "bg": null,
+    "color": "#f4f4f4",
+    "border": "1px #585858",
+    "radius": "0px",
+    "pad": "0px 18px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15258
+   },
+   {
+    "text": "Dark",
+    "bg": "#e6e6e6",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16533
+   },
+   {
+    "text": "English",
+    "bg": "#e6e6e6",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16533
+   }
+  ]
+ }
+}

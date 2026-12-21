@@ -1,0 +1,2430 @@
+{
+ "url": "https://groq.com",
+ "slug": "groq",
+ "measuredAt": "2026-12-21T10:05:59.967Z",
+ "desktop": {
+  "title": "Groq | Fast, Secure, Reliable AI Infrastructure",
+  "lang": "en",
+  "pageHeight": 3352,
+  "bodyBg": "#f3f3ee",
+  "tokenVars": [
+   [
+    "--bdw",
+    "1px"
+   ],
+   [
+    "--bdrs-inner",
+    "5px"
+   ],
+   [
+    "--bdrs-intermediate",
+    "0.4285714286rem"
+   ],
+   [
+    "--bdrs-outer",
+    "10px"
+   ],
+   [
+    "--bdrs",
+    "1.4285714286rem"
+   ],
+   [
+    "--bdrs-l",
+    "1000px"
+   ],
+   [
+    "--bdrs-control",
+    "0.5714285714rem"
+   ],
+   [
+    "--btn-chrome-fs",
+    "clamp(1rem,0.949rem + 0.23vw,1.143rem)"
+   ],
+   [
+    "--btn-chrome-pad-block",
+    "0.7142857143rem"
+   ],
+   [
+    "--btn-chrome-pad-inline",
+    "1rem"
+   ],
+   [
+    "--btn-action-fs",
+    "clamp(1.2rem,1.086rem + 0.51vw,1.521rem)"
+   ],
+   [
+    "--btn-action-pad-block",
+    "1.1428571429rem"
+   ],
+   [
+    "--btn-action-pad-inline",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-display-fs",
+    "clamp(1.44rem,1.223rem + 0.93vw,2.029rem)"
+   ],
+   [
+    "--btn-display-pad-block",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-display-pad-inline",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-cap-box",
+    "0.6em"
+   ],
+   [
+    "--color-yellow",
+    "#f6ab45"
+   ],
+   [
+    "--color-green",
+    "#39c5c0"
+   ],
+   [
+    "--color-grey",
+    "#d9d9d9"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-black-20",
+    "color-mix(in srgb,#000 20%,transparent)"
+   ],
+   [
+    "--color-black-15",
+    "color-mix(in srgb,#000 20%,transparent)"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-white-20",
+    "color-mix(in srgb,#fff 20%,transparent)"
+   ],
+   [
+    "--color-white-60",
+    "color-mix(in srgb,#fff 60%,transparent)"
+   ],
+   [
+    "--color-fluorescent-pink",
+    "#f392dd"
+   ],
+   [
+    "--color-fluorescent-pink-base",
+    "#f392dd"
+   ],
+   [
+    "--color-fluorescent-pink-light",
+    "#fad8ff"
+   ],
+   [
+    "--color-fluorescent-yellow",
+    "#fdeb20"
+   ],
+   [
+    "--color-fluorescent-yellow-base",
+    "#fdeb20"
+   ],
+   [
+    "--color-fluorescent-yellow-light",
+    "#f4fd90"
+   ],
+   [
+    "--color-fluorescent-green",
+    "#10e68d"
+   ],
+   [
+    "--color-fluorescent-green-base",
+    "#10e68d"
+   ],
+   [
+    "--color-fluorescent-green-light",
+    "#a9ffdb"
+   ],
+   [
+    "--color-fluorescent-blue",
+    "#5fc0ff"
+   ],
+   [
+    "--color-fluorescent-blue-base",
+    "#5fc0ff"
+   ],
+   [
+    "--color-fluorescent-blue-light",
+    "#bfe4fc"
+   ],
+   [
+    "--color-fluorescent-purple",
+    "#d377fd"
+   ],
+   [
+    "--color-fluorescent-purple-base",
+    "#d377fd"
+   ],
+   [
+    "--color-fluorescent-purple-light",
+    "#e3dcf8"
+   ],
+   [
+    "--color-orange",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-dark",
+    "#c23101"
+   ],
+   [
+    "--color-orange-base",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-middle",
+    "#fe9e20"
+   ],
+   [
+    "--color-orange-light",
+    "#ffd1a3"
+   ],
+   [
+    "--color-orange-brand",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-deep",
+    "#e93b01"
+   ],
+   [
+    "--color-orange-deep-base",
+    "#e93b01"
+   ],
+   [
+    "--color-olive",
+    "#475c05"
+   ],
+   [
+    "--color-olive-base",
+    "#475c05"
+   ],
+   [
+    "--color-error",
+    "#f80a3e"
+   ],
+   [
+    "--color-error-base",
+    "#f80a3e"
+   ],
+   [
+    "--color-homev2-ink",
+    "#302b28"
+   ],
+   [
+    "--color-ink-80",
+    "color-mix(in srgb,#302b28 80%,transparent)"
+   ],
+   [
+    "--color-ink-60",
+    "color-mix(in srgb,#302b28 60%,transparent)"
+   ],
+   [
+    "--color-ink-inverse-80",
+    "color-mix(in srgb,#f3f3ee 80%,transparent)"
+   ],
+   [
+    "--color-utility-16-blue",
+    "#26292e"
+   ],
+   [
+    "--color-utility-20-blue",
+    "#2d2f33"
+   ],
+   [
+    "--color-utility-29-blue",
+    "#2c364a"
+   ],
+   [
+    "--color-utility-41-blue",
+    "#3e4c69"
+   ],
+   [
+    "--color-utility-16-yellow",
+    "#2a2a25"
+   ],
+   [
+    "--color-utility-20-yellow",
+    "#34342e"
+   ],
+   [
+    "--color-utility-41-yellow",
+    "#69695d"
+   ],
+   [
+    "--color-utility-61-yellow",
+    "#9c9c90"
+   ],
+   [
+    "--color-utility-81-yellow",
+    "#cecebf"
+   ],
+   [
+    "--color-utility-91-yellow",
+    "#e8e8de"
+   ],
+   [
+    "--color-utility-95-yellow",
+    "#f3f3ee"
+   ],
+   [
+    "--color-utility-98-yellow",
+    "#fafaf8"
+   ],
+   [
+    "--color-utility-100",
+    "#fafaf8"
+   ],
+   [
+    "--color-utility-200",
+    "#f3f3ee"
+   ],
+   [
+    "--color-utility-300",
+    "#e8e8de"
+   ],
+   [
+    "--color-blogart-pill-text",
+    "#fafaf8"
+   ],
+   [
+    "--color-blogart-fundraising-bg",
+    "#dcf2e7"
+   ],
+   [
+    "--color-blogart-fundraising-block",
+    "#225c05"
+   ],
+   [
+    "--color-blogart-fundraising-accent",
+    "#a4eed7"
+   ],
+   [
+    "--color-blogart-fundraising-pill",
+    "#225c05"
+   ],
+   [
+    "--color-blogart-platform-bg",
+    "#f7e5cf"
+   ],
+   [
+    "--color-blogart-platform-block",
+    "#f43e01"
+   ],
+   [
+    "--color-blogart-platform-accent",
+    "#ffc185"
+   ],
+   [
+    "--color-blogart-platform-pill",
+    "#f43e01"
+   ],
+   [
+    "--color-blogart-company-bg",
+    "#f3dde1"
+   ],
+   [
+    "--color-blogart-company-block",
+    "#a2003f"
+   ],
+   [
+    "--color-blogart-company-accent",
+    "#f0a7c0"
+   ],
+   [
+    "--color-blogart-company-pill",
+    "#a2003f"
+   ],
+   [
+    "--color-blogart-partnership-bg",
+    "#f3e5ec"
+   ],
+   [
+    "--color-blogart-partnership-block",
+    "#53003f"
+   ],
+   [
+    "--color-blogart-partnership-accent",
+    "#efc0e5"
+   ],
+   [
+    "--color-blogart-partnership-pill",
+    "#53003f"
+   ],
+   [
+    "--color-blogart-research-bg",
+    "#ede4f3"
+   ],
+   [
+    "--color-blogart-research-block",
+    "#4646dd"
+   ],
+   [
+    "--color-blogart-research-accent",
+    "#dbbeff"
+   ],
+   [
+    "--color-blogart-research-pill",
+    "#4646dd"
+   ],
+   [
+    "--color-blogart-neutral-bg",
+    "#e8e8de"
+   ],
+   [
+    "--color-blogart-neutral-block",
+    "#69695d"
+   ],
+   [
+    "--color-blogart-neutral-accent",
+    "#cecebf"
+   ],
+   [
+    "--color-blogart-neutral-pill",
+    "#69695d"
+   ],
+   [
+    "--color-vibes-orange-bg",
+    "#fff0ec"
+   ],
+   [
+    "--color-vibes-orange-1",
+    "#fba"
+   ],
+   [
+    "--color-vibes-orange-2",
+    "#ff7453"
+   ],
+   [
+    "--color-vibes-orange-3",
+    "#e23800"
+   ],
+   [
+    "--color-vibes-orange-4",
+    "#a32600"
+   ],
+   [
+    "--color-vibes-orange-5",
+    "#681500"
+   ],
+   [
+    "--color-vibes-green-bg",
+    "#eef7eb"
+   ],
+   [
+    "--color-vibes-green-1",
+    "#b1dca4"
+   ],
+   [
+    "--color-vibes-green-2",
+    "#7bb867"
+   ],
+   [
+    "--color-vibes-green-3",
+    "#49952b"
+   ],
+   [
+    "--color-vibes-green-4",
+    "#286c04"
+   ],
+   [
+    "--color-vibes-green-5",
+    "#154400"
+   ],
+   [
+    "--color-vibes-berry-bg",
+    "#ffeff1"
+   ],
+   [
+    "--color-vibes-berry-1",
+    "#ffb7c1"
+   ],
+   [
+    "--color-vibes-berry-2",
+    "#ef7b90"
+   ],
+   [
+    "--color-vibes-berry-3",
+    "#d44567"
+   ],
+   [
+    "--color-vibes-berry-4",
+    "#a02246"
+   ],
+   [
+    "--color-vibes-berry-5",
+    "#690b29"
+   ],
+   [
+    "--color-vibes-plum-bg",
+    "#fdeff7"
+   ],
+   [
+    "--color-vibes-plum-1",
+    "#f5b8de"
+   ],
+   [
+    "--color-vibes-plum-2",
+    "#d984bb"
+   ],
+   [
+    "--color-vibes-plum-3",
+    "#bc559b"
+   ],
+   [
+    "--color-vibes-plum-4",
+    "#8c3471"
+   ],
+   [
+    "--color-vibes-plum-5",
+    "#5b1b48"
+   ],
+   [
+    "--color-vibes-indigo-bg",
+    "#f0f3ff"
+   ],
+   [
+    "--color-vibes-indigo-1",
+    "#bfcbff"
+   ],
+   [
+    "--color-vibes-indigo-2",
+    "#8a9bff"
+   ],
+   [
+    "--color-vibes-indigo-3",
+    "#606bfa"
+   ],
+   [
+    "--color-vibes-indigo-4",
+    "#4146c2"
+   ],
+   [
+    "--color-vibes-indigo-5",
+    "#262882"
+   ],
+   [
+    "--color-vibes-ocean-bg",
+    "#e6f7fa"
+   ],
+   [
+    "--color-vibes-ocean-1",
+    "#96dbe8"
+   ],
+   [
+    "--color-vibes-ocean-2",
+    "#44b6c8"
+   ],
+   [
+    "--color-vibes-ocean-3",
+    "#0090a2"
+   ],
+   [
+    "--color-vibes-ocean-4",
+    "#006774"
+   ],
+   [
+    "--color-vibes-ocean-5",
+    "#004049"
+   ],
+   [
+    "--color-vibes-gold-bg",
+    "#f9f3e6"
+   ],
+   [
+    "--color-vibes-gold-1",
+    "#e3cb98"
+   ],
+   [
+    "--color-vibes-gold-2",
+    "#c29f53"
+   ],
+   [
+    "--color-vibes-gold-3",
+    "#a27900"
+   ],
+   [
+    "--color-vibes-gold-4",
+    "#735600"
+   ],
+   [
+    "--color-vibes-gold-5",
+    "#483400"
+   ],
+   [
+    "--shadow-color",
+    "0deg 0% 0%"
+   ],
+   [
+    "--shadow-opacity",
+    "0.3"
+   ],
+   [
+    "--elevation-1",
+    "drop-shadow(0.5px 1px 1px hsl(0deg 0% 0%/0.3))"
+   ],
+   [
+    "--elevation-4",
+    "0 4px 80px 0 rgb(0 0 0/4%)"
+   ],
+   [
+    "--nav-height",
+    "5.7142857143rem"
+   ],
+   [
+    "--logo-width",
+    "7.1428571429rem"
+   ],
+   [
+    "--nav-break",
+    "67.5em"
+   ],
+   [
+    "--max-nav-media-query",
+    "(max-width:67.5em)"
+   ],
+   [
+    "--min-nav-media-query",
+    "(min-width:67.5em)"
+   ],
+   [
+    "--maw",
+    "102.8571428571rem"
+   ],
+   [
+    "--maw-w",
+    "73.1428571429rem"
+   ],
+   [
+    "--maw-n",
+    "63.2142857143rem"
+   ],
+   [
+    "--maw-xn",
+    "46.6428571429rem"
+   ],
+   [
+    "--space-gutter",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-gutter-s",
+    "calc(2.2857142857rem / 2)"
+   ],
+   [
+    "--space-gutter-v",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-outer",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--space-outer-v",
+    "3.4285714286rem"
+   ],
+   [
+    "--space-outer-effective",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--space-inner",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-inner-v",
+    "2.8571428571rem"
+   ],
+   [
+    "--space-fixed-1",
+    "0.5714285714rem"
+   ],
+   [
+    "--space-fixed-2",
+    "1.1428571429rem"
+   ],
+   [
+    "--space-fixed-3",
+    "1.7142857143rem"
+   ],
+   [
+    "--space-fixed-4",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-fixed-5",
+    "2.8571428571rem"
+   ],
+   [
+    "--space-fixed-6",
+    "3.4285714286rem"
+   ],
+   [
+    "--space-6",
+    "10rem"
+   ],
+   [
+    "--space-5",
+    "5.7142857143rem"
+   ],
+   [
+    "--space-4",
+    "4rem"
+   ],
+   [
+    "--space-3",
+    "2.8571428571rem"
+   ],
+   [
+    "--space-2",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-1",
+    "1.7142857143rem"
+   ],
+   [
+    "--centered-grid-edge",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--content-max-width",
+    "1440px"
+   ],
+   [
+    "--footer-gap",
+    "clamp(5.7142857143rem,10vh,11.4285714286rem)"
+   ],
+   [
+    "--grid-column-gap",
+    "2.2857142857rem"
+   ],
+   [
+    "--page-inset",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--section-space-loud",
+    "10rem"
+   ],
+   [
+    "--section-space-standard",
+    "5.7142857143rem"
+   ],
+   [
+    "--grid",
+    "repeat(12,minmax(10px,1fr))"
+   ],
+   [
+    "--grid-width",
+    "calc(100vw - 2 * clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem))"
+   ],
+   [
+    "--color-dark",
+    "#000"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-bg",
+    "light-dark(#f3f3ee,#26292e)"
+   ],
+   [
+    "--color-bg-section",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-20",
+    "light-dark(#2d2f33,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-91",
+    "light-dark(#e8e8de,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-95",
+    "light-dark(#f3f3ee,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-98",
+    "light-dark(#fafaf8,#2d2f33)"
+   ],
+   [
+    "--color-line",
+    "#cecebf"
+   ],
+   [
+    "--color-btn-primary-bg",
+    "light-dark(#f43e01,#f43e01)"
+   ],
+   [
+    "--color-btn-primary-text",
+    "#fff"
+   ],
+   [
+    "--color-btn-secondary-bd",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-secondary-text",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-tertiary-bg",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-btn-tertiary-text",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-primary-bg-hover",
+    "#fff"
+   ],
+   [
+    "--color-btn-primary-text-hover",
+    "#fff"
+   ],
+   [
+    "--color-btn-secondary-text-hover",
+    "#f3f3ee"
+   ],
+   [
+    "--color-text-btn",
+    "#fff"
+   ],
+   [
+    "--color-text-btn-secondary",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-focus-btn",
+    "#f43e01"
+   ],
+   [
+    "--color-bg-btn-hov",
+    "light-dark(#f43e01,#f43e01)"
+   ],
+   [
+    "--color-card-solid-bg",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-icon",
+    "#f43e01"
+   ],
+   [
+    "--color-code-snippet-bg",
+    "#2d2f33"
+   ],
+   [
+    "--color-code-snippet-highlight",
+    "#d377fd"
+   ],
+   [
+    "--color-code-snippet-separator",
+    "color-mix(in srgb,#fff 20%,transparent)"
+   ],
+   [
+    "--color-code-snippet-text",
+    "#fff"
+   ],
+   [
+    "--color-code-snippet-text-comment",
+    "#9c9c90"
+   ],
+   [
+    "--color-code-snippet-text-highlighted",
+    "color-mix(in lch increasing hue,#d377fd,#fff 25%)"
+   ],
+   [
+    "--color-code-snippet-ui",
+    "#9c9c90"
+   ],
+   [
+    "--color-code-snippet-shade-gradient-start",
+    "color-mix(in srgb,#2d2f33 0%,transparent)"
+   ],
+   [
+    "--color-code-snippet-shade-gradient-end",
+    "color-mix(in srgb,#2d2f33 100%,transparent)"
+   ],
+   [
+    "--color-text-primary",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-text-secondary",
+    "light-dark(#69695d,color-mix(in srgb,#fff 60%,transparent))"
+   ],
+   [
+    "--color-body",
+    "color-mix(in srgb,#302b28 80%,transparent)"
+   ],
+   [
+    "--color-text-accent",
+    "#f43e01"
+   ],
+   [
+    "--color-text-accent-inner",
+    "#fff"
+   ],
+   [
+    "--color-text-link",
+    "light-dark(#2d2f33,#fff)"
+   ]
+  ],
+  "text": [
+   [
+    "#cecebf",
+    459
+   ],
+   [
+    "#2f2a28@0.80",
+    287
+   ],
+   [
+    "#ffffff@0.90",
+    168
+   ],
+   [
+    "#f2f2ed@0.80",
+    103
+   ],
+   [
+    "#f3f3ee",
+    96
+   ],
+   [
+    "#302b28",
+    62
+   ],
+   [
+    "#69695d",
+    44
+   ],
+   [
+    "#f43e01",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#f3f3ee",
+    1267
+   ],
+   [
+    "#e93b01",
+    245
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f3ee",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #cecebf",
+    1
+   ],
+   [
+    "1px #f43e01",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "esBuild, \"esBuild Fallback\", \"system-ui\"",
+    576
+   ],
+   [
+    "aether, \"aether Fallback\", ui-monospace",
+    455
+   ],
+   [
+    "komuna, \"komuna Fallback\", georgia",
+    202
+   ]
+  ],
+  "sizes": [
+   [
+    "50.498px/500",
+    485
+   ],
+   [
+    "16.002px/400",
+    455
+   ],
+   [
+    "16.002px/100",
+    98
+   ],
+   [
+    "16px/100",
+    77
+   ],
+   [
+    "119.7px/500",
+    55
+   ],
+   [
+    "123.159px/500",
+    36
+   ],
+   [
+    "21.294px/100",
+    27
+   ]
+  ],
+  "radii": [
+   [
+    "1000px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "744px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 16,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #302b28"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Fast, secure, reliable infrastructure for production AI",
+    "size": "119.7px",
+    "weight": "500",
+    "lh": "95.76px",
+    "ls": "-5.3865px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#f3f3ee",
+    "transform": "none",
+    "y": 230
+   },
+   {
+    "tag": "h2",
+    "text": "Fast",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "47.9731px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1019
+   },
+   {
+    "tag": "h2",
+    "text": "Secure",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "47.9731px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1019
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "47.9731px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1019
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "47.9731px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1019
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Groq is the inference cloud built for speed, security, and reliability",
+    "size": "16.002px",
+    "weight": "400",
+    "lh": "21.6027px",
+    "ls": "-0.64008px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 681
+   },
+   {
+    "tag": "p",
+    "text": "Designed for security from the ground up and SOC 2 Type II compliant.",
+    "size": "16.002px",
+    "weight": "400",
+    "lh": "21.6027px",
+    "ls": "-0.64008px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1083
+   },
+   {
+    "tag": "p",
+    "text": "About 54 MW live across 13 data centers. Capacity you can count on and",
+    "size": "16.002px",
+    "weight": "400",
+    "lh": "21.6027px",
+    "ls": "-0.64008px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1083
+   },
+   {
+    "tag": "p",
+    "text": "Consume how you want, from bare metal to model-as-a-service. From shor",
+    "size": "16.002px",
+    "weight": "400",
+    "lh": "21.6027px",
+    "ls": "-0.64008px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1083
+   },
+   {
+    "tag": "p",
+    "text": "About 54 MW live across 13 data centers today, and growing with custom",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "50.498px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#cecebf",
+    "transform": "none",
+    "y": 2394
+   },
+   {
+    "tag": "p",
+    "text": "Groq is the AI cloud built for speed, security, and reliability.",
+    "size": "50.498px",
+    "weight": "500",
+    "lh": "50.498px",
+    "ls": "-1.51494px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#cecebf",
+    "transform": "none",
+    "y": 2590
+   },
+   {
+    "tag": "p",
+    "text": "Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO R",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 92
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start building",
+    "bg": null,
+    "color": "#f3f3ee",
+    "border": "1px #f3f3ee",
+    "radius": "1000px",
+    "pad": "16px 24px",
+    "h": 62,
+    "size": "21.294px",
+    "weight": "100",
+    "shadow": null,
+    "y": 657
+   },
+   {
+    "text": "Talk to sales",
+    "bg": null,
+    "color": "#f3f3ee",
+    "border": "1px #f3f3ee",
+    "radius": "1000px",
+    "pad": "16px 24px",
+    "h": 62,
+    "size": "21.294px",
+    "weight": "100",
+    "shadow": null,
+    "y": 729
+   },
+   {
+    "text": "Start building",
+    "bg": null,
+    "color": "#f43e01",
+    "border": "1px #f43e01",
+    "radius": "1000px",
+    "pad": "10px 14px",
+    "h": 43,
+    "size": "16.002px",
+    "weight": "100",
+    "shadow": null,
+    "y": 3277
+   },
+   {
+    "text": "Start building",
+    "bg": null,
+    "color": "#f3f3ee",
+    "border": "1px #f3f3ee",
+    "radius": "1000px",
+    "pad": "10px 14px",
+    "h": 43,
+    "size": "16.002px",
+    "weight": "100",
+    "shadow": null,
+    "y": 19
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(243, 243, 238)",
+ "mobile": {
+  "title": "Groq | Fast, Secure, Reliable AI Infrastructure",
+  "lang": "en",
+  "pageHeight": 3525,
+  "bodyBg": "#f3f3ee",
+  "tokenVars": [
+   [
+    "--bdw",
+    "1px"
+   ],
+   [
+    "--bdrs-inner",
+    "5px"
+   ],
+   [
+    "--bdrs-intermediate",
+    "0.4285714286rem"
+   ],
+   [
+    "--bdrs-outer",
+    "10px"
+   ],
+   [
+    "--bdrs",
+    "1.4285714286rem"
+   ],
+   [
+    "--bdrs-l",
+    "1000px"
+   ],
+   [
+    "--bdrs-control",
+    "0.5714285714rem"
+   ],
+   [
+    "--btn-chrome-fs",
+    "clamp(1rem,0.949rem + 0.23vw,1.143rem)"
+   ],
+   [
+    "--btn-chrome-pad-block",
+    "0.7142857143rem"
+   ],
+   [
+    "--btn-chrome-pad-inline",
+    "1rem"
+   ],
+   [
+    "--btn-action-fs",
+    "clamp(1.2rem,1.086rem + 0.51vw,1.521rem)"
+   ],
+   [
+    "--btn-action-pad-block",
+    "1.1428571429rem"
+   ],
+   [
+    "--btn-action-pad-inline",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-display-fs",
+    "clamp(1.44rem,1.223rem + 0.93vw,2.029rem)"
+   ],
+   [
+    "--btn-display-pad-block",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-display-pad-inline",
+    "1.7142857143rem"
+   ],
+   [
+    "--btn-cap-box",
+    "0.6em"
+   ],
+   [
+    "--color-yellow",
+    "#f6ab45"
+   ],
+   [
+    "--color-green",
+    "#39c5c0"
+   ],
+   [
+    "--color-grey",
+    "#d9d9d9"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-black-20",
+    "color-mix(in srgb,#000 20%,transparent)"
+   ],
+   [
+    "--color-black-15",
+    "color-mix(in srgb,#000 20%,transparent)"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--color-white-20",
+    "color-mix(in srgb,#fff 20%,transparent)"
+   ],
+   [
+    "--color-white-60",
+    "color-mix(in srgb,#fff 60%,transparent)"
+   ],
+   [
+    "--color-fluorescent-pink",
+    "#f392dd"
+   ],
+   [
+    "--color-fluorescent-pink-base",
+    "#f392dd"
+   ],
+   [
+    "--color-fluorescent-pink-light",
+    "#fad8ff"
+   ],
+   [
+    "--color-fluorescent-yellow",
+    "#fdeb20"
+   ],
+   [
+    "--color-fluorescent-yellow-base",
+    "#fdeb20"
+   ],
+   [
+    "--color-fluorescent-yellow-light",
+    "#f4fd90"
+   ],
+   [
+    "--color-fluorescent-green",
+    "#10e68d"
+   ],
+   [
+    "--color-fluorescent-green-base",
+    "#10e68d"
+   ],
+   [
+    "--color-fluorescent-green-light",
+    "#a9ffdb"
+   ],
+   [
+    "--color-fluorescent-blue",
+    "#5fc0ff"
+   ],
+   [
+    "--color-fluorescent-blue-base",
+    "#5fc0ff"
+   ],
+   [
+    "--color-fluorescent-blue-light",
+    "#bfe4fc"
+   ],
+   [
+    "--color-fluorescent-purple",
+    "#d377fd"
+   ],
+   [
+    "--color-fluorescent-purple-base",
+    "#d377fd"
+   ],
+   [
+    "--color-fluorescent-purple-light",
+    "#e3dcf8"
+   ],
+   [
+    "--color-orange",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-dark",
+    "#c23101"
+   ],
+   [
+    "--color-orange-base",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-middle",
+    "#fe9e20"
+   ],
+   [
+    "--color-orange-light",
+    "#ffd1a3"
+   ],
+   [
+    "--color-orange-brand",
+    "#f43e01"
+   ],
+   [
+    "--color-orange-deep",
+    "#e93b01"
+   ],
+   [
+    "--color-orange-deep-base",
+    "#e93b01"
+   ],
+   [
+    "--color-olive",
+    "#475c05"
+   ],
+   [
+    "--color-olive-base",
+    "#475c05"
+   ],
+   [
+    "--color-error",
+    "#f80a3e"
+   ],
+   [
+    "--color-error-base",
+    "#f80a3e"
+   ],
+   [
+    "--color-homev2-ink",
+    "#302b28"
+   ],
+   [
+    "--color-ink-80",
+    "color-mix(in srgb,#302b28 80%,transparent)"
+   ],
+   [
+    "--color-ink-60",
+    "color-mix(in srgb,#302b28 60%,transparent)"
+   ],
+   [
+    "--color-ink-inverse-80",
+    "color-mix(in srgb,#f3f3ee 80%,transparent)"
+   ],
+   [
+    "--color-utility-16-blue",
+    "#26292e"
+   ],
+   [
+    "--color-utility-20-blue",
+    "#2d2f33"
+   ],
+   [
+    "--color-utility-29-blue",
+    "#2c364a"
+   ],
+   [
+    "--color-utility-41-blue",
+    "#3e4c69"
+   ],
+   [
+    "--color-utility-16-yellow",
+    "#2a2a25"
+   ],
+   [
+    "--color-utility-20-yellow",
+    "#34342e"
+   ],
+   [
+    "--color-utility-41-yellow",
+    "#69695d"
+   ],
+   [
+    "--color-utility-61-yellow",
+    "#9c9c90"
+   ],
+   [
+    "--color-utility-81-yellow",
+    "#cecebf"
+   ],
+   [
+    "--color-utility-91-yellow",
+    "#e8e8de"
+   ],
+   [
+    "--color-utility-95-yellow",
+    "#f3f3ee"
+   ],
+   [
+    "--color-utility-98-yellow",
+    "#fafaf8"
+   ],
+   [
+    "--color-utility-100",
+    "#fafaf8"
+   ],
+   [
+    "--color-utility-200",
+    "#f3f3ee"
+   ],
+   [
+    "--color-utility-300",
+    "#e8e8de"
+   ],
+   [
+    "--color-blogart-pill-text",
+    "#fafaf8"
+   ],
+   [
+    "--color-blogart-fundraising-bg",
+    "#dcf2e7"
+   ],
+   [
+    "--color-blogart-fundraising-block",
+    "#225c05"
+   ],
+   [
+    "--color-blogart-fundraising-accent",
+    "#a4eed7"
+   ],
+   [
+    "--color-blogart-fundraising-pill",
+    "#225c05"
+   ],
+   [
+    "--color-blogart-platform-bg",
+    "#f7e5cf"
+   ],
+   [
+    "--color-blogart-platform-block",
+    "#f43e01"
+   ],
+   [
+    "--color-blogart-platform-accent",
+    "#ffc185"
+   ],
+   [
+    "--color-blogart-platform-pill",
+    "#f43e01"
+   ],
+   [
+    "--color-blogart-company-bg",
+    "#f3dde1"
+   ],
+   [
+    "--color-blogart-company-block",
+    "#a2003f"
+   ],
+   [
+    "--color-blogart-company-accent",
+    "#f0a7c0"
+   ],
+   [
+    "--color-blogart-company-pill",
+    "#a2003f"
+   ],
+   [
+    "--color-blogart-partnership-bg",
+    "#f3e5ec"
+   ],
+   [
+    "--color-blogart-partnership-block",
+    "#53003f"
+   ],
+   [
+    "--color-blogart-partnership-accent",
+    "#efc0e5"
+   ],
+   [
+    "--color-blogart-partnership-pill",
+    "#53003f"
+   ],
+   [
+    "--color-blogart-research-bg",
+    "#ede4f3"
+   ],
+   [
+    "--color-blogart-research-block",
+    "#4646dd"
+   ],
+   [
+    "--color-blogart-research-accent",
+    "#dbbeff"
+   ],
+   [
+    "--color-blogart-research-pill",
+    "#4646dd"
+   ],
+   [
+    "--color-blogart-neutral-bg",
+    "#e8e8de"
+   ],
+   [
+    "--color-blogart-neutral-block",
+    "#69695d"
+   ],
+   [
+    "--color-blogart-neutral-accent",
+    "#cecebf"
+   ],
+   [
+    "--color-blogart-neutral-pill",
+    "#69695d"
+   ],
+   [
+    "--color-vibes-orange-bg",
+    "#fff0ec"
+   ],
+   [
+    "--color-vibes-orange-1",
+    "#fba"
+   ],
+   [
+    "--color-vibes-orange-2",
+    "#ff7453"
+   ],
+   [
+    "--color-vibes-orange-3",
+    "#e23800"
+   ],
+   [
+    "--color-vibes-orange-4",
+    "#a32600"
+   ],
+   [
+    "--color-vibes-orange-5",
+    "#681500"
+   ],
+   [
+    "--color-vibes-green-bg",
+    "#eef7eb"
+   ],
+   [
+    "--color-vibes-green-1",
+    "#b1dca4"
+   ],
+   [
+    "--color-vibes-green-2",
+    "#7bb867"
+   ],
+   [
+    "--color-vibes-green-3",
+    "#49952b"
+   ],
+   [
+    "--color-vibes-green-4",
+    "#286c04"
+   ],
+   [
+    "--color-vibes-green-5",
+    "#154400"
+   ],
+   [
+    "--color-vibes-berry-bg",
+    "#ffeff1"
+   ],
+   [
+    "--color-vibes-berry-1",
+    "#ffb7c1"
+   ],
+   [
+    "--color-vibes-berry-2",
+    "#ef7b90"
+   ],
+   [
+    "--color-vibes-berry-3",
+    "#d44567"
+   ],
+   [
+    "--color-vibes-berry-4",
+    "#a02246"
+   ],
+   [
+    "--color-vibes-berry-5",
+    "#690b29"
+   ],
+   [
+    "--color-vibes-plum-bg",
+    "#fdeff7"
+   ],
+   [
+    "--color-vibes-plum-1",
+    "#f5b8de"
+   ],
+   [
+    "--color-vibes-plum-2",
+    "#d984bb"
+   ],
+   [
+    "--color-vibes-plum-3",
+    "#bc559b"
+   ],
+   [
+    "--color-vibes-plum-4",
+    "#8c3471"
+   ],
+   [
+    "--color-vibes-plum-5",
+    "#5b1b48"
+   ],
+   [
+    "--color-vibes-indigo-bg",
+    "#f0f3ff"
+   ],
+   [
+    "--color-vibes-indigo-1",
+    "#bfcbff"
+   ],
+   [
+    "--color-vibes-indigo-2",
+    "#8a9bff"
+   ],
+   [
+    "--color-vibes-indigo-3",
+    "#606bfa"
+   ],
+   [
+    "--color-vibes-indigo-4",
+    "#4146c2"
+   ],
+   [
+    "--color-vibes-indigo-5",
+    "#262882"
+   ],
+   [
+    "--color-vibes-ocean-bg",
+    "#e6f7fa"
+   ],
+   [
+    "--color-vibes-ocean-1",
+    "#96dbe8"
+   ],
+   [
+    "--color-vibes-ocean-2",
+    "#44b6c8"
+   ],
+   [
+    "--color-vibes-ocean-3",
+    "#0090a2"
+   ],
+   [
+    "--color-vibes-ocean-4",
+    "#006774"
+   ],
+   [
+    "--color-vibes-ocean-5",
+    "#004049"
+   ],
+   [
+    "--color-vibes-gold-bg",
+    "#f9f3e6"
+   ],
+   [
+    "--color-vibes-gold-1",
+    "#e3cb98"
+   ],
+   [
+    "--color-vibes-gold-2",
+    "#c29f53"
+   ],
+   [
+    "--color-vibes-gold-3",
+    "#a27900"
+   ],
+   [
+    "--color-vibes-gold-4",
+    "#735600"
+   ],
+   [
+    "--color-vibes-gold-5",
+    "#483400"
+   ],
+   [
+    "--shadow-color",
+    "0deg 0% 0%"
+   ],
+   [
+    "--shadow-opacity",
+    "0.3"
+   ],
+   [
+    "--elevation-1",
+    "drop-shadow(0.5px 1px 1px hsl(0deg 0% 0%/0.3))"
+   ],
+   [
+    "--elevation-4",
+    "0 4px 80px 0 rgb(0 0 0/4%)"
+   ],
+   [
+    "--nav-height",
+    "4.2857142857rem"
+   ],
+   [
+    "--logo-width",
+    "7.1428571429rem"
+   ],
+   [
+    "--nav-break",
+    "67.5em"
+   ],
+   [
+    "--max-nav-media-query",
+    "(max-width:67.5em)"
+   ],
+   [
+    "--min-nav-media-query",
+    "(min-width:67.5em)"
+   ],
+   [
+    "--maw",
+    "102.8571428571rem"
+   ],
+   [
+    "--maw-w",
+    "73.1428571429rem"
+   ],
+   [
+    "--maw-n",
+    "63.2142857143rem"
+   ],
+   [
+    "--maw-xn",
+    "46.6428571429rem"
+   ],
+   [
+    "--space-gutter",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-gutter-s",
+    "calc(2.2857142857rem / 2)"
+   ],
+   [
+    "--space-gutter-v",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-outer",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--space-outer-v",
+    "1.7142857143rem"
+   ],
+   [
+    "--space-outer-effective",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--space-inner",
+    "1.1428571429rem"
+   ],
+   [
+    "--space-inner-v",
+    "1.7142857143rem"
+   ],
+   [
+    "--space-fixed-1",
+    "0.5714285714rem"
+   ],
+   [
+    "--space-fixed-2",
+    "1.1428571429rem"
+   ],
+   [
+    "--space-fixed-3",
+    "1.7142857143rem"
+   ],
+   [
+    "--space-fixed-4",
+    "2.2857142857rem"
+   ],
+   [
+    "--space-fixed-5",
+    "2.8571428571rem"
+   ],
+   [
+    "--space-fixed-6",
+    "3.4285714286rem"
+   ],
+   [
+    "--space-6",
+    "5.7142857143rem"
+   ],
+   [
+    "--space-5",
+    "4.5714285714rem"
+   ],
+   [
+    "--space-4",
+    "2.8571428571rem"
+   ],
+   [
+    "--space-3",
+    "1.7142857143rem"
+   ],
+   [
+    "--space-2",
+    "1.1428571429rem"
+   ],
+   [
+    "--space-1",
+    "0.5714285714rem"
+   ],
+   [
+    "--centered-grid-edge",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--content-max-width",
+    "1440px"
+   ],
+   [
+    "--footer-gap",
+    "clamp(5.7142857143rem,10vh,11.4285714286rem)"
+   ],
+   [
+    "--grid-column-gap",
+    "2.2857142857rem"
+   ],
+   [
+    "--page-inset",
+    "clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem)"
+   ],
+   [
+    "--section-space-loud",
+    "5.7142857143rem"
+   ],
+   [
+    "--section-space-standard",
+    "4.5714285714rem"
+   ],
+   [
+    "--grid",
+    "repeat(4,minmax(10px,1fr))"
+   ],
+   [
+    "--grid-width",
+    "calc(100vw - 2 * clamp(1.4285714286rem,0.7368rem + 2.1053vw,2.2857142857rem))"
+   ],
+   [
+    "--color-dark",
+    "#000"
+   ],
+   [
+    "--color-light",
+    "#fff"
+   ],
+   [
+    "--color-bg",
+    "light-dark(#f3f3ee,#26292e)"
+   ],
+   [
+    "--color-bg-section",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-20",
+    "light-dark(#2d2f33,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-91",
+    "light-dark(#e8e8de,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-95",
+    "light-dark(#f3f3ee,#2d2f33)"
+   ],
+   [
+    "--color-bg-section-98",
+    "light-dark(#fafaf8,#2d2f33)"
+   ],
+   [
+    "--color-line",
+    "#cecebf"
+   ],
+   [
+    "--color-btn-primary-bg",
+    "light-dark(#f43e01,#f43e01)"
+   ],
+   [
+    "--color-btn-primary-text",
+    "#fff"
+   ],
+   [
+    "--color-btn-secondary-bd",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-secondary-text",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-tertiary-bg",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-btn-tertiary-text",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-btn-primary-bg-hover",
+    "#fff"
+   ],
+   [
+    "--color-btn-primary-text-hover",
+    "#fff"
+   ],
+   [
+    "--color-btn-secondary-text-hover",
+    "#f3f3ee"
+   ],
+   [
+    "--color-text-btn",
+    "#fff"
+   ],
+   [
+    "--color-text-btn-secondary",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-focus-btn",
+    "#f43e01"
+   ],
+   [
+    "--color-bg-btn-hov",
+    "light-dark(#f43e01,#f43e01)"
+   ],
+   [
+    "--color-card-solid-bg",
+    "light-dark(#fff,#2d2f33)"
+   ],
+   [
+    "--color-icon",
+    "#f43e01"
+   ],
+   [
+    "--color-code-snippet-bg",
+    "#2d2f33"
+   ],
+   [
+    "--color-code-snippet-highlight",
+    "#d377fd"
+   ],
+   [
+    "--color-code-snippet-separator",
+    "color-mix(in srgb,#fff 20%,transparent)"
+   ],
+   [
+    "--color-code-snippet-text",
+    "#fff"
+   ],
+   [
+    "--color-code-snippet-text-comment",
+    "#9c9c90"
+   ],
+   [
+    "--color-code-snippet-text-highlighted",
+    "color-mix(in lch increasing hue,#d377fd,#fff 25%)"
+   ],
+   [
+    "--color-code-snippet-ui",
+    "#9c9c90"
+   ],
+   [
+    "--color-code-snippet-shade-gradient-start",
+    "color-mix(in srgb,#2d2f33 0%,transparent)"
+   ],
+   [
+    "--color-code-snippet-shade-gradient-end",
+    "color-mix(in srgb,#2d2f33 100%,transparent)"
+   ],
+   [
+    "--color-text-primary",
+    "light-dark(#2d2f33,#fff)"
+   ],
+   [
+    "--color-text-secondary",
+    "light-dark(#69695d,color-mix(in srgb,#fff 60%,transparent))"
+   ],
+   [
+    "--color-body",
+    "color-mix(in srgb,#302b28 80%,transparent)"
+   ],
+   [
+    "--color-text-accent",
+    "#f43e01"
+   ],
+   [
+    "--color-text-accent-inner",
+    "#fff"
+   ],
+   [
+    "--color-text-link",
+    "light-dark(#2d2f33,#fff)"
+   ]
+  ],
+  "text": [
+   [
+    "#cecebf",
+    460
+   ],
+   [
+    "#2f2a28@0.80",
+    287
+   ],
+   [
+    "#ffffff@0.90",
+    168
+   ],
+   [
+    "#f3f3ee",
+    82
+   ],
+   [
+    "#302b28",
+    62
+   ],
+   [
+    "#69695d",
+    44
+   ],
+   [
+    "#f2f2ed@0.80",
+    23
+   ],
+   [
+    "#f43e01",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#f3f3ee",
+    1417
+   ],
+   [
+    "#e93b01",
+    198
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f3ee",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #cecebf",
+    1
+   ],
+   [
+    "1px #f43e01",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "esBuild, \"esBuild Fallback\", \"system-ui\"",
+    577
+   ],
+   [
+    "aether, \"aether Fallback\", ui-monospace",
+    455
+   ],
+   [
+    "komuna, \"komuna Fallback\", georgia",
+    108
+   ]
+  ],
+  "sizes": [
+   [
+    "30.642px/500",
+    486
+   ],
+   [
+    "14.183px/400",
+    455
+   ],
+   [
+    "14.183px/100",
+    58
+   ],
+   [
+    "55.772px/500",
+    55
+   ],
+   [
+    "31.1587px/500",
+    36
+   ],
+   [
+    "17.193px/100",
+    27
+   ],
+   [
+    "11px/100",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "1000px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 14,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #302b28"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Fast, secure, reliable infrastructure for production AI",
+    "size": "55.772px",
+    "weight": "500",
+    "lh": "44.6176px",
+    "ls": "-2.50974px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#f3f3ee",
+    "transform": "none",
+    "y": 174
+   },
+   {
+    "tag": "h2",
+    "text": "Fast",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "29.1099px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 827
+   },
+   {
+    "tag": "h2",
+    "text": "Secure",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "29.1099px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1071
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "29.1099px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1316
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "29.1099px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 1579
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Groq is the inference cloud built for speed, security, and reliability",
+    "size": "14.183px",
+    "weight": "400",
+    "lh": "19.147px",
+    "ls": "-0.56732px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 429
+   },
+   {
+    "tag": "p",
+    "text": "Designed for security from the ground up and SOC 2 Type II compliant.",
+    "size": "14.183px",
+    "weight": "400",
+    "lh": "19.147px",
+    "ls": "-0.56732px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1116
+   },
+   {
+    "tag": "p",
+    "text": "About 54 MW live across 13 data centers. Capacity you can count on and",
+    "size": "14.183px",
+    "weight": "400",
+    "lh": "19.147px",
+    "ls": "-0.56732px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1361
+   },
+   {
+    "tag": "p",
+    "text": "Consume how you want, from bare metal to model-as-a-service. From shor",
+    "size": "14.183px",
+    "weight": "400",
+    "lh": "19.147px",
+    "ls": "-0.56732px",
+    "family": "aether, \"aether Fallback\"",
+    "color": "#2f2a28@0.80",
+    "transform": "none",
+    "y": 1624
+   },
+   {
+    "tag": "p",
+    "text": "About 54 MW live across 13 data centers today, and growing with custom",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "30.642px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#cecebf",
+    "transform": "none",
+    "y": 2679
+   },
+   {
+    "tag": "p",
+    "text": "Groq is the AI cloud built for speed, security, and reliability.",
+    "size": "30.642px",
+    "weight": "500",
+    "lh": "30.642px",
+    "ls": "-0.91926px",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#cecebf",
+    "transform": "none",
+    "y": 2844
+   },
+   {
+    "tag": "p",
+    "text": "Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEOGr",
+    "size": "11px",
+    "weight": "400",
+    "lh": "14.85px",
+    "ls": "normal",
+    "family": "esBuild, \"esBuild Fallback\"",
+    "color": "#302b28",
+    "transform": "none",
+    "y": 69
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start building",
+    "bg": null,
+    "color": "#f3f3ee",
+    "border": "1px #f3f3ee",
+    "radius": "1000px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "17.193px",
+    "weight": "100",
+    "shadow": null,
+    "y": 556
+   },
+   {
+    "text": "Talk to sales",
+    "bg": null,
+    "color": "#f3f3ee",
+    "border": "1px #f3f3ee",
+    "radius": "1000px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "17.193px",
+    "weight": "100",
+    "shadow": null,
+    "y": 623
+   },
+   {
+    "text": "Start building",
+    "bg": null,
+    "color": "#f43e01",
+    "border": "1px #f43e01",
+    "radius": "1000px",
+    "pad": "10px 14px",
+    "h": 40,
+    "size": "14.183px",
+    "weight": "100",
+    "shadow": null,
+    "y": 3342
+   }
+  ]
+ }
+}

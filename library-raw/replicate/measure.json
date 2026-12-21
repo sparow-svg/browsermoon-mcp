@@ -1,0 +1,1442 @@
+{
+ "url": "https://replicate.com",
+ "slug": "replicate",
+ "measuredAt": "2026-12-21T10:03:16.394Z",
+ "desktop": {
+  "title": "Replicate - Run AI with an API",
+  "lang": "en",
+  "pageHeight": 7878,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#646464",
+    7064
+   ],
+   [
+    "#202020",
+    2403
+   ],
+   [
+    "#ffffff",
+    1545
+   ],
+   [
+    "#032f62",
+    650
+   ],
+   [
+    "#ea2804",
+    610
+   ],
+   [
+    "#24292e",
+    512
+   ],
+   [
+    "#bbbbbb",
+    123
+   ],
+   [
+    "#ffffff@0.90",
+    122
+   ],
+   [
+    "#d73a49",
+    92
+   ],
+   [
+    "#005cc5",
+    85
+   ],
+   [
+    "#ffffff@0.70",
+    84
+   ],
+   [
+    "#dd4425",
+    83
+   ],
+   [
+    "#6f42c1",
+    58
+   ],
+   [
+    "#d9d9d9",
+    53
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfcfc",
+    627
+   ],
+   [
+    "#ffffff",
+    314
+   ],
+   [
+    "#202020",
+    194
+   ],
+   [
+    "#f9f9f9",
+    97
+   ],
+   [
+    "#f0f0f0",
+    11
+   ],
+   [
+    "#000000",
+    2
+   ],
+   [
+    "#000000@0.30",
+    2
+   ],
+   [
+    "#fffcfc",
+    2
+   ],
+   [
+    "#ffffff@0.10",
+    2
+   ],
+   [
+    "#ea2804",
+    0
+   ],
+   [
+    "#fefce9",
+    0
+   ],
+   [
+    "#e8e8e8",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #202020",
+    60
+   ],
+   [
+    "4px null",
+    16
+   ],
+   [
+    "1px #000000",
+    8
+   ],
+   [
+    "1px #ea2804",
+    7
+   ],
+   [
+    "1px #ffffff@0.20",
+    7
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #dd4425",
+    4
+   ],
+   [
+    "2px #fcfcfc",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "basier-square, ui-sans-serif, system-ui",
+    10388
+   ],
+   [
+    "jetbrains-mono, ui-monospace, SFMono-Regular",
+    1903
+   ],
+   [
+    "rb-freigeist-neue, ui-sans-serif, system-ui",
+    1300
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    8771
+   ],
+   [
+    "20px/400",
+    1359
+   ],
+   [
+    "16px/600",
+    1255
+   ],
+   [
+    "12px/400",
+    759
+   ],
+   [
+    "18px/400",
+    613
+   ],
+   [
+    "16px/400",
+    217
+   ],
+   [
+    "30px/600",
+    147
+   ],
+   [
+    "11px/400",
+    122
+   ],
+   [
+    "28.8px/400",
+    80
+   ],
+   [
+    "48px/400",
+    78
+   ],
+   [
+    "24px/400",
+    75
+   ],
+   [
+    "14px/600",
+    45
+   ],
+   [
+    "128px/700",
+    23
+   ],
+   [
+    "18px/600",
+    23
+   ],
+   [
+    "72px/700",
+    18
+   ],
+   [
+    "10px/400",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    143
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(228, 199, 103) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(196, 232, 209) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    11
+   ],
+   [
+    "1920px",
+    8
+   ],
+   [
+    "1632px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Run AIwith an API.",
+    "size": "72px",
+    "weight": "700",
+    "lh": "72px",
+    "ls": "-1.8px",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 192
+   },
+   {
+    "tag": "h1",
+    "text": "Run and fine-tune models. Deploy custom models. All with one line of c",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 352
+   },
+   {
+    "tag": "h2",
+    "text": "Thousands of models contributed by our community",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#202020",
+    "transform": "none",
+    "y": 1496
+   },
+   {
+    "tag": "h2",
+    "text": "How it works",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#202020",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "h3",
+    "text": "Run models",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 2655
+   },
+   {
+    "tag": "h3",
+    "text": "Fine-tune models with your own data",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 3018
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy custom models",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 3727
+   },
+   {
+    "tag": "h2",
+    "text": "Scale on Replicate",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4503
+   },
+   {
+    "tag": "h4",
+    "text": "Automatic scale",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 5339
+   },
+   {
+    "tag": "h4",
+    "text": "Pay for what you use",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 5350
+   },
+   {
+    "tag": "h4",
+    "text": "Forget about infrastructure",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 5857
+   },
+   {
+    "tag": "h4",
+    "text": "Logging & monitoring",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 5846
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "OpenAI's image generation and editing model. Create and edit images fr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "70% off through December 31: from $0.0189 per image (normally $0.063).",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "Seedream 5.0 lite is ByteDance's image model with built-in reasoning, ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "Google's fast image generation model with conversational editing, mult",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "Recraft V4 Styles Pro SVG generates high-quality editable vector image",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "Recraft's latest image generation model at ~2048px resolution. Same de",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "Max-quality image generation and editing with support for ten referenc",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   },
+   {
+    "tag": "p",
+    "text": "OpenAI's image generation and editing model. Create and edit images fr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1029
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for free",
+    "bg": "#202020",
+    "color": "#fcfcfc",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 4px",
+    "h": 20,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "12px 16px",
+    "h": 54,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 432
+   },
+   {
+    "text": "black-forest-labs/flux-2-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 760
+   },
+   {
+    "text": "google/nano-banana-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 760
+   },
+   {
+    "text": "bytedance/seedream-4",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 760
+   },
+   {
+    "text": "black-forest-labs/flux-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 760
+   },
+   {
+    "text": "black-forest-labs/flux-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 760
+   },
+   {
+    "text": "Explore models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1760
+   },
+   {
+    "text": "Push a model",
+    "bg": "#ffffff",
+    "color": "#202020",
+    "border": "1px #202020",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1760
+   },
+   {
+    "text": "Explore models",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2807
+   },
+   {
+    "text": "Fine-tune image models",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3214
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4007
+   },
+   {
+    "text": "emojis.shAI Emojis",
+    "bg": "#ffffff",
+    "color": "#202020",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 208,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6539
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7163
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(17, 17, 17)",
+ "mobile": {
+  "title": "Replicate - Run AI with an API",
+  "lang": "en",
+  "pageHeight": 12604,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#646464",
+    6968
+   ],
+   [
+    "#202020",
+    2461
+   ],
+   [
+    "#ffffff",
+    1545
+   ],
+   [
+    "#032f62",
+    650
+   ],
+   [
+    "#ea2804",
+    610
+   ],
+   [
+    "#24292e",
+    512
+   ],
+   [
+    "#ffffff@0.90",
+    122
+   ],
+   [
+    "#bbbbbb",
+    120
+   ],
+   [
+    "#d73a49",
+    92
+   ],
+   [
+    "#005cc5",
+    85
+   ],
+   [
+    "#ffffff@0.70",
+    84
+   ],
+   [
+    "#dd4425",
+    83
+   ],
+   [
+    "#6f42c1",
+    58
+   ],
+   [
+    "#6a737d",
+    50
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfcfc",
+    1047
+   ],
+   [
+    "#ffffff",
+    400
+   ],
+   [
+    "#202020",
+    245
+   ],
+   [
+    "#f9f9f9",
+    237
+   ],
+   [
+    "#000000@0.50",
+    71
+   ],
+   [
+    "#f0f0f0",
+    20
+   ],
+   [
+    "#000000",
+    6
+   ],
+   [
+    "#000000@0.30",
+    4
+   ],
+   [
+    "#fffcfc",
+    4
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#fefce9",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #202020",
+    61
+   ],
+   [
+    "4px null",
+    16
+   ],
+   [
+    "1px #000000",
+    8
+   ],
+   [
+    "1px #ea2804",
+    7
+   ],
+   [
+    "1px #ffffff@0.20",
+    7
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #dd4425",
+    4
+   ],
+   [
+    "2px #fcfcfc",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "basier-square, ui-sans-serif, system-ui",
+    10341
+   ],
+   [
+    "jetbrains-mono, ui-monospace, SFMono-Regular",
+    1876
+   ],
+   [
+    "rb-freigeist-neue, ui-sans-serif, system-ui",
+    1300
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    8635
+   ],
+   [
+    "20px/400",
+    1434
+   ],
+   [
+    "16px/600",
+    1229
+   ],
+   [
+    "12px/400",
+    759
+   ],
+   [
+    "18px/400",
+    613
+   ],
+   [
+    "16px/400",
+    285
+   ],
+   [
+    "24px/600",
+    147
+   ],
+   [
+    "11px/400",
+    122
+   ],
+   [
+    "24px/400",
+    80
+   ],
+   [
+    "48px/400",
+    78
+   ],
+   [
+    "18px/600",
+    46
+   ],
+   [
+    "14px/600",
+    45
+   ],
+   [
+    "48px/700",
+    44
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    143
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(228, 199, 103) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(196, 232, 209) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    12
+   ],
+   [
+    "1920px",
+    8
+   ],
+   [
+    "1632px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #202020"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Run AIwith an API.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 176
+   },
+   {
+    "tag": "h1",
+    "text": "Run and fine-tune models. Deploy custom models. All with one line of c",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 288
+   },
+   {
+    "tag": "h2",
+    "text": "Thousands of models contributed by our community",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#202020",
+    "transform": "none",
+    "y": 1808
+   },
+   {
+    "tag": "h2",
+    "text": "How it works",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#202020",
+    "transform": "none",
+    "y": 2969
+   },
+   {
+    "tag": "h3",
+    "text": "Run models",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 3289
+   },
+   {
+    "tag": "h3",
+    "text": "Fine-tune models with your own data",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 3958
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy custom models",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 5471
+   },
+   {
+    "tag": "h2",
+    "text": "Scale on Replicate",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6829
+   },
+   {
+    "tag": "h4",
+    "text": "Automatic scale",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 8279
+   },
+   {
+    "tag": "h4",
+    "text": "Pay for what you use",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 8917
+   },
+   {
+    "tag": "h4",
+    "text": "Forget about infrastructure",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 9416
+   },
+   {
+    "tag": "h4",
+    "text": "Logging & monitoring",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#ea2804",
+    "transform": "none",
+    "y": 9995
+   },
+   {
+    "tag": "h2",
+    "text": "Imagine what you can build",
+    "size": "48px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "rb-freigeist-neue, ui-sans-serif",
+    "color": "#202020",
+    "transform": "none",
+    "y": 10345
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "OpenAI's image generation and editing model. Create and edit images fr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "70% off through December 31: from $0.0189 per image (normally $0.063).",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "Seedream 5.0 lite is ByteDance's image model with built-in reasoning, ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "Google's fast image generation model with conversational editing, mult",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "Recraft V4 Styles Pro SVG generates high-quality editable vector image",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "Recraft's latest image generation model at ~2048px resolution. Same de",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "Max-quality image generation and editing with support for ten referenc",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   },
+   {
+    "tag": "p",
+    "text": "OpenAI's image generation and editing model. Create and edit images fr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "basier-square, ui-sans-serif",
+    "color": "#646464",
+    "transform": "none",
+    "y": 1409
+   }
+  ],
+  "btns": [
+   {
+    "text": "Menu",
+    "bg": "#ffffff",
+    "color": "#202020",
+    "border": "1px #202020",
+    "radius": "0px",
+    "pad": "6px 10px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 59
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "12px 16px",
+    "h": 54,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 388
+   },
+   {
+    "text": "black-forest-labs/flux-2-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1004
+   },
+   {
+    "text": "google/nano-banana-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1004
+   },
+   {
+    "text": "bytedance/seedream-4",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1004
+   },
+   {
+    "text": "black-forest-labs/flux-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1004
+   },
+   {
+    "text": "black-forest-labs/flux-pro",
+    "bg": "#000000@0.30",
+    "color": "#ffffff@0.90",
+    "border": null,
+    "radius": "9999px",
+    "pad": "2px 10px",
+    "h": 21,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1004
+   },
+   {
+    "text": "Explore models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2252
+   },
+   {
+    "text": "Push a model",
+    "bg": "#ffffff",
+    "color": "#202020",
+    "border": "1px #202020",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2302
+   },
+   {
+    "text": "Explore models",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3521
+   },
+   {
+    "text": "Fine-tune image models",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4322
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fffcfc",
+    "color": "#dd4425",
+    "border": "1px #dd4425",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5971
+   },
+   {
+    "text": "emojis.shAI Emojis",
+    "bg": "#ffffff",
+    "color": "#202020",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 208,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10945
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11805
+   }
+  ]
+ }
+}

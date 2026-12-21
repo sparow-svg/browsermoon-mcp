@@ -1,0 +1,1424 @@
+{
+ "url": "https://www.segment.com",
+ "slug": "segment",
+ "measuredAt": "2026-12-21T10:17:33.148Z",
+ "desktop": {
+  "title": "Twilio Segment Customer Data Platform | Twilio",
+  "lang": "en",
+  "pageHeight": 3479,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--font-family-text",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-family-mono",
+    "Twilio Sans Mono,monospace"
+   ],
+   [
+    "--font-family-buffalo",
+    "Buffalo"
+   ],
+   [
+    "--font-family-default",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-book",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extra-bold",
+    "700"
+   ],
+   [
+    "--font-weight-titles",
+    "400"
+   ],
+   [
+    "--font-size-00",
+    "1rem"
+   ],
+   [
+    "--font-size-10",
+    "1.2rem"
+   ],
+   [
+    "--font-size-20",
+    "1.4rem"
+   ],
+   [
+    "--font-size-25",
+    "1.5rem"
+   ],
+   [
+    "--font-size-30",
+    "1.6rem"
+   ],
+   [
+    "--font-size-40",
+    "1.8rem"
+   ],
+   [
+    "--font-size-50",
+    "2rem"
+   ],
+   [
+    "--font-size-55",
+    "2.2rem"
+   ],
+   [
+    "--font-size-60",
+    "2.4rem"
+   ],
+   [
+    "--font-size-65",
+    "2.6rem"
+   ],
+   [
+    "--font-size-68",
+    "2.8rem"
+   ],
+   [
+    "--font-size-70",
+    "3.2rem"
+   ],
+   [
+    "--font-size-75",
+    "4rem"
+   ],
+   [
+    "--font-size-78",
+    "3.6rem"
+   ],
+   [
+    "--font-size-80",
+    "4rem"
+   ],
+   [
+    "--font-size-85",
+    "4.4rem"
+   ],
+   [
+    "--font-size-90",
+    "4.8rem"
+   ],
+   [
+    "--font-size-100",
+    "5.6rem"
+   ],
+   [
+    "--font-copy-extra-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-small",
+    "1.4rem"
+   ],
+   [
+    "--font-copy-medium",
+    "1.6rem"
+   ],
+   [
+    "--font-copy-large",
+    "1.8rem"
+   ],
+   [
+    "--font-copy-extra-large",
+    "2rem"
+   ],
+   [
+    "--font-copy-xxl",
+    "2.4rem"
+   ],
+   [
+    "--font-copy-default",
+    "1.6rem"
+   ],
+   [
+    "--font-title-super-text",
+    "1.6rem"
+   ],
+   [
+    "--font-title-xxs",
+    "1.8rem"
+   ],
+   [
+    "--font-title-extra-small",
+    "2rem"
+   ],
+   [
+    "--font-title-small",
+    "2.4rem"
+   ],
+   [
+    "--font-title-medium",
+    "3.2rem"
+   ],
+   [
+    "--font-title-large",
+    "4.8rem"
+   ],
+   [
+    "--font-title-extra-large",
+    "4.8rem"
+   ],
+   [
+    "--color-accessible-red-dark-theme",
+    "239 34 58"
+   ],
+   [
+    "--spacing-size-1",
+    "0.8rem"
+   ],
+   [
+    "--spacing-size-2",
+    "1.2rem"
+   ],
+   [
+    "--spacing-size-3",
+    "1.6rem"
+   ],
+   [
+    "--spacing-size-4",
+    "2.4rem"
+   ],
+   [
+    "--spacing-size-5",
+    "3.2rem"
+   ],
+   [
+    "--spacing-size-6",
+    "4.8rem"
+   ],
+   [
+    "--spacing-size-7",
+    "6.4rem"
+   ],
+   [
+    "--spacing-size-8",
+    "9.6rem"
+   ],
+   [
+    "--spacing-size-9",
+    "12.8rem"
+   ],
+   [
+    "--radius-small",
+    "0.2rem"
+   ],
+   [
+    "--radius-checkbox",
+    "0.2rem"
+   ],
+   [
+    "--radius-base",
+    "0.4rem"
+   ],
+   [
+    "--radius-large",
+    "1rem"
+   ],
+   [
+    "--radius-extra-large",
+    "2rem"
+   ],
+   [
+    "--radius-2x-large",
+    "5rem"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-thin",
+    "0.1rem"
+   ],
+   [
+    "--border-light",
+    "0.2rem"
+   ],
+   [
+    "--border-medium",
+    "0.4rem"
+   ],
+   [
+    "--shadow-image",
+    "0 4px 16px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--shadow-card",
+    "0 8px 24px 0 rgb(18 28 45/0.1)"
+   ],
+   [
+    "--shadow-navigation",
+    "0 14px 25px 0 rgb(18 28 45/0.12)"
+   ],
+   [
+    "--shadow-large",
+    "0 16px 60px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--filter-shadow",
+    "drop-shadow(0 0.6rem 1.2rem rgba(13,21,55,.1))"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1959
+   ],
+   [
+    "#cacdd8",
+    810
+   ],
+   [
+    "#565b73",
+    526
+   ],
+   [
+    "#000d25",
+    211
+   ],
+   [
+    "#3acefa",
+    65
+   ],
+   [
+    "#0263e0",
+    28
+   ],
+   [
+    "#0d122b",
+    22
+   ],
+   [
+    "#1866ee",
+    13
+   ],
+   [
+    "#000000",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#000d25",
+    971
+   ],
+   [
+    "#191f36",
+    205
+   ],
+   [
+    "#e8e8e8",
+    44
+   ],
+   [
+    "#ffffff",
+    32
+   ],
+   [
+    "#f3f4f7",
+    9
+   ],
+   [
+    "#ef223a",
+    6
+   ],
+   [
+    "#1866ee",
+    2
+   ],
+   [
+    "#0d122b",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #38425e",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Whitney SSm\", helvetica, arial",
+    3070
+   ],
+   [
+    "Whitney-Book, Helvetica, sans-serif",
+    554
+   ],
+   [
+    "Whitney-Book",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1634
+   ],
+   [
+    "16px/400",
+    1128
+   ],
+   [
+    "20px/400",
+    159
+   ],
+   [
+    "40px/700",
+    125
+   ],
+   [
+    "16px/500",
+    117
+   ],
+   [
+    "12px/400",
+    100
+   ],
+   [
+    "14px/500",
+    86
+   ],
+   [
+    "14px/600",
+    77
+   ],
+   [
+    "48px/700",
+    66
+   ],
+   [
+    "20px/600",
+    65
+   ],
+   [
+    "18px/700",
+    44
+   ],
+   [
+    "0px/400",
+    28
+   ],
+   [
+    "12px/500",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    14
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "50px",
+    5
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    2
+   ],
+   [
+    "rgb(221, 224, 230) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    16
+   ],
+   [
+    "1600px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "0px/32px",
+   "64px/0px",
+   "0px/0px",
+   "0px/32px",
+   "64px/32px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 112,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000d25"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Segment ❤️ Twilio. We're finally moving in together on Twilio.com!",
+    "size": "48px",
+    "weight": "700",
+    "lh": "60px",
+    "ls": "-1.44px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 207
+   },
+   {
+    "tag": "h2",
+    "text": "Same CDP, new home base.",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 805
+   },
+   {
+    "tag": "h2",
+    "text": "Collect real-time data in unified profiles—and so much more",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1095
+   },
+   {
+    "tag": "h2",
+    "text": "Resources to learn, build, or troubleshoot",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2251
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We're merging our websites to make things simpler. You can now find ou",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 419
+   },
+   {
+    "tag": "p",
+    "text": "Don’t worry—the same Segment customer data products and services, docu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 779
+   },
+   {
+    "tag": "p",
+    "text": "Collect, clean and activate your customer data in any tool to create c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1215
+   },
+   {
+    "tag": "p",
+    "text": "Collect first-party data from every touchpoint and activate it to the ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "p",
+    "text": "Create unified profiles, build advanced audiences, orchestrate real-ti",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1852
+   },
+   {
+    "tag": "p",
+    "text": "Power the tools you already use with your data by enabling any of our ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2403
+   },
+   {
+    "tag": "p",
+    "text": "Step-by-step tutorials on how to build solutions with Twilio Segment.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2519
+   },
+   {
+    "tag": "p",
+    "text": "Libraries, integrations, and tools for collecting, transforming, and r",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2635
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "6px 24px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    "y": 54
+   },
+   {
+    "text": "OK, got it",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 859
+   },
+   {
+    "text": "Adjust preferences",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 859
+   },
+   {
+    "text": "Visit Twilio.com",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    "y": 547
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Twilio Segment Customer Data Platform | Twilio",
+  "lang": "en",
+  "pageHeight": 5751,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--font-family-text",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-family-mono",
+    "Twilio Sans Mono,monospace"
+   ],
+   [
+    "--font-family-buffalo",
+    "Buffalo"
+   ],
+   [
+    "--font-family-default",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-book",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extra-bold",
+    "700"
+   ],
+   [
+    "--font-weight-titles",
+    "400"
+   ],
+   [
+    "--font-size-00",
+    "1rem"
+   ],
+   [
+    "--font-size-10",
+    "1.2rem"
+   ],
+   [
+    "--font-size-20",
+    "1.4rem"
+   ],
+   [
+    "--font-size-25",
+    "1.5rem"
+   ],
+   [
+    "--font-size-30",
+    "1.6rem"
+   ],
+   [
+    "--font-size-40",
+    "1.8rem"
+   ],
+   [
+    "--font-size-50",
+    "2rem"
+   ],
+   [
+    "--font-size-55",
+    "2.2rem"
+   ],
+   [
+    "--font-size-60",
+    "2.4rem"
+   ],
+   [
+    "--font-size-65",
+    "2.6rem"
+   ],
+   [
+    "--font-size-68",
+    "2.8rem"
+   ],
+   [
+    "--font-size-70",
+    "3.2rem"
+   ],
+   [
+    "--font-size-75",
+    "4rem"
+   ],
+   [
+    "--font-size-78",
+    "3.6rem"
+   ],
+   [
+    "--font-size-80",
+    "4rem"
+   ],
+   [
+    "--font-size-85",
+    "4.4rem"
+   ],
+   [
+    "--font-size-90",
+    "4.8rem"
+   ],
+   [
+    "--font-size-100",
+    "5.6rem"
+   ],
+   [
+    "--font-copy-extra-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-medium",
+    "1.4rem"
+   ],
+   [
+    "--font-copy-large",
+    "1.6rem"
+   ],
+   [
+    "--font-copy-extra-large",
+    "1.8rem"
+   ],
+   [
+    "--font-copy-xxl",
+    "2.4rem"
+   ],
+   [
+    "--font-copy-default",
+    "1.4rem"
+   ],
+   [
+    "--font-title-super-text",
+    "1.6rem"
+   ],
+   [
+    "--font-title-xxs",
+    "1.8rem"
+   ],
+   [
+    "--font-title-extra-small",
+    "2rem"
+   ],
+   [
+    "--font-title-small",
+    "2.4rem"
+   ],
+   [
+    "--font-title-medium",
+    "2.8rem"
+   ],
+   [
+    "--font-title-large",
+    "4rem"
+   ],
+   [
+    "--font-title-extra-large",
+    "4rem"
+   ],
+   [
+    "--color-accessible-red-dark-theme",
+    "239 34 58"
+   ],
+   [
+    "--spacing-size-1",
+    "0.8rem"
+   ],
+   [
+    "--spacing-size-2",
+    "1.2rem"
+   ],
+   [
+    "--spacing-size-3",
+    "1.6rem"
+   ],
+   [
+    "--spacing-size-4",
+    "2.4rem"
+   ],
+   [
+    "--spacing-size-5",
+    "3.2rem"
+   ],
+   [
+    "--spacing-size-6",
+    "4.8rem"
+   ],
+   [
+    "--spacing-size-7",
+    "6.4rem"
+   ],
+   [
+    "--spacing-size-8",
+    "9.6rem"
+   ],
+   [
+    "--spacing-size-9",
+    "12.8rem"
+   ],
+   [
+    "--radius-small",
+    "0.2rem"
+   ],
+   [
+    "--radius-checkbox",
+    "0.2rem"
+   ],
+   [
+    "--radius-base",
+    "0.4rem"
+   ],
+   [
+    "--radius-large",
+    "1rem"
+   ],
+   [
+    "--radius-extra-large",
+    "2rem"
+   ],
+   [
+    "--radius-2x-large",
+    "5rem"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-thin",
+    "0.1rem"
+   ],
+   [
+    "--border-light",
+    "0.2rem"
+   ],
+   [
+    "--border-medium",
+    "0.4rem"
+   ],
+   [
+    "--shadow-image",
+    "0 4px 16px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--shadow-card",
+    "0 8px 24px 0 rgb(18 28 45/0.1)"
+   ],
+   [
+    "--shadow-navigation",
+    "0 14px 25px 0 rgb(18 28 45/0.12)"
+   ],
+   [
+    "--shadow-large",
+    "0 16px 60px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--filter-shadow",
+    "drop-shadow(0 0.6rem 1.2rem rgba(13,21,55,.1))"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1959
+   ],
+   [
+    "#565b73",
+    526
+   ],
+   [
+    "#000d25",
+    153
+   ],
+   [
+    "#cacdd8",
+    97
+   ],
+   [
+    "#3acefa",
+    65
+   ],
+   [
+    "#0263e0",
+    28
+   ],
+   [
+    "#0d122b",
+    22
+   ],
+   [
+    "#000000",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#000d25",
+    1034
+   ],
+   [
+    "#191f36",
+    230
+   ],
+   [
+    "#e8e8e8",
+    64
+   ],
+   [
+    "#ffffff",
+    22
+   ],
+   [
+    "#ef223a",
+    14
+   ],
+   [
+    "#0d122b",
+    10
+   ],
+   [
+    "#f3f4f7",
+    8
+   ],
+   [
+    "#1866ee",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    7
+   ],
+   [
+    "1px #38425e",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Whitney SSm\", helvetica, arial",
+    2294
+   ],
+   [
+    "Whitney-Book, Helvetica, sans-serif",
+    554
+   ],
+   [
+    "Whitney-Book",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1616
+   ],
+   [
+    "12px/400",
+    554
+   ],
+   [
+    "18px/400",
+    159
+   ],
+   [
+    "28px/700",
+    125
+   ],
+   [
+    "14px/500",
+    117
+   ],
+   [
+    "32px/700",
+    66
+   ],
+   [
+    "18px/600",
+    65
+   ],
+   [
+    "16px/600",
+    59
+   ],
+   [
+    "16px/700",
+    44
+   ],
+   [
+    "0px/400",
+    28
+   ],
+   [
+    "12px/500",
+    19
+   ],
+   [
+    "12px/600",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    14
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "50px",
+    4
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    16
+   ],
+   [
+    "1600px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "0px/32px",
+   "64px/0px",
+   "0px/0px",
+   "0px/32px",
+   "64px/32px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 124,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000d25"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Segment ❤️ Twilio. We're finally moving in together on Twilio.com!",
+    "size": "32px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "-0.96px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 219
+   },
+   {
+    "tag": "h2",
+    "text": "Same CDP, new home base.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1164
+   },
+   {
+    "tag": "h2",
+    "text": "Collect real-time data in unified profiles—and so much more",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1639
+   },
+   {
+    "tag": "h2",
+    "text": "Resources to learn, build, or troubleshoot",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3401
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We're merging our websites to make things simpler. You can now find ou",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 427
+   },
+   {
+    "tag": "p",
+    "text": "Don’t worry—the same Segment customer data products and services, docu",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1284
+   },
+   {
+    "tag": "p",
+    "text": "Collect, clean and activate your customer data in any tool to create c",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1763
+   },
+   {
+    "tag": "p",
+    "text": "Collect first-party data from every touchpoint and activate it to the ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2310
+   },
+   {
+    "tag": "p",
+    "text": "Create unified profiles, build advanced audiences, orchestrate real-ti",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2958
+   },
+   {
+    "tag": "p",
+    "text": "Power the tools you already use with your data by enabling any of our ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3569
+   },
+   {
+    "tag": "p",
+    "text": "Step-by-step tutorials on how to build solutions with Twilio Segment.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3693
+   },
+   {
+    "tag": "p",
+    "text": "Libraries, integrations, and tools for collecting, transforming, and r",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3817
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "6px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    "y": 66
+   },
+   {
+    "text": "OK, got it",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 736
+   },
+   {
+    "text": "Adjust preferences",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 772
+   },
+   {
+    "text": "Visit Twilio.com",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    "y": 599
+   },
+   {
+    "text": "Facebook logo",
+    "bg": null,
+    "color": "#000d25",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "0px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5129
+   },
+   {
+    "text": "LinkedIn logo",
+    "bg": null,
+    "color": "#000d25",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "0px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5129
+   }
+  ]
+ }
+}

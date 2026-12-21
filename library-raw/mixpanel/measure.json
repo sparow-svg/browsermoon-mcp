@@ -1,0 +1,1595 @@
+{
+ "url": "https://mixpanel.com",
+ "slug": "mixpanel",
+ "measuredAt": "2026-12-21T10:17:08.424Z",
+ "desktop": {
+  "title": "Product Intelligence Platform for the AI Era | Mixpanel",
+  "lang": "en-US",
+  "pageHeight": 11349,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000@0.70",
+    1108
+   ],
+   [
+    "#ffffff",
+    907
+   ],
+   [
+    "#1f2023",
+    873
+   ],
+   [
+    "#ffffff@0.70",
+    572
+   ],
+   [
+    "#2a2a2f",
+    376
+   ],
+   [
+    "#000000",
+    156
+   ],
+   [
+    "#626266",
+    154
+   ],
+   [
+    "#ffbfb1",
+    118
+   ],
+   [
+    "#8f8f91",
+    86
+   ],
+   [
+    "#c4f1ed",
+    47
+   ],
+   [
+    "#fafafa",
+    35
+   ],
+   [
+    "#ffffff@0.80",
+    29
+   ],
+   [
+    "#28292c",
+    20
+   ],
+   [
+    "#191919",
+    18
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    1912
+   ],
+   [
+    "#33001f",
+    188
+   ],
+   [
+    "#ffffff",
+    176
+   ],
+   [
+    "#fafafa@0.50",
+    76
+   ],
+   [
+    "#00332a",
+    67
+   ],
+   [
+    "#205f56@0.90",
+    22
+   ],
+   [
+    "#f6f6f6",
+    5
+   ],
+   [
+    "#ffffff@0.90",
+    3
+   ],
+   [
+    "#000000@0.07",
+    3
+   ],
+   [
+    "#f4f4f4",
+    2
+   ],
+   [
+    "#ffffff@0.85",
+    2
+   ],
+   [
+    "#1f2023",
+    2
+   ],
+   [
+    "#4f44e0@0.10",
+    2
+   ],
+   [
+    "#ffffff@0.10",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #626266",
+    2
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ],
+   [
+    "1px #eaeaea",
+    1
+   ],
+   [
+    "1px #e9e9e9",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Garnett Regular\", \"Garnett Regular Placeholder\", sans-serif",
+    1795
+   ],
+   [
+    "\"Apercu Pro\", \"Helvetica Neue\", Helvetica",
+    838
+   ],
+   [
+    "\"Garnett Regular\", sans-serif",
+    729
+   ],
+   [
+    "\"Garnett Medium\", \"Garnett Medium Placeholder\", sans-serif",
+    650
+   ],
+   [
+    "\"Garnett Medium\", sans-serif",
+    235
+   ],
+   [
+    "\"ABC Arizona Text Light Italic\", \"ABC Arizona Text Light Italic Placeholder\", sans-serif",
+    162
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    1951
+   ],
+   [
+    "14px/400",
+    859
+   ],
+   [
+    "12px/500",
+    292
+   ],
+   [
+    "13px/400",
+    257
+   ],
+   [
+    "16px/400",
+    253
+   ],
+   [
+    "16px/500",
+    166
+   ],
+   [
+    "28px/400",
+    163
+   ],
+   [
+    "40px/300",
+    162
+   ],
+   [
+    "48px/400",
+    143
+   ],
+   [
+    "10px/400",
+    139
+   ],
+   [
+    "22px/400",
+    76
+   ],
+   [
+    "13px/500",
+    39
+   ],
+   [
+    "9px/400",
+    33
+   ],
+   [
+    "14px/700",
+    18
+   ],
+   [
+    "42px/400",
+    5
+   ],
+   [
+    "14px/500",
+    3
+   ],
+   [
+    "24px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    71
+   ],
+   [
+    "3px",
+    35
+   ],
+   [
+    "8px",
+    20
+   ],
+   [
+    "100px",
+    18
+   ],
+   [
+    "12.34px",
+    6
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "5px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.15) 0px 3.08px 4px 0px inset, rgba(21, 0, 64, 0.2) 0px 30.84px 60px 0px",
+    5
+   ],
+   [
+    "rgb(234, 234, 234) 0px 0px 0px 1px inset",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.25) 0px 3.08px 4px 0px inset, rgba(21, 0, 64, 0.2) 0px 30.84px 60px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) -2px -2px 4px 0px inset, rgb(255, 255, 255) 2px 2px 2px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px -2px 24px 0px",
+    1
+   ],
+   [
+    "rgba(120, 86, 255, 0.2) 0px 0px 0px 4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 10px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px inset, rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) -2px -2px 4px 0px inset, rgb(255, 255, 255) 2p",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1500px",
+    11
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "827px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": null,
+   "blur": "blur(10px)",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Mixpanel is for teams that move. Make your move.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.96px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 9942
+   },
+   {
+    "tag": "h1",
+    "text": "Build like your customers are right beside you",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.96px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 144
+   },
+   {
+    "tag": "h2",
+    "text": "Get from data to decision at AI speed",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 1832
+   },
+   {
+    "tag": "h2",
+    "text": "Your personal analyst, accessible anywhere",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#ffbfb1",
+    "transform": "none",
+    "y": 6043
+   },
+   {
+    "tag": "h3",
+    "text": "Prompt the full power of Mixpanel",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#ffbfb1",
+    "transform": "none",
+    "y": 6409
+   },
+   {
+    "tag": "h3",
+    "text": "Work with your product intelligence in code",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#ffbfb1",
+    "transform": "none",
+    "y": 7052
+   },
+   {
+    "tag": "h2",
+    "text": "Why the best product builders choose Mixpanel",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 7613
+   },
+   {
+    "tag": "h3",
+    "text": "The business case for Mixpanel is clear",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#c4f1ed",
+    "transform": "none",
+    "y": 8920
+   },
+   {
+    "tag": "h2",
+    "text": "Mixpanel is for teams that move. Make your move.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.96px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 9900
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Know exactly what user behavior is trying to tell you. Complete your s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "0.32px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 275
+   },
+   {
+    "tag": "p",
+    "text": "Signups fall off sharply after mid-month. I've built a board so we can",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "-0.1px",
+    "family": "\"Apercu Pro\", \"Helvetica Neue\"",
+    "color": "#626266",
+    "transform": "none",
+    "y": 664
+   },
+   {
+    "tag": "p",
+    "text": "Agents monitor your product continuously, surface insights before you ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 1874
+   },
+   {
+    "tag": "p",
+    "text": "Make decisions confidently. Context Engine and Verified Mode ensure al",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "0.24px",
+    "family": "\"Garnett Regular\", \"Garnett Regular Placeholder\"",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2053
+   },
+   {
+    "tag": "p",
+    "text": "Heads up — signups dropped 18% week over week, dragging down your Acti",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.85px",
+    "ls": "-0.1px",
+    "family": "\"Apercu Pro\", \"Helvetica Neue\"",
+    "color": "#2a2a2f",
+    "transform": "none",
+    "y": 1752
+   },
+   {
+    "tag": "p",
+    "text": "The right context and signals, embedded into however you build.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 6085
+   },
+   {
+    "tag": "p",
+    "text": "Get the insights you need and take action, without disrupting your flo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 6444
+   },
+   {
+    "tag": "p",
+    "text": "Create deterministic loops and data apps ontop of Mixpanel, all callab",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 7086
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact Sales",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10082
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10082
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 350
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 350
+   },
+   {
+    "text": "Explore Mixpanel AI",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1932
+   },
+   {
+    "text": "Explore MCP",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6523
+   },
+   {
+    "text": "Explore Headless",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7144
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7610
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#000000@0.07",
+    "color": "#000000",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8323
+   },
+   {
+    "text": "Download Report",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9074
+   },
+   {
+    "text": "Explore Support",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9616
+   },
+   {
+    "text": "Explore Docs",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9616
+   },
+   {
+    "text": "Explore Community",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9616
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10055
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10055
+   },
+   {
+    "text": "Pricing",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "10px 8px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10692
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(250, 250, 250)",
+ "mobile": {
+  "title": "Product Intelligence Platform for the AI Era | Mixpanel",
+  "lang": "en-US",
+  "pageHeight": 13632,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000@0.70",
+    2134
+   ],
+   [
+    "#1f2023",
+    1026
+   ],
+   [
+    "#ffffff",
+    916
+   ],
+   [
+    "#ffffff@0.70",
+    572
+   ],
+   [
+    "#2a2a2f",
+    469
+   ],
+   [
+    "#626266",
+    378
+   ],
+   [
+    "#ffbfb1",
+    118
+   ],
+   [
+    "#8f8f91",
+    60
+   ],
+   [
+    "#c4f1ed",
+    47
+   ],
+   [
+    "#000000",
+    46
+   ],
+   [
+    "#fafafa",
+    35
+   ],
+   [
+    "#219464",
+    30
+   ],
+   [
+    "#ffffff@0.80",
+    29
+   ],
+   [
+    "#9a9aa0",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    2048
+   ],
+   [
+    "#33001f",
+    190
+   ],
+   [
+    "#eaeaea",
+    112
+   ],
+   [
+    "#00332a",
+    107
+   ],
+   [
+    "#ffffff",
+    96
+   ],
+   [
+    "#fafafa@0.50",
+    77
+   ],
+   [
+    "#ffffff@0.90",
+    43
+   ],
+   [
+    "#205f56@0.90",
+    38
+   ],
+   [
+    "#000000@0.07",
+    15
+   ],
+   [
+    "#f0f9fe",
+    10
+   ],
+   [
+    "#ffffff@0.80",
+    6
+   ],
+   [
+    "#1f2023",
+    5
+   ],
+   [
+    "#ffffff@0.10",
+    5
+   ],
+   [
+    "#f6f6f6",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #626266",
+    1
+   ],
+   [
+    "5px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Garnett Regular\", \"Garnett Regular Placeholder\", sans-serif",
+    2224
+   ],
+   [
+    "\"Garnett Regular\", sans-serif",
+    1372
+   ],
+   [
+    "\"Apercu Pro\", \"Helvetica Neue\", Helvetica",
+    1036
+   ],
+   [
+    "\"Garnett Medium\", \"Garnett Medium Placeholder\", sans-serif",
+    825
+   ],
+   [
+    "\"Garnett Medium\", sans-serif",
+    261
+   ],
+   [
+    "\"ABC Arizona Text Light Italic\", \"ABC Arizona Text Light Italic Placeholder\", sans-serif",
+    162
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    2316
+   ],
+   [
+    "14px/400",
+    1383
+   ],
+   [
+    "11px/400",
+    374
+   ],
+   [
+    "13px/400",
+    319
+   ],
+   [
+    "22px/400",
+    292
+   ],
+   [
+    "12px/500",
+    259
+   ],
+   [
+    "16px/400",
+    245
+   ],
+   [
+    "16px/500",
+    242
+   ],
+   [
+    "24px/300",
+    162
+   ],
+   [
+    "28px/400",
+    97
+   ],
+   [
+    "18px/400",
+    76
+   ],
+   [
+    "10px/400",
+    66
+   ],
+   [
+    "11px/500",
+    64
+   ],
+   [
+    "9px/400",
+    33
+   ],
+   [
+    "36px/400",
+    27
+   ],
+   [
+    "10px/500",
+    18
+   ],
+   [
+    "38px/700",
+    15
+   ],
+   [
+    "13px/500",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    91
+   ],
+   [
+    "100px",
+    21
+   ],
+   [
+    "5px",
+    20
+   ],
+   [
+    "8px",
+    19
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "7px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(120, 86, 255) 0px 0px 0px 0.5px inset",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px inset, rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) -2px -2px 4px 0px inset, rgb(255, 255, 255) 2p",
+    5
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.15) 0px 4px 4px 0px inset, rgba(21, 0, 64, 0.2) 0px 40px 60px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 10px 0px",
+    4
+   ],
+   [
+    "rgba(31, 32, 35, 0.15) 0px 0px 6px 0px",
+    3
+   ],
+   [
+    "rgb(233, 233, 233) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(234, 234, 234) 0px 0px 0px 1px inset",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1500px",
+    12
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "827px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h4",
+    "text": "Mixpanel is for teams that move. Make your move.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 10482
+   },
+   {
+    "tag": "h3",
+    "text": "Build faster, with direction",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-0.72px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 104
+   },
+   {
+    "tag": "h2",
+    "text": "Get from data to decision at AI speed",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 651
+   },
+   {
+    "tag": "h2",
+    "text": "Align on what’s next with real-time, self-serve insights",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 1475
+   },
+   {
+    "tag": "h2",
+    "text": "Uncover what data can’t",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 2309
+   },
+   {
+    "tag": "h2",
+    "text": "Validate and ship with confidence",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 3137
+   },
+   {
+    "tag": "h2",
+    "text": "Model your growth",
+    "size": "22px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 3992
+   },
+   {
+    "tag": "h2",
+    "text": "Mixpanel is for teams that move. Make your move.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Garnett Medium\", \"Garnett Medium Placeholder\"",
+    "color": "#1f2023",
+    "transform": "none",
+    "y": 10445
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Know exactly what user behavior is trying to tell you. Complete your s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "0.32px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 198
+   },
+   {
+    "tag": "p",
+    "text": "Agents monitor your product continuously, surface insights before you ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 712
+   },
+   {
+    "tag": "p",
+    "text": "Heads up — signups dropped 18% week over week, dragging down your Acti",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.85px",
+    "ls": "-0.1px",
+    "family": "\"Apercu Pro\", \"Helvetica Neue\"",
+    "color": "#2a2a2f",
+    "transform": "none",
+    "y": 923
+   },
+   {
+    "tag": "p",
+    "text": "Found it. The drop starts the day the redesigned signup page shipped —",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.85px",
+    "ls": "-0.1px",
+    "family": "\"Apercu Pro\", \"Helvetica Neue\"",
+    "color": "#2a2a2f",
+    "transform": "none",
+    "y": 989
+   },
+   {
+    "tag": "p",
+    "text": "Make decisions confidently. Context Engine and Verified Mode ensure al",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "0.24px",
+    "family": "\"Garnett Regular\", \"Garnett Regular Placeholder\"",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 1279
+   },
+   {
+    "tag": "p",
+    "text": "Discover critical drop-off points and calibrate user journeys to optim",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 1536
+   },
+   {
+    "tag": "p",
+    "text": "Measure whether your agents are working, how they impact customer beha",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "0.24px",
+    "family": "\"Garnett Regular\", \"Garnett Regular Placeholder\"",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2103
+   },
+   {
+    "tag": "p",
+    "text": "Use AI to spot trends across hundreds of replays and heatmaps, then zo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"Garnett Regular\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2343
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started Free",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10573
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10573
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "Explore Mixpanel AI",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 791
+   },
+   {
+    "text": "Explore Analytics",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1615
+   },
+   {
+    "text": "Explore Session Replay",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Explore Experiments",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3297
+   },
+   {
+    "text": "Explore Metric Trees",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4147
+   },
+   {
+    "text": "Explore MCP",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5203
+   },
+   {
+    "text": "Explore Headless",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6041
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6825
+   },
+   {
+    "text": "Watch Video",
+    "bg": "#000000@0.07",
+    "color": "#000000",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7776
+   },
+   {
+    "text": "Download Report",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8666
+   },
+   {
+    "text": "Explore Support",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9981
+   },
+   {
+    "text": "Explore Docs",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10131
+   },
+   {
+    "text": "Explore Community",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "4px 6px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10281
+   },
+   {
+    "text": "Get Started Free",
+    "bg": "#000000@0.07",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10552
+   },
+   {
+    "text": "Book a Demo",
+    "bg": "#1f2023",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "8px 8px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10552
+   },
+   {
+    "text": "Pricing",
+    "bg": "#ffffff@0.10",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "100px",
+    "pad": "10px 8px",
+    "h": 32,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11029
+   }
+  ]
+ }
+}

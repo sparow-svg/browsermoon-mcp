@@ -1,0 +1,1770 @@
+{
+ "url": "https://www.perplexity.ai/enterprise",
+ "slug": "perplexity-enterprise",
+ "measuredAt": "2026-12-21T10:02:23.173Z",
+ "desktop": {
+  "title": "Perplexity Enterprise",
+  "lang": "en",
+  "pageHeight": 9851,
+  "bodyBg": "#fbfaf4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#091717",
+    1714
+   ],
+   [
+    "#091717@0.60",
+    1469
+   ],
+   [
+    "#ffffff@0.60",
+    284
+   ],
+   [
+    "#fbfaf4",
+    213
+   ],
+   [
+    "#fbfaf4@0.70",
+    122
+   ],
+   [
+    "#ffffff",
+    76
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfaf4",
+    1045
+   ],
+   [
+    "#9bdee4@0.13",
+    109
+   ],
+   [
+    "#f0f1ed",
+    89
+   ],
+   [
+    "#13343b",
+    84
+   ],
+   [
+    "#000000",
+    79
+   ],
+   [
+    "#e4e3d4@0.30",
+    37
+   ],
+   [
+    "#e1efeb",
+    19
+   ],
+   [
+    "#004241",
+    4
+   ],
+   [
+    "#c8ebec",
+    2
+   ],
+   [
+    "#92dce2@0.50",
+    1
+   ],
+   [
+    "#e7e8e6@0.80",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    2791
+   ],
+   [
+    "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    394
+   ],
+   [
+    "\"PPLX Sans Beta v0 VF Variable S Black\", \"PPLX Sans Beta v0 VF Variable S Black Placeholder\", sans-serif",
+    296
+   ],
+   [
+    "\"FK Grotesk Light\", \"FK Grotesk Light Placeholder\", sans-serif",
+    284
+   ],
+   [
+    "\"FK Grotesk Neue Regular\", \"FK Grotesk Neue Regular Placeholder\", sans-serif",
+    69
+   ],
+   [
+    "\"FK Grotesk Neue Bold\", \"FK Grotesk Neue Bold Placeholder\", sans-serif",
+    27
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/900",
+    1317
+   ],
+   [
+    "16px/900",
+    629
+   ],
+   [
+    "22px/900",
+    558
+   ],
+   [
+    "38px/900",
+    358
+   ],
+   [
+    "11px/400",
+    275
+   ],
+   [
+    "26px/900",
+    227
+   ],
+   [
+    "18px/900",
+    163
+   ],
+   [
+    "17px/900",
+    73
+   ],
+   [
+    "32px/900",
+    52
+   ],
+   [
+    "15px/700",
+    44
+   ],
+   [
+    "15px/900",
+    43
+   ],
+   [
+    "50px/900",
+    36
+   ],
+   [
+    "12px/700",
+    27
+   ],
+   [
+    "18px/400",
+    25
+   ],
+   [
+    "28px/900",
+    25
+   ],
+   [
+    "44px/400",
+    14
+   ],
+   [
+    "11px/300",
+    9
+   ],
+   [
+    "60px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    18
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1200px",
+    15
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": "#fbfaf4",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Accurate AI that works for your team",
+    "size": "50px",
+    "weight": "900",
+    "lh": "55px",
+    "ls": "-1.9px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 275
+   },
+   {
+    "tag": "h3",
+    "text": "One secure platform that orchestrates the best models across your file",
+    "size": "22px",
+    "weight": "900",
+    "lh": "29.7px",
+    "ls": "-0.5px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 401
+   },
+   {
+    "tag": "h2",
+    "text": "Computer puts 20 advanced models to work for your organization.",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 1225
+   },
+   {
+    "tag": "h3",
+    "text": "Research, analyze, create, design, code, ship, and manage, all from on",
+    "size": "22px",
+    "weight": "900",
+    "lh": "29.7px",
+    "ls": "-0.5px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 1328
+   },
+   {
+    "tag": "h2",
+    "text": "Accurate information is just the start. What you do with it is everyth",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 2322
+   },
+   {
+    "tag": "h3",
+    "text": "Internal knowledge and applications",
+    "size": "32px",
+    "weight": "900",
+    "lh": "38.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 2603
+   },
+   {
+    "tag": "h3",
+    "text": "Surface answers from your files. Find deep insights in seconds using i",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 2704
+   },
+   {
+    "tag": "h3",
+    "text": "External research",
+    "size": "32px",
+    "weight": "900",
+    "lh": "38.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h3",
+    "text": "Find reliable sources on the web. Get verifiable, straightforward answ",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 3226
+   },
+   {
+    "tag": "h2",
+    "text": "Browse at the speed of thought with Comet.",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 3825
+   },
+   {
+    "tag": "h3",
+    "text": "Speed up your day-to-day workflows with Perplexity's new browser.",
+    "size": "22px",
+    "weight": "900",
+    "lh": "29.7px",
+    "ls": "-0.5px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4@0.70",
+    "transform": "none",
+    "y": 3884
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic",
+    "size": "28px",
+    "weight": "900",
+    "lh": "33.6px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 4064
+   },
+   {
+    "tag": "h4",
+    "text": "Contextual",
+    "size": "28px",
+    "weight": "900",
+    "lh": "33.6px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 4217
+   },
+   {
+    "tag": "h4",
+    "text": "Personal",
+    "size": "28px",
+    "weight": "900",
+    "lh": "33.6px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 4312
+   },
+   {
+    "tag": "h4",
+    "text": "Outresearch the competition",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4821
+   },
+   {
+    "tag": "h3",
+    "text": "Get precise answers with citations you can trust and smart follow-up q",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4874
+   },
+   {
+    "tag": "h4",
+    "text": "Use AI where you already work",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4821
+   },
+   {
+    "tag": "h3",
+    "text": "Have Comet answer questions, respond to emails, and take care of busyw",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4874
+   },
+   {
+    "tag": "h4",
+    "text": "Tackle complex projects",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4821
+   },
+   {
+    "tag": "h3",
+    "text": "Analyze data, create content, build sites, fix code, and more just by ",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4874
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your company’s data airtight.",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5348
+   },
+   {
+    "tag": "h3",
+    "text": "At Perplexity, we manage customer data with enterprise-grade security.",
+    "size": "22px",
+    "weight": "900",
+    "lh": "29.7px",
+    "ls": "-0.5px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5408
+   },
+   {
+    "tag": "h4",
+    "text": "SOC 2 Type II Certified",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5597
+   },
+   {
+    "tag": "h3",
+    "text": "Have peace of mind with industry-leading privacy and security standard",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5641
+   },
+   {
+    "tag": "h4",
+    "text": "Data privacy",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5597
+   },
+   {
+    "tag": "h3",
+    "text": "We never train our LLMs on enterprise customer's data. Perplexity is a",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5640
+   },
+   {
+    "tag": "h4",
+    "text": "Configurable file retention",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5597
+   },
+   {
+    "tag": "h3",
+    "text": "Safekeep your work with private search and automatic file deletion up ",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5641
+   },
+   {
+    "tag": "h4",
+    "text": "User management",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5903
+   },
+   {
+    "tag": "h3",
+    "text": "Easily manage who can upload and download files and how answers are sh",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5947
+   },
+   {
+    "tag": "h4",
+    "text": "SSO + SCIM",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5904
+   },
+   {
+    "tag": "h3",
+    "text": "Easily manage access to Perplexity while maintaining total security.",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5947
+   },
+   {
+    "tag": "h4",
+    "text": "Enhanced visibility",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5904
+   },
+   {
+    "tag": "h3",
+    "text": "Track user activity with audit logs for compliance.",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5947
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge productivity across your entire organization.",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6425
+   },
+   {
+    "tag": "h4",
+    "text": "Accelerate your product development cycles",
+    "size": "26px",
+    "weight": "900",
+    "lh": "31.2px",
+    "ls": "-1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6932
+   },
+   {
+    "tag": "h3",
+    "text": "Speed up product development by using Computer to build apps that stre",
+    "size": "20px",
+    "weight": "900",
+    "lh": "26px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 6982
+   },
+   {
+    "tag": "h2",
+    "text": "Make more time for the work that matters.",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 7462
+   },
+   {
+    "tag": "h2",
+    "text": "FAQs",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 8261
+   },
+   {
+    "tag": "h2",
+    "text": "Get started withPerplexity Enterprise today",
+    "size": "38px",
+    "weight": "900",
+    "lh": "43.7px",
+    "ls": "-1.6px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 9192
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "“It makes no sense to me that there’s a CEO in the world who’s not usi",
+    "size": "22px",
+    "weight": "900",
+    "lh": "29.7px",
+    "ls": "-0.3px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", \"PPLX Sans Beta v0 VF Variable S Black Placeholder\"",
+    "color": "#091717",
+    "transform": "none",
+    "y": 7683
+   },
+   {
+    "tag": "p",
+    "text": "What makes Perplexity Enterprise’s AI different compared to ChatGPT?",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "-0.1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 8696
+   },
+   {
+    "tag": "p",
+    "text": "What is the difference between Enterprise Pro and Enterprise Max?",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "-0.1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 8772
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "20px 20px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "20px 30px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 535
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fbfaf4",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1990
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fbfaf4",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4527
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5058
+   },
+   {
+    "text": "Learn more about our security",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6135
+   },
+   {
+    "text": "90%adoption rate",
+    "bg": "#e4e3d4@0.30",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "10px",
+    "pad": "30px 30px",
+    "h": 209,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7818
+   },
+   {
+    "text": "Read our customer stories",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8091
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "20px 30px",
+    "h": 46,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9316
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Perplexity Enterprise",
+  "lang": "en",
+  "pageHeight": 10989,
+  "bodyBg": "#fbfaf4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#091717",
+    1788
+   ],
+   [
+    "#091717@0.60",
+    1418
+   ],
+   [
+    "#ffffff@0.60",
+    284
+   ],
+   [
+    "#fbfaf4",
+    213
+   ],
+   [
+    "#fbfaf4@0.70",
+    122
+   ],
+   [
+    "#ffffff",
+    76
+   ],
+   [
+    "#444444",
+    57
+   ],
+   [
+    "#000000@0.40",
+    25
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfaf4",
+    1034
+   ],
+   [
+    "#000000",
+    216
+   ],
+   [
+    "#9bdee4@0.13",
+    154
+   ],
+   [
+    "#13343b",
+    74
+   ],
+   [
+    "#e4e3d4@0.30",
+    65
+   ],
+   [
+    "#ffffff",
+    57
+   ],
+   [
+    "#f0f1ed",
+    49
+   ],
+   [
+    "#e1efeb",
+    13
+   ],
+   [
+    "#004241",
+    12
+   ],
+   [
+    "#c8ebec",
+    4
+   ],
+   [
+    "#92dce2@0.50",
+    2
+   ],
+   [
+    "#e7e8e6@0.80",
+    1
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    2769
+   ],
+   [
+    "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    394
+   ],
+   [
+    "\"PPLX Sans Beta v0 VF Variable S Black\", \"PPLX Sans Beta v0 VF Variable S Black Placeholder\", sans-serif",
+    296
+   ],
+   [
+    "\"FK Grotesk Light\", \"FK Grotesk Light Placeholder\", sans-serif",
+    284
+   ],
+   [
+    "\"FK Grotesk Neue Regular\", \"FK Grotesk Neue Regular Placeholder\", sans-serif",
+    69
+   ],
+   [
+    "Inter-Medium, Inter, sans-serif",
+    55
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/900",
+    2063
+   ],
+   [
+    "15px/900",
+    392
+   ],
+   [
+    "28px/900",
+    358
+   ],
+   [
+    "11px/400",
+    275
+   ],
+   [
+    "17px/900",
+    250
+   ],
+   [
+    "22px/900",
+    227
+   ],
+   [
+    "15px/500",
+    57
+   ],
+   [
+    "14px/900",
+    56
+   ],
+   [
+    "24px/900",
+    52
+   ],
+   [
+    "16px/400",
+    45
+   ],
+   [
+    "40px/900",
+    36
+   ],
+   [
+    "14px/700",
+    30
+   ],
+   [
+    "12px/700",
+    27
+   ],
+   [
+    "10px/500",
+    25
+   ],
+   [
+    "15px/400",
+    25
+   ],
+   [
+    "21px/900",
+    25
+   ],
+   [
+    "40px/400",
+    17
+   ],
+   [
+    "15px/700",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    18
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1200px",
+    15
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": "#fbfaf4",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Accurate AI that works for your team",
+    "size": "40px",
+    "weight": "900",
+    "lh": "44px",
+    "ls": "-1.2px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 112
+   },
+   {
+    "tag": "h3",
+    "text": "One secure platform that orchestrates the best models across your file",
+    "size": "16px",
+    "weight": "900",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 260
+   },
+   {
+    "tag": "h2",
+    "text": "Computer puts 20 advanced models to work for your organization.",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 1203
+   },
+   {
+    "tag": "h3",
+    "text": "Research, analyze, create, design, code, ship, and manage, all from on",
+    "size": "16px",
+    "weight": "900",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 1344
+   },
+   {
+    "tag": "h2",
+    "text": "Accurate information is just the start. What you do with it is everyth",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 1869
+   },
+   {
+    "tag": "h3",
+    "text": "Internal knowledge and applications",
+    "size": "24px",
+    "weight": "900",
+    "lh": "28.8px",
+    "ls": "-0.7px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 2293
+   },
+   {
+    "tag": "h3",
+    "text": "Surface answers from your files. Find deep insights in seconds using i",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 2369
+   },
+   {
+    "tag": "h3",
+    "text": "External research",
+    "size": "24px",
+    "weight": "900",
+    "lh": "28.8px",
+    "ls": "-0.7px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 2897
+   },
+   {
+    "tag": "h3",
+    "text": "Find reliable sources on the web. Get verifiable, straightforward answ",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 2943
+   },
+   {
+    "tag": "h2",
+    "text": "Browse at the speed of thought with Comet.",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 3324
+   },
+   {
+    "tag": "h3",
+    "text": "Speed up your day-to-day workflows with Perplexity's new browser.",
+    "size": "16px",
+    "weight": "900",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4@0.70",
+    "transform": "none",
+    "y": 3405
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic",
+    "size": "21px",
+    "weight": "900",
+    "lh": "25.2px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 3498
+   },
+   {
+    "tag": "h4",
+    "text": "Contextual",
+    "size": "21px",
+    "weight": "900",
+    "lh": "25.2px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 3619
+   },
+   {
+    "tag": "h4",
+    "text": "Personal",
+    "size": "21px",
+    "weight": "900",
+    "lh": "25.2px",
+    "ls": "-0.6px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#fbfaf4",
+    "transform": "none",
+    "y": 3689
+   },
+   {
+    "tag": "h4",
+    "text": "Outresearch the competition",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4252
+   },
+   {
+    "tag": "h3",
+    "text": "Get precise answers with citations you can trust and smart follow-up q",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4288
+   },
+   {
+    "tag": "h4",
+    "text": "Use AI where you already work",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4439
+   },
+   {
+    "tag": "h3",
+    "text": "Have Comet answer questions, respond to emails, and take care of busyw",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4476
+   },
+   {
+    "tag": "h4",
+    "text": "Tackle complex projects",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4627
+   },
+   {
+    "tag": "h3",
+    "text": "Analyze data, create content, build sites, fix code, and more just by ",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 4664
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your company’s data airtight.",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 4966
+   },
+   {
+    "tag": "h3",
+    "text": "At Perplexity, we manage customer data with enterprise-grade security.",
+    "size": "16px",
+    "weight": "900",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5042
+   },
+   {
+    "tag": "h4",
+    "text": "SOC 2 Type II Certified",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5202
+   },
+   {
+    "tag": "h3",
+    "text": "Have peace of mind with industry-leading privacy and security standard",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5240
+   },
+   {
+    "tag": "h4",
+    "text": "Data privacy",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5415
+   },
+   {
+    "tag": "h3",
+    "text": "We never train our LLMs on enterprise customer's data. Perplexity is a",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5453
+   },
+   {
+    "tag": "h4",
+    "text": "Configurable file retention",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5650
+   },
+   {
+    "tag": "h3",
+    "text": "Safekeep your work with private search and automatic file deletion up ",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5688
+   },
+   {
+    "tag": "h4",
+    "text": "User management",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 5863
+   },
+   {
+    "tag": "h3",
+    "text": "Easily manage who can upload and download files and how answers are sh",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 5902
+   },
+   {
+    "tag": "h4",
+    "text": "SSO + SCIM",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6098
+   },
+   {
+    "tag": "h3",
+    "text": "Easily manage access to Perplexity while maintaining total security.",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 6136
+   },
+   {
+    "tag": "h4",
+    "text": "Enhanced visibility",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6312
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge productivity across your entire organization.",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6656
+   },
+   {
+    "tag": "h4",
+    "text": "Accelerate your product development cycles",
+    "size": "22px",
+    "weight": "900",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 6964
+   },
+   {
+    "tag": "h3",
+    "text": "Speed up product development by using Computer to build apps that stre",
+    "size": "16px",
+    "weight": "900",
+    "lh": "20.8px",
+    "ls": "-0.4px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717@0.60",
+    "transform": "none",
+    "y": 7031
+   },
+   {
+    "tag": "h2",
+    "text": "Make more time for the work that matters.",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 7533
+   },
+   {
+    "tag": "h2",
+    "text": "FAQs",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 8677
+   },
+   {
+    "tag": "h2",
+    "text": "Get started withPerplexity Enterprise today",
+    "size": "28px",
+    "weight": "900",
+    "lh": "32.2px",
+    "ls": "-0.8px",
+    "family": "\"PPLX Serif Beta v0 VF Variable L Black\", serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 9605
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "“It makes no sense to me that there’s a CEO in the world who’s not usi",
+    "size": "17px",
+    "weight": "900",
+    "lh": "22.95px",
+    "ls": "-0.3px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", \"PPLX Sans Beta v0 VF Variable S Black Placeholder\"",
+    "color": "#091717",
+    "transform": "none",
+    "y": 7729
+   },
+   {
+    "tag": "p",
+    "text": "How does the Perplexity API pricing work with Enterprise pricing plans",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 8753
+   },
+   {
+    "tag": "p",
+    "text": "What makes Perplexity Enterprise’s AI different compared to ChatGPT?",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "-0.1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 9122
+   },
+   {
+    "tag": "p",
+    "text": "What is the difference between Enterprise Pro and Enterprise Max?",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "-0.1px",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 9220
+   },
+   {
+    "tag": "p",
+    "text": "How does the Perplexity API pricing work with Enterprise pricing plans",
+    "size": "16px",
+    "weight": "900",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"PPLX Sans Beta v0 VF Variable S Black\", sans-serif",
+    "color": "#091717",
+    "transform": "none",
+    "y": 9393
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "20px 20px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 810
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "16px 25px",
+    "h": 47,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 356
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fbfaf4",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1592
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fbfaf4",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4029
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4776
+   },
+   {
+    "text": "Learn more about our security",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6466
+   },
+   {
+    "text": "90%adoption rate",
+    "bg": "#e4e3d4@0.30",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "10px",
+    "pad": "19px 19px",
+    "h": 200,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8305
+   },
+   {
+    "text": "Read our customer stories",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "0px 0px",
+    "h": 50,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8547
+   },
+   {
+    "text": "Get started",
+    "bg": "#004241",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "40px",
+    "pad": "20px 30px",
+    "h": 40,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9693
+   }
+  ]
+ }
+}

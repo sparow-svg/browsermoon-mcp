@@ -1,0 +1,1570 @@
+{
+ "url": "https://www.convex.dev",
+ "slug": "convex",
+ "measuredAt": "2026-12-21T10:19:04.488Z",
+ "desktop": {
+  "title": "Convex | All gas, no breakages",
+  "lang": "en",
+  "pageHeight": 4572,
+  "bodyBg": "#f6eedb",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    1133
+   ],
+   [
+    "#f6eedb",
+    615
+   ],
+   [
+    "#6d6d70",
+    551
+   ],
+   [
+    "#fffff9",
+    386
+   ],
+   [
+    "#c2c2c2",
+    347
+   ],
+   [
+    "#141414",
+    292
+   ],
+   [
+    "#473e36",
+    257
+   ],
+   [
+    "#292929",
+    154
+   ],
+   [
+    "#faf4e9",
+    134
+   ],
+   [
+    "#4f4f52",
+    108
+   ],
+   [
+    "#a9a9ac",
+    107
+   ],
+   [
+    "#f1d4c5",
+    98
+   ],
+   [
+    "#ffd7bf",
+    61
+   ],
+   [
+    "#a9a972",
+    39
+   ]
+  ],
+  "bg": [
+   [
+    "#281d1d",
+    319
+   ],
+   [
+    "#f6eedb",
+    189
+   ],
+   [
+    "#191919",
+    161
+   ],
+   [
+    "#141414",
+    145
+   ],
+   [
+    "#573932",
+    131
+   ],
+   [
+    "#444435",
+    112
+   ],
+   [
+    "#2a1b1b",
+    112
+   ],
+   [
+    "#221f1d",
+    94
+   ],
+   [
+    "#190e0e",
+    46
+   ],
+   [
+    "#292929",
+    44
+   ],
+   [
+    "#73312b",
+    41
+   ],
+   [
+    "#281e1d",
+    40
+   ],
+   [
+    "#5b5b45",
+    25
+   ],
+   [
+    "#272727@0.05",
+    18
+   ]
+  ],
+  "border": [
+   [
+    "1px #272424",
+    6
+   ],
+   [
+    "2px #524946",
+    6
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #ffffff@0.15",
+    4
+   ],
+   [
+    "1px #c1cdd1",
+    4
+   ],
+   [
+    "1px #f4dcb4",
+    4
+   ],
+   [
+    "1px #ffffff",
+    3
+   ],
+   [
+    "2px #ffffff@0.10",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "gtAmerica, sans-serif",
+    3614
+   ],
+   [
+    "plex, \"plex Fallback\", ui-monospace",
+    345
+   ],
+   [
+    "vcr, \"vcr Fallback\", monospace",
+    240
+   ],
+   [
+    "publico, \"publico Fallback\", serif",
+    98
+   ],
+   [
+    "neue-haas-grotesk-display, gtAmerica, sans-serif",
+    20
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    899
+   ],
+   [
+    "14px/400",
+    820
+   ],
+   [
+    "16px/500",
+    392
+   ],
+   [
+    "12px/400",
+    391
+   ],
+   [
+    "15px/400",
+    280
+   ],
+   [
+    "18px/400",
+    272
+   ],
+   [
+    "18px/500",
+    204
+   ],
+   [
+    "14px/300",
+    185
+   ],
+   [
+    "40px/700",
+    145
+   ],
+   [
+    "14px/500",
+    130
+   ],
+   [
+    "20px/300",
+    96
+   ],
+   [
+    "20px/500",
+    94
+   ],
+   [
+    "10px/400",
+    78
+   ],
+   [
+    "11px/500",
+    55
+   ],
+   [
+    "12px/500",
+    50
+   ],
+   [
+    "11px/400",
+    45
+   ],
+   [
+    "60px/400",
+    42
+   ],
+   [
+    "28px/700",
+    37
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    25
+   ],
+   [
+    "4px",
+    20
+   ],
+   [
+    "3.35544e+07px",
+    18
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "6px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "22px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px ",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1536px",
+    10
+   ],
+   [
+    "896px",
+    2
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "60px/0px",
+   "40px/32px",
+   "60px/60px",
+   "60px/60px",
+   "40px/40px",
+   "60px/60px"
+  ],
+  "nav": {
+   "h": 980,
+   "pos": "sticky",
+   "bg": "#281d1d",
+   "blur": "none",
+   "border": "0px #141414"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All gas no breakages",
+    "size": "60px",
+    "weight": "900",
+    "lh": "51px",
+    "ls": "-2.4px",
+    "family": "neue-haas-grotesk-display, gtAmerica",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 144
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by",
+    "size": "10px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "0.6px",
+    "family": "vcr, \"vcr Fallback\"",
+    "color": "#141414",
+    "transform": "uppercase",
+    "y": 619
+   },
+   {
+    "tag": "h2",
+    "text": "Solved.",
+    "size": "40px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "gtAmerica, sans-serif",
+    "color": "#292929",
+    "transform": "none",
+    "y": 995
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for agentic workloads (and everything else)",
+    "size": "40px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.4px",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 1484
+   },
+   {
+    "tag": "h2",
+    "text": "We learned how to build and run distributed systems at exabyte scale s",
+    "size": "40px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-0.8px",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 2776
+   },
+   {
+    "tag": "h3",
+    "text": "Jamie Turner",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#f6eedb",
+    "transform": "none",
+    "y": 2898
+   },
+   {
+    "tag": "h3",
+    "text": "James Cowling",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#f6eedb",
+    "transform": "none",
+    "y": 2898
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise Ready",
+    "size": "10px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "0.6px",
+    "family": "vcr, \"vcr Fallback\"",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 3212
+   },
+   {
+    "tag": "h2",
+    "text": "Build a production app this afternoon",
+    "size": "28px",
+    "weight": "700",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3467
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Stack is the Convex developer portal and blog, sharing bright ideas an",
+    "size": "14px",
+    "weight": "400",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#4f4f52",
+    "transform": "none",
+    "y": 53
+   },
+   {
+    "tag": "p",
+    "text": "The reactive backend platform that keeps up with you and your agents. ",
+    "size": "20px",
+    "weight": "300",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 254
+   },
+   {
+    "tag": "p",
+    "text": "We solved the hardest problems in computer science so you and your age",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#292929",
+    "transform": "none",
+    "y": 1047
+   },
+   {
+    "tag": "p",
+    "text": "ACID transactions so concurrent writes never corrupt your data",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1122
+   },
+   {
+    "tag": "p",
+    "text": "End-to-end type safety so agent hallucinations are caught before they ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1159
+   },
+   {
+    "tag": "p",
+    "text": "Automatic caching & scaling so going viral never takes you down",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1196
+   },
+   {
+    "tag": "p",
+    "text": "Convex Components are sandboxed, open-source building blocks for your ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 1576
+   },
+   {
+    "tag": "p",
+    "text": "Run model calls and background jobs with built-in retries, backoff, an",
+    "size": "14px",
+    "weight": "300",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#c2c2c2",
+    "transform": "none",
+    "y": 1794
+   }
+  ],
+  "btns": [
+   {
+    "text": "Convex vs. Firebase",
+    "bg": "#272727@0.05",
+    "color": "#141414",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 205
+   },
+   {
+    "text": "Convex vs. Supabase",
+    "bg": "#272727@0.05",
+    "color": "#141414",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 205
+   },
+   {
+    "text": "Convex vs. SQL",
+    "bg": "#272727@0.05",
+    "color": "#141414",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 205
+   },
+   {
+    "text": "npm2.9M weekly",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "GitHub24,110 stars",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Log in",
+    "bg": "#ffffff@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Read the docs",
+    "bg": "#000000@0.20",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "10px 20px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 361
+   },
+   {
+    "text": "Start building",
+    "bg": "#f1f1f1",
+    "color": "#141414",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "10px 20px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 361
+   },
+   {
+    "text": "npm create convex@latest",
+    "bg": "#1a0f0f",
+    "color": "#141414",
+    "border": "1px #ffffff@0.15",
+    "radius": "4px",
+    "pad": "4px 4px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 333
+   },
+   {
+    "text": "Customer stories",
+    "bg": "#6d6d70",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 836
+   },
+   {
+    "text": "Here’s the proof",
+    "bg": "#292929",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "10px 12px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1321
+   },
+   {
+    "text": "$ npm install @convex-dev/agent",
+    "bg": "#141414",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 45,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1848
+   },
+   {
+    "text": "Stripe",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 1957
+   },
+   {
+    "text": "Resend",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 1957
+   },
+   {
+    "text": "Twilio",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 1957
+   },
+   {
+    "text": "WorkOS",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 1957
+   },
+   {
+    "text": "PostHog",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 64,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 1957
+   },
+   {
+    "text": "Browse the full library",
+    "bg": "#292929",
+    "color": "#141414",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "10px 12px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2069
+   },
+   {
+    "text": "Convex for Enterprise",
+    "bg": "#141414",
+    "color": "#141414",
+    "border": "1px #473e36",
+    "radius": "0px",
+    "pad": "12px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3269
+   },
+   {
+    "text": "npm create convex@latest",
+    "bg": "#1a0f0f",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.15",
+    "radius": "4px",
+    "pad": "4px 4px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3729
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3810
+   },
+   {
+    "text": "Start building",
+    "bg": "#c64b28",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3810
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(246, 238, 219)",
+ "mobile": {
+  "title": "Convex | All gas, no breakages",
+  "lang": "en",
+  "pageHeight": 6512,
+  "bodyBg": "#f6eedb",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    1077
+   ],
+   [
+    "#f6eedb",
+    615
+   ],
+   [
+    "#fffff9",
+    386
+   ],
+   [
+    "#c2c2c2",
+    347
+   ],
+   [
+    "#473e36",
+    257
+   ],
+   [
+    "#292929",
+    141
+   ],
+   [
+    "#faf4e9",
+    134
+   ],
+   [
+    "#f1d4c5",
+    98
+   ],
+   [
+    "#a9a9ac",
+    84
+   ],
+   [
+    "#141414",
+    69
+   ],
+   [
+    "#ffd7bf",
+    61
+   ],
+   [
+    "#a9a972",
+    39
+   ],
+   [
+    "#f4dcb4",
+    30
+   ]
+  ],
+  "bg": [
+   [
+    "#281d1d",
+    235
+   ],
+   [
+    "#141414",
+    213
+   ],
+   [
+    "#191919",
+    185
+   ],
+   [
+    "#f6eedb",
+    169
+   ],
+   [
+    "#2a1b1b",
+    138
+   ],
+   [
+    "#444435",
+    104
+   ],
+   [
+    "#292929",
+    95
+   ],
+   [
+    "#573932",
+    89
+   ],
+   [
+    "#190e0e",
+    77
+   ],
+   [
+    "#221f1d",
+    74
+   ],
+   [
+    "#281e1d",
+    65
+   ],
+   [
+    "#5b5b45",
+    51
+   ],
+   [
+    "#faf4e9",
+    33
+   ],
+   [
+    "#73312b",
+    33
+   ]
+  ],
+  "border": [
+   [
+    "1px #272424",
+    6
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #ffffff@0.15",
+    4
+   ],
+   [
+    "1px #c1cdd1",
+    4
+   ],
+   [
+    "1px #f4dcb4",
+    4
+   ],
+   [
+    "1px #ffffff@0.10",
+    2
+   ],
+   [
+    "1px #fcf5e8@0.30",
+    2
+   ],
+   [
+    "1px #ffffff",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "gtAmerica, sans-serif",
+    2635
+   ],
+   [
+    "plex, \"plex Fallback\", ui-monospace",
+    345
+   ],
+   [
+    "vcr, \"vcr Fallback\", monospace",
+    240
+   ],
+   [
+    "publico, \"publico Fallback\", serif",
+    98
+   ],
+   [
+    "neue-haas-grotesk-display, gtAmerica, sans-serif",
+    20
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1000
+   ],
+   [
+    "12px/400",
+    464
+   ],
+   [
+    "16px/500",
+    365
+   ],
+   [
+    "15px/400",
+    280
+   ],
+   [
+    "14px/400",
+    243
+   ],
+   [
+    "14px/300",
+    185
+   ],
+   [
+    "10px/400",
+    123
+   ],
+   [
+    "14px/500",
+    119
+   ],
+   [
+    "16px/300",
+    96
+   ],
+   [
+    "32px/700",
+    96
+   ],
+   [
+    "12px/500",
+    57
+   ],
+   [
+    "11px/500",
+    55
+   ],
+   [
+    "42px/700",
+    49
+   ],
+   [
+    "37px/400",
+    42
+   ],
+   [
+    "28px/700",
+    37
+   ],
+   [
+    "15px/500",
+    36
+   ],
+   [
+    "20px/500",
+    25
+   ],
+   [
+    "20px/400",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    20
+   ],
+   [
+    "3.35544e+07px",
+    9
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "6px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "22px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px ",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 2",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1536px",
+    9
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "20px/0px",
+   "32px/24px",
+   "40px/40px",
+   "40px/40px",
+   "20px/20px",
+   "20px/20px"
+  ],
+  "nav": {
+   "h": 908,
+   "pos": "sticky",
+   "bg": "#281d1d",
+   "blur": "none",
+   "border": "0px #141414"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All gas no breakages",
+    "size": "46px",
+    "weight": "900",
+    "lh": "39.1px",
+    "ls": "-1.84px",
+    "family": "neue-haas-grotesk-display, gtAmerica",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 80
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by",
+    "size": "10px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "0.6px",
+    "family": "vcr, \"vcr Fallback\"",
+    "color": "#141414",
+    "transform": "uppercase",
+    "y": 712
+   },
+   {
+    "tag": "h2",
+    "text": "Solved.",
+    "size": "32px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "gtAmerica, sans-serif",
+    "color": "#292929",
+    "transform": "none",
+    "y": 1016
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for agentic workloads (and everything else)",
+    "size": "42px",
+    "weight": "700",
+    "lh": "42px",
+    "ls": "-0.42px",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 1790
+   },
+   {
+    "tag": "h2",
+    "text": "We learned how to build and run distributed systems at exabyte scale s",
+    "size": "32px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 3680
+   },
+   {
+    "tag": "h3",
+    "text": "Jamie Turner",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#f6eedb",
+    "transform": "none",
+    "y": 3922
+   },
+   {
+    "tag": "h3",
+    "text": "James Cowling",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#f6eedb",
+    "transform": "none",
+    "y": 4222
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise Ready",
+    "size": "10px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "0.6px",
+    "family": "vcr, \"vcr Fallback\"",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 4520
+   },
+   {
+    "tag": "h2",
+    "text": "Build a production app this afternoon",
+    "size": "28px",
+    "weight": "700",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4763
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The reactive backend platform that keeps up with you and your agents. ",
+    "size": "16px",
+    "weight": "300",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 166
+   },
+   {
+    "tag": "p",
+    "text": "We solved the hardest problems in computer science so you and your age",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#292929",
+    "transform": "none",
+    "y": 1060
+   },
+   {
+    "tag": "p",
+    "text": "ACID transactions so concurrent writes never corrupt your data",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1153
+   },
+   {
+    "tag": "p",
+    "text": "End-to-end type safety so agent hallucinations are caught before they ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1210
+   },
+   {
+    "tag": "p",
+    "text": "Automatic caching & scaling so going viral never takes you down",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#473e36",
+    "transform": "none",
+    "y": 1267
+   },
+   {
+    "tag": "p",
+    "text": "Convex Components are sandboxed, open-source building blocks for your ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#fffff9",
+    "transform": "none",
+    "y": 1970
+   },
+   {
+    "tag": "p",
+    "text": "Run model calls and background jobs with built-in retries, backoff, an",
+    "size": "14px",
+    "weight": "300",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#c2c2c2",
+    "transform": "none",
+    "y": 2175
+   },
+   {
+    "tag": "p",
+    "text": "Senior Engineering Director at Dropbox, leading Storage, Databases, an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, sans-serif",
+    "color": "#f6eedb",
+    "transform": "none",
+    "y": 4006
+   }
+  ],
+  "btns": [
+   {
+    "text": "Read the docs",
+    "bg": "#000000@0.50",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.70",
+    "radius": "3.35544e+07px",
+    "pad": "10px 20px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 622
+   },
+   {
+    "text": "Start building",
+    "bg": "#f1f1f1",
+    "color": "#141414",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "10px 20px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 568
+   },
+   {
+    "text": "npm create convex@latest",
+    "bg": "#1a0f0f",
+    "color": "#141414",
+    "border": "1px #ffffff@0.15",
+    "radius": "4px",
+    "pad": "4px 4px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 422
+   },
+   {
+    "text": "Customer stories",
+    "bg": "#6d6d70",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 929
+   },
+   {
+    "text": "Here’s the proof",
+    "bg": "#292929",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "10px 12px",
+    "h": 46,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1429
+   },
+   {
+    "text": "$ npm install @convex-dev/agent",
+    "bg": "#141414",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2630
+   },
+   {
+    "text": "Stripe",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2722
+   },
+   {
+    "text": "Resend",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2722
+   },
+   {
+    "text": "Twilio",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2722
+   },
+   {
+    "text": "WorkOS",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2778
+   },
+   {
+    "text": "PostHog",
+    "bg": "#38383a",
+    "color": "#141414",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 2778
+   },
+   {
+    "text": "Browse the full library",
+    "bg": "#292929",
+    "color": "#141414",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "10px 12px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2858
+   },
+   {
+    "text": "Convex for Enterprise",
+    "bg": "#141414",
+    "color": "#141414",
+    "border": "1px #473e36",
+    "radius": "0px",
+    "pad": "12px 12px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4641
+   },
+   {
+    "text": "npm create convex@latest",
+    "bg": "#1a0f0f",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.15",
+    "radius": "4px",
+    "pad": "4px 4px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5044
+   },
+   {
+    "text": "Read the docs",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5206
+   },
+   {
+    "text": "Start building",
+    "bg": "#c64b28",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5206
+   }
+  ]
+ }
+}

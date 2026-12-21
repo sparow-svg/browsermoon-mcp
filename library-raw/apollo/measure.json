@@ -1,0 +1,1413 @@
+{
+ "url": "https://www.apollo.io",
+ "slug": "apollo",
+ "measuredAt": "2026-12-21T10:15:41.203Z",
+ "desktop": {
+  "title": "The AI GTM System for Go-to-Market Teams | Apollo",
+  "lang": "en",
+  "pageHeight": 9892,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--PhoneInput-color--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountrySelect-marginRight",
+    ".35em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-width",
+    ".3em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-marginLeft",
+    ".35em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-borderWidth",
+    "1px"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-color--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountryFlag-height",
+    "1em"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderWidth",
+    "1px"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderColor",
+    "#00000080"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderColor--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountryFlag-backgroundColor--loading",
+    "#0000001a"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2410
+   ],
+   [
+    "#1a1a1a",
+    1525
+   ],
+   [
+    "#47423d",
+    1238
+   ],
+   [
+    "#736f6c",
+    801
+   ],
+   [
+    "#4d4d41",
+    386
+   ],
+   [
+    "#ffffff",
+    52
+   ],
+   [
+    "#252521",
+    25
+   ],
+   [
+    "#3f3653",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#ccc9c6",
+    1111
+   ],
+   [
+    "#ffffff",
+    1036
+   ],
+   [
+    "#f7f5f2",
+    181
+   ],
+   [
+    "#000000@0.50",
+    91
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#edebe8",
+    2
+   ],
+   [
+    "#efefeb",
+    2
+   ],
+   [
+    "#1a1a1a",
+    1
+   ],
+   [
+    "#ebf212",
+    1
+   ],
+   [
+    "#1f4a4c",
+    0
+   ],
+   [
+    "#e67e6c",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000",
+    12
+   ],
+   [
+    "1px #94918e",
+    3
+   ],
+   [
+    "1px #e4e5d9",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e5e3e1",
+    1
+   ],
+   [
+    "1px #736f6c",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "abcDiatype, \"abcDiatype Fallback\"",
+    5743
+   ],
+   [
+    "seasonMix, \"seasonMix Fallback\"",
+    446
+   ],
+   [
+    "foundersGroteskMono, \"foundersGroteskMono Fallback\"",
+    253
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2237
+   ],
+   [
+    "14px/400",
+    1850
+   ],
+   [
+    "20px/400",
+    672
+   ],
+   [
+    "12px/400",
+    326
+   ],
+   [
+    "16.7596px/400",
+    286
+   ],
+   [
+    "24px/400",
+    205
+   ],
+   [
+    "16px/700",
+    194
+   ],
+   [
+    "40px/550",
+    169
+   ],
+   [
+    "14px/700",
+    126
+   ],
+   [
+    "16.1272px/400",
+    100
+   ],
+   [
+    "56px/550",
+    94
+   ],
+   [
+    "64px/550",
+    70
+   ],
+   [
+    "72px/550",
+    42
+   ],
+   [
+    "48px/550",
+    41
+   ],
+   [
+    "35.4165px/550",
+    25
+   ],
+   [
+    "290px/550",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    114
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "5.85005px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "26.8786px",
+    3
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1872px",
+    4
+   ],
+   [
+    "630px",
+    2
+   ],
+   [
+    "848px",
+    1
+   ]
+  ],
+  "sections": [
+   "120px/0px",
+   "53px/53px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Grow revenue with one connected GTM system",
+    "size": "72px",
+    "weight": "550",
+    "lh": "72px",
+    "ls": "-0.72px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 152
+   },
+   {
+    "tag": "h4",
+    "text": "One system. Three layers.",
+    "size": "56px",
+    "weight": "550",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4577
+   },
+   {
+    "tag": "h4",
+    "text": "AI that actually executes",
+    "size": "56px",
+    "weight": "550",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5532
+   },
+   {
+    "tag": "h4",
+    "text": "Don’t change your workflow. Just add Apollo.",
+    "size": "56px",
+    "weight": "550",
+    "lh": "58.8px",
+    "ls": "-0.56px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6196
+   },
+   {
+    "tag": "h3",
+    "text": "It’s time to run your GTM like a system, not a set of tools",
+    "size": "64px",
+    "weight": "550",
+    "lh": "67.2px",
+    "ls": "-0.64px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8091
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "By signing up, I agree to Apollo's Terms of Service and Privacy Policy",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#736f6c",
+    "transform": "none",
+    "y": 669
+   },
+   {
+    "tag": "p",
+    "text": "Run your GTM motion in Apollo, or plug it into the tools you already u",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1802
+   },
+   {
+    "tag": "p",
+    "text": "Apollo Anywhere to work from your CRM, ChatGPT, Claude, Gmail, browser",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2087
+   },
+   {
+    "tag": "p",
+    "text": "Turn fragmented data into a single, complete view of every prospect an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "p",
+    "text": "Apollo Profile for a unified view of every contact and account",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2768
+   },
+   {
+    "tag": "p",
+    "text": "First-party data from your CRM, product usage, call recordings, and mo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2800
+   },
+   {
+    "tag": "p",
+    "text": "Buying signals such as intent, job changes, website visits, and more",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2854
+   },
+   {
+    "tag": "p",
+    "text": "Agents will research, build lists, write outreach, follow up, and book",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 3231
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up for free",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#ebf212",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Sign up for free",
+    "bg": "#ebf212",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 512
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 597
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 597
+   },
+   {
+    "text": "Explore our Execution layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2185
+   },
+   {
+    "text": "Explore our Intelligence layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2899
+   },
+   {
+    "text": "Explore our Intelligence layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3614
+   },
+   {
+    "text": "Explore our Data layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4328
+   },
+   {
+    "text": "Apollo Data",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5112
+   },
+   {
+    "text": "Apollo Profile",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5149
+   },
+   {
+    "text": "GTM Harness",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5149
+   },
+   {
+    "text": "Workspace",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5112
+   },
+   {
+    "text": "Apollo Anywhere",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5112
+   },
+   {
+    "text": "Builder Studio",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "5.85005px",
+    "pad": "4.11084px 10.119px",
+    "h": 28,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5149
+   },
+   {
+    "text": "Explore Apollo for Enterprise",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 24px",
+    "h": 56,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6462
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8521
+   },
+   {
+    "text": "Apollo Chrome Extension",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9478
+   },
+   {
+    "text": "Book a free demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 499
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "The AI GTM System for Go-to-Market Teams | Apollo",
+  "lang": "en",
+  "pageHeight": 13770,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--PhoneInput-color--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountrySelect-marginRight",
+    ".35em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-width",
+    ".3em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-marginLeft",
+    ".35em"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-borderWidth",
+    "1px"
+   ],
+   [
+    "--PhoneInputCountrySelectArrow-color--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountryFlag-height",
+    "1em"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderWidth",
+    "1px"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderColor",
+    "#00000080"
+   ],
+   [
+    "--PhoneInputCountryFlag-borderColor--focus",
+    "#03b2cb"
+   ],
+   [
+    "--PhoneInputCountryFlag-backgroundColor--loading",
+    "#0000001a"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2404
+   ],
+   [
+    "#47423d",
+    2243
+   ],
+   [
+    "#1a1a1a",
+    1525
+   ],
+   [
+    "#736f6c",
+    886
+   ],
+   [
+    "#4d4d41",
+    386
+   ],
+   [
+    "#ffffff",
+    52
+   ],
+   [
+    "#252521",
+    25
+   ],
+   [
+    "#3f3653",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#ccc9c6",
+    1257
+   ],
+   [
+    "#ffffff",
+    1063
+   ],
+   [
+    "#f7f5f2",
+    348
+   ],
+   [
+    "#000000@0.50",
+    61
+   ],
+   [
+    "#736f6c",
+    56
+   ],
+   [
+    "#000000",
+    7
+   ],
+   [
+    "#efefeb",
+    5
+   ],
+   [
+    "#ebf212",
+    4
+   ],
+   [
+    "#edebe8",
+    4
+   ],
+   [
+    "#1a1a1a",
+    1
+   ],
+   [
+    "#1f4a4c",
+    0
+   ],
+   [
+    "#e67e6c",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000",
+    13
+   ],
+   [
+    "1px #94918e",
+    3
+   ],
+   [
+    "1px #e4e5d9",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e5e3e1",
+    1
+   ],
+   [
+    "1px #736f6c",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "abcDiatype, \"abcDiatype Fallback\"",
+    6827
+   ],
+   [
+    "seasonMix, \"seasonMix Fallback\"",
+    446
+   ],
+   [
+    "foundersGroteskMono, \"foundersGroteskMono Fallback\"",
+    253
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3294
+   ],
+   [
+    "14px/400",
+    2192
+   ],
+   [
+    "18px/400",
+    643
+   ],
+   [
+    "12px/400",
+    263
+   ],
+   [
+    "20px/400",
+    205
+   ],
+   [
+    "28px/550",
+    194
+   ],
+   [
+    "16px/700",
+    194
+   ],
+   [
+    "10px/400",
+    163
+   ],
+   [
+    "14px/700",
+    126
+   ],
+   [
+    "36px/550",
+    94
+   ],
+   [
+    "40px/550",
+    59
+   ],
+   [
+    "44px/550",
+    42
+   ],
+   [
+    "32px/550",
+    41
+   ],
+   [
+    "48px/550",
+    11
+   ],
+   [
+    "96px/550",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    183
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1872px",
+    4
+   ],
+   [
+    "630px",
+    2
+   ]
+  ],
+  "sections": [
+   "40px/0px",
+   "53px/53px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Grow revenue with one connected GTM system",
+    "size": "44px",
+    "weight": "550",
+    "lh": "44px",
+    "ls": "-0.44px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 120
+   },
+   {
+    "tag": "h4",
+    "text": "One system. Three layers.",
+    "size": "36px",
+    "weight": "550",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4876
+   },
+   {
+    "tag": "h4",
+    "text": "AI that actually executes",
+    "size": "36px",
+    "weight": "550",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6365
+   },
+   {
+    "tag": "h4",
+    "text": "Don’t change your workflow. Just add Apollo.",
+    "size": "36px",
+    "weight": "550",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7532
+   },
+   {
+    "tag": "h3",
+    "text": "It’s time to run your GTM like a system, not a set of tools",
+    "size": "40px",
+    "weight": "550",
+    "lh": "42px",
+    "ls": "-0.4px",
+    "family": "seasonMix, \"seasonMix Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9740
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "By signing up, I agree to Apollo's Terms of Service and Privacy Policy",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#736f6c",
+    "transform": "none",
+    "y": 834
+   },
+   {
+    "tag": "p",
+    "text": "Run your GTM motion in Apollo, or plug it into the tools you already u",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1795
+   },
+   {
+    "tag": "p",
+    "text": "Apollo Anywhere to work from your CRM, ChatGPT, Claude, Gmail, browser",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 1935
+   },
+   {
+    "tag": "p",
+    "text": "Turn fragmented data into a single, complete view of every prospect an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2690
+   },
+   {
+    "tag": "p",
+    "text": "Apollo Profile for a unified view of every contact and account",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2797
+   },
+   {
+    "tag": "p",
+    "text": "First-party data from your CRM, product usage, call recordings, and mo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2851
+   },
+   {
+    "tag": "p",
+    "text": "Buying signals such as intent, job changes, website visits, and more",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#47423d",
+    "transform": "none",
+    "y": 2905
+   },
+   {
+    "tag": "p",
+    "text": "Agents will research, build lists, write outreach, follow up, and book",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "abcDiatype, \"abcDiatype Fallback\"",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 3575
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a demo",
+    "bg": "#ebf212",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "6px 16px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 784
+   },
+   {
+    "text": "Get a demo",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 784
+   },
+   {
+    "text": "Sign up for free",
+    "bg": "#ebf212",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 613
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 698
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 762
+   },
+   {
+    "text": "Explore our Execution layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2055
+   },
+   {
+    "text": "Explore our Intelligence layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2970
+   },
+   {
+    "text": "Explore our Intelligence layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3815
+   },
+   {
+    "text": "Explore our Data layer",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4689
+   },
+   {
+    "text": "Apollo Data",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5374
+   },
+   {
+    "text": "Apollo Profile",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5767
+   },
+   {
+    "text": "GTM Harness",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5767
+   },
+   {
+    "text": "Workspace",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6120
+   },
+   {
+    "text": "Apollo Anywhere",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6120
+   },
+   {
+    "text": "Builder Studio",
+    "bg": "#efefeb",
+    "color": "#000000@0.87",
+    "border": null,
+    "radius": "8px",
+    "pad": "4px 10px",
+    "h": 29,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6159
+   },
+   {
+    "text": "Explore Apollo for Enterprise",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 24px",
+    "h": 56,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7735
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10049
+   },
+   {
+    "text": "Apollo Chrome Extension",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13229
+   },
+   {
+    "text": "Book a free demo",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 448
+   }
+  ]
+ }
+}

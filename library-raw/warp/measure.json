@@ -1,0 +1,2374 @@
+{
+ "url": "https://www.warp.dev",
+ "slug": "warp",
+ "measuredAt": "2026-12-21T10:10:06.236Z",
+ "desktop": {
+  "title": "Warp — Open Infrastructure for Cloud Software Factories",
+  "lang": "en",
+  "pageHeight": 10484,
+  "bodyBg": "#fdfcfd",
+  "tokenVars": [
+   [
+    "--action-ink",
+    "#070707"
+   ],
+   [
+    "--action-white",
+    "#fff"
+   ],
+   [
+    "--action-charcoal",
+    "#343139"
+   ],
+   [
+    "--action-inverse",
+    "#19181c"
+   ],
+   [
+    "--action-muted",
+    "#444"
+   ],
+   [
+    "--action-muted-inverse",
+    "#d4d4d8"
+   ],
+   [
+    "--action-surface",
+    "#f8f8f9"
+   ],
+   [
+    "--action-border",
+    "#a1a1aa"
+   ],
+   [
+    "--action-disabled-ink",
+    "#56545e"
+   ],
+   [
+    "--action-disabled-border",
+    "#e7e5eb"
+   ],
+   [
+    "--action-lime",
+    "#edf872"
+   ],
+   [
+    "--action-lime-hover",
+    "#e2ef53"
+   ],
+   [
+    "--action-focus",
+    "#1008ff"
+   ],
+   [
+    "--action-radius",
+    "999px"
+   ],
+   [
+    "--action-font",
+    "\"azeretSemiMono\", \"azeretSemiMono Fallback\", monospace"
+   ],
+   [
+    "--action-label-size",
+    ".75rem"
+   ]
+  ],
+  "text": [
+   [
+    "#1a1522",
+    2511
+   ],
+   [
+    "#1a1522@0.70",
+    2511
+   ],
+   [
+    "#1a1522@0.45",
+    1855
+   ],
+   [
+    "#000000@0.75",
+    1549
+   ],
+   [
+    "#ffffff",
+    715
+   ],
+   [
+    "#444444",
+    698
+   ],
+   [
+    "#2a1eff",
+    638
+   ],
+   [
+    "#000000@0.50",
+    593
+   ],
+   [
+    "#121212",
+    444
+   ],
+   [
+    "#c6c6e2",
+    362
+   ],
+   [
+    "#000000@0.90",
+    251
+   ],
+   [
+    "#070707",
+    200
+   ],
+   [
+    "#1a1522@0.20",
+    170
+   ],
+   [
+    "#d8d9de",
+    164
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1315
+   ],
+   [
+    "#fbf9fe",
+    996
+   ],
+   [
+    "#f6f5fb",
+    127
+   ],
+   [
+    "#dedede",
+    100
+   ],
+   [
+    "#f8f8f9",
+    53
+   ],
+   [
+    "#e5e5e5",
+    24
+   ],
+   [
+    "#e9e1f5",
+    19
+   ],
+   [
+    "#141414@0.05",
+    18
+   ],
+   [
+    "#1e2122",
+    8
+   ],
+   [
+    "#2a1eff",
+    8
+   ],
+   [
+    "#f4f4ff",
+    7
+   ],
+   [
+    "#e1e0ff",
+    7
+   ],
+   [
+    "#bfbbff",
+    7
+   ],
+   [
+    "#211b2b",
+    6
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.07",
+    174
+   ],
+   [
+    "1px #1a1522@0.12",
+    48
+   ],
+   [
+    "1px #a1a1a1",
+    10
+   ],
+   [
+    "1px null",
+    7
+   ],
+   [
+    "1px #a1a1aa",
+    5
+   ],
+   [
+    "1px #bababa",
+    3
+   ],
+   [
+    "1px #1a1522@0.20",
+    3
+   ],
+   [
+    "1px #ffffff@0.65",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "azeretSemiMono, \"azeretSemiMono Fallback\", monospace",
+    7553
+   ],
+   [
+    "azeretSemiMono, \"azeretSemiMono Fallback\", \"Azeret SemiMono\"",
+    3710
+   ],
+   [
+    "Matter, system-ui, sans-serif",
+    3618
+   ],
+   [
+    "matter, \"matter Fallback\", Matter",
+    3316
+   ],
+   [
+    "matter, \"matter Fallback\", sans-serif",
+    1447
+   ],
+   [
+    "\"Agent CLI JetBrains Mono\", monospace",
+    622
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    7164
+   ],
+   [
+    "13px/400",
+    5352
+   ],
+   [
+    "14px/400",
+    1765
+   ],
+   [
+    "11px/400",
+    1047
+   ],
+   [
+    "19.2px/400",
+    873
+   ],
+   [
+    "16px/400",
+    781
+   ],
+   [
+    "13px/500",
+    746
+   ],
+   [
+    "16.5px/400",
+    602
+   ],
+   [
+    "12px/500",
+    404
+   ],
+   [
+    "40px/500",
+    365
+   ],
+   [
+    "23.04px/500",
+    280
+   ],
+   [
+    "18px/400",
+    276
+   ],
+   [
+    "14px/600",
+    235
+   ],
+   [
+    "21px/400",
+    148
+   ],
+   [
+    "9px/400",
+    139
+   ],
+   [
+    "20px/400",
+    100
+   ],
+   [
+    "15px/400",
+    94
+   ],
+   [
+    "13px/600",
+    75
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    24
+   ],
+   [
+    "4px",
+    17
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "5px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0p",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 1px 3px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.28) 0px 12px 32px -8px, rgba(0, 0, 0, 0.1) 0px 2px 8px 0px",
+    4
+   ]
+  ],
+  "widths": [
+   [
+    "1180px",
+    29
+   ],
+   [
+    "600px",
+    6
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "680px",
+    1
+   ],
+   [
+    "728px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "56px/56px",
+   "12px/0px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #070707"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The software factory infrastructure platform",
+    "size": "54px",
+    "weight": "400",
+    "lh": "63.72px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 162
+   },
+   {
+    "tag": "h2",
+    "text": "Define how your organization builds software.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 1239
+   },
+   {
+    "tag": "h2",
+    "text": "Your software factory, defined in code.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 1743
+   },
+   {
+    "tag": "h2",
+    "text": "Beyond CI/CD to automating the whole SDLC",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2867
+   },
+   {
+    "tag": "h2",
+    "text": "Baked-in measurement and self-improvement",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 3681
+   },
+   {
+    "tag": "h2",
+    "text": "Cutting our cost per PR from $80 to $30",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 4559
+   },
+   {
+    "tag": "h2",
+    "text": "Warp is enterprise ready",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 5068
+   },
+   {
+    "tag": "h3",
+    "text": "Rectangle Health uses Warp to build a self-improving AI teammate",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 5626
+   },
+   {
+    "tag": "h3",
+    "text": "Docker uses Warp to reduce onboarding time and give every engineer a s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 5626
+   },
+   {
+    "tag": "h2",
+    "text": "Open at every layer",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 5895
+   },
+   {
+    "tag": "h3",
+    "text": "Any agent",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 6003
+   },
+   {
+    "tag": "h3",
+    "text": "Any model",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 6113
+   },
+   {
+    "tag": "h3",
+    "text": "Your compute or ours",
+    "size": "21.6px",
+    "weight": "700",
+    "lh": "29.16px",
+    "ls": "-0.432px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 6221
+   },
+   {
+    "tag": "h3",
+    "text": "Data lives where you want",
+    "size": "27.9px",
+    "weight": "700",
+    "lh": "37.665px",
+    "ls": "-0.558px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6327
+   },
+   {
+    "tag": "h2",
+    "text": "Control your coding agent chaos",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 6529
+   },
+   {
+    "tag": "h2",
+    "text": "Agents prove their work with computer use",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 7426
+   },
+   {
+    "tag": "h2",
+    "text": "Use Warp everywhere",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 7947
+   },
+   {
+    "tag": "h2",
+    "text": "Correctness",
+    "size": "15px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 8441
+   },
+   {
+    "tag": "h3",
+    "text": "Factories",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8410
+   },
+   {
+    "tag": "h1",
+    "text": "Build loyalty rewards across the app",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#f0ebf7",
+    "transform": "none",
+    "y": 8164
+   },
+   {
+    "tag": "h2",
+    "text": "Execution Plan",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#f0ebf7",
+    "transform": "none",
+    "y": 8176
+   },
+   {
+    "tag": "h3",
+    "text": "Terminal",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8410
+   },
+   {
+    "tag": "h3",
+    "text": "Agent CLI",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8410
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.6px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8765
+   },
+   {
+    "tag": "h2",
+    "text": "Building a factory for your team?",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "-1.92px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 9679
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 10155
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 10155
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 10155
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 10155
+   },
+   {
+    "tag": "h2",
+    "text": "Connect",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 10155
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Factory Blueprints - Define, visualize, and iterate on how work flows ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#eef7fa",
+    "transform": "none",
+    "y": 10
+   },
+   {
+    "tag": "p",
+    "text": "build on Warp: factories as code, any model or harness, with evals, be",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 305
+   },
+   {
+    "tag": "p",
+    "text": "Create reusable Blueprints that structure agentic workflows and make i",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "29.76px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 1415
+   },
+   {
+    "tag": "p",
+    "text": "Factories-as-code allows for a versioned and measured approach to opti",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "29.76px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 1799
+   },
+   {
+    "tag": "p",
+    "text": "Your workflow researches how tools are set up, then adapts its default",
+    "size": "15.517px",
+    "weight": "400",
+    "lh": "15.9825px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#838383",
+    "transform": "none",
+    "y": 3316
+   },
+   {
+    "tag": "p",
+    "text": "evals, benchmarks, and self-improvement loops drive measurable gains.",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "29.76px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#444444",
+    "transform": "none",
+    "y": 3777
+   },
+   {
+    "tag": "p",
+    "text": "How we used Warp Factories Benchmarks to test models on our own engine",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "29.76px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 4695
+   },
+   {
+    "tag": "p",
+    "text": "Run agents confidently with guardrails in place, centrally configured ",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "29.76px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 5124
+   }
+  ],
+  "btns": [
+   {
+    "text": "Book a demo",
+    "bg": "#edf872",
+    "color": "#070707",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Get Started",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 383
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ffffff",
+    "color": "#444444",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 383
+   },
+   {
+    "text": "Triage6 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1366
+   },
+   {
+    "text": "Plan1 run",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1423
+   },
+   {
+    "text": "Implement3 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1480
+   },
+   {
+    "text": "Review0 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1538
+   },
+   {
+    "text": "End103 runs+89",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1682
+   },
+   {
+    "text": "70%",
+    "bg": "#ffffff",
+    "color": "#737373",
+    "border": null,
+    "radius": "0px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1555
+   },
+   {
+    "text": "factory.yaml",
+    "bg": "#2a1eff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "7px 12px",
+    "h": 34,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1937
+   },
+   {
+    "text": "Benchmarks",
+    "bg": "#000000@0.10",
+    "color": "#000000@0.90",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 8px",
+    "h": 8,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8244
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000@0.85",
+    "border": "1px #000000@0.15",
+    "radius": "6px",
+    "pad": "6px 12px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8164
+   },
+   {
+    "text": "Correctness",
+    "bg": "#ffffff",
+    "color": "#000000@0.80",
+    "border": "1px #000000@0.10",
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8274
+   },
+   {
+    "text": "Average cost",
+    "bg": "#ffffff",
+    "color": "#000000@0.80",
+    "border": "1px #000000@0.10",
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8274
+   },
+   {
+    "text": "Get Started",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8567
+   },
+   {
+    "text": "Loyalty rewardsmain",
+    "bg": "#322c3b",
+    "color": "#f0ebf7",
+    "border": "1px #292333",
+    "radius": "5px",
+    "pad": "6px 12px",
+    "h": 12,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8173
+   },
+   {
+    "text": "~/work/delivery-app",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8311
+   },
+   {
+    "text": "main",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8311
+   },
+   {
+    "text": "Warp",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8311
+   },
+   {
+    "text": "Download",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8567
+   },
+   {
+    "text": "Schedule session",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9924
+   },
+   {
+    "text": "All Systems Operational",
+    "bg": "#f8f8f9",
+    "color": "#070707",
+    "border": "1px #d7d7d7",
+    "radius": "999px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10416
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Warp — Open Infrastructure for Cloud Software Factories",
+  "lang": "en",
+  "pageHeight": 14162,
+  "bodyBg": "#fdfcfd",
+  "tokenVars": [
+   [
+    "--action-ink",
+    "#070707"
+   ],
+   [
+    "--action-white",
+    "#fff"
+   ],
+   [
+    "--action-charcoal",
+    "#343139"
+   ],
+   [
+    "--action-inverse",
+    "#19181c"
+   ],
+   [
+    "--action-muted",
+    "#444"
+   ],
+   [
+    "--action-muted-inverse",
+    "#d4d4d8"
+   ],
+   [
+    "--action-surface",
+    "#f8f8f9"
+   ],
+   [
+    "--action-border",
+    "#a1a1aa"
+   ],
+   [
+    "--action-disabled-ink",
+    "#56545e"
+   ],
+   [
+    "--action-disabled-border",
+    "#e7e5eb"
+   ],
+   [
+    "--action-lime",
+    "#edf872"
+   ],
+   [
+    "--action-lime-hover",
+    "#e2ef53"
+   ],
+   [
+    "--action-focus",
+    "#1008ff"
+   ],
+   [
+    "--action-radius",
+    "999px"
+   ],
+   [
+    "--action-font",
+    "\"azeretSemiMono\", \"azeretSemiMono Fallback\", monospace"
+   ],
+   [
+    "--action-label-size",
+    ".75rem"
+   ]
+  ],
+  "text": [
+   [
+    "#1a1522",
+    3465
+   ],
+   [
+    "#1a1522@0.70",
+    2563
+   ],
+   [
+    "#1a1522@0.45",
+    1855
+   ],
+   [
+    "#000000@0.75",
+    1549
+   ],
+   [
+    "#2a1eff",
+    770
+   ],
+   [
+    "#444444",
+    698
+   ],
+   [
+    "#ffffff",
+    690
+   ],
+   [
+    "#000000@0.50",
+    593
+   ],
+   [
+    "#121212",
+    444
+   ],
+   [
+    "#c6c6e2",
+    362
+   ],
+   [
+    "#000000@0.90",
+    251
+   ],
+   [
+    "#070707",
+    182
+   ],
+   [
+    "#1a1522@0.20",
+    170
+   ],
+   [
+    "#d8d9de",
+    164
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1420
+   ],
+   [
+    "#fbf9fe",
+    994
+   ],
+   [
+    "#f6f5fb",
+    206
+   ],
+   [
+    "#dedede",
+    133
+   ],
+   [
+    "#e5e5e5",
+    61
+   ],
+   [
+    "#e9e1f5",
+    55
+   ],
+   [
+    "#f8f8f9",
+    34
+   ],
+   [
+    "#1e2122",
+    24
+   ],
+   [
+    "#141414@0.05",
+    22
+   ],
+   [
+    "#211b2b",
+    18
+   ],
+   [
+    "#2a1eff",
+    10
+   ],
+   [
+    "#f4f4ff",
+    9
+   ],
+   [
+    "#e1e0ff",
+    9
+   ],
+   [
+    "#bfbbff",
+    9
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.07",
+    174
+   ],
+   [
+    "1px #1a1522@0.12",
+    58
+   ],
+   [
+    "1px #a1a1a1",
+    10
+   ],
+   [
+    "1px null",
+    6
+   ],
+   [
+    "1px #a1a1aa",
+    5
+   ],
+   [
+    "1px #bababa",
+    3
+   ],
+   [
+    "1px #1a1522@0.20",
+    3
+   ],
+   [
+    "1px #ffffff@0.65",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "azeretSemiMono, \"azeretSemiMono Fallback\", monospace",
+    7510
+   ],
+   [
+    "matter, \"matter Fallback\", Matter",
+    4439
+   ],
+   [
+    "azeretSemiMono, \"azeretSemiMono Fallback\", \"Azeret SemiMono\"",
+    3686
+   ],
+   [
+    "Matter, system-ui, sans-serif",
+    3618
+   ],
+   [
+    "matter, \"matter Fallback\", sans-serif",
+    1447
+   ],
+   [
+    "\"Agent CLI JetBrains Mono\", monospace",
+    622
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    11711
+   ],
+   [
+    "14px/400",
+    1817
+   ],
+   [
+    "13px/400",
+    1803
+   ],
+   [
+    "16px/400",
+    1654
+   ],
+   [
+    "11px/400",
+    1067
+   ],
+   [
+    "13px/500",
+    746
+   ],
+   [
+    "16.5px/400",
+    602
+   ],
+   [
+    "24px/500",
+    365
+   ],
+   [
+    "12px/500",
+    361
+   ],
+   [
+    "16px/500",
+    339
+   ],
+   [
+    "18px/400",
+    276
+   ],
+   [
+    "14px/600",
+    256
+   ],
+   [
+    "21px/400",
+    148
+   ],
+   [
+    "9px/400",
+    115
+   ],
+   [
+    "20px/400",
+    100
+   ],
+   [
+    "15px/400",
+    94
+   ],
+   [
+    "13px/600",
+    75
+   ],
+   [
+    "10.325px/400",
+    72
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    22
+   ],
+   [
+    "4px",
+    18
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "5px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0p",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 1px 3px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.28) 0px 12px 32px -8px, rgba(0, 0, 0, 0.1) 0px 2px 8px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.208119 0.0138593 -0.0223421 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1180px",
+    29
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "680px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "40px/40px",
+   "12px/0px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "40px/40px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #070707"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The software factory infrastructure platform",
+    "size": "34px",
+    "weight": "400",
+    "lh": "40.12px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 188
+   },
+   {
+    "tag": "h2",
+    "text": "Define how your organization builds software.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 1103
+   },
+   {
+    "tag": "h2",
+    "text": "Your software factory, defined in code.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2186
+   },
+   {
+    "tag": "h2",
+    "text": "Beyond CI/CD to automating the whole SDLC",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 3765
+   },
+   {
+    "tag": "h2",
+    "text": "Baked-in measurement and self-improvement",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 4837
+   },
+   {
+    "tag": "h2",
+    "text": "Cutting our cost per PR from $80 to $30",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 6277
+   },
+   {
+    "tag": "h2",
+    "text": "Warp is enterprise ready",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 6838
+   },
+   {
+    "tag": "h3",
+    "text": "Rectangle Health uses Warp to build a self-improving AI teammate",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 7263
+   },
+   {
+    "tag": "h3",
+    "text": "Docker uses Warp to reduce onboarding time and give every engineer a s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 7777
+   },
+   {
+    "tag": "h2",
+    "text": "Open at every layer",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 8084
+   },
+   {
+    "tag": "h3",
+    "text": "Any agent",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8182
+   },
+   {
+    "tag": "h3",
+    "text": "Any model",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8341
+   },
+   {
+    "tag": "h3",
+    "text": "Your compute or ours",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 8500
+   },
+   {
+    "tag": "h3",
+    "text": "Data lives where you want",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24.3px",
+    "ls": "-0.36px",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8659
+   },
+   {
+    "tag": "h2",
+    "text": "Control your coding agent chaos",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 8866
+   },
+   {
+    "tag": "h2",
+    "text": "Agents prove their work with computer use",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 9807
+   },
+   {
+    "tag": "h2",
+    "text": "Use Warp everywhere",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 10349
+   },
+   {
+    "tag": "h2",
+    "text": "Correctness",
+    "size": "15px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#000000@0.90",
+    "transform": "none",
+    "y": 10852
+   },
+   {
+    "tag": "h3",
+    "text": "Factories",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 10807
+   },
+   {
+    "tag": "h1",
+    "text": "Build loyalty rewards across the app",
+    "size": "13px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#f0ebf7",
+    "transform": "none",
+    "y": 11049
+   },
+   {
+    "tag": "h2",
+    "text": "Execution Plan",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#f0ebf7",
+    "transform": "none",
+    "y": 11062
+   },
+   {
+    "tag": "h3",
+    "text": "Terminal",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 11290
+   },
+   {
+    "tag": "h3",
+    "text": "Agent CLI",
+    "size": "21.6px",
+    "weight": "500",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 11772
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.96px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 12067
+   },
+   {
+    "tag": "h2",
+    "text": "Building a factory for your team?",
+    "size": "24.8px",
+    "weight": "500",
+    "lh": "27.28px",
+    "ls": "-0.992px",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 12800
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 13328
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 13328
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 13576
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 13576
+   },
+   {
+    "tag": "h2",
+    "text": "Connect",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "azeretSemiMono, \"azeretSemiMono Fallback\"",
+    "color": "#070707",
+    "transform": "none",
+    "y": 13820
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Factory Blueprints - Define, visualize, and iterate on how work flows ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Matter, system-ui",
+    "color": "#eef7fa",
+    "transform": "none",
+    "y": 10
+   },
+   {
+    "tag": "p",
+    "text": "build on Warp: factories as code, any model or harness, with evals, be",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 364
+   },
+   {
+    "tag": "p",
+    "text": "Create reusable Blueprints that structure agentic workflows and make i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 1191
+   },
+   {
+    "tag": "p",
+    "text": "Factories-as-code allows for a versioned and measured approach to opti",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522@0.70",
+    "transform": "none",
+    "y": 2250
+   },
+   {
+    "tag": "p",
+    "text": "The alias is the Foreman’s @-mention handle in Slack and Linear, so te",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.6px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2563
+   },
+   {
+    "tag": "p",
+    "text": "Repositories define where Factory agents can work. Each run checks out",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.6px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2794
+   },
+   {
+    "tag": "p",
+    "text": "Secrets give agents protected credentials for the tools and services t",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.6px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2851
+   },
+   {
+    "tag": "p",
+    "text": "MCP servers connect every agent to shared tools such as Sentry or inte",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.6px",
+    "ls": "normal",
+    "family": "matter, \"matter Fallback\"",
+    "color": "#1a1522",
+    "transform": "none",
+    "y": 2947
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 98
+   },
+   {
+    "text": "Get Started",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 467
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#ffffff",
+    "color": "#444444",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 505
+   },
+   {
+    "text": "Triage6 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1707
+   },
+   {
+    "text": "Plan1 run",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1764
+   },
+   {
+    "text": "Implement3 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1822
+   },
+   {
+    "text": "Review0 runs",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 1879
+   },
+   {
+    "text": "End103 runs+89",
+    "bg": "#f1f1f1",
+    "color": "#171717",
+    "border": "1px #a1a1a1",
+    "radius": "6px",
+    "pad": "10px 12px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    "y": 2023
+   },
+   {
+    "text": "70%",
+    "bg": "#ffffff",
+    "color": "#737373",
+    "border": null,
+    "radius": "0px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2030
+   },
+   {
+    "text": "factory.yaml",
+    "bg": "#2a1eff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "7px 12px",
+    "h": 44,
+    "size": "11px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2391
+   },
+   {
+    "text": "Benchmarks",
+    "bg": "#000000@0.10",
+    "color": "#000000@0.90",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 8px",
+    "h": 9,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10649
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000@0.85",
+    "border": "1px #000000@0.15",
+    "radius": "6px",
+    "pad": "6px 12px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10567
+   },
+   {
+    "text": "Correctness",
+    "bg": "#ffffff",
+    "color": "#000000@0.80",
+    "border": "1px #000000@0.10",
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10680
+   },
+   {
+    "text": "Average cost",
+    "bg": "#ffffff",
+    "color": "#000000@0.80",
+    "border": "1px #000000@0.10",
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 8,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10680
+   },
+   {
+    "text": "Get Started",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10912
+   },
+   {
+    "text": "Loyalty rewardsmain",
+    "bg": "#322c3b",
+    "color": "#f0ebf7",
+    "border": "1px #292333",
+    "radius": "5px",
+    "pad": "6px 12px",
+    "h": 12,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11058
+   },
+   {
+    "text": "~/work/delivery-app",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11201
+   },
+   {
+    "text": "main",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11201
+   },
+   {
+    "text": "Warp",
+    "bg": "#322a39@0.40",
+    "color": "#b6b1be",
+    "border": null,
+    "radius": "5px",
+    "pad": "0px 8px",
+    "h": 7,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11201
+   },
+   {
+    "text": "Download",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "6px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11394
+   },
+   {
+    "text": "Schedule session",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": "1px #a1a1aa",
+    "radius": "999px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 13046
+   },
+   {
+    "text": "All Systems Operational",
+    "bg": "#f8f8f9",
+    "color": "#070707",
+    "border": "1px #d7d7d7",
+    "radius": "999px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14110
+   },
+   {
+    "text": "Send Link",
+    "bg": "#070707",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "999px",
+    "pad": "8px 16px",
+    "h": 36,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 966
+   }
+  ]
+ }
+}

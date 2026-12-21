@@ -1,0 +1,1534 @@
+{
+ "url": "https://www.gong.io",
+ "slug": "gong",
+ "measuredAt": "2026-12-21T10:16:20.980Z",
+ "desktop": {
+  "title": "Gong - Revenue AI",
+  "lang": "en",
+  "pageHeight": 7844,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ]
+  ],
+  "text": [
+   [
+    "#1d0254",
+    4546
+   ],
+   [
+    "#6e6c78",
+    2067
+   ],
+   [
+    "#d4d4d8",
+    1562
+   ],
+   [
+    "#ffffff",
+    732
+   ],
+   [
+    "#8039df",
+    222
+   ],
+   [
+    "#f5edff",
+    142
+   ],
+   [
+    "#ac8fed",
+    73
+   ],
+   [
+    "#9069e7",
+    31
+   ],
+   [
+    "#6dffec",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    933
+   ],
+   [
+    "#fcfbfd",
+    568
+   ],
+   [
+    "#1d0254",
+    332
+   ],
+   [
+    "#3e0075",
+    88
+   ],
+   [
+    "#d1c0f5",
+    51
+   ],
+   [
+    "#f5edff",
+    31
+   ],
+   [
+    "#5f1daa",
+    19
+   ],
+   [
+    "#2e0165",
+    15
+   ],
+   [
+    "#f6f5f8",
+    8
+   ],
+   [
+    "#fd63fe",
+    4
+   ],
+   [
+    "#ffffff@0.40",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    31
+   ],
+   [
+    "1px #8237e1@0.20",
+    24
+   ],
+   [
+    "1px #8039df",
+    14
+   ],
+   [
+    "2px #ffffff",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #c4c4c9",
+    1
+   ],
+   [
+    "1px #fd63fe",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    4739
+   ],
+   [
+    "\"Inter Tight\", \"Inter Tight Fallback\", system-ui",
+    4621
+   ],
+   [
+    "Grotesk, \"Grotesk Fallback\"",
+    27
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/600",
+    3984
+   ],
+   [
+    "16px/400",
+    3008
+   ],
+   [
+    "14px/400",
+    974
+   ],
+   [
+    "24px/700",
+    477
+   ],
+   [
+    "18px/600",
+    316
+   ],
+   [
+    "16px/600",
+    208
+   ],
+   [
+    "48px/700",
+    171
+   ],
+   [
+    "14px/600",
+    76
+   ],
+   [
+    "20px/700",
+    58
+   ],
+   [
+    "13px/600",
+    44
+   ],
+   [
+    "60px/700",
+    24
+   ],
+   [
+    "84px/700",
+    21
+   ],
+   [
+    "12px/600",
+    13
+   ],
+   [
+    "20px/400",
+    7
+   ],
+   [
+    "64px/700",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    57
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "6px",
+    5
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.18) 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    15
+   ],
+   [
+    "720px",
+    5
+   ],
+   [
+    "1008px",
+    4
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "600px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [
+   "96px/64px",
+   "0px/80px",
+   "96px/0px",
+   "96px/96px",
+   "96px/0px",
+   "64px/96px",
+   "96px/96px",
+   "96px/0px",
+   "64px/96px",
+   "0px/0px",
+   "0px/0px",
+   "24px/96px",
+   "96px/24px",
+   "96px/96px"
+  ],
+  "nav": {
+   "h": 161,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "More wins, less work.",
+    "size": "84px",
+    "weight": "700",
+    "lh": "84px",
+    "ls": "0.84px",
+    "family": "Grotesk, \"Grotesk Fallback\"",
+    "color": "#1d0254",
+    "transform": "uppercase",
+    "y": 364
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 5,000+ revenue teams",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#9069e7",
+    "transform": "none",
+    "y": 848
+   },
+   {
+    "tag": "h2",
+    "text": "Winning GTM teams run on Gong",
+    "size": "48px",
+    "weight": "700",
+    "lh": "52.8px",
+    "ls": "-0.96px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 1108
+   },
+   {
+    "tag": "h2",
+    "text": "Power your revenue engine with AI — from prospecting to expansion",
+    "size": "48px",
+    "weight": "700",
+    "lh": "52.8px",
+    "ls": "-0.96px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 1993
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the whole go-to-market team",
+    "size": "48px",
+    "weight": "700",
+    "lh": "52.8px",
+    "ls": "-0.96px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3596
+   },
+   {
+    "tag": "h2",
+    "text": "What our raving fans say",
+    "size": "48px",
+    "weight": "700",
+    "lh": "52.8px",
+    "ls": "-0.96px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 4261
+   },
+   {
+    "tag": "h2",
+    "text": "Win more revenue with AI",
+    "size": "60px",
+    "weight": "700",
+    "lh": "66px",
+    "ls": "-1.2px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5607
+   },
+   {
+    "tag": "h2",
+    "text": "Helpful resources",
+    "size": "48px",
+    "weight": "700",
+    "lh": "52.8px",
+    "ls": "-0.96px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6115
+   },
+   {
+    "tag": "h3",
+    "text": "Three ways to use Agent Builder to help your team win more deals",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "How to scale your healthcare sales team: From faster ramps to a foreca",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "Four ways to use Agent Builder for customer retention and expansion",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "GongCue: a small model that makes fast, reliable decisions about sales",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "The hidden security cost of shadow AI for revenue teams",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6515
+   },
+   {
+    "tag": "h3",
+    "text": "Platform",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Who We Help",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Why Gong",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Connect & Learn",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7315
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Make coaching a rhythm, not a reaction. Join ConnectWise, TriNet & Epi",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.88px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14
+   },
+   {
+    "tag": "p",
+    "text": "Revenue AI knows your business. Gong learns from every call, email and",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 548
+   },
+   {
+    "tag": "p",
+    "text": "Gong is the easy button that makes your sellers more productive, incre",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 1515
+   },
+   {
+    "tag": "p",
+    "text": "AI applications purpose-built for revenue teams, with tuned agents pow",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 2130
+   },
+   {
+    "tag": "p",
+    "text": "Prioritize and personalize every sales engagement. Send pipeline to th",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 2662
+   },
+   {
+    "tag": "p",
+    "text": "Turn every rep into a top performer with the only revenue enablement s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 2662
+   },
+   {
+    "tag": "p",
+    "text": "Forecast accuracy and org-wide action become second nature with unbias",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 2662
+   },
+   {
+    "tag": "p",
+    "text": "Gong's agents find customers, win deals and do the admin work, alongsi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 3187
+   }
+  ],
+  "btns": [
+   {
+    "text": "Book a demo",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 81
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 652
+   },
+   {
+    "text": "Explore the platform",
+    "bg": null,
+    "color": "#8039df",
+    "border": "1px #8039df",
+    "radius": "3.35544e+07px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 652
+   },
+   {
+    "text": "Learn about the platform",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2186
+   },
+   {
+    "text": "Submit",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": "1px #fd63fe",
+    "radius": "48px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5674
+   },
+   {
+    "text": "Previous slide",
+    "bg": null,
+    "color": "#d4d4d8",
+    "border": "1px #8039df",
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6840
+   },
+   {
+    "text": "Next slide",
+    "bg": null,
+    "color": "#d4d4d8",
+    "border": "1px #8039df",
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6840
+   },
+   {
+    "text": "Go to slide 1",
+    "bg": "#fd63fe",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6859
+   },
+   {
+    "text": "Go to slide 2",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6859
+   },
+   {
+    "text": "Go to slide 3",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6859
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Gong - Revenue AI",
+  "lang": "en",
+  "pageHeight": 11419,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ]
+  ],
+  "text": [
+   [
+    "#1d0254",
+    4501
+   ],
+   [
+    "#6e6c78",
+    2067
+   ],
+   [
+    "#d4d4d8",
+    1562
+   ],
+   [
+    "#ffffff",
+    627
+   ],
+   [
+    "#8039df",
+    222
+   ],
+   [
+    "#f5edff",
+    142
+   ],
+   [
+    "#ac8fed",
+    73
+   ],
+   [
+    "#9069e7",
+    31
+   ],
+   [
+    "#6dffec",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfbfd",
+    1235
+   ],
+   [
+    "#ffffff",
+    952
+   ],
+   [
+    "#1d0254",
+    312
+   ],
+   [
+    "#3e0075",
+    177
+   ],
+   [
+    "#f5edff",
+    55
+   ],
+   [
+    "#d1c0f5",
+    50
+   ],
+   [
+    "#5f1daa",
+    35
+   ],
+   [
+    "#2e0165",
+    29
+   ],
+   [
+    "#f6f5f8",
+    21
+   ],
+   [
+    "#fd63fe",
+    11
+   ],
+   [
+    "#ffffff@0.40",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebeb",
+    31
+   ],
+   [
+    "1px #8237e1@0.20",
+    24
+   ],
+   [
+    "1px #8039df",
+    14
+   ],
+   [
+    "2px #ffffff",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #c4c4c9",
+    1
+   ],
+   [
+    "1px #fd63fe",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Inter Tight\", \"Inter Tight Fallback\", system-ui",
+    4621
+   ],
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    4589
+   ],
+   [
+    "Grotesk, \"Grotesk Fallback\"",
+    27
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/600",
+    3939
+   ],
+   [
+    "16px/400",
+    2956
+   ],
+   [
+    "14px/400",
+    888
+   ],
+   [
+    "24px/700",
+    477
+   ],
+   [
+    "18px/600",
+    361
+   ],
+   [
+    "36px/700",
+    195
+   ],
+   [
+    "14px/600",
+    186
+   ],
+   [
+    "16px/600",
+    86
+   ],
+   [
+    "20px/700",
+    58
+   ],
+   [
+    "13px/600",
+    44
+   ],
+   [
+    "48px/700",
+    21
+   ],
+   [
+    "12px/600",
+    13
+   ],
+   [
+    "20px/400",
+    7
+   ],
+   [
+    "64px/700",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    57
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.18) 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "720px",
+    5
+   ],
+   [
+    "1440px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "1280px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/48px",
+   "0px/32px",
+   "48px/0px",
+   "48px/48px",
+   "48px/0px",
+   "40px/48px",
+   "48px/48px",
+   "48px/0px",
+   "40px/48px",
+   "0px/0px",
+   "0px/0px",
+   "24px/48px",
+   "48px/12px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 106,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "More wins, less work.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "0.48px",
+    "family": "Grotesk, \"Grotesk Fallback\"",
+    "color": "#1d0254",
+    "transform": "uppercase",
+    "y": 186
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 5,000+ revenue teams",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#9069e7",
+    "transform": "none",
+    "y": 961
+   },
+   {
+    "tag": "h2",
+    "text": "Winning GTM teams run on Gong",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 1105
+   },
+   {
+    "tag": "h2",
+    "text": "Power your revenue engine with AI — from prospecting to expansion",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 2471
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the whole go-to-market team",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5914
+   },
+   {
+    "tag": "h2",
+    "text": "What our raving fans say",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 6920
+   },
+   {
+    "tag": "h2",
+    "text": "Win more revenue with AI",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8526
+   },
+   {
+    "tag": "h2",
+    "text": "Helpful resources",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9153
+   },
+   {
+    "tag": "h3",
+    "text": "Three ways to use Agent Builder to help your team win more deals",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "How to scale your healthcare sales team: From faster ramps to a foreca",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "Four ways to use Agent Builder for customer retention and expansion",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "GongCue: a small model that makes fast, reliable decisions about sales",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "The hidden security cost of shadow AI for revenue teams",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "Platform",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9959
+   },
+   {
+    "tag": "h3",
+    "text": "Who We Help",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9959
+   },
+   {
+    "tag": "h3",
+    "text": "Why Gong",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10328
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10328
+   },
+   {
+    "tag": "h3",
+    "text": "Connect & Learn",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10661
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10661
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Revenue AI knows your business. Gong learns from every call, email and",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 298
+   },
+   {
+    "tag": "p",
+    "text": "Gong is the easy button that makes your sellers more productive, incre",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\"",
+    "color": "#1d0254",
+    "transform": "none",
+    "y": 1931
+   },
+   {
+    "tag": "p",
+    "text": "AI applications purpose-built for revenue teams, with tuned agents pow",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 2661
+   },
+   {
+    "tag": "p",
+    "text": "Prioritize and personalize every sales engagement. Send pipeline to th",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 3190
+   },
+   {
+    "tag": "p",
+    "text": "Turn every rep into a top performer with the only revenue enablement s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 3684
+   },
+   {
+    "tag": "p",
+    "text": "Forecast accuracy and org-wide action become second nature with unbias",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 4179
+   },
+   {
+    "tag": "p",
+    "text": "Gong's agents find customers, win deals and do the admin work, alongsi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 4673
+   },
+   {
+    "tag": "p",
+    "text": "A living network of your revenue data that automatically captures and ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#6e6c78",
+    "transform": "none",
+    "y": 5143
+   }
+  ],
+  "btns": [
+   {
+    "text": "Book a demo",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 33
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 426
+   },
+   {
+    "text": "Explore the platform",
+    "bg": null,
+    "color": "#8039df",
+    "border": "1px #8039df",
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 490
+   },
+   {
+    "text": "Learn about the platform",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2765
+   },
+   {
+    "text": "Submit",
+    "bg": "#fd63fe",
+    "color": "#1d0254",
+    "border": "1px #fd63fe",
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 35,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8870
+   },
+   {
+    "text": "Previous slide",
+    "bg": null,
+    "color": "#d4d4d8",
+    "border": "1px #8039df",
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9815
+   },
+   {
+    "text": "Next slide",
+    "bg": null,
+    "color": "#d4d4d8",
+    "border": "1px #8039df",
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9815
+   },
+   {
+    "text": "Go to slide 1",
+    "bg": "#fd63fe",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9773
+   },
+   {
+    "text": "Go to slide 2",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9773
+   },
+   {
+    "text": "Go to slide 3",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9773
+   },
+   {
+    "text": "Go to slide 4",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9773
+   },
+   {
+    "text": "Go to slide 5",
+    "bg": "#5f1daa",
+    "color": "#d4d4d8",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 0px",
+    "h": 10,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9773
+   }
+  ]
+ }
+}

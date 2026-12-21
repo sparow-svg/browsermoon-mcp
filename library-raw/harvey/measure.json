@@ -1,0 +1,1774 @@
+{
+ "url": "https://www.harvey.ai",
+ "slug": "harvey",
+ "measuredAt": "2026-12-21T10:11:21.893Z",
+ "desktop": {
+  "title": "Harvey | AI for legal and professional services",
+  "lang": "en-US",
+  "pageHeight": 9842,
+  "bodyBg": "#0f0e0d",
+  "tokenVars": [
+   [
+    "--form-max-width",
+    "814px"
+   ],
+   [
+    "--form-row-gap",
+    "2rem"
+   ],
+   [
+    "--form-row-margin-bottom",
+    "0rem"
+   ],
+   [
+    "--form-field-gap",
+    ".5rem"
+   ],
+   [
+    "--form-input-height",
+    "3rem"
+   ],
+   [
+    "--form-input-padding",
+    "1.25rem"
+   ],
+   [
+    "--form-input-border-radius",
+    "4px"
+   ],
+   [
+    "--form-font-size",
+    ".875rem"
+   ],
+   [
+    "--form-title-font-size",
+    "2rem"
+   ],
+   [
+    "--form-input-font-size",
+    "1rem"
+   ],
+   [
+    "--form-button-margin-top",
+    "14px"
+   ],
+   [
+    "--form-title-margin-bottom",
+    "20px"
+   ],
+   [
+    "--form-bg-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-text-color",
+    "#706d66"
+   ],
+   [
+    "--form-title-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-border-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-input-border-hover-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-text-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-selection-color",
+    "#e5e5e3"
+   ],
+   [
+    "--form-checkbox-accent-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-select-icon-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-error-bg-color",
+    "#524f49"
+   ],
+   [
+    "--form-focus-ring-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-button-bg-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-button-text-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-button-hover-color",
+    "#33312c"
+   ],
+   [
+    "--form-button-active-color",
+    "#adaba5"
+   ]
+  ],
+  "text": [
+   [
+    "#0f0e0d",
+    1959
+   ],
+   [
+    "#706d66",
+    1376
+   ],
+   [
+    "#fafaf9",
+    1297
+   ],
+   [
+    "#33312c",
+    1004
+   ],
+   [
+    "#ffffff",
+    519
+   ],
+   [
+    "#cccac6",
+    211
+   ],
+   [
+    "#8f8b85",
+    162
+   ]
+  ],
+  "bg": [
+   [
+    "#fafaf9",
+    1494
+   ],
+   [
+    "#0f0e0d",
+    471
+   ],
+   [
+    "#0f0d0c@0.60",
+    228
+   ],
+   [
+    "#000000@0.60",
+    130
+   ],
+   [
+    "#f2f1f0",
+    130
+   ],
+   [
+    "#1f1d1a",
+    107
+   ],
+   [
+    "#0f0a0a@0.20",
+    75
+   ],
+   [
+    "#f9f9f8@0.72",
+    7
+   ],
+   [
+    "#fffff8@0.15",
+    3
+   ],
+   [
+    "#fafafa@0.20",
+    0
+   ],
+   [
+    "#1e1c1a@0.50",
+    0
+   ],
+   [
+    "#f6f202",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #fcfcf8@0.30",
+    8
+   ],
+   [
+    "2px #cccac6",
+    6
+   ],
+   [
+    "2px #33312c",
+    5
+   ],
+   [
+    "1px #fafaf9",
+    4
+   ],
+   [
+    "1px #0f0e0d",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "HarveySansFont, \"HarveySansFont Fallback\", -apple-system",
+    5149
+   ],
+   [
+    "HarveySerifFont, \"HarveySerifFont Fallback\", -apple-system",
+    1379
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/500",
+    1424
+   ],
+   [
+    "14px/400",
+    1395
+   ],
+   [
+    "16px/400",
+    1195
+   ],
+   [
+    "32px/400",
+    718
+   ],
+   [
+    "20px/400",
+    661
+   ],
+   [
+    "32px/500",
+    631
+   ],
+   [
+    "20px/500",
+    141
+   ],
+   [
+    "16px/500",
+    102
+   ],
+   [
+    "48px/400",
+    77
+   ],
+   [
+    "24px/500",
+    60
+   ],
+   [
+    "72px/400",
+    57
+   ],
+   [
+    "24px/400",
+    50
+   ],
+   [
+    "28px/400",
+    8
+   ],
+   [
+    "10px/500",
+    6
+   ],
+   [
+    "12px/500",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    42
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "3px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1728px",
+    13
+   ],
+   [
+    "1920px",
+    5
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [
+   "72px/0px",
+   "64px/0px",
+   "128px/128px",
+   "64px/0px",
+   "160px/0px",
+   "160px/128px",
+   "128px/64px",
+   "160px/0px",
+   "128px/128px",
+   "128px/128px",
+   "0px/64px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #0f0e0d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Overview→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Agents→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 196
+   },
+   {
+    "tag": "h3",
+    "text": "Vault→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 252
+   },
+   {
+    "tag": "h3",
+    "text": "Knowledge→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 308
+   },
+   {
+    "tag": "h3",
+    "text": "Spaces→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 365
+   },
+   {
+    "tag": "h3",
+    "text": "Command Center→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Memory→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 196
+   },
+   {
+    "tag": "h3",
+    "text": "Review Tables→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 252
+   },
+   {
+    "tag": "h3",
+    "text": "Legal Work Orchestration→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 308
+   },
+   {
+    "tag": "h2",
+    "text": "Apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Contract Intelligence→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Horizon Scanning→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 196
+   },
+   {
+    "tag": "h3",
+    "text": "Intake→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 252
+   },
+   {
+    "tag": "h3",
+    "text": "Facts & ChronologiesNew→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 308
+   },
+   {
+    "tag": "h2",
+    "text": "Connect",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Connector LibraryNew→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Ecosystem→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 196
+   },
+   {
+    "tag": "h2",
+    "text": "Overview",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "For In-House Teams→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "For Law Firms→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 173
+   },
+   {
+    "tag": "h3",
+    "text": "For Mid-Size Firms→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 208
+   },
+   {
+    "tag": "h2",
+    "text": "Industries",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Healthcare & Life Sciences→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Energy & Utilities→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 173
+   },
+   {
+    "tag": "h3",
+    "text": "Technology→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 208
+   },
+   {
+    "tag": "h3",
+    "text": "Media, Entertainment & Telecom→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 242
+   },
+   {
+    "tag": "h3",
+    "text": "Public Sector→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 276
+   },
+   {
+    "tag": "h3",
+    "text": "Aviation and Aerospace→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 310
+   },
+   {
+    "tag": "h3",
+    "text": "Financial Services→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 344
+   },
+   {
+    "tag": "h2",
+    "text": "Practice Area & Teams",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Litigation→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 139
+   },
+   {
+    "tag": "h3",
+    "text": "Transactional→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 173
+   },
+   {
+    "tag": "h3",
+    "text": "Innovation→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 208
+   },
+   {
+    "tag": "h3",
+    "text": "Compliance→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 242
+   },
+   {
+    "tag": "h2",
+    "text": "Featured",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "A New Era of Collaboration for Legal and Professional Services→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 301
+   },
+   {
+    "tag": "h3",
+    "text": "Blog→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 105
+   },
+   {
+    "tag": "h3",
+    "text": "Resources Hub→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 161
+   },
+   {
+    "tag": "h3",
+    "text": "Research→",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 218
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Law firms and professional service networks have been using Harvey to ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 341
+   },
+   {
+    "tag": "p",
+    "text": "Product updates, insights, and behind-the-scenes from the Harvey team",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 127
+   },
+   {
+    "tag": "p",
+    "text": "Explore four practical legal AI workflows that help mid-sized law firm",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 385
+   },
+   {
+    "tag": "p",
+    "text": "Join our team and help Harvey shape the future of professional service",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#706d66",
+    "transform": "none",
+    "y": 184
+   },
+   {
+    "tag": "p",
+    "text": "Harvey is the legal AI platform the world's top law firms and in-house",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 147
+   },
+   {
+    "tag": "p",
+    "text": "Firms and legal departments do their best work with Harvey. Run everyt",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 1873
+   },
+   {
+    "tag": "p",
+    "text": "Run every client matter securely on one platform, with your lawyers an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 2060
+   },
+   {
+    "tag": "p",
+    "text": "Manage your contracts intelligently, optimize external counsel relatio",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 2060
+   }
+  ],
+  "btns": [
+   {
+    "text": "Login",
+    "bg": null,
+    "color": "#0f0e0d",
+    "border": "1px #0f0e0d",
+    "radius": "4px",
+    "pad": "7px 7px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#0f0e0d",
+    "color": "#fafaf9",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#0f0e0d",
+    "color": "#fafaf9",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 231
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#0f0e0d",
+    "color": "#fafaf9",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3041
+   },
+   {
+    "text": "See More Videos",
+    "bg": null,
+    "color": "#fafaf9",
+    "border": "1px #fafaf9",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6029
+   },
+   {
+    "text": "More About Security",
+    "bg": null,
+    "color": "#fafaf9",
+    "border": "1px #fafaf9",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8326
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#fafaf9",
+    "color": "#0f0e0d",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9070
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(15, 14, 13)",
+ "mobile": {
+  "title": "Harvey | AI for legal and professional services",
+  "lang": "en-US",
+  "pageHeight": 15026,
+  "bodyBg": "#0f0e0d",
+  "tokenVars": [
+   [
+    "--form-max-width",
+    "814px"
+   ],
+   [
+    "--form-row-gap",
+    "2rem"
+   ],
+   [
+    "--form-row-margin-bottom",
+    "0rem"
+   ],
+   [
+    "--form-field-gap",
+    ".5rem"
+   ],
+   [
+    "--form-input-height",
+    "3rem"
+   ],
+   [
+    "--form-input-padding",
+    "1.25rem"
+   ],
+   [
+    "--form-input-border-radius",
+    "4px"
+   ],
+   [
+    "--form-font-size",
+    ".875rem"
+   ],
+   [
+    "--form-title-font-size",
+    "2rem"
+   ],
+   [
+    "--form-input-font-size",
+    "1rem"
+   ],
+   [
+    "--form-button-margin-top",
+    "14px"
+   ],
+   [
+    "--form-title-margin-bottom",
+    "20px"
+   ],
+   [
+    "--form-bg-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-text-color",
+    "#706d66"
+   ],
+   [
+    "--form-title-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-border-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-input-border-hover-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-text-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-input-selection-color",
+    "#e5e5e3"
+   ],
+   [
+    "--form-checkbox-accent-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-select-icon-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-error-bg-color",
+    "#524f49"
+   ],
+   [
+    "--form-focus-ring-color",
+    "#8f8b85"
+   ],
+   [
+    "--form-button-bg-color",
+    "#0f0e0d"
+   ],
+   [
+    "--form-button-text-color",
+    "#fafaf9"
+   ],
+   [
+    "--form-button-hover-color",
+    "#33312c"
+   ],
+   [
+    "--form-button-active-color",
+    "#adaba5"
+   ]
+  ],
+  "text": [
+   [
+    "#fafaf9",
+    1752
+   ],
+   [
+    "#0f0e0d",
+    1265
+   ],
+   [
+    "#33312c",
+    998
+   ],
+   [
+    "#cccac6",
+    211
+   ],
+   [
+    "#8f8b85",
+    162
+   ],
+   [
+    "#ffffff",
+    50
+   ]
+  ],
+  "bg": [
+   [
+    "#fafaf9",
+    1442
+   ],
+   [
+    "#0f0e0d",
+    528
+   ],
+   [
+    "#1f1d1a",
+    86
+   ],
+   [
+    "#f2f1f0",
+    80
+   ],
+   [
+    "#0f0a0a@0.20",
+    11
+   ],
+   [
+    "#f9f9f8@0.72",
+    5
+   ],
+   [
+    "#fafafa@0.20",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #fcfcf8@0.30",
+    8
+   ],
+   [
+    "2px #0f0e0d",
+    6
+   ],
+   [
+    "1px #33312c",
+    5
+   ],
+   [
+    "1px #fafaf9",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "HarveySansFont, \"HarveySansFont Fallback\", -apple-system",
+    3059
+   ],
+   [
+    "HarveySerifFont, \"HarveySerifFont Fallback\", -apple-system",
+    1379
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1469
+   ],
+   [
+    "28px/400",
+    1195
+   ],
+   [
+    "14px/500",
+    580
+   ],
+   [
+    "20px/400",
+    387
+   ],
+   [
+    "16px/500",
+    169
+   ],
+   [
+    "28px/500",
+    162
+   ],
+   [
+    "14px/400",
+    155
+   ],
+   [
+    "36px/400",
+    77
+   ],
+   [
+    "20px/500",
+    74
+   ],
+   [
+    "24px/500",
+    60
+   ],
+   [
+    "48px/400",
+    57
+   ],
+   [
+    "24px/400",
+    50
+   ],
+   [
+    "12px/500",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    17
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1728px",
+    13
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "1920px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [
+   "72px/0px",
+   "56px/0px",
+   "112px/112px",
+   "56px/0px",
+   "140px/0px",
+   "140px/112px",
+   "112px/56px",
+   "140px/0px",
+   "112px/112px",
+   "112px/112px",
+   "0px/56px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #0f0e0d"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build a Frontier Legal Organization",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50.4px",
+    "ls": "-0.6px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 128
+   },
+   {
+    "tag": "h2",
+    "text": "3,500+ Legal Organizations Build on :Harvey:",
+    "size": "28px",
+    "weight": "400",
+    "lh": "29.4px",
+    "ls": "-0.28px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 865
+   },
+   {
+    "tag": "h2",
+    "text": "One Legal AI Platform for Law Firms and In-House Teams",
+    "size": "36px",
+    "weight": "400",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 1532
+   },
+   {
+    "tag": "h3",
+    "text": "For Law Firms",
+    "size": "28px",
+    "weight": "400",
+    "lh": "29.4px",
+    "ls": "-0.28px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 1844
+   },
+   {
+    "tag": "h3",
+    "text": "For In-House",
+    "size": "28px",
+    "weight": "400",
+    "lh": "29.4px",
+    "ls": "-0.28px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 2303
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing :Harvey: II",
+    "size": "36px",
+    "weight": "400",
+    "lh": "37.8px",
+    "ls": "-0.36px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 2920
+   },
+   {
+    "tag": "h2",
+    "text": "Product Innovation for the Best Legal Minds",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.28px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 3536
+   },
+   {
+    "tag": "h3",
+    "text": "Agents",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 3670
+   },
+   {
+    "tag": "h3",
+    "text": "Spaces",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 4143
+   },
+   {
+    "tag": "h3",
+    "text": "Vault",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 4637
+   },
+   {
+    "tag": "h3",
+    "text": "Contract Intelligence",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 5132
+   },
+   {
+    "tag": "h3",
+    "text": "Command Center",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 5626
+   },
+   {
+    "tag": "h3",
+    "text": "Research",
+    "size": "24px",
+    "weight": "500",
+    "lh": "31.2px",
+    "ls": "-0.24px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 6141
+   },
+   {
+    "tag": "h2",
+    "text": "Real Impact for Real Clients",
+    "size": "28px",
+    "weight": "500",
+    "lh": "29.4px",
+    "ls": "-0.28px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 8034
+   },
+   {
+    "tag": "h3",
+    "text": "Helping Teams Stay Focused and See Measurable Results",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.28px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 10929
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-Grade Security and Controls",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.28px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 12232
+   },
+   {
+    "tag": "h3",
+    "text": "Unlock Professional Class AI for Your Organization",
+    "size": "24px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.24px",
+    "family": "HarveySerifFont, \"HarveySerifFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13468
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#8f8b85",
+    "transform": "none",
+    "y": 13795
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#8f8b85",
+    "transform": "none",
+    "y": 13795
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#8f8b85",
+    "transform": "none",
+    "y": 14342
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#8f8b85",
+    "transform": "none",
+    "y": 14342
+   },
+   {
+    "tag": "h3",
+    "text": "Follow",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "-0.14px",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#8f8b85",
+    "transform": "none",
+    "y": 14702
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Harvey is the legal AI platform the world's top law firms and in-house",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 307
+   },
+   {
+    "tag": "p",
+    "text": "Firms and legal departments do their best work with Harvey. Run everyt",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#0f0e0d",
+    "transform": "none",
+    "y": 1697
+   },
+   {
+    "tag": "p",
+    "text": "Run every client matter securely on one platform, with your lawyers an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 1887
+   },
+   {
+    "tag": "p",
+    "text": "Manage your contracts intelligently, optimize external counsel relatio",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#fafaf9",
+    "transform": "none",
+    "y": 2346
+   },
+   {
+    "tag": "p",
+    "text": "The most powerful Harvey yet. Smarter agents can now deliver more comp",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 2972
+   },
+   {
+    "tag": "p",
+    "text": "Orchestrate complex legal work, with tasks automatically routed to the",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 3715
+   },
+   {
+    "tag": "p",
+    "text": "Bring firms, clients, and co-counsel into one shared workspace, with t",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 4188
+   },
+   {
+    "tag": "p",
+    "text": "Organize thousands of documents in one secure place, then extract the ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "HarveySansFont, \"HarveySansFont Fallback\"",
+    "color": "#33312c",
+    "transform": "none",
+    "y": 4683
+   }
+  ],
+  "btns": [
+   {
+    "text": "Request a Demo",
+    "bg": "#0f0e0d",
+    "color": "#fafaf9",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 467
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#0f0e0d",
+    "color": "#fafaf9",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3104
+   },
+   {
+    "text": "See More Videos",
+    "bg": null,
+    "color": "#fafaf9",
+    "border": "1px #fafaf9",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8121
+   },
+   {
+    "text": "More About Security",
+    "bg": null,
+    "color": "#fafaf9",
+    "border": "1px #fafaf9",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12440
+   },
+   {
+    "text": "Request a Demo",
+    "bg": "#fafaf9",
+    "color": "#0f0e0d",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 13546
+   }
+  ]
+ }
+}

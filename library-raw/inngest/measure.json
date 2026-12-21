@@ -1,0 +1,1945 @@
+{
+ "url": "https://inngest.com",
+ "slug": "inngest",
+ "measuredAt": "2026-12-21T10:19:14.534Z",
+ "desktop": {
+  "title": "Durable Execution for Workflows & AI | Inngest",
+  "lang": "en",
+  "pageHeight": 11402,
+  "bodyBg": "#0c0a09",
+  "tokenVars": [
+   [
+    "--shiki-color-text",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-constant",
+    "rgb(213 107 19)"
+   ],
+   [
+    "--shiki-token-string",
+    "#21afff"
+   ],
+   [
+    "--shiki-token-comment",
+    "rgb(155 155 155)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "#1a968e"
+   ],
+   [
+    "--shiki-token-parameter",
+    "#d97706"
+   ],
+   [
+    "--shiki-token-function",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "#21afff"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-link",
+    "#4078f2"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2470
+   ],
+   [
+    "#b3b3b3",
+    1796
+   ],
+   [
+    "#9b9b9b",
+    463
+   ],
+   [
+    "#ffffff@0.70",
+    190
+   ],
+   [
+    "#f6f6f6",
+    147
+   ],
+   [
+    "#f65c4f",
+    114
+   ],
+   [
+    "#fefefe",
+    60
+   ],
+   [
+    "#000000",
+    35
+   ],
+   [
+    "#66bd8b",
+    32
+   ],
+   [
+    "#4afa7d",
+    25
+   ],
+   [
+    "#ffffff@0.60",
+    24
+   ],
+   [
+    "#4c74ee",
+    21
+   ],
+   [
+    "#fd8a72",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#1c1c1c",
+    1000
+   ],
+   [
+    "#1c1c1c@0.85",
+    77
+   ],
+   [
+    "#013cf6",
+    60
+   ],
+   [
+    "#212121",
+    26
+   ],
+   [
+    "#000000",
+    15
+   ],
+   [
+    "#f76246",
+    3
+   ],
+   [
+    "#f65c4f@0.10",
+    3
+   ],
+   [
+    "#ffffff",
+    1
+   ],
+   [
+    "#f65c4f",
+    1
+   ],
+   [
+    "#66bd8b@0.14",
+    0
+   ],
+   [
+    "#ffffff@0.04",
+    0
+   ],
+   [
+    "#ffffff@0.20",
+    0
+   ],
+   [
+    "#f65c4f@0.16",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    9
+   ],
+   [
+    "2px #e5e7eb",
+    4
+   ],
+   [
+    "1px #ffffff@0.08",
+    1
+   ],
+   [
+    "2px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "CircularXX, Inter, -apple-system",
+    3444
+   ],
+   [
+    "WhyteV1, Whyte, Inter",
+    813
+   ],
+   [
+    "CircularXXMono, ui-monospace, SFMono-Regular",
+    619
+   ],
+   [
+    "WhyteMonoV1, WhyteMono, Inter",
+    462
+   ],
+   [
+    "Whyte, Inter, -apple-system",
+    312
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    123
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1795
+   ],
+   [
+    "18px/400",
+    1612
+   ],
+   [
+    "26px/400",
+    627
+   ],
+   [
+    "13px/400",
+    611
+   ],
+   [
+    "64px/400",
+    233
+   ],
+   [
+    "12px/600",
+    215
+   ],
+   [
+    "20px/400",
+    185
+   ],
+   [
+    "12px/400",
+    146
+   ],
+   [
+    "43.2px/400",
+    65
+   ],
+   [
+    "14px/400",
+    59
+   ],
+   [
+    "20.54px/400",
+    48
+   ],
+   [
+    "14px/600",
+    42
+   ],
+   [
+    "11px/400",
+    39
+   ],
+   [
+    "72px/400",
+    30
+   ],
+   [
+    "40px/400",
+    28
+   ],
+   [
+    "14.95px/700",
+    24
+   ],
+   [
+    "15px/400",
+    21
+   ],
+   [
+    "32px/400",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    19
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "9999px",
+    3
+   ],
+   [
+    "9.026px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(28, 28, 28) 0px 0px 0px 2px",
+    14
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    7
+   ],
+   [
+    "rgb(102, 189, 139) 2px 0px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(102, 189, 139, 0.4) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(246, 92, 79) 2px 0px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(246, 92, 79, 0.45) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 4px 18px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "1280px",
+    1
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "1120px",
+    1
+   ],
+   [
+    "736px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "160px/160px",
+   "160px/160px",
+   "0px/0px",
+   "160px/160px",
+   "160px/160px",
+   "160px/160px",
+   "160px/160px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 88,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "make everybackendunbreakable.",
+    "size": "72px",
+    "weight": "400",
+    "lh": "68.4px",
+    "ls": "-1.44px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 199
+   },
+   {
+    "tag": "h2",
+    "text": "The DX in durable execution",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1060
+   },
+   {
+    "tag": "h2",
+    "text": "Everything queues can’t do; everything you don’t want to do.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "80px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2440
+   },
+   {
+    "tag": "h3",
+    "text": "Know what happened",
+    "size": "43.2px",
+    "weight": "400",
+    "lh": "47.52px",
+    "ls": "-0.864px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2783
+   },
+   {
+    "tag": "h3",
+    "text": "Know what to run",
+    "size": "43.2px",
+    "weight": "400",
+    "lh": "47.52px",
+    "ls": "-0.864px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3459
+   },
+   {
+    "tag": "h3",
+    "text": "Know what's safe",
+    "size": "43.2px",
+    "weight": "400",
+    "lh": "47.52px",
+    "ls": "-0.864px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4109
+   },
+   {
+    "tag": "h3",
+    "text": "Know what works",
+    "size": "43.2px",
+    "weight": "400",
+    "lh": "47.52px",
+    "ls": "-0.864px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4758
+   },
+   {
+    "tag": "h2",
+    "text": "Stories from production",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5392
+   },
+   {
+    "tag": "h2",
+    "text": "Make any code durable, observable, and improvable.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "80px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6262
+   },
+   {
+    "tag": "h3",
+    "text": "Background jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6614
+   },
+   {
+    "tag": "h3",
+    "text": "Messaging queues",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6614
+   },
+   {
+    "tag": "h3",
+    "text": "Workflow orchestration",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6614
+   },
+   {
+    "tag": "h3",
+    "text": "Scheduled & cron jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6866
+   },
+   {
+    "tag": "h3",
+    "text": "Webhooks & Events",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6866
+   },
+   {
+    "tag": "h3",
+    "text": "Serverless background jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6866
+   },
+   {
+    "tag": "h2",
+    "text": "It doesn’t have toIt doesn’thave tobe hard",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7392
+   },
+   {
+    "tag": "h2",
+    "text": "Scale instantly, improve constantly",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8168
+   },
+   {
+    "tag": "h2",
+    "text": "Stuff your CISO needs to see",
+    "size": "40px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-0.4px",
+    "family": "\"Whyte Inktrap\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9202
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Compliant",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9328
+   },
+   {
+    "tag": "h3",
+    "text": "E2E Encryption",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9328
+   },
+   {
+    "tag": "h3",
+    "text": "SSO & SAML",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9328
+   },
+   {
+    "tag": "h3",
+    "text": "100K+ Executions per second",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9456
+   },
+   {
+    "tag": "h3",
+    "text": "Low Latency",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9456
+   },
+   {
+    "tag": "h3",
+    "text": "HIPAA BAA Available",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9456
+   },
+   {
+    "tag": "h2",
+    "text": "Start Building",
+    "size": "64px",
+    "weight": "400",
+    "lh": "80px",
+    "ls": "-2.24px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9919
+   },
+   {
+    "tag": "h3",
+    "text": "Next.js",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10181
+   },
+   {
+    "tag": "h3",
+    "text": "Node.js",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10181
+   },
+   {
+    "tag": "h3",
+    "text": "FastAPI",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10181
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10838
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10838
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10838
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11070
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11070
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Inngest is the fastest way to orchestrate all your async code. Wrap fu",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.2px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 436
+   },
+   {
+    "tag": "p",
+    "text": "However it’s written, wherever it runs, Inngest makes it unbreakable. ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 1154
+   },
+   {
+    "tag": "p",
+    "text": "No more bespoke instrumentation. Inngest executes your functions, so y",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2851
+   },
+   {
+    "tag": "p",
+    "text": "Basic queues don't know what to do when multiple users compete for the",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3527
+   },
+   {
+    "tag": "p",
+    "text": "Sandboxes need durability too. Try a change without putting production",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4176
+   },
+   {
+    "tag": "p",
+    "text": "How do you know if your agent works? If you want to know which variant",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4825
+   },
+   {
+    "tag": "p",
+    "text": "Inngest is for any human or agent that wants to focus on what code doe",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 5474
+   },
+   {
+    "tag": "p",
+    "text": "Inngest completely transformed how we handle AI orchestration at Coher",
+    "size": "26px",
+    "weight": "400",
+    "lh": "36.4px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5619
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 32,
+    "size": "12px",
+    "weight": "600",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    "y": 44
+   },
+   {
+    "text": "Start free",
+    "bg": "#f65c4f",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 558
+   },
+   {
+    "text": "Start free in cloud",
+    "bg": "#f65c4f",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1240
+   },
+   {
+    "text": "View case study",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    "y": 5832
+   },
+   {
+    "text": "Start free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    "y": 10034
+   },
+   {
+    "text": "TypeScriptNext.jsGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10134
+   },
+   {
+    "text": "TypeScriptNode.jsGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10134
+   },
+   {
+    "text": "PythonFastAPIGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10134
+   },
+   {
+    "text": "All systems operational",
+    "bg": "#212121",
+    "color": "#f6f6f6",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 20px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10747
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(12, 10, 9)",
+ "mobile": {
+  "title": "Durable Execution for Workflows & AI | Inngest",
+  "lang": "en",
+  "pageHeight": 12008,
+  "bodyBg": "#0c0a09",
+  "tokenVars": [
+   [
+    "--shiki-color-text",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-constant",
+    "rgb(213 107 19)"
+   ],
+   [
+    "--shiki-token-string",
+    "#21afff"
+   ],
+   [
+    "--shiki-token-comment",
+    "rgb(155 155 155)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "#1a968e"
+   ],
+   [
+    "--shiki-token-parameter",
+    "#d97706"
+   ],
+   [
+    "--shiki-token-function",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "#21afff"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "rgb(36 36 36)"
+   ],
+   [
+    "--shiki-token-link",
+    "#4078f2"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2355
+   ],
+   [
+    "#b3b3b3",
+    1796
+   ],
+   [
+    "#9b9b9b",
+    463
+   ],
+   [
+    "#ffffff@0.70",
+    190
+   ],
+   [
+    "#f6f6f6",
+    147
+   ],
+   [
+    "#f65c4f",
+    99
+   ],
+   [
+    "#fefefe",
+    60
+   ],
+   [
+    "#66bd8b",
+    32
+   ],
+   [
+    "#4afa7d",
+    25
+   ],
+   [
+    "#000000",
+    25
+   ],
+   [
+    "#ffffff@0.60",
+    24
+   ],
+   [
+    "#4c74ee",
+    21
+   ],
+   [
+    "#fd8a72",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#1c1c1c",
+    1000
+   ],
+   [
+    "#1c1c1c@0.85",
+    147
+   ],
+   [
+    "#212121",
+    72
+   ],
+   [
+    "#013cf6",
+    34
+   ],
+   [
+    "#000000",
+    12
+   ],
+   [
+    "#f65c4f@0.10",
+    7
+   ],
+   [
+    "#ffffff",
+    4
+   ],
+   [
+    "#f65c4f",
+    3
+   ],
+   [
+    "#66bd8b@0.14",
+    1
+   ],
+   [
+    "#ffffff@0.04",
+    0
+   ],
+   [
+    "#f65c4f@0.16",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    9
+   ],
+   [
+    "1px #ffffff@0.08",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "CircularXX, Inter, -apple-system",
+    3444
+   ],
+   [
+    "WhyteV1, Whyte, Inter",
+    713
+   ],
+   [
+    "CircularXXMono, ui-monospace, SFMono-Regular",
+    619
+   ],
+   [
+    "WhyteMonoV1, WhyteMono, Inter",
+    369
+   ],
+   [
+    "Whyte, Inter, -apple-system",
+    312
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    123
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3479
+   ],
+   [
+    "13px/400",
+    509
+   ],
+   [
+    "12px/400",
+    449
+   ],
+   [
+    "32px/400",
+    258
+   ],
+   [
+    "26px/400",
+    241
+   ],
+   [
+    "18px/400",
+    234
+   ],
+   [
+    "12px/600",
+    122
+   ],
+   [
+    "24px/400",
+    113
+   ],
+   [
+    "30px/400",
+    78
+   ],
+   [
+    "11px/400",
+    39
+   ],
+   [
+    "44px/400",
+    30
+   ],
+   [
+    "14.95px/700",
+    24
+   ],
+   [
+    "38px/400",
+    21
+   ],
+   [
+    "10px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    18
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "9999px",
+    3
+   ],
+   [
+    "9.026px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(28, 28, 28) 0px 0px 0px 2px",
+    14
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    6
+   ],
+   [
+    "rgb(102, 189, 139) 2px 0px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(102, 189, 139, 0.4) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(246, 92, 79) 2px 0px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(246, 92, 79, 0.45) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 4px 18px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    11
+   ],
+   [
+    "1280px",
+    1
+   ],
+   [
+    "608px",
+    1
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "1120px",
+    1
+   ],
+   [
+    "736px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "32px/32px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "make everybackendunbreakable.",
+    "size": "44px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-0.88px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 139
+   },
+   {
+    "tag": "h2",
+    "text": "The DX in durable execution",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1359
+   },
+   {
+    "tag": "h2",
+    "text": "Everything queues can’t do; everything you don’t want to do.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2074
+   },
+   {
+    "tag": "h3",
+    "text": "Know what happened",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2469
+   },
+   {
+    "tag": "h3",
+    "text": "Know what to run",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2990
+   },
+   {
+    "tag": "h3",
+    "text": "Know what's safe",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3488
+   },
+   {
+    "tag": "h3",
+    "text": "Know what works",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4010
+   },
+   {
+    "tag": "h2",
+    "text": "Stories from production",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4472
+   },
+   {
+    "tag": "h2",
+    "text": "Make any code durable, observable, and improvable.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5500
+   },
+   {
+    "tag": "h3",
+    "text": "Background jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5872
+   },
+   {
+    "tag": "h3",
+    "text": "Messaging queues",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6147
+   },
+   {
+    "tag": "h3",
+    "text": "Workflow orchestration",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6423
+   },
+   {
+    "tag": "h3",
+    "text": "Scheduled & cron jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6698
+   },
+   {
+    "tag": "h3",
+    "text": "Webhooks & Events",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6974
+   },
+   {
+    "tag": "h3",
+    "text": "Serverless background jobs",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7250
+   },
+   {
+    "tag": "h2",
+    "text": "It doesn’t have toIt doesn’thave tobe hard",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7607
+   },
+   {
+    "tag": "h2",
+    "text": "Scale instantly, improve constantly",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8186
+   },
+   {
+    "tag": "h2",
+    "text": "Stuff your CISO needs to see",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.72px",
+    "family": "\"Whyte Inktrap\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9314
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Compliant",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9519
+   },
+   {
+    "tag": "h3",
+    "text": "E2E Encryption",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9622
+   },
+   {
+    "tag": "h3",
+    "text": "SSO & SAML",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9724
+   },
+   {
+    "tag": "h3",
+    "text": "100K+ Executions per second",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9826
+   },
+   {
+    "tag": "h3",
+    "text": "Low Latency",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9929
+   },
+   {
+    "tag": "h3",
+    "text": "HIPAA BAA Available",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.18px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10031
+   },
+   {
+    "tag": "h2",
+    "text": "Start Building",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1.12px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10290
+   },
+   {
+    "tag": "h3",
+    "text": "Next.js",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10528
+   },
+   {
+    "tag": "h3",
+    "text": "Node.js",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10691
+   },
+   {
+    "tag": "h3",
+    "text": "FastAPI",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10853
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11202
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11202
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11386
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11386
+   },
+   {
+    "tag": "h2",
+    "text": "Community",
+    "size": "26px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.26px",
+    "family": "WhyteV1, Whyte",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11609
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Inngest is the fastest way to orchestrate all your async code. Wrap fu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 297
+   },
+   {
+    "tag": "p",
+    "text": "However it’s written, wherever it runs, Inngest makes it unbreakable. ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 1453
+   },
+   {
+    "tag": "p",
+    "text": "No more bespoke instrumentation. Inngest executes your functions, so y",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2503
+   },
+   {
+    "tag": "p",
+    "text": "Basic queues don't know what to do when multiple users compete for the",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3025
+   },
+   {
+    "tag": "p",
+    "text": "Sandboxes need durability too. Try a change without putting production",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3523
+   },
+   {
+    "tag": "p",
+    "text": "How do you know if your agent works? If you want to know which variant",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4045
+   },
+   {
+    "tag": "p",
+    "text": "Inngest is for any human or agent that wants to focus on what code doe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "CircularXX, Inter",
+    "color": "#b3b3b3",
+    "transform": "none",
+    "y": 4519
+   },
+   {
+    "tag": "p",
+    "text": "Inngest completely transformed how we handle AI orchestration at Coher",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Whyte, Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4907
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start free",
+    "bg": "#f65c4f",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 483
+   },
+   {
+    "text": "Start free in cloud",
+    "bg": "#f65c4f",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1615
+   },
+   {
+    "text": "View case study",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    "y": 5185
+   },
+   {
+    "text": "Start free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "12px",
+    "weight": "600",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    "y": 10382
+   },
+   {
+    "text": "TypeScriptNext.jsGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10482
+   },
+   {
+    "text": "TypeScriptNode.jsGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10645
+   },
+   {
+    "text": "PythonFastAPIGet Started→",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "20px 16px",
+    "h": 146,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10807
+   },
+   {
+    "text": "All systems operational",
+    "bg": "#212121",
+    "color": "#f6f6f6",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 20px",
+    "h": 43,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11847
+   }
+  ]
+ }
+}

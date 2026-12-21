@@ -1,0 +1,2100 @@
+{
+ "url": "https://www.amplitude.com",
+ "slug": "amplitude",
+ "measuredAt": "2026-12-21T10:16:48.607Z",
+ "desktop": {
+  "title": "Amplitude | A new era for product teams",
+  "lang": "en-US",
+  "pageHeight": 7639,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--head-nav-height",
+    "4rem"
+   ],
+   [
+    "--benchmark-section-filter-container-height",
+    "4rem"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1849
+   ],
+   [
+    "#000000",
+    1661
+   ],
+   [
+    "#50565b",
+    1634
+   ],
+   [
+    "#868d95",
+    131
+   ],
+   [
+    "#ffffff@0.80",
+    124
+   ],
+   [
+    "#9fa5ad",
+    64
+   ],
+   [
+    "#353c5f",
+    53
+   ],
+   [
+    "#3e4fb0",
+    26
+   ],
+   [
+    "#171717",
+    20
+   ],
+   [
+    "#0052f2",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1868
+   ],
+   [
+    "#000000",
+    183
+   ],
+   [
+    "#f5f7fa",
+    84
+   ],
+   [
+    "#0a0f29",
+    51
+   ],
+   [
+    "#f5f7fa@0.80",
+    23
+   ],
+   [
+    "#f2f4f8@0.50",
+    19
+   ],
+   [
+    "#1a1f23",
+    7
+   ],
+   [
+    "#e4e9f9",
+    2
+   ],
+   [
+    "#000000@0.20",
+    1
+   ],
+   [
+    "#ffffff@0.30",
+    1
+   ],
+   [
+    "#0052f2",
+    0
+   ],
+   [
+    "#0052f2@0.05",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    11
+   ],
+   [
+    "1px #e2e4e9",
+    8
+   ],
+   [
+    "1px #ffffff",
+    5
+   ],
+   [
+    "1px #000000@0.20",
+    3
+   ],
+   [
+    "1px #000000",
+    3
+   ],
+   [
+    "1px #d5d9e0",
+    2
+   ],
+   [
+    "1px #000000@0.08",
+    1
+   ],
+   [
+    "2px #d5d9e0",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Twemoji Country Flags\", Gellix, Arial",
+    5075
+   ],
+   [
+    "\"Twemoji Country Flags\", \"IBM Plex Sans\", ui-sans-serif",
+    334
+   ],
+   [
+    "Poppins, \"Twemoji Country Flags\", Gellix",
+    107
+   ],
+   [
+    "Gellix, sans-serif",
+    50
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/600",
+    1581
+   ],
+   [
+    "18px/400",
+    794
+   ],
+   [
+    "16px/400",
+    627
+   ],
+   [
+    "14px/500",
+    562
+   ],
+   [
+    "14px/400",
+    421
+   ],
+   [
+    "16px/500",
+    420
+   ],
+   [
+    "44px/600",
+    227
+   ],
+   [
+    "14px/600",
+    225
+   ],
+   [
+    "22px/500",
+    153
+   ],
+   [
+    "18px/600",
+    136
+   ],
+   [
+    "13px/400",
+    124
+   ],
+   [
+    "28px/600",
+    77
+   ],
+   [
+    "12px/400",
+    50
+   ],
+   [
+    "56px/600",
+    39
+   ],
+   [
+    "22px/600",
+    38
+   ],
+   [
+    "24px/600",
+    33
+   ],
+   [
+    "72px/600",
+    27
+   ],
+   [
+    "36px/600",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "9999px",
+    17
+   ],
+   [
+    "13.5px",
+    11
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1140px",
+    9
+   ],
+   [
+    "800px",
+    4
+   ],
+   [
+    "1380px",
+    2
+   ],
+   [
+    "1342px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 81,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #565656"
+  },
+  "heads": [
+   {
+    "tag": "h4",
+    "text": "AI",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 148
+   },
+   {
+    "tag": "h4",
+    "text": "Insights",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 430
+   },
+   {
+    "tag": "h4",
+    "text": "Action",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 611
+   },
+   {
+    "tag": "h4",
+    "text": "Data",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 826
+   },
+   {
+    "tag": "h4",
+    "text": "Industry",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 311
+   },
+   {
+    "tag": "h4",
+    "text": "Use Case",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 526
+   },
+   {
+    "tag": "h4",
+    "text": "Team",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 674
+   },
+   {
+    "tag": "h4",
+    "text": "Size",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 855
+   },
+   {
+    "tag": "h4",
+    "text": "Learn",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 306
+   },
+   {
+    "tag": "h4",
+    "text": "Connect",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 521
+   },
+   {
+    "tag": "h4",
+    "text": "Support & Services",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 702
+   },
+   {
+    "tag": "h4",
+    "text": "Tools",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 917
+   },
+   {
+    "tag": "h1",
+    "text": "A new era for product teams",
+    "size": "72px",
+    "weight": "600",
+    "lh": "72px",
+    "ls": "-1px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 239
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams shaping the future",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1163
+   },
+   {
+    "tag": "h2",
+    "text": "Every customer signal becomes a better product decision.",
+    "size": "44px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1605
+   },
+   {
+    "tag": "h2",
+    "text": "Set up Amplitude where you build",
+    "size": "44px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2298
+   },
+   {
+    "tag": "h2",
+    "text": "Amplitude is the highest performing analytics agent on the market",
+    "size": "44px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2913
+   },
+   {
+    "tag": "h2",
+    "text": "The platform for building self-improving products",
+    "size": "44px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3784
+   },
+   {
+    "tag": "h3",
+    "text": "AI Agents",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4196
+   },
+   {
+    "tag": "h3",
+    "text": "MCP",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4196
+   },
+   {
+    "tag": "h3",
+    "text": "AI Feedback",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4196
+   },
+   {
+    "tag": "h3",
+    "text": "Agent Analytics",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4196
+   },
+   {
+    "tag": "h2",
+    "text": "Teams ship with Amplitude",
+    "size": "44px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4475
+   },
+   {
+    "tag": "h2",
+    "text": "Featured resources",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5256
+   },
+   {
+    "tag": "h3",
+    "text": "2026 AI Benchmark Report",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5758
+   },
+   {
+    "tag": "h3",
+    "text": "2026 Product Benchmark Report",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5359
+   },
+   {
+    "tag": "h3",
+    "text": "The North Star Playbook: AI Edition",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5572
+   },
+   {
+    "tag": "h3",
+    "text": "Speedrunning Software: How We 3x'd PRs",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5813
+   },
+   {
+    "tag": "h2",
+    "text": "The industry's most generous free plans",
+    "size": "56px",
+    "weight": "600",
+    "lh": "62px",
+    "ls": "-0.5px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6128
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "From analytics to feedback to code, Amplitude brings AI into every ste",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 239
+   },
+   {
+    "tag": "p",
+    "text": "Amplitude finds the patterns worth acting on, tells you why they matte",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 1765
+   },
+   {
+    "tag": "p",
+    "text": "Global Agent resolves 76% of customer issues on average across 4,900+ ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 3025
+   },
+   {
+    "tag": "p",
+    "text": "Better decisions. Smarter releases. Measurable growth. Amplitude AI co",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 3896
+   },
+   {
+    "tag": "p",
+    "text": "Prompt new Amplitude insights in Claude, Cursor, or any AI platform.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 4228
+   },
+   {
+    "tag": "p",
+    "text": "See which agent experiences drive growth, retention, and revenue.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 4228
+   },
+   {
+    "tag": "p",
+    "text": "Learn how to build AI products that customers come back to. Get the be",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 5809
+   },
+   {
+    "tag": "p",
+    "text": "Learn how to build staying power in the age of AI. Get the benchmark d",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 5391
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#171717",
+    "border": "1px #000000@0.20",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 87
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 87
+   },
+   {
+    "text": "Amplitude Solutions →",
+    "bg": "#1a1f23",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 227
+   },
+   {
+    "text": "Login",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 812
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 812
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 335
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff@0.30",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 335
+   },
+   {
+    "text": "Agent Analytics",
+    "bg": "#f5f7fa",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "Global Chat",
+    "bg": "#ffffff",
+    "color": "#50565b",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "AI-powered Replays",
+    "bg": "#ffffff",
+    "color": "#50565b",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "AI Data Governance",
+    "bg": "#ffffff",
+    "color": "#50565b",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 12px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "MCP",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2370
+   },
+   {
+    "text": "Claude",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "Claude Code",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "Cursor",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "GitHub Copilot",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "Windsurf",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "Replit",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2442
+   },
+   {
+    "text": "Codex",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2574
+   },
+   {
+    "text": "Gemini",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2574
+   },
+   {
+    "text": "Figma Make",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2574
+   },
+   {
+    "text": "Lovable",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2574
+   },
+   {
+    "text": "Any MCP Tool",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2574
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6200
+   },
+   {
+    "text": "Get the report",
+    "bg": "#0052f2",
+    "color": "#ffffff",
+    "border": "1px #0052f2",
+    "radius": "6px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Amplitude | A new era for product teams",
+  "lang": "en-US",
+  "pageHeight": 13534,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--head-nav-height",
+    "4rem"
+   ],
+   [
+    "--benchmark-section-filter-container-height",
+    "4rem"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1838
+   ],
+   [
+    "#000000",
+    1608
+   ],
+   [
+    "#50565b",
+    1587
+   ],
+   [
+    "#868d95",
+    131
+   ],
+   [
+    "#ffffff@0.80",
+    124
+   ],
+   [
+    "#9fa5ad",
+    64
+   ],
+   [
+    "#353c5f",
+    53
+   ],
+   [
+    "#3e4fb0",
+    26
+   ],
+   [
+    "#171717",
+    7
+   ],
+   [
+    "#0052f2",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1787
+   ],
+   [
+    "#000000",
+    247
+   ],
+   [
+    "#0a0f29",
+    82
+   ],
+   [
+    "#f2f4f8@0.50",
+    52
+   ],
+   [
+    "#f5f7fa",
+    48
+   ],
+   [
+    "#f5f7fa@0.80",
+    43
+   ],
+   [
+    "#1a1f23",
+    4
+   ],
+   [
+    "#e4e9f9",
+    3
+   ],
+   [
+    "#000000@0.20",
+    2
+   ],
+   [
+    "#0052f2",
+    2
+   ],
+   [
+    "#ffffff@0.30",
+    1
+   ],
+   [
+    "#10069f",
+    1
+   ],
+   [
+    "#10069f@0.70",
+    1
+   ],
+   [
+    "#000000@0.70",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    11
+   ],
+   [
+    "1px #e2e4e9",
+    8
+   ],
+   [
+    "1px #ffffff",
+    5
+   ],
+   [
+    "1px #000000",
+    2
+   ],
+   [
+    "1px #d5d9e0",
+    2
+   ],
+   [
+    "1px #000000@0.20",
+    2
+   ],
+   [
+    "2px #d5d9e0",
+    1
+   ],
+   [
+    "1px #0052f2",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Twemoji Country Flags\", Gellix, Arial",
+    4951
+   ],
+   [
+    "\"Twemoji Country Flags\", \"IBM Plex Sans\", ui-sans-serif",
+    334
+   ],
+   [
+    "Poppins, \"Twemoji Country Flags\", Gellix",
+    107
+   ],
+   [
+    "Gellix, sans-serif",
+    50
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/600",
+    1457
+   ],
+   [
+    "18px/400",
+    794
+   ],
+   [
+    "16px/400",
+    627
+   ],
+   [
+    "14px/500",
+    626
+   ],
+   [
+    "14px/400",
+    421
+   ],
+   [
+    "16px/500",
+    356
+   ],
+   [
+    "32px/600",
+    227
+   ],
+   [
+    "14px/600",
+    225
+   ],
+   [
+    "22px/500",
+    153
+   ],
+   [
+    "18px/600",
+    136
+   ],
+   [
+    "13px/400",
+    124
+   ],
+   [
+    "28px/600",
+    77
+   ],
+   [
+    "12px/400",
+    50
+   ],
+   [
+    "40px/600",
+    39
+   ],
+   [
+    "22px/600",
+    38
+   ],
+   [
+    "24px/600",
+    33
+   ],
+   [
+    "44px/600",
+    27
+   ],
+   [
+    "36px/600",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "9999px",
+    12
+   ],
+   [
+    "13.5px",
+    11
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1140px",
+    9
+   ],
+   [
+    "800px",
+    4
+   ],
+   [
+    "1342px",
+    1
+   ],
+   [
+    "1380px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 71,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #565656"
+  },
+  "heads": [
+   {
+    "tag": "h4",
+    "text": "AI",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 148
+   },
+   {
+    "tag": "h4",
+    "text": "Insights",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 430
+   },
+   {
+    "tag": "h4",
+    "text": "Action",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 611
+   },
+   {
+    "tag": "h4",
+    "text": "Data",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 826
+   },
+   {
+    "tag": "h4",
+    "text": "Industry",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 311
+   },
+   {
+    "tag": "h4",
+    "text": "Use Case",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 526
+   },
+   {
+    "tag": "h4",
+    "text": "Team",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 674
+   },
+   {
+    "tag": "h4",
+    "text": "Size",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 855
+   },
+   {
+    "tag": "h4",
+    "text": "Learn",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 306
+   },
+   {
+    "tag": "h4",
+    "text": "Connect",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 521
+   },
+   {
+    "tag": "h4",
+    "text": "Support & Services",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 702
+   },
+   {
+    "tag": "h4",
+    "text": "Tools",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.9px",
+    "ls": "-0.035px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#868d95",
+    "transform": "none",
+    "y": 917
+   },
+   {
+    "tag": "h1",
+    "text": "A new era for product teams",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-1px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 334
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams shaping the future",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 895
+   },
+   {
+    "tag": "h2",
+    "text": "Every customer signal becomes a better product decision.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1670
+   },
+   {
+    "tag": "h2",
+    "text": "Set up Amplitude where you build",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2904
+   },
+   {
+    "tag": "h2",
+    "text": "Amplitude is the highest performing analytics agent on the market",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4023
+   },
+   {
+    "tag": "h2",
+    "text": "The platform for building self-improving products",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5378
+   },
+   {
+    "tag": "h3",
+    "text": "AI Agents",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5862
+   },
+   {
+    "tag": "h3",
+    "text": "MCP",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6224
+   },
+   {
+    "tag": "h3",
+    "text": "AI Feedback",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6586
+   },
+   {
+    "tag": "h3",
+    "text": "Agent Analytics",
+    "size": "22px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6948
+   },
+   {
+    "tag": "h2",
+    "text": "Teams ship with Amplitude",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7179
+   },
+   {
+    "tag": "h2",
+    "text": "Featured resources",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8736
+   },
+   {
+    "tag": "h3",
+    "text": "2026 AI Benchmark Report",
+    "size": "28px",
+    "weight": "600",
+    "lh": "31px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9086
+   },
+   {
+    "tag": "h3",
+    "text": "2026 Product Benchmark Report",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9571
+   },
+   {
+    "tag": "h3",
+    "text": "The North Star Playbook: AI Edition",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9917
+   },
+   {
+    "tag": "h3",
+    "text": "Speedrunning Software: How We 3x'd PRs",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10317
+   },
+   {
+    "tag": "h2",
+    "text": "The industry's most generous free plans",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.25px",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10528
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "From analytics to feedback to code, Amplitude brings AI into every ste",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 454
+   },
+   {
+    "tag": "p",
+    "text": "Amplitude finds the patterns worth acting on, tells you why they matte",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 1794
+   },
+   {
+    "tag": "p",
+    "text": "Global Agent resolves 76% of customer issues on average across 4,900+ ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 4183
+   },
+   {
+    "tag": "p",
+    "text": "Better decisions. Smarter releases. Measurable growth. Amplitude AI co",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 5538
+   },
+   {
+    "tag": "p",
+    "text": "Prompt new Amplitude insights in Claude, Cursor, or any AI platform.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 6256
+   },
+   {
+    "tag": "p",
+    "text": "See which agent experiences drive growth, retention, and revenue.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 6980
+   },
+   {
+    "tag": "p",
+    "text": "Learn how to build AI products that customers come back to. Get the be",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 9137
+   },
+   {
+    "tag": "p",
+    "text": "Learn how to build staying power in the age of AI. Get the benchmark d",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "\"Twemoji Country Flags\", Gellix",
+    "color": "#50565b",
+    "transform": "none",
+    "y": 9603
+   }
+  ],
+  "btns": [
+   {
+    "text": "Amplitude Solutions →",
+    "bg": "#1a1f23",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "16px 16px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 227
+   },
+   {
+    "text": "Login",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 756
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 756
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 550
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff@0.30",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 550
+   },
+   {
+    "text": "MCP",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3000
+   },
+   {
+    "text": "Claude",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3072
+   },
+   {
+    "text": "Claude Code",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3072
+   },
+   {
+    "text": "Cursor",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3204
+   },
+   {
+    "text": "GitHub Copilot",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3204
+   },
+   {
+    "text": "Windsurf",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3336
+   },
+   {
+    "text": "Replit",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3336
+   },
+   {
+    "text": "Codex",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3468
+   },
+   {
+    "text": "Gemini",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3468
+   },
+   {
+    "text": "Figma Make",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3600
+   },
+   {
+    "text": "Lovable",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3600
+   },
+   {
+    "text": "Any MCP Tool",
+    "bg": "#f5f7fa@0.80",
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 124,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3732
+   },
+   {
+    "text": "Start for free",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10812
+   },
+   {
+    "text": "Get the report",
+    "bg": "#0052f2",
+    "color": "#ffffff",
+    "border": "1px #0052f2",
+    "radius": "6px",
+    "pad": "8px 8px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 89
+   }
+  ]
+ }
+}

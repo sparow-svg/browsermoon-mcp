@@ -1,0 +1,2289 @@
+{
+ "url": "https://www.ideogram.ai",
+ "slug": "ideogram",
+ "measuredAt": "2026-12-21T10:08:18.053Z",
+ "desktop": {
+  "title": "Ideogram | AI image generator, editing apps and video models",
+  "lang": "en",
+  "pageHeight": 11291,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--brand-shell-selection",
+    "#c8bdf5"
+   ],
+   [
+    "--brand-shell-ink",
+    "#272038"
+   ],
+   [
+    "--brand-shell-white",
+    "#fff"
+   ],
+   [
+    "--brand-shell-cream",
+    "#fff"
+   ],
+   [
+    "--brand-shell-paper",
+    "#fff"
+   ],
+   [
+    "--brand-shell-blue",
+    "#bd9fff"
+   ],
+   [
+    "--brand-shell-outer",
+    "min(1440px, 100%)"
+   ],
+   [
+    "--brand-shell-gutter",
+    "80px"
+   ],
+   [
+    "--brand-shell-inner-max",
+    "1440px"
+   ],
+   [
+    "--brand-shell-inner",
+    "min(1440px, calc(100% - (2 * 80px)))"
+   ],
+   [
+    "--brand-type-font-sans",
+    "\"Geist Variable\", Geist, ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--brand-type-font-display",
+    "\"Exposure\", Georgia, serif"
+   ],
+   [
+    "--brand-type-eyebrow-size",
+    "11px"
+   ],
+   [
+    "--brand-type-eyebrow-line",
+    "13px"
+   ],
+   [
+    "--brand-type-eyebrow-tracking",
+    ".1px"
+   ],
+   [
+    "--brand-heading-stack-gap",
+    "16px"
+   ],
+   [
+    "--brand-type-heading-1-size",
+    "64px"
+   ],
+   [
+    "--brand-type-heading-1-line",
+    "64px"
+   ],
+   [
+    "--brand-type-heading-1-tracking",
+    "-.07em"
+   ],
+   [
+    "--brand-type-heading-2-size",
+    "32px"
+   ],
+   [
+    "--brand-type-heading-2-line",
+    "36px"
+   ],
+   [
+    "--brand-type-heading-2-tracking",
+    "-.01em"
+   ],
+   [
+    "--brand-type-heading-3-size",
+    "24px"
+   ],
+   [
+    "--brand-type-heading-3-line",
+    "28px"
+   ],
+   [
+    "--brand-type-heading-4-size",
+    "16px"
+   ],
+   [
+    "--brand-type-heading-4-line",
+    "20px"
+   ],
+   [
+    "--brand-type-heading-5-size",
+    "14px"
+   ],
+   [
+    "--brand-type-heading-5-line",
+    "20px"
+   ],
+   [
+    "--brand-type-body-md-size",
+    "18px"
+   ],
+   [
+    "--brand-type-body-md-line",
+    "26px"
+   ],
+   [
+    "--brand-type-body-sm-size",
+    "16px"
+   ],
+   [
+    "--brand-type-body-sm-line",
+    "24px"
+   ],
+   [
+    "--brand-type-body-xs-size",
+    "14px"
+   ],
+   [
+    "--brand-type-body-xs-line",
+    "20px"
+   ],
+   [
+    "--brand-type-customer-logos-label-size",
+    "15px"
+   ],
+   [
+    "--brand-type-customer-logos-label-line",
+    "20px"
+   ],
+   [
+    "--brand-type-body-lg-size",
+    "18px"
+   ],
+   [
+    "--brand-type-body-lg-line",
+    "26px"
+   ],
+   [
+    "--brand-button-height",
+    "40px"
+   ],
+   [
+    "--brand-button-padding-x",
+    "16px"
+   ],
+   [
+    "--brand-button-radius",
+    "999px"
+   ],
+   [
+    "--brand-button-font-size",
+    "13px"
+   ],
+   [
+    "--brand-button-font-weight",
+    "500"
+   ],
+   [
+    "--brand-button-gap",
+    "4px"
+   ],
+   [
+    "--brand-button-border",
+    "#ebebec"
+   ],
+   [
+    "--brand-shell-heading-lg-size",
+    "32px"
+   ],
+   [
+    "--brand-shell-heading-lg-line",
+    "36px"
+   ],
+   [
+    "--brand-shell-heading-lg-tracking",
+    "-.01em"
+   ],
+   [
+    "--brand-shell-paragraph-sm-size",
+    "16px"
+   ],
+   [
+    "--brand-shell-paragraph-sm-line",
+    "24px"
+   ],
+   [
+    "--brand-shell-sans",
+    "\"Geist Variable\", Geist, ui-sans-serif, system-ui, sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#15101f",
+    5055
+   ],
+   [
+    "#272038",
+    3297
+   ],
+   [
+    "#272038@0.72",
+    2698
+   ],
+   [
+    "#ffffff",
+    729
+   ],
+   [
+    "#ffffff@0.60",
+    430
+   ],
+   [
+    "#ffffff@0.90",
+    172
+   ],
+   [
+    "#87878e",
+    88
+   ],
+   [
+    "#9bd98c",
+    84
+   ],
+   [
+    "#ffffff@0.40",
+    29
+   ],
+   [
+    "#ffffff@0.69",
+    6
+   ],
+   [
+    "#c4a3ff",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1199
+   ],
+   [
+    "#15101f",
+    105
+   ],
+   [
+    "#f1f1f2",
+    78
+   ],
+   [
+    "#18426a",
+    70
+   ],
+   [
+    "#bd9fff",
+    54
+   ],
+   [
+    "#272038",
+    2
+   ],
+   [
+    "#0f0f0f@0.35",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebec",
+    15
+   ],
+   [
+    "1px null",
+    11
+   ],
+   [
+    "1px #ffffff@0.20",
+    3
+   ],
+   [
+    "1px #272038@0.12",
+    1
+   ],
+   [
+    "1px #ffffff@0.08",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Geist Variable\", Geist, ui-sans-serif",
+    12281
+   ],
+   [
+    "\"Geist Mono\", ui-monospace, monospace",
+    273
+   ],
+   [
+    "Exposure, Georgia, serif",
+    40
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    6283
+   ],
+   [
+    "18px/400",
+    2153
+   ],
+   [
+    "14px/400",
+    1540
+   ],
+   [
+    "16px/500",
+    834
+   ],
+   [
+    "32px/500",
+    443
+   ],
+   [
+    "13px/500",
+    294
+   ],
+   [
+    "12px/400",
+    267
+   ],
+   [
+    "14px/500",
+    199
+   ],
+   [
+    "20px/500",
+    144
+   ],
+   [
+    "16px/600",
+    137
+   ],
+   [
+    "12px/600",
+    88
+   ],
+   [
+    "15px/400",
+    73
+   ],
+   [
+    "11px/400",
+    46
+   ],
+   [
+    "24px/500",
+    44
+   ],
+   [
+    "64px/400",
+    40
+   ],
+   [
+    "12px/500",
+    6
+   ],
+   [
+    "11px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    22
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(39, 32, 56, 0.55) 0px 30px 70px -42px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "710px",
+    14
+   ],
+   [
+    "743px",
+    4
+   ],
+   [
+    "620px",
+    4
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "112px/80px",
+   "80px/80px",
+   "80px/80px",
+   "40px/80px",
+   "40px/80px",
+   "40px/80px",
+   "100px/100px",
+   "100px/100px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #272038"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The open models for visual intelligence.",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-4.48px",
+    "family": "Exposure, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 428
+   },
+   {
+    "tag": "h2",
+    "text": "One platform.Three ways to create.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1012
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram Creative",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1140
+   },
+   {
+    "tag": "h4",
+    "text": "Create, edit, and iterate in one visual workspace.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1441
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram API",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1140
+   },
+   {
+    "tag": "h4",
+    "text": "Build production workflows on one reliable API.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1441
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram Agents",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1140
+   },
+   {
+    "tag": "h4",
+    "text": "Bring visual creation into your agent workflow.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1441
+   },
+   {
+    "tag": "h2",
+    "text": "AI image editing apps for the work after the first image.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1866
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Ideogram 4.6",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 3041
+   },
+   {
+    "tag": "h2",
+    "text": "The models behind the Ideogram AI image generator.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 4144
+   },
+   {
+    "tag": "h2",
+    "text": "Logos, posters, product photos and consistent characters.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5168
+   },
+   {
+    "tag": "h3",
+    "text": "Text in images",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5399
+   },
+   {
+    "tag": "h3",
+    "text": "Consistent characters",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5399
+   },
+   {
+    "tag": "h3",
+    "text": "Vector graphics and SVG",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5399
+   },
+   {
+    "tag": "h3",
+    "text": "Print-on-demand designs",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5550
+   },
+   {
+    "tag": "h3",
+    "text": "Product photos",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5550
+   },
+   {
+    "tag": "h3",
+    "text": "Custom image models",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5550
+   },
+   {
+    "tag": "h2",
+    "text": "An AI video generator with Seedance, MiniMax, Kling and Product 360 Vi",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5825
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.5",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5854
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 5953
+   },
+   {
+    "tag": "h3",
+    "text": "MiniMax Hailuo 3",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 6052
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 4.0",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 6151
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 3.0 Standard",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 6274
+   },
+   {
+    "tag": "h2",
+    "text": "One API for AI image and video generation",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 6594
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the teams producing visual work at scale.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7197
+   },
+   {
+    "tag": "h2",
+    "text": "From the Ideogram community",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 7986
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 9110
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ideogram is a generative media platform for AI image generation and ed",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.54px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 572
+   },
+   {
+    "tag": "p",
+    "text": "Move from first prompt to finished asset with Ideogram 4.0/4.5, Ideogr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1505
+   },
+   {
+    "tag": "p",
+    "text": "Add image generation and editing to your product with shared authentic",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1505
+   },
+   {
+    "tag": "p",
+    "text": "Connect Ideogram to Claude, Cursor, and other MCP clients so agents ca",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1505
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram's apps are AI image editors, each built for one production ta",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1954
+   },
+   {
+    "tag": "p",
+    "text": "Precise creative control, edit after edit. Change colors, restyle prod",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 3093
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram's text-to-image models render legible text for posters, logos",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 4232
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram generates readable text within images, which suits posters, p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5256
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign upSign up",
+    "bg": "#bd9fff",
+    "color": "#272038",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 10px",
+    "h": 34,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 23
+   },
+   {
+    "text": "Contact salesContact sales",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.20",
+    "radius": "999px",
+    "pad": "0px 10px",
+    "h": 34,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 23
+   },
+   {
+    "text": "Get startedGet started",
+    "bg": "#bd9fff",
+    "color": "#272038",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 700
+   },
+   {
+    "text": "Start creatingStart creating",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1637
+   },
+   {
+    "text": "Explore appsExplore apps",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1637
+   },
+   {
+    "text": "Build with APIBuild with API",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1637
+   },
+   {
+    "text": "Read the docsRead the docs",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1637
+   },
+   {
+    "text": "Connect MCPConnect MCP",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1637
+   },
+   {
+    "text": "Explore all appsExplore all apps",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1992
+   },
+   {
+    "text": "View all modelsView all models",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4296
+   },
+   {
+    "text": "Start creatingStart creating",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6085
+   },
+   {
+    "text": "See API pricingSee API pricing",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6085
+   },
+   {
+    "text": "Build with APIBuild with API",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6928
+   },
+   {
+    "text": "Learn moreLearn more",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #272038@0.12",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6928
+   },
+   {
+    "text": "Learn moreLearn more",
+    "bg": "#ffffff",
+    "color": "#272038",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7413
+   },
+   {
+    "text": "Try IdeogramTry Ideogram",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8887
+   },
+   {
+    "text": "Get startedGet started",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10545
+   },
+   {
+    "text": "iPhone app",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10545
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Ideogram | AI image generator, editing apps and video models",
+  "lang": "en",
+  "pageHeight": 17396,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--brand-shell-selection",
+    "#c8bdf5"
+   ],
+   [
+    "--brand-shell-ink",
+    "#272038"
+   ],
+   [
+    "--brand-shell-white",
+    "#fff"
+   ],
+   [
+    "--brand-shell-cream",
+    "#fff"
+   ],
+   [
+    "--brand-shell-paper",
+    "#fff"
+   ],
+   [
+    "--brand-shell-blue",
+    "#bd9fff"
+   ],
+   [
+    "--brand-shell-outer",
+    "min(1440px, 100%)"
+   ],
+   [
+    "--brand-shell-gutter",
+    "80px"
+   ],
+   [
+    "--brand-shell-inner-max",
+    "1440px"
+   ],
+   [
+    "--brand-shell-inner",
+    "calc(100% - 48px)"
+   ],
+   [
+    "--brand-type-font-sans",
+    "\"Geist Variable\", Geist, ui-sans-serif, system-ui, sans-serif"
+   ],
+   [
+    "--brand-type-font-display",
+    "\"Exposure\", Georgia, serif"
+   ],
+   [
+    "--brand-type-eyebrow-size",
+    "11px"
+   ],
+   [
+    "--brand-type-eyebrow-line",
+    "13px"
+   ],
+   [
+    "--brand-type-eyebrow-tracking",
+    ".1px"
+   ],
+   [
+    "--brand-heading-stack-gap",
+    "16px"
+   ],
+   [
+    "--brand-type-heading-1-size",
+    "56px"
+   ],
+   [
+    "--brand-type-heading-1-line",
+    "58px"
+   ],
+   [
+    "--brand-type-heading-1-tracking",
+    "-.07em"
+   ],
+   [
+    "--brand-type-heading-2-size",
+    "32px"
+   ],
+   [
+    "--brand-type-heading-2-line",
+    "36px"
+   ],
+   [
+    "--brand-type-heading-2-tracking",
+    "-.01em"
+   ],
+   [
+    "--brand-type-heading-3-size",
+    "20px"
+   ],
+   [
+    "--brand-type-heading-3-line",
+    "28px"
+   ],
+   [
+    "--brand-type-heading-4-size",
+    "16px"
+   ],
+   [
+    "--brand-type-heading-4-line",
+    "20px"
+   ],
+   [
+    "--brand-type-heading-5-size",
+    "14px"
+   ],
+   [
+    "--brand-type-heading-5-line",
+    "20px"
+   ],
+   [
+    "--brand-type-body-md-size",
+    "18px"
+   ],
+   [
+    "--brand-type-body-md-line",
+    "26px"
+   ],
+   [
+    "--brand-type-body-sm-size",
+    "16px"
+   ],
+   [
+    "--brand-type-body-sm-line",
+    "24px"
+   ],
+   [
+    "--brand-type-body-xs-size",
+    "14px"
+   ],
+   [
+    "--brand-type-body-xs-line",
+    "20px"
+   ],
+   [
+    "--brand-type-customer-logos-label-size",
+    "15px"
+   ],
+   [
+    "--brand-type-customer-logos-label-line",
+    "20px"
+   ],
+   [
+    "--brand-type-body-lg-size",
+    "18px"
+   ],
+   [
+    "--brand-type-body-lg-line",
+    "26px"
+   ],
+   [
+    "--brand-button-height",
+    "40px"
+   ],
+   [
+    "--brand-button-padding-x",
+    "16px"
+   ],
+   [
+    "--brand-button-radius",
+    "999px"
+   ],
+   [
+    "--brand-button-font-size",
+    "13px"
+   ],
+   [
+    "--brand-button-font-weight",
+    "500"
+   ],
+   [
+    "--brand-button-gap",
+    "4px"
+   ],
+   [
+    "--brand-button-border",
+    "#ebebec"
+   ],
+   [
+    "--brand-shell-heading-lg-size",
+    "32px"
+   ],
+   [
+    "--brand-shell-heading-lg-line",
+    "36px"
+   ],
+   [
+    "--brand-shell-heading-lg-tracking",
+    "-.01em"
+   ],
+   [
+    "--brand-shell-paragraph-sm-size",
+    "16px"
+   ],
+   [
+    "--brand-shell-paragraph-sm-line",
+    "24px"
+   ],
+   [
+    "--brand-shell-sans",
+    "\"Geist Variable\", Geist, ui-sans-serif, system-ui, sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#15101f",
+    5055
+   ],
+   [
+    "#272038",
+    3578
+   ],
+   [
+    "#272038@0.72",
+    2877
+   ],
+   [
+    "#ffffff",
+    645
+   ],
+   [
+    "#ffffff@0.60",
+    430
+   ],
+   [
+    "#87878e",
+    88
+   ],
+   [
+    "#ffffff@0.40",
+    29
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    927
+   ],
+   [
+    "#15101f",
+    52
+   ],
+   [
+    "#bd9fff",
+    44
+   ],
+   [
+    "#f1f1f2",
+    34
+   ],
+   [
+    "#18426a",
+    30
+   ],
+   [
+    "#272038",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #ebebec",
+    18
+   ],
+   [
+    "1px null",
+    10
+   ],
+   [
+    "1px #ffffff@0.20",
+    3
+   ],
+   [
+    "1px #272038@0.12",
+    1
+   ],
+   [
+    "1px #272038",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Geist Variable\", Geist, ui-sans-serif",
+    12393
+   ],
+   [
+    "ui-monospace, SFMono-Regular, Menlo",
+    269
+   ],
+   [
+    "Exposure, Georgia, serif",
+    40
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    6806
+   ],
+   [
+    "18px/400",
+    1895
+   ],
+   [
+    "14px/400",
+    1719
+   ],
+   [
+    "16px/500",
+    834
+   ],
+   [
+    "32px/500",
+    443
+   ],
+   [
+    "13px/500",
+    304
+   ],
+   [
+    "20px/500",
+    188
+   ],
+   [
+    "16px/600",
+    137
+   ],
+   [
+    "14px/500",
+    116
+   ],
+   [
+    "12px/600",
+    88
+   ],
+   [
+    "15px/400",
+    55
+   ],
+   [
+    "11px/400",
+    46
+   ],
+   [
+    "48px/400",
+    40
+   ],
+   [
+    "22px/500",
+    21
+   ],
+   [
+    "12px/500",
+    7
+   ],
+   [
+    "11px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    24
+   ],
+   [
+    "20px",
+    12
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(39, 32, 56, 0.12) 0px 12px 48px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "710px",
+    14
+   ],
+   [
+    "743px",
+    4
+   ],
+   [
+    "620px",
+    4
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "72px/80px",
+   "64px/64px",
+   "64px/64px",
+   "32px/64px",
+   "32px/64px",
+   "32px/64px",
+   "100px/100px",
+   "64px/64px",
+   "64px/64px",
+   "64px/64px"
+  ],
+  "nav": {
+   "h": 86,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #272038"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The open models for visual intelligence.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "50px",
+    "ls": "-2.88px",
+    "family": "Exposure, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 334
+   },
+   {
+    "tag": "h2",
+    "text": "One platform.Three ways to create.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 916
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram Creative",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h4",
+    "text": "Create, edit, and iterate in one visual workspace.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1288
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram API",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1576
+   },
+   {
+    "tag": "h4",
+    "text": "Build production workflows on one reliable API.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1828
+   },
+   {
+    "tag": "h3",
+    "text": "Ideogram Agents",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2116
+   },
+   {
+    "tag": "h4",
+    "text": "Bring visual creation into your agent workflow.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 2368
+   },
+   {
+    "tag": "h2",
+    "text": "AI image editing apps for the work after the first image.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 2749
+   },
+   {
+    "tag": "h2",
+    "text": "Introducing Ideogram 4.6",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5317
+   },
+   {
+    "tag": "h2",
+    "text": "The models behind the Ideogram AI image generator.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5940
+   },
+   {
+    "tag": "h2",
+    "text": "Logos, posters, product photos and consistent characters.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 8185
+   },
+   {
+    "tag": "h3",
+    "text": "Text in images",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 8478
+   },
+   {
+    "tag": "h3",
+    "text": "Consistent characters",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 8629
+   },
+   {
+    "tag": "h3",
+    "text": "Vector graphics and SVG",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 8780
+   },
+   {
+    "tag": "h3",
+    "text": "Print-on-demand designs",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 8907
+   },
+   {
+    "tag": "h3",
+    "text": "Product photos",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 9082
+   },
+   {
+    "tag": "h3",
+    "text": "Custom image models",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 9233
+   },
+   {
+    "tag": "h2",
+    "text": "An AI video generator with Seedance, MiniMax, Kling and Product 360 Vi",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 9508
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.5",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 9935
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 10112
+   },
+   {
+    "tag": "h3",
+    "text": "MiniMax Hailuo 3",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 10289
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 4.0",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 10442
+   },
+   {
+    "tag": "h3",
+    "text": "Kling 3.0 Standard",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#15101f",
+    "transform": "none",
+    "y": 10643
+   },
+   {
+    "tag": "h2",
+    "text": "One API for AI image and video generation",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 11065
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the teams producing visual work at scale.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12016
+   },
+   {
+    "tag": "h2",
+    "text": "From the Ideogram community",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 13225
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "32px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.32px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 14089
+   },
+   {
+    "tag": "h2",
+    "text": "We value your privacy",
+    "size": "22px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.22px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 896
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ideogram is a generative media platform for AI image generation and ed",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.48px",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 496
+   },
+   {
+    "tag": "p",
+    "text": "Move from first prompt to finished asset with Ideogram 4.0/4.5, Ideogr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1352
+   },
+   {
+    "tag": "p",
+    "text": "Add image generation and editing to your product with shared authentic",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 1892
+   },
+   {
+    "tag": "p",
+    "text": "Connect Ideogram to Claude, Cursor, and other MCP clients so agents ca",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 2432
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram's apps are AI image editors, each built for one production ta",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 2873
+   },
+   {
+    "tag": "p",
+    "text": "Precise creative control, edit after edit. Change colors, restyle prod",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 5405
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram's text-to-image models render legible text for posters, logos",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 6064
+   },
+   {
+    "tag": "p",
+    "text": "Ideogram generates readable text within images, which suits posters, p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", Geist",
+    "color": "#272038",
+    "transform": "none",
+    "y": 8309
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign inSign in",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.20",
+    "radius": "999px",
+    "pad": "0px 10px",
+    "h": 34,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 26
+   },
+   {
+    "text": "Get startedGet started",
+    "bg": "#bd9fff",
+    "color": "#272038",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 626
+   },
+   {
+    "text": "Start creatingStart creating",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1480
+   },
+   {
+    "text": "Explore appsExplore apps",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1480
+   },
+   {
+    "text": "Build with APIBuild with API",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2020
+   },
+   {
+    "text": "Read the docsRead the docs",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2020
+   },
+   {
+    "text": "Connect MCPConnect MCP",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2536
+   },
+   {
+    "text": "Explore all appsExplore all apps",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3027
+   },
+   {
+    "text": "View all modelsView all models",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6270
+   },
+   {
+    "text": "Start creatingStart creating",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9830
+   },
+   {
+    "text": "See API pricingSee API pricing",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9830
+   },
+   {
+    "text": "Build with APIBuild with API",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11399
+   },
+   {
+    "text": "Learn moreLearn more",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #272038@0.12",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 11399
+   },
+   {
+    "text": "Learn moreLearn more",
+    "bg": "#ffffff",
+    "color": "#272038",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12320
+   },
+   {
+    "text": "Try IdeogramTry Ideogram",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 13898
+   },
+   {
+    "text": "Get startedGet started",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15909
+   },
+   {
+    "text": "iPhone app",
+    "bg": null,
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15957
+   },
+   {
+    "text": "Reject all",
+    "bg": "#ffffff",
+    "color": "#272038",
+    "border": "1px #ebebec",
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1030
+   },
+   {
+    "text": "Accept all cookies",
+    "bg": "#272038",
+    "color": "#ffffff",
+    "border": "1px #272038",
+    "radius": "999px",
+    "pad": "10px 12px",
+    "h": 42,
+    "size": "13px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1030
+   }
+  ]
+ }
+}

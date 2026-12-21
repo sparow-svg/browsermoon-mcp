@@ -1,0 +1,1268 @@
+{
+ "url": "https://www.otter.ai",
+ "slug": "otter",
+ "measuredAt": "2026-12-21T10:15:10.176Z",
+ "desktop": {
+  "title": "Otter Meeting Agent - AI Notetaker, Transcription, Insights",
+  "lang": "en",
+  "pageHeight": 11113,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--background",
+    "#f5f8fa"
+   ],
+   [
+    "--otter-dark-blue",
+    "#041d34"
+   ],
+   [
+    "--otter-blue",
+    "#144fff"
+   ],
+   [
+    "--otter-yello",
+    "#fee36f"
+   ],
+   [
+    "--otter-dark-grey",
+    "#8294a5"
+   ],
+   [
+    "--otter-light-grey",
+    "#e7eaee"
+   ],
+   [
+    "--otter-cyan",
+    "#52d0f0"
+   ],
+   [
+    "--otter-green",
+    "#419220"
+   ],
+   [
+    "--otter-purple",
+    "#8a78f0"
+   ],
+   [
+    "--otter-pink",
+    "#fb97b4"
+   ],
+   [
+    "--otter-red",
+    "#fe565b"
+   ],
+   [
+    "--dark-grey",
+    "#293a52"
+   ],
+   [
+    "--otter-default",
+    "#22282f"
+   ],
+   [
+    "--otter-subtle",
+    "#515e71"
+   ],
+   [
+    "--gray-100",
+    "#f6f7f9"
+   ],
+   [
+    "--border",
+    "#bec5d0"
+   ],
+   [
+    "--light-purple",
+    "#e8e9fc"
+   ],
+   [
+    "--exp-hero-control",
+    "#6b7280"
+   ],
+   [
+    "--exp-hero-a",
+    "#0284c7"
+   ],
+   [
+    "--exp-hero-b",
+    "#c026d3"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    6498
+   ],
+   [
+    "#ffffff",
+    2883
+   ],
+   [
+    "#22282f",
+    369
+   ],
+   [
+    "#144fff",
+    219
+   ],
+   [
+    "#ffffff@0.60",
+    209
+   ],
+   [
+    "#222222",
+    17
+   ],
+   [
+    "#1d25e2",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#1d25e2",
+    204
+   ],
+   [
+    "#fbfbfb",
+    179
+   ],
+   [
+    "#f3f3f3",
+    130
+   ],
+   [
+    "#ffffff",
+    93
+   ],
+   [
+    "#131313",
+    77
+   ],
+   [
+    "#000000",
+    69
+   ],
+   [
+    "#13177b@0.70",
+    57
+   ],
+   [
+    "#f7f7f7",
+    21
+   ],
+   [
+    "#ffffff@0.94",
+    11
+   ],
+   [
+    "#22282f",
+    4
+   ],
+   [
+    "#144fff",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ],
+   [
+    "#f9f9f9",
+    0
+   ],
+   [
+    "#adadad@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #144fff",
+    5
+   ],
+   [
+    "1px #ffffff",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Circular, Arial, sans-serif",
+    10204
+   ]
+  ],
+  "sizes": [
+   [
+    "13.6459px/400",
+    4275
+   ],
+   [
+    "15.5953px/400",
+    2517
+   ],
+   [
+    "27.2918px/400",
+    608
+   ],
+   [
+    "15.5953px/300",
+    553
+   ],
+   [
+    "13.6459px/700",
+    522
+   ],
+   [
+    "17.5447px/400",
+    474
+   ],
+   [
+    "14.6206px/300",
+    209
+   ],
+   [
+    "15.5953px/700",
+    184
+   ],
+   [
+    "54.5837px/300",
+    156
+   ],
+   [
+    "35.0895px/300",
+    122
+   ],
+   [
+    "20.4689px/400",
+    96
+   ],
+   [
+    "15.5953px/500",
+    94
+   ],
+   [
+    "46.786px/300",
+    84
+   ],
+   [
+    "23.393px/400",
+    76
+   ],
+   [
+    "58.4825px/300",
+    66
+   ],
+   [
+    "13.6459px/500",
+    64
+   ],
+   [
+    "17.5447px/500",
+    44
+   ],
+   [
+    "23.393px/300",
+    37
+   ]
+  ],
+  "radii": [
+   [
+    "23.393px",
+    43
+   ],
+   [
+    "15.5953px",
+    24
+   ],
+   [
+    "31.1907px",
+    16
+   ],
+   [
+    "9737.33px",
+    9
+   ],
+   [
+    "999px",
+    8
+   ],
+   [
+    "9.74708px",
+    7
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "5.84825px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1333.4px",
+    5
+   ],
+   [
+    "701.79px",
+    4
+   ],
+   [
+    "1491.3px",
+    2
+   ],
+   [
+    "1039.04px",
+    2
+   ],
+   [
+    "659.877px",
+    1
+   ],
+   [
+    "792.438px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 123,
+   "pos": "sticky",
+   "bg": "#ffffff@0.94",
+   "blur": "blur(8px)",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your AI notetaker is now also your Conversational Knowledge Engine",
+    "size": "58.4825px",
+    "weight": "300",
+    "lh": "64.3307px",
+    "ls": "-1.16965px",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 162
+   },
+   {
+    "tag": "h2",
+    "text": "Before, during, and after every meeting.",
+    "size": "54.5837px",
+    "weight": "300",
+    "lh": "60.042px",
+    "ls": "-1.09167px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 1038
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you do, Otter works for you",
+    "size": "46.786px",
+    "weight": "300",
+    "lh": "56.1432px",
+    "ls": "-0.46786px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 3953
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted by teams, loved by people",
+    "size": "54.5837px",
+    "weight": "300",
+    "lh": "60.042px",
+    "ls": "-1.09167px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 5957
+   },
+   {
+    "tag": "h3",
+    "text": "Connect to your favorite apps",
+    "size": "54.5837px",
+    "weight": "300",
+    "lh": "60.042px",
+    "ls": "-1.09167px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 7417
+   },
+   {
+    "tag": "h4",
+    "text": "Flexible plans for teams, individuals, and enterprises",
+    "size": "54.5837px",
+    "weight": "300",
+    "lh": "60.042px",
+    "ls": "-1.09167px",
+    "family": "Circular, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8178
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Otter transcribes every meeting, turning it into searchable knowledge ",
+    "size": "20.4689px",
+    "weight": "400",
+    "lh": "27.2236px",
+    "ls": "-0.409377px",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 435
+   },
+   {
+    "tag": "p",
+    "text": "\"I am possibly Otter's most enthusiastic supporter. My team and I are ",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 702
+   },
+   {
+    "tag": "p",
+    "text": "“Otter is a must-have. Just being conservative - our team is getting 3",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 702
+   },
+   {
+    "tag": "p",
+    "text": "Now, every meeting you record moves the work forward. It briefs you be",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1174
+   },
+   {
+    "tag": "p",
+    "text": "Otter AI Chat searches across your meetings and connected apps to inst",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1477
+   },
+   {
+    "tag": "p",
+    "text": "Record conversations directly from your Mac or Windows desktop, withou",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1848
+   },
+   {
+    "tag": "p",
+    "text": "Live transcription in multiple languages, and speaker recognition.",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2017
+   },
+   {
+    "tag": "p",
+    "text": "Otter turns every meeting into a clear summary with decisions, action ",
+    "size": "15.5953px",
+    "weight": "400",
+    "lh": "23.393px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2319
+   }
+  ],
+  "btns": [
+   {
+    "text": "Schedule demo",
+    "bg": null,
+    "color": "#144fff",
+    "border": "1px #144fff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 521
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#144fff",
+    "border": "1px #144fff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1299
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "1px #144fff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4577
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "1px #144fff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4601
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "1px #144fff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 4601
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8816
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8816
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8972
+   },
+   {
+    "text": "Schedule demo",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "15.5953px",
+    "pad": "13.6459px 19.4942px",
+    "h": 52,
+    "size": "15.5953px",
+    "weight": "700",
+    "shadow": null,
+    "y": 9704
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Otter Meeting Agent - AI Notetaker, Transcription, Insights",
+  "lang": "en",
+  "pageHeight": 14759,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--background",
+    "#f5f8fa"
+   ],
+   [
+    "--otter-dark-blue",
+    "#041d34"
+   ],
+   [
+    "--otter-blue",
+    "#144fff"
+   ],
+   [
+    "--otter-yello",
+    "#fee36f"
+   ],
+   [
+    "--otter-dark-grey",
+    "#8294a5"
+   ],
+   [
+    "--otter-light-grey",
+    "#e7eaee"
+   ],
+   [
+    "--otter-cyan",
+    "#52d0f0"
+   ],
+   [
+    "--otter-green",
+    "#419220"
+   ],
+   [
+    "--otter-purple",
+    "#8a78f0"
+   ],
+   [
+    "--otter-pink",
+    "#fb97b4"
+   ],
+   [
+    "--otter-red",
+    "#fe565b"
+   ],
+   [
+    "--dark-grey",
+    "#293a52"
+   ],
+   [
+    "--otter-default",
+    "#22282f"
+   ],
+   [
+    "--otter-subtle",
+    "#515e71"
+   ],
+   [
+    "--gray-100",
+    "#f6f7f9"
+   ],
+   [
+    "--border",
+    "#bec5d0"
+   ],
+   [
+    "--light-purple",
+    "#e8e9fc"
+   ],
+   [
+    "--exp-hero-control",
+    "#6b7280"
+   ],
+   [
+    "--exp-hero-a",
+    "#0284c7"
+   ],
+   [
+    "--exp-hero-b",
+    "#c026d3"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    6449
+   ],
+   [
+    "#ffffff",
+    2869
+   ],
+   [
+    "#22282f",
+    369
+   ],
+   [
+    "#144fff",
+    219
+   ],
+   [
+    "#ffffff@0.60",
+    209
+   ],
+   [
+    "#041d34",
+    4
+   ]
+  ],
+  "bg": [
+   [
+    "#fbfbfb",
+    464
+   ],
+   [
+    "#1d25e2",
+    215
+   ],
+   [
+    "#f3f3f3",
+    173
+   ],
+   [
+    "#131313",
+    117
+   ],
+   [
+    "#13177b@0.70",
+    96
+   ],
+   [
+    "#ffffff",
+    86
+   ],
+   [
+    "#000000",
+    72
+   ],
+   [
+    "#f7f7f7",
+    27
+   ],
+   [
+    "#ffffff@0.94",
+    10
+   ],
+   [
+    "#22282f",
+    6
+   ],
+   [
+    "#144fff",
+    2
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#f9f9f9",
+    1
+   ],
+   [
+    "#ffffff@0.40",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "2px #144fff",
+    5
+   ],
+   [
+    "2px #ffffff",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Circular, Arial, sans-serif",
+    10119
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    4256
+   ],
+   [
+    "16px/400",
+    2991
+   ],
+   [
+    "22px/400",
+    608
+   ],
+   [
+    "16px/300",
+    553
+   ],
+   [
+    "14px/700",
+    549
+   ],
+   [
+    "15px/300",
+    209
+   ],
+   [
+    "20px/400",
+    172
+   ],
+   [
+    "36px/300",
+    156
+   ],
+   [
+    "16px/700",
+    143
+   ],
+   [
+    "28px/300",
+    122
+   ],
+   [
+    "16px/500",
+    86
+   ],
+   [
+    "32px/300",
+    84
+   ],
+   [
+    "42px/300",
+    66
+   ],
+   [
+    "14px/500",
+    64
+   ],
+   [
+    "22px/300",
+    37
+   ],
+   [
+    "12px/700",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    75
+   ],
+   [
+    "999px",
+    8
+   ],
+   [
+    "9990px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1368px",
+    5
+   ],
+   [
+    "1530px",
+    2
+   ],
+   [
+    "1066px",
+    2
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "958px",
+    1
+   ],
+   [
+    "950px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 147,
+   "pos": "sticky",
+   "bg": "#ffffff@0.94",
+   "blur": "blur(8px)",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your AI notetaker is now also your Conversational Knowledge Engine",
+    "size": "42px",
+    "weight": "300",
+    "lh": "46.2px",
+    "ls": "-0.84px",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 175
+   },
+   {
+    "tag": "h2",
+    "text": "Before, during, and after every meeting.",
+    "size": "36px",
+    "weight": "300",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 1376
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you do, Otter works for you",
+    "size": "32px",
+    "weight": "300",
+    "lh": "38.4px",
+    "ls": "-0.32px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 5345
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted by teams, loved by people",
+    "size": "36px",
+    "weight": "300",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 7617
+   },
+   {
+    "tag": "h3",
+    "text": "Connect to your favorite apps",
+    "size": "36px",
+    "weight": "300",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Circular, Arial",
+    "color": "#144fff",
+    "transform": "none",
+    "y": 9712
+   },
+   {
+    "tag": "h4",
+    "text": "Flexible plans for teams, individuals, and enterprises",
+    "size": "36px",
+    "weight": "300",
+    "lh": "39.6px",
+    "ls": "-0.72px",
+    "family": "Circular, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10604
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Otter transcribes every meeting, turning it into searchable knowledge ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.4px",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 376
+   },
+   {
+    "tag": "p",
+    "text": "\"I am possibly Otter's most enthusiastic supporter. My team and I are ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1059
+   },
+   {
+    "tag": "p",
+    "text": "“Otter is a must-have. Just being conservative - our team is getting 3",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1059
+   },
+   {
+    "tag": "p",
+    "text": "Now, every meeting you record moves the work forward. It briefs you be",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1467
+   },
+   {
+    "tag": "p",
+    "text": "Otter AI Chat searches across your meetings and connected apps to inst",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1816
+   },
+   {
+    "tag": "p",
+    "text": "Record conversations directly from your Mac or Windows desktop, withou",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2739
+   },
+   {
+    "tag": "p",
+    "text": "Live transcription in multiple languages, and speaker recognition.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2952
+   },
+   {
+    "tag": "p",
+    "text": "Otter turns every meeting into a clear summary with decisions, action ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Circular, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3430
+   }
+  ],
+  "btns": [
+   {
+    "text": "Schedule demo",
+    "bg": null,
+    "color": "#144fff",
+    "border": "2px #144fff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 52,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 492
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#144fff",
+    "border": "2px #144fff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1643
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "2px #144fff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5844
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "2px #144fff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5844
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#144fff",
+    "border": "2px #144fff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5844
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 11294
+   },
+   {
+    "text": "Start for free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 11976
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 12318
+   },
+   {
+    "text": "Schedule demo",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "16px",
+    "pad": "14px 16px",
+    "h": 55,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 12924
+   }
+  ]
+ }
+}

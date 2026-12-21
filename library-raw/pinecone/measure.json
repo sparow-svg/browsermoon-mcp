@@ -1,0 +1,2724 @@
+{
+ "url": "https://www.pinecone.io",
+ "slug": "pinecone",
+ "measuredAt": "2026-12-21T10:04:53.775Z",
+ "desktop": {
+  "title": "The trusted AI knowledge company | Pinecone",
+  "lang": "en",
+  "pageHeight": 5689,
+  "bodyBg": "#fbfbfc",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(0,0,0,0)"
+   ],
+   [
+    "--osano-theme",
+    "classic"
+   ],
+   [
+    "--osano-button-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-pill-background-color",
+    "#EBE0FE"
+   ],
+   [
+    "--osano-pill-foreground-color",
+    "#3E1A7F"
+   ],
+   [
+    "--osano-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#141414"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#ba7fff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#5c57ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#ba7fff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#5c57ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--header-height",
+    "4.5625rem"
+   ]
+  ],
+  "text": [
+   [
+    "#57534e",
+    1432
+   ],
+   [
+    "#1c1917",
+    1266
+   ],
+   [
+    "#4b5563",
+    434
+   ],
+   [
+    "#111827",
+    345
+   ],
+   [
+    "#a8a29e",
+    290
+   ],
+   [
+    "#9ca3af",
+    236
+   ],
+   [
+    "#000000",
+    223
+   ],
+   [
+    "#ffffff",
+    198
+   ],
+   [
+    "#002bff",
+    179
+   ],
+   [
+    "#6b7280",
+    82
+   ],
+   [
+    "#fbfbfc",
+    25
+   ],
+   [
+    "#302bff",
+    13
+   ],
+   [
+    "#22c55e",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    660
+   ],
+   [
+    "#fbfbfc",
+    77
+   ],
+   [
+    "#002bff",
+    10
+   ],
+   [
+    "#f8fafc",
+    5
+   ],
+   [
+    "#1c1917",
+    1
+   ],
+   [
+    "#1c17ff",
+    1
+   ],
+   [
+    "#002bff@0.05",
+    1
+   ],
+   [
+    "#f1f5f9",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e7e5e4",
+    43
+   ],
+   [
+    "1px #cbd5e1",
+    18
+   ],
+   [
+    "1px #e2e8f0",
+    15
+   ],
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #002bff",
+    10
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "1px #1c1917",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "gtPlanar, \"gtPlanar Fallback\"",
+    3987
+   ],
+   [
+    "\"JetBrains Mono\", \"JetBrains Mono Fallback\"",
+    486
+   ],
+   [
+    "Helvetica, Arial, \"Hiragino Sans GB\"",
+    256
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1191
+   ],
+   [
+    "14px/400",
+    986
+   ],
+   [
+    "13px/400",
+    452
+   ],
+   [
+    "12px/400",
+    334
+   ],
+   [
+    "11px/400",
+    324
+   ],
+   [
+    "32px/700",
+    225
+   ],
+   [
+    "15px/400",
+    219
+   ],
+   [
+    "11px/500",
+    198
+   ],
+   [
+    "10px/400",
+    160
+   ],
+   [
+    "14px/500",
+    128
+   ],
+   [
+    "18px/400",
+    80
+   ],
+   [
+    "13px/600",
+    79
+   ],
+   [
+    "12px/500",
+    71
+   ],
+   [
+    "20px/700",
+    46
+   ],
+   [
+    "13px/500",
+    45
+   ],
+   [
+    "11px/600",
+    43
+   ],
+   [
+    "16px/700",
+    33
+   ],
+   [
+    "16px/500",
+    26
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    7
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 32px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px",
+    1
+   ],
+   [
+    "rgb(0, 43, 255) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1184px",
+    25
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "656px",
+    1
+   ],
+   [
+    "685px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "96px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 74,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #e7e5e4"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Give agents knowledgememory",
+    "size": "44px",
+    "weight": "700",
+    "lh": "48.4px",
+    "ls": "-0.88px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 307
+   },
+   {
+    "tag": "h2",
+    "text": "One API key. Every way you build.",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "-0.6px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "Cost-performance at any scale",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 1325
+   },
+   {
+    "tag": "h2",
+    "text": "The knowledge engine for agents",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 1842
+   },
+   {
+    "tag": "h2",
+    "text": "Your indexes, always visible",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 2603
+   },
+   {
+    "tag": "h2",
+    "text": "How Pinecone works",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 3679
+   },
+   {
+    "tag": "h2",
+    "text": "Knowledge your organization can trust",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4312
+   },
+   {
+    "tag": "h3",
+    "text": "Governed",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4564
+   },
+   {
+    "tag": "h3",
+    "text": "Compliant",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4564
+   },
+   {
+    "tag": "h3",
+    "text": "Reliable",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4564
+   },
+   {
+    "tag": "h2",
+    "text": "Start building knowledgeable AI today",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4812
+   },
+   {
+    "tag": "h3",
+    "text": "Subscribe to Pinecone",
+    "size": "20px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4962
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The trusted AI knowledge platform where fast, accurate retrieval doesn",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 395
+   },
+   {
+    "tag": "p",
+    "text": "Install the plugin in your agent, or call the API directly. Search, up",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 842
+   },
+   {
+    "tag": "p",
+    "text": "Compiles enterprise data into governed knowledge once, then serves it ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 1901
+   },
+   {
+    "tag": "p",
+    "text": "Across patent search, M&A due diligence, and revenue intelligence, Nex",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 2120
+   },
+   {
+    "tag": "p",
+    "text": "A single query returns the answer, no retrieval loop required.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 2284
+   },
+   {
+    "tag": "p",
+    "text": "Monitor performance, explore your data, and manage indexes from a clea",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 2657
+   },
+   {
+    "tag": "p",
+    "text": "Pinecone is a fully managed vector database built for AI. Writes are i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 3738
+   },
+   {
+    "tag": "p",
+    "text": "Algorithms selected per data size, upgraded in the background automati",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 3971
+   }
+  ],
+  "btns": [
+   {
+    "text": "Manage Preferences",
+    "bg": "#1c17ff",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 824
+   },
+   {
+    "text": "Close this consent banner",
+    "bg": null,
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 634
+   },
+   {
+    "text": "Contact",
+    "bg": null,
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 50
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 50
+   },
+   {
+    "text": "Start for free",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": "1px #002bff",
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 39,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 50
+   },
+   {
+    "text": "Builder",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 146
+   },
+   {
+    "text": "Claude Code",
+    "bg": "#1c1917",
+    "color": "#fbfbfc",
+    "border": "1px #1c1917",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "Cursor",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "Copilot",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "Codex",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "Gemini",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "CLI",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "MCP",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "API",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 944
+   },
+   {
+    "text": "See full pricing",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1360
+   },
+   {
+    "text": "RAG pipeline",
+    "bg": "#ffffff",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "0px 14px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1468
+   },
+   {
+    "text": "production app",
+    "bg": "#ffffff",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "0px 14px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1468
+   },
+   {
+    "text": "Explore Nexus →",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1842
+   },
+   {
+    "text": "app.pinecone.io",
+    "bg": "#fbfbfc",
+    "color": "#002bff",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 36px",
+    "h": 38,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2754
+   },
+   {
+    "text": "+ Create index",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2865
+   },
+   {
+    "text": "···",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2867
+   },
+   {
+    "text": "Connect",
+    "bg": "#ffffff",
+    "color": "#111827",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 31,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2867
+   },
+   {
+    "text": "Upsert record",
+    "bg": "#ffffff",
+    "color": "#002bff",
+    "border": "1px #002aff@0.50",
+    "radius": "0px",
+    "pad": "7px 12px",
+    "h": 27,
+    "size": "11px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3035
+   },
+   {
+    "text": "Filter",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "6px 10px",
+    "h": 27,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3156
+   },
+   {
+    "text": "Rerank",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "6px 10px",
+    "h": 27,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3156
+   },
+   {
+    "text": "Search",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 22px",
+    "h": 27,
+    "size": "11px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3156
+   },
+   {
+    "text": "···",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2867
+   },
+   {
+    "text": "Connect",
+    "bg": "#ffffff",
+    "color": "#111827",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 31,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2867
+   },
+   {
+    "text": "15m",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "4px 10px",
+    "h": 23,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3050
+   },
+   {
+    "text": "4hrs",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "4px 10px",
+    "h": 23,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3050
+   },
+   {
+    "text": "12hrs",
+    "bg": "#ffffff",
+    "color": "#4b5563",
+    "border": "1px #cbd5e1",
+    "radius": "0px",
+    "pad": "4px 10px",
+    "h": 23,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3050
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(23, 23, 23)",
+ "mobile": {
+  "title": "The trusted AI knowledge company | Pinecone",
+  "lang": "en",
+  "pageHeight": 8170,
+  "bodyBg": "#fbfbfc",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(0,0,0,0)"
+   ],
+   [
+    "--osano-theme",
+    "classic"
+   ],
+   [
+    "--osano-button-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-pill-background-color",
+    "#EBE0FE"
+   ],
+   [
+    "--osano-pill-foreground-color",
+    "#3E1A7F"
+   ],
+   [
+    "--osano-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#7A3FF1"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#1c17ff"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#141414"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#ba7fff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#5c57ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#8e53ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#ba7fff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#302bff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#5c57ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#bfbfbf"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#302bff"
+   ],
+   [
+    "--header-height",
+    "4.5625rem"
+   ]
+  ],
+  "text": [
+   [
+    "#57534e",
+    1769
+   ],
+   [
+    "#1c1917",
+    1202
+   ],
+   [
+    "#a8a29e",
+    290
+   ],
+   [
+    "#000000",
+    223
+   ],
+   [
+    "#ffffff",
+    164
+   ],
+   [
+    "#002bff",
+    101
+   ],
+   [
+    "#fbfbfc",
+    25
+   ],
+   [
+    "#302bff",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    365
+   ],
+   [
+    "#fbfbfc",
+    141
+   ],
+   [
+    "#002bff",
+    15
+   ],
+   [
+    "#1c1917",
+    6
+   ],
+   [
+    "#1c17ff",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #e7e5e4",
+    41
+   ],
+   [
+    "1px null",
+    7
+   ],
+   [
+    "1px #002bff",
+    2
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "1px #1c1917",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "gtPlanar, \"gtPlanar Fallback\"",
+    3275
+   ],
+   [
+    "Helvetica, Arial, \"Hiragino Sans GB\"",
+    256
+   ],
+   [
+    "\"JetBrains Mono\", \"JetBrains Mono Fallback\"",
+    256
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1308
+   ],
+   [
+    "16px/400",
+    1176
+   ],
+   [
+    "13px/400",
+    313
+   ],
+   [
+    "24px/700",
+    201
+   ],
+   [
+    "15px/400",
+    149
+   ],
+   [
+    "14px/500",
+    128
+   ],
+   [
+    "12px/400",
+    112
+   ],
+   [
+    "10px/400",
+    108
+   ],
+   [
+    "18px/400",
+    80
+   ],
+   [
+    "32px/700",
+    49
+   ],
+   [
+    "20px/700",
+    46
+   ],
+   [
+    "12px/500",
+    40
+   ],
+   [
+    "16px/700",
+    33
+   ],
+   [
+    "16px/500",
+    26
+   ],
+   [
+    "44px/700",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1184px",
+    24
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "656px",
+    1
+   ],
+   [
+    "685px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "96px/0px",
+   "0px/0px",
+   "0px/0px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 74,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #e7e5e4"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Give agents knowledgecontext",
+    "size": "44px",
+    "weight": "700",
+    "lh": "48.4px",
+    "ls": "-0.88px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 311
+   },
+   {
+    "tag": "h2",
+    "text": "One API key. Every way you build.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "-0.6px",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 848
+   },
+   {
+    "tag": "h2",
+    "text": "Cost-performance at any scale",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 1472
+   },
+   {
+    "tag": "h2",
+    "text": "The knowledge engine for agents",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 2120
+   },
+   {
+    "tag": "h2",
+    "text": "Your indexes, always visible",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 3788
+   },
+   {
+    "tag": "h2",
+    "text": "How Pinecone works",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 4167
+   },
+   {
+    "tag": "h2",
+    "text": "Knowledge your organization can trust",
+    "size": "24px",
+    "weight": "700",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 5473
+   },
+   {
+    "tag": "h3",
+    "text": "Governed",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 5846
+   },
+   {
+    "tag": "h3",
+    "text": "Compliant",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 6061
+   },
+   {
+    "tag": "h3",
+    "text": "Reliable",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 6276
+   },
+   {
+    "tag": "h2",
+    "text": "Start building knowledgeable AI today",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 6524
+   },
+   {
+    "tag": "h3",
+    "text": "Subscribe to Pinecone",
+    "size": "20px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 6952
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The trusted AI knowledge platform where fast, accurate retrieval doesn",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 448
+   },
+   {
+    "tag": "p",
+    "text": "Install the plugin in your agent, or call the API directly. Search, up",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 922
+   },
+   {
+    "tag": "p",
+    "text": "Compiles enterprise data into governed knowledge once, then serves it ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 2252
+   },
+   {
+    "tag": "p",
+    "text": "Across patent search, M&A due diligence, and revenue intelligence, Nex",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 2552
+   },
+   {
+    "tag": "p",
+    "text": "A single query returns the answer, no retrieval loop required.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#1c1917",
+    "transform": "none",
+    "y": 2907
+   },
+   {
+    "tag": "p",
+    "text": "In separate benchmark testing, a single query replaced the multi-step ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 2980
+   },
+   {
+    "tag": "p",
+    "text": "Scored by an LLM judge against human-labeled answers, Nexus was 14–94%",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 3404
+   },
+   {
+    "tag": "p",
+    "text": "Monitor performance, explore your data, and manage indexes from a clea",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtPlanar, \"gtPlanar Fallback\"",
+    "color": "#57534e",
+    "transform": "none",
+    "y": 3833
+   }
+  ],
+  "btns": [
+   {
+    "text": "Manage Preferences",
+    "bg": "#1c17ff",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 768
+   },
+   {
+    "text": "Close this consent banner",
+    "bg": null,
+    "color": "#000000",
+    "border": "2px null",
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 578
+   },
+   {
+    "text": "Builder",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 16px",
+    "h": 52,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 146
+   },
+   {
+    "text": "Claude Code",
+    "bg": "#1c1917",
+    "color": "#fbfbfc",
+    "border": "1px #1c1917",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "Cursor",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "Copilot",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "Codex",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "Gemini",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "CLI",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "MCP",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "API",
+    "bg": null,
+    "color": "#57534e",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1091
+   },
+   {
+    "text": "See full pricing",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1586
+   },
+   {
+    "text": "RAG pipeline",
+    "bg": "#ffffff",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "0px 14px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1694
+   },
+   {
+    "text": "production app",
+    "bg": "#ffffff",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "0px 14px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1746
+   },
+   {
+    "text": "Explore Nexus →",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2193
+   },
+   {
+    "text": "Read the whitepaper",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4212
+   },
+   {
+    "text": "Explore Enterprise",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5546
+   },
+   {
+    "text": "Start building",
+    "bg": "#1c1917",
+    "color": "#fbfbfc",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6801
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#fbfbfc",
+    "color": "#1c1917",
+    "border": "1px #e7e5e4",
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 43,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6860
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#002bff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 20px",
+    "h": 46,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6992
+   }
+  ]
+ }
+}

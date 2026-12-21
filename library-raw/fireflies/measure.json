@@ -1,0 +1,3772 @@
+{
+ "url": "https://www.fireflies.ai",
+ "slug": "fireflies",
+ "measuredAt": "2026-12-21T10:14:56.959Z",
+ "desktop": {
+  "title": "Fireflies.ai | AI Teammate for Meetings, Email & Slack",
+  "lang": "en",
+  "pageHeight": 11381,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--basic-white",
+    "#fff"
+   ],
+   [
+    "--basic-black",
+    "#000"
+   ],
+   [
+    "--basic-navy",
+    "#100730"
+   ],
+   [
+    "--grey-25",
+    "#fcfcfd"
+   ],
+   [
+    "--grey-50",
+    "#f9fafb"
+   ],
+   [
+    "--grey-100",
+    "#f2f4f7"
+   ],
+   [
+    "--grey-200",
+    "#eaecf0"
+   ],
+   [
+    "--grey-300",
+    "#d0d5dd"
+   ],
+   [
+    "--grey-400",
+    "#98a2b3"
+   ],
+   [
+    "--grey-500",
+    "#667085"
+   ],
+   [
+    "--grey-600",
+    "#475467"
+   ],
+   [
+    "--grey-700",
+    "#344054"
+   ],
+   [
+    "--grey-800",
+    "#1d2939"
+   ],
+   [
+    "--grey-900",
+    "#101828"
+   ],
+   [
+    "--darkGrey-25",
+    "#fafafa"
+   ],
+   [
+    "--darkGrey-50",
+    "#e5e5e6"
+   ],
+   [
+    "--darkGrey-100",
+    "#c6c6c8"
+   ],
+   [
+    "--darkGrey-200",
+    "#828387"
+   ],
+   [
+    "--darkGrey-300",
+    "#505053"
+   ],
+   [
+    "--darkGrey-400",
+    "#373739"
+   ],
+   [
+    "--darkGrey-500",
+    "#2c2c2e"
+   ],
+   [
+    "--darkGrey-600",
+    "#1d1e1f"
+   ],
+   [
+    "--darkGrey-700",
+    "#171819"
+   ],
+   [
+    "--darkGrey-800",
+    "#141415"
+   ],
+   [
+    "--darkGrey-900",
+    "#101011"
+   ],
+   [
+    "--onDarkGrey-300",
+    "#b4bcd0"
+   ],
+   [
+    "--darkGreyAlpha-25",
+    "#fdfdfee6"
+   ],
+   [
+    "--darkGreyAlpha-50",
+    "#fdfdfee6"
+   ],
+   [
+    "--darkGreyAlpha-100",
+    "#fafafdc7"
+   ],
+   [
+    "--darkGreyAlpha-200",
+    "#f3f5fc82"
+   ],
+   [
+    "--darkGreyAlpha-300",
+    "#f6f6fe4a"
+   ],
+   [
+    "--darkGreyAlpha-400",
+    "#eeeef530"
+   ],
+   [
+    "--darkGreyAlpha-500",
+    "#f1f1f924"
+   ],
+   [
+    "--darkGreyAlpha-600",
+    "#e0edee14"
+   ],
+   [
+    "--darkGreyAlpha-700",
+    "#e8fcfd14"
+   ],
+   [
+    "--darkGreyAlpha-800",
+    "#d4d4d50a"
+   ],
+   [
+    "--darkGreyAlpha-900",
+    "#d4d4d505"
+   ],
+   [
+    "--purple-25",
+    "#fafaff"
+   ],
+   [
+    "--purple-50",
+    "#f4f3ff"
+   ],
+   [
+    "--purple-100",
+    "#ebe9fe"
+   ],
+   [
+    "--purple-200",
+    "#d9d6fe"
+   ],
+   [
+    "--purple-300",
+    "#bdb4fe"
+   ],
+   [
+    "--purple-400",
+    "#9b8afb"
+   ],
+   [
+    "--purple-500",
+    "#7a5af8"
+   ],
+   [
+    "--purple-600",
+    "#6938ef"
+   ],
+   [
+    "--purple-700",
+    "#5925dc"
+   ],
+   [
+    "--purple-800",
+    "#4a1fb8"
+   ],
+   [
+    "--purple-900",
+    "#3e1c96"
+   ],
+   [
+    "--blog-accent-pink",
+    "#f62e8e"
+   ],
+   [
+    "--darkPurple-25",
+    "#dfddff"
+   ],
+   [
+    "--darkPurple-50",
+    "#b0a7ff"
+   ],
+   [
+    "--darkPurple-100",
+    "#7750fee6"
+   ],
+   [
+    "--darkPurple-200",
+    "#7d5dfef7"
+   ],
+   [
+    "--darkPurple-300",
+    "#7e62febf"
+   ],
+   [
+    "--darkPurple-400",
+    "#7b5dfe9c"
+   ],
+   [
+    "--darkPurple-500",
+    "#7455ff82"
+   ],
+   [
+    "--darkPurple-600",
+    "#6c44ff73"
+   ],
+   [
+    "--darkPurple-700",
+    "#6136fe61"
+   ],
+   [
+    "--darkPurple-800",
+    "#5d3efd42"
+   ],
+   [
+    "--darkPurple-900",
+    "#4339fd1a"
+   ],
+   [
+    "--green-25",
+    "#f6fef9"
+   ],
+   [
+    "--green-50",
+    "#ecfdf3"
+   ],
+   [
+    "--green-100",
+    "#d1fadf"
+   ],
+   [
+    "--green-200",
+    "#a6f4c5"
+   ],
+   [
+    "--green-300",
+    "#6ce9a6"
+   ],
+   [
+    "--green-400",
+    "#32d583"
+   ],
+   [
+    "--green-500",
+    "#12b76a"
+   ],
+   [
+    "--green-600",
+    "#039855"
+   ],
+   [
+    "--green-700",
+    "#027948"
+   ],
+   [
+    "--green-800",
+    "#05603a"
+   ],
+   [
+    "--green-900",
+    "#054f31"
+   ],
+   [
+    "--indigo-25",
+    "#f5f8ff"
+   ],
+   [
+    "--indigo-50",
+    "#eef4ff"
+   ],
+   [
+    "--indigo-100",
+    "#e0eaff"
+   ],
+   [
+    "--indigo-200",
+    "#c7d7fe"
+   ],
+   [
+    "--indigo-300",
+    "#a4bcfd"
+   ],
+   [
+    "--indigo-400",
+    "#8098f9"
+   ],
+   [
+    "--indigo-500",
+    "#6172f3"
+   ],
+   [
+    "--indigo-600",
+    "#444ce7"
+   ],
+   [
+    "--indigo-700",
+    "#3538cd"
+   ],
+   [
+    "--indigo-800",
+    "#2d31a6"
+   ],
+   [
+    "--indigo-900",
+    "#2d3282"
+   ],
+   [
+    "--cyan-25",
+    "#f5feff"
+   ],
+   [
+    "--cyan-50",
+    "#ecfdff"
+   ],
+   [
+    "--cyan-100",
+    "#cff9fe"
+   ],
+   [
+    "--cyan-200",
+    "#a5f0fc"
+   ],
+   [
+    "--cyan-300",
+    "#67e3f9"
+   ],
+   [
+    "--cyan-400",
+    "#2ce"
+   ],
+   [
+    "--cyan-500",
+    "#06aed4"
+   ],
+   [
+    "--cyan-600",
+    "#088ab2"
+   ],
+   [
+    "--cyan-700",
+    "#0e7090"
+   ],
+   [
+    "--cyan-800",
+    "#155b75"
+   ],
+   [
+    "--cyan-900",
+    "#164c63"
+   ],
+   [
+    "--teal-25",
+    "#f6fefc"
+   ],
+   [
+    "--teal-50",
+    "#f0fdf9"
+   ],
+   [
+    "--teal-100",
+    "#ccfbef"
+   ],
+   [
+    "--teal-200",
+    "#99f6e0"
+   ],
+   [
+    "--teal-300",
+    "#5fe9d0"
+   ],
+   [
+    "--teal-400",
+    "#2ed3b7"
+   ],
+   [
+    "--teal-500",
+    "#15b79e"
+   ],
+   [
+    "--teal-600",
+    "#0e9384"
+   ],
+   [
+    "--teal-700",
+    "#107569"
+   ],
+   [
+    "--teal-800",
+    "#125d56"
+   ],
+   [
+    "--teal-900",
+    "#134e48"
+   ],
+   [
+    "--yellow-25",
+    "#fffcf5"
+   ],
+   [
+    "--yellow-50",
+    "#fffaeb"
+   ],
+   [
+    "--yellow-100",
+    "#fef7c3"
+   ],
+   [
+    "--yellow-200",
+    "#fedf89"
+   ],
+   [
+    "--yellow-300",
+    "#fec84b"
+   ],
+   [
+    "--yellow-400",
+    "#fdb022"
+   ],
+   [
+    "--yellow-500",
+    "#f79009"
+   ],
+   [
+    "--yellow-600",
+    "#dc6803"
+   ],
+   [
+    "--yellow-700",
+    "#b54708"
+   ],
+   [
+    "--yellow-800",
+    "#93370d"
+   ],
+   [
+    "--yellow-900",
+    "#792e0d"
+   ],
+   [
+    "--red-50",
+    "#fef3f2"
+   ],
+   [
+    "--red-100",
+    "#fee4e2"
+   ],
+   [
+    "--red-200",
+    "#fecdca"
+   ],
+   [
+    "--red-300",
+    "#fda29b"
+   ],
+   [
+    "--red-400",
+    "#f97066"
+   ],
+   [
+    "--red-500",
+    "#f04438"
+   ],
+   [
+    "--red-600",
+    "#d92d20"
+   ],
+   [
+    "--red-700",
+    "#b32318"
+   ],
+   [
+    "--red-800",
+    "#912018"
+   ],
+   [
+    "--red-900",
+    "#7a271a"
+   ],
+   [
+    "--blue-25",
+    "#f5faff"
+   ],
+   [
+    "--blue-50",
+    "#eff8ff"
+   ],
+   [
+    "--blue-100",
+    "#d1e9ff"
+   ],
+   [
+    "--blue-200",
+    "#b2ddff"
+   ],
+   [
+    "--blue-300",
+    "#84caff"
+   ],
+   [
+    "--blue-400",
+    "#53b1fd"
+   ],
+   [
+    "--blue-500",
+    "#2e90fa"
+   ],
+   [
+    "--blue-600",
+    "#1570ef"
+   ],
+   [
+    "--blue-700",
+    "#175cd3"
+   ],
+   [
+    "--blue-800",
+    "#1849a9"
+   ],
+   [
+    "--blue-900",
+    "#194185"
+   ],
+   [
+    "--fuchsia-25",
+    "#fefaff"
+   ],
+   [
+    "--fuchsia-50",
+    "#fdf4ff"
+   ],
+   [
+    "--fuchsia-100",
+    "#fbe8ff"
+   ],
+   [
+    "--fuchsia-200",
+    "#f6d0fe"
+   ],
+   [
+    "--fuchsia-300",
+    "#eeaafd"
+   ],
+   [
+    "--fuchsia-400",
+    "#e478fa"
+   ],
+   [
+    "--fuchsia-500",
+    "#d444f1"
+   ],
+   [
+    "--fuchsia-600",
+    "#ba24d5"
+   ],
+   [
+    "--fuchsia-700",
+    "#9f1ab1"
+   ],
+   [
+    "--fuchsia-800",
+    "#821890"
+   ],
+   [
+    "--fuchsia-900",
+    "#6f1877"
+   ],
+   [
+    "--orange-25",
+    "#fefaf5"
+   ],
+   [
+    "--orange-50",
+    "#fef6ee"
+   ],
+   [
+    "--orange-100",
+    "#fdead7"
+   ],
+   [
+    "--orange-200",
+    "#f9dbaf"
+   ],
+   [
+    "--orange-300",
+    "#f7b27a"
+   ],
+   [
+    "--orange-400",
+    "#f38744"
+   ],
+   [
+    "--orange-500",
+    "#ef6820"
+   ],
+   [
+    "--orange-600",
+    "#e04f16"
+   ],
+   [
+    "--orange-700",
+    "#b93815"
+   ],
+   [
+    "--orange-800",
+    "#932f19"
+   ],
+   [
+    "--orange-900",
+    "#772917"
+   ],
+   [
+    "--light-page-background",
+    "#fff"
+   ],
+   [
+    "--light-page-contrast",
+    "#000"
+   ],
+   [
+    "--light-layer-default",
+    "#fff"
+   ],
+   [
+    "--light-layer-neutral-1",
+    "#fcfcfd"
+   ],
+   [
+    "--light-layer-neutral-2",
+    "#f9fafb"
+   ],
+   [
+    "--light-layer-neutral-3",
+    "#f2f4f7"
+   ],
+   [
+    "--light-layer-brand-default",
+    "#7a5af8"
+   ],
+   [
+    "--light-layer-brand-light-1",
+    "#fafaff"
+   ],
+   [
+    "--light-layer-brand-light-2",
+    "#f4f3ff"
+   ],
+   [
+    "--light-layer-brand-light-3",
+    "#ebe9fe"
+   ],
+   [
+    "--light-layer-secondary-default",
+    "#d444f1"
+   ],
+   [
+    "--light-layer-secondary-light-1",
+    "#fefaff"
+   ],
+   [
+    "--light-layer-secondary-light-2",
+    "#fdf4ff"
+   ],
+   [
+    "--light-layer-secondary-light-3",
+    "#fbe8ff"
+   ],
+   [
+    "--light-layer-teal-default",
+    "#15b79e"
+   ],
+   [
+    "--light-layer-teal-light-1",
+    "#f6fefc"
+   ],
+   [
+    "--light-layer-teal-light-2",
+    "#f0fdf9"
+   ],
+   [
+    "--light-layer-teal-light-3",
+    "#ccfbef"
+   ],
+   [
+    "--light-layer-yellow-default",
+    "#f79009"
+   ],
+   [
+    "--light-layer-yellow-light-1",
+    "#fffcf5"
+   ],
+   [
+    "--light-layer-yellow-light-2",
+    "#fffaeb"
+   ],
+   [
+    "--light-layer-yellow-light-3",
+    "#fef7c3"
+   ],
+   [
+    "--light-layer-green-default",
+    "#12b76a"
+   ],
+   [
+    "--light-layer-green-light-1",
+    "#f6fef9"
+   ],
+   [
+    "--light-layer-green-light-2",
+    "#ecfdf3"
+   ],
+   [
+    "--light-layer-green-light-3",
+    "#d1fadf"
+   ],
+   [
+    "--light-layer-red-default",
+    "#f04438"
+   ],
+   [
+    "--light-layer-red-light-2",
+    "#fef3f2"
+   ],
+   [
+    "--light-layer-red-light-3",
+    "#fee4e2"
+   ],
+   [
+    "--light-text-primary",
+    "#101828"
+   ],
+   [
+    "--light-text-secondary",
+    "#344054"
+   ],
+   [
+    "--light-text-tertiary",
+    "#475467"
+   ],
+   [
+    "--light-text-muted",
+    "#667085"
+   ],
+   [
+    "--light-text-hint",
+    "#98a2b3"
+   ],
+   [
+    "--light-text-contrast",
+    "#fff"
+   ],
+   [
+    "--light-text-brand",
+    "#6938ef"
+   ],
+   [
+    "--light-text-teal",
+    "#0e9384"
+   ],
+   [
+    "--light-text-gradient",
+    "linear-gradient(45deg, #7a5af8 0%, #fbe8ff 100%)"
+   ],
+   [
+    "--light-interactive-primary-default",
+    "#7a5af8"
+   ],
+   [
+    "--light-interactive-primary-hover",
+    "#5925dc"
+   ],
+   [
+    "--light-interactive-secondary-default",
+    "#f4f3ff"
+   ],
+   [
+    "--light-interactive-secondary-hover",
+    "#d9d6fe"
+   ],
+   [
+    "--light-interactive-neutral-default",
+    "#fff"
+   ],
+   [
+    "--light-interactive-neutral-hover",
+    "#f9fafb"
+   ],
+   [
+    "--light-interactive-neutral-1-default",
+    "#f9fafb"
+   ],
+   [
+    "--light-interactive-neutral-1-hover",
+    "#f2f4f7"
+   ],
+   [
+    "--light-interactive-teal-default",
+    "#15b79e"
+   ],
+   [
+    "--light-interactive-teal-hover",
+    "#0e9384"
+   ],
+   [
+    "--light-interactive-contrast-default",
+    "#141415"
+   ],
+   [
+    "--light-interactive-contrast-hover",
+    "#373739"
+   ],
+   [
+    "--light-interactive-gradient-default",
+    "linear-gradient(45deg, #e6ff4b 0%, #48deff 100%)"
+   ],
+   [
+    "--light-interactive-gradient-hover",
+    "linear-gradient(45deg, #e6ff4b 0%, #48deff 100%), #0000001a"
+   ],
+   [
+    "--light-border-neutral-solid",
+    "#eaecf0"
+   ],
+   [
+    "--light-border-neutral-subtle",
+    "#f2f4f7"
+   ],
+   [
+    "--light-border-neutral-dark",
+    "#101828"
+   ],
+   [
+    "--light-border-brand-solid",
+    "#7a5af8"
+   ],
+   [
+    "--light-border-brand-subtle",
+    "#bdb4fe"
+   ],
+   [
+    "--light-border-secondary-solid",
+    "#d444f1"
+   ],
+   [
+    "--light-border-secondary-subtle",
+    "#eeaafd"
+   ],
+   [
+    "--light-border-gradient-solid",
+    "linear-gradient(97deg, #7a5af8 0%, #d444f1 100%)"
+   ],
+   [
+    "--light-border-gradient-subtle",
+    "linear-gradient(97deg, #bdb4fe 0%, #eeaafd 100%)"
+   ],
+   [
+    "--light-colors-header-purple",
+    "#ddd6fe"
+   ]
+  ],
+  "text": [
+   [
+    "#fafafd@0.78",
+    4315
+   ],
+   [
+    "#fafafa",
+    1385
+   ],
+   [
+    "#f3f5fc@0.51",
+    1102
+   ],
+   [
+    "#e5e5e6",
+    388
+   ],
+   [
+    "#ffffff",
+    225
+   ],
+   [
+    "#ffffff@0.70",
+    139
+   ],
+   [
+    "#c6c6c8",
+    110
+   ],
+   [
+    "#ffffff@0.80",
+    14
+   ],
+   [
+    "#344054",
+    12
+   ],
+   [
+    "#53b1fd",
+    11
+   ],
+   [
+    "#bdb4fe",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    533
+   ],
+   [
+    "#101011",
+    407
+   ],
+   [
+    "#141415",
+    73
+   ],
+   [
+    "#1c001e",
+    50
+   ],
+   [
+    "#1a1a1a",
+    45
+   ],
+   [
+    "#100630@0.50",
+    32
+   ],
+   [
+    "#ffffff@0.05",
+    4
+   ],
+   [
+    "#7a5af8",
+    4
+   ],
+   [
+    "#f1f1f9@0.14",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#ffffff",
+    0
+   ],
+   [
+    "#175cd3",
+    0
+   ],
+   [
+    "#2d91fa@0.20",
+    0
+   ],
+   [
+    "#12b76a",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.10",
+    12
+   ],
+   [
+    "1px #ffffff@0.30",
+    6
+   ],
+   [
+    "1px #ffffff@0.04",
+    4
+   ],
+   [
+    "1px #ffffff@0.08",
+    3
+   ],
+   [
+    "2px null",
+    2
+   ],
+   [
+    "1px #242424",
+    2
+   ],
+   [
+    "1px #eaecf0",
+    1
+   ],
+   [
+    "1px #9b8afb",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", sans-serif",
+    6843
+   ],
+   [
+    "dmSans, \"dmSans Fallback\", sans-serif",
+    833
+   ],
+   [
+    "\"DM Sans\"",
+    46
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3518
+   ],
+   [
+    "14px/400",
+    2056
+   ],
+   [
+    "18px/400",
+    601
+   ],
+   [
+    "16px/500",
+    543
+   ],
+   [
+    "15px/400",
+    313
+   ],
+   [
+    "14px/500",
+    293
+   ],
+   [
+    "40px/500",
+    193
+   ],
+   [
+    "18px/500",
+    62
+   ],
+   [
+    "32px/500",
+    61
+   ],
+   [
+    "24px/500",
+    34
+   ],
+   [
+    "15px/500",
+    34
+   ],
+   [
+    "12px/500",
+    11
+   ],
+   [
+    "12px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "8px",
+    24
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "9999px",
+    6
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.08) 0px -1px 0px 0px inset",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    2
+   ],
+   [
+    "rgba(16, 24, 40, 0.04) 0px 2px 4px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(122, 90, 248, 0.18)",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "760px",
+    15
+   ],
+   [
+    "1440px",
+    12
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 116,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #fafafa"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Meet FredYour AI Teammate For MeetingsEmailsMessagesTasksYour AI Teamm",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24.96px",
+    "ls": "normal",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 36
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Remembers. Never Re-Explain.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 679
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Finds Answers",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 1721
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Handles What's Next",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 2873
+   },
+   {
+    "tag": "h3",
+    "text": "AskFred",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 3223
+   },
+   {
+    "tag": "h3",
+    "text": "FredBots",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 3223
+   },
+   {
+    "tag": "h3",
+    "text": "Live Assist",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 3223
+   },
+   {
+    "tag": "h3",
+    "text": "Voice Agents",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 3223
+   },
+   {
+    "tag": "h2",
+    "text": "Talk To Fred Wherever You Work",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 4189
+   },
+   {
+    "tag": "h2",
+    "text": "One Fred. Many Roles.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-0.64px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#e5e5e6",
+    "transform": "none",
+    "y": 5300
+   },
+   {
+    "tag": "h2",
+    "text": "Works With the Tools You Already Use",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 6649
+   },
+   {
+    "tag": "h3",
+    "text": "Meetings",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6869
+   },
+   {
+    "tag": "h3",
+    "text": "Email",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6869
+   },
+   {
+    "tag": "h3",
+    "text": "Collaboration",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6869
+   },
+   {
+    "tag": "h3",
+    "text": "CRM",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7032
+   },
+   {
+    "tag": "h3",
+    "text": "Project Management",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7032
+   },
+   {
+    "tag": "h3",
+    "text": "ATS",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7032
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-Grade Security",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 7407
+   },
+   {
+    "tag": "h3",
+    "text": "ISO 42001",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7651
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Type II",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7651
+   },
+   {
+    "tag": "h3",
+    "text": "GDPR & Data Privacy",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7651
+   },
+   {
+    "tag": "h3",
+    "text": "HIPAA & FERPA",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7651
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by Teams Everywhere",
+    "size": "40px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-0.4px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 8065
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "32px",
+    "weight": "500",
+    "lh": "44.16px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 8625
+   },
+   {
+    "tag": "h3",
+    "text": "What is Fireflies?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8649
+   },
+   {
+    "tag": "h3",
+    "text": "What is an AI assistant for work?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8721
+   },
+   {
+    "tag": "h3",
+    "text": "What products does Fireflies offer?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8793
+   },
+   {
+    "tag": "h3",
+    "text": "How is Fireflies different from Otter, Granola, and other AI notetaker",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8865
+   },
+   {
+    "tag": "h3",
+    "text": "What are AI Skills?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8937
+   },
+   {
+    "tag": "h3",
+    "text": "What are Voice Agents?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9009
+   },
+   {
+    "tag": "h3",
+    "text": "What tools does Fireflies work with?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9081
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies connect with Claude or other AI tools?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9153
+   },
+   {
+    "tag": "h3",
+    "text": "Is my data safe with Fireflies?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9225
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies use my data to train AI models?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9297
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies record without people knowing?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9369
+   },
+   {
+    "tag": "h3",
+    "text": "Can Fireflies take notes without a bot joining the meeting?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9441
+   },
+   {
+    "tag": "h3",
+    "text": "Who can see my meeting recordings and transcripts?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9513
+   },
+   {
+    "tag": "h3",
+    "text": "What languages does Fireflies support?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9585
+   },
+   {
+    "tag": "h3",
+    "text": "Can I use Fireflies for free?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9657
+   },
+   {
+    "tag": "h3",
+    "text": "How does Fireflies handle enterprise teams?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9729
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Meet Fireflies Scheduler: free booking links, set up by Fred. Get your",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8
+   },
+   {
+    "tag": "p",
+    "text": "Fred keeps the context from every meeting,so you never have to repeat ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.22px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 755
+   },
+   {
+    "tag": "p",
+    "text": "Fred records, transcribes, & summarizes meetings with notes, decisions",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 1025
+   },
+   {
+    "tag": "p",
+    "text": "Fred catches you up on email, drafts replies, sorts your inbox, and tr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1137
+   },
+   {
+    "tag": "p",
+    "text": "Tag Fred in Slack. He answers, catches people up, and suggests next st",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1249
+   },
+   {
+    "tag": "p",
+    "text": "Fred turns your voice into clean text anywhere you work, with free unl",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1361
+   },
+   {
+    "tag": "p",
+    "text": "Fred organizes your company's scattered knowledge into one searchable ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.22px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 1797
+   },
+   {
+    "tag": "p",
+    "text": "Fred organizes notes, documents, projects, and conversations, ready wh",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 2092
+   }
+  ],
+  "btns": [
+   {
+    "text": "Login",
+    "bg": null,
+    "color": "#bdb4fe",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "8px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Request demo",
+    "bg": "#ffffff",
+    "color": "#344054",
+    "border": "1px #eaecf0",
+    "radius": "4px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.04) 0px 2px 4px 0px",
+    "y": 57
+   },
+   {
+    "text": "Get Started",
+    "bg": "#7a5af8",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "8px 14px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 263
+   },
+   {
+    "text": "Request Demo",
+    "bg": "#f1f1f9@0.14",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.08",
+    "radius": "8px",
+    "pad": "14px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    "y": 263
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 1893
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 3045
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 4362
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 5394
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 10288
+   },
+   {
+    "text": "Request Demo",
+    "bg": "#f1f1f9@0.14",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.08",
+    "radius": "8px",
+    "pad": "14px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    "y": 10288
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Fireflies.ai | AI Teammate for Meetings, Email & Slack",
+  "lang": "en",
+  "pageHeight": 13653,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--basic-white",
+    "#fff"
+   ],
+   [
+    "--basic-black",
+    "#000"
+   ],
+   [
+    "--basic-navy",
+    "#100730"
+   ],
+   [
+    "--grey-25",
+    "#fcfcfd"
+   ],
+   [
+    "--grey-50",
+    "#f9fafb"
+   ],
+   [
+    "--grey-100",
+    "#f2f4f7"
+   ],
+   [
+    "--grey-200",
+    "#eaecf0"
+   ],
+   [
+    "--grey-300",
+    "#d0d5dd"
+   ],
+   [
+    "--grey-400",
+    "#98a2b3"
+   ],
+   [
+    "--grey-500",
+    "#667085"
+   ],
+   [
+    "--grey-600",
+    "#475467"
+   ],
+   [
+    "--grey-700",
+    "#344054"
+   ],
+   [
+    "--grey-800",
+    "#1d2939"
+   ],
+   [
+    "--grey-900",
+    "#101828"
+   ],
+   [
+    "--darkGrey-25",
+    "#fafafa"
+   ],
+   [
+    "--darkGrey-50",
+    "#e5e5e6"
+   ],
+   [
+    "--darkGrey-100",
+    "#c6c6c8"
+   ],
+   [
+    "--darkGrey-200",
+    "#828387"
+   ],
+   [
+    "--darkGrey-300",
+    "#505053"
+   ],
+   [
+    "--darkGrey-400",
+    "#373739"
+   ],
+   [
+    "--darkGrey-500",
+    "#2c2c2e"
+   ],
+   [
+    "--darkGrey-600",
+    "#1d1e1f"
+   ],
+   [
+    "--darkGrey-700",
+    "#171819"
+   ],
+   [
+    "--darkGrey-800",
+    "#141415"
+   ],
+   [
+    "--darkGrey-900",
+    "#101011"
+   ],
+   [
+    "--onDarkGrey-300",
+    "#b4bcd0"
+   ],
+   [
+    "--darkGreyAlpha-25",
+    "#fdfdfee6"
+   ],
+   [
+    "--darkGreyAlpha-50",
+    "#fdfdfee6"
+   ],
+   [
+    "--darkGreyAlpha-100",
+    "#fafafdc7"
+   ],
+   [
+    "--darkGreyAlpha-200",
+    "#f3f5fc82"
+   ],
+   [
+    "--darkGreyAlpha-300",
+    "#f6f6fe4a"
+   ],
+   [
+    "--darkGreyAlpha-400",
+    "#eeeef530"
+   ],
+   [
+    "--darkGreyAlpha-500",
+    "#f1f1f924"
+   ],
+   [
+    "--darkGreyAlpha-600",
+    "#e0edee14"
+   ],
+   [
+    "--darkGreyAlpha-700",
+    "#e8fcfd14"
+   ],
+   [
+    "--darkGreyAlpha-800",
+    "#d4d4d50a"
+   ],
+   [
+    "--darkGreyAlpha-900",
+    "#d4d4d505"
+   ],
+   [
+    "--purple-25",
+    "#fafaff"
+   ],
+   [
+    "--purple-50",
+    "#f4f3ff"
+   ],
+   [
+    "--purple-100",
+    "#ebe9fe"
+   ],
+   [
+    "--purple-200",
+    "#d9d6fe"
+   ],
+   [
+    "--purple-300",
+    "#bdb4fe"
+   ],
+   [
+    "--purple-400",
+    "#9b8afb"
+   ],
+   [
+    "--purple-500",
+    "#7a5af8"
+   ],
+   [
+    "--purple-600",
+    "#6938ef"
+   ],
+   [
+    "--purple-700",
+    "#5925dc"
+   ],
+   [
+    "--purple-800",
+    "#4a1fb8"
+   ],
+   [
+    "--purple-900",
+    "#3e1c96"
+   ],
+   [
+    "--blog-accent-pink",
+    "#f62e8e"
+   ],
+   [
+    "--darkPurple-25",
+    "#dfddff"
+   ],
+   [
+    "--darkPurple-50",
+    "#b0a7ff"
+   ],
+   [
+    "--darkPurple-100",
+    "#7750fee6"
+   ],
+   [
+    "--darkPurple-200",
+    "#7d5dfef7"
+   ],
+   [
+    "--darkPurple-300",
+    "#7e62febf"
+   ],
+   [
+    "--darkPurple-400",
+    "#7b5dfe9c"
+   ],
+   [
+    "--darkPurple-500",
+    "#7455ff82"
+   ],
+   [
+    "--darkPurple-600",
+    "#6c44ff73"
+   ],
+   [
+    "--darkPurple-700",
+    "#6136fe61"
+   ],
+   [
+    "--darkPurple-800",
+    "#5d3efd42"
+   ],
+   [
+    "--darkPurple-900",
+    "#4339fd1a"
+   ],
+   [
+    "--green-25",
+    "#f6fef9"
+   ],
+   [
+    "--green-50",
+    "#ecfdf3"
+   ],
+   [
+    "--green-100",
+    "#d1fadf"
+   ],
+   [
+    "--green-200",
+    "#a6f4c5"
+   ],
+   [
+    "--green-300",
+    "#6ce9a6"
+   ],
+   [
+    "--green-400",
+    "#32d583"
+   ],
+   [
+    "--green-500",
+    "#12b76a"
+   ],
+   [
+    "--green-600",
+    "#039855"
+   ],
+   [
+    "--green-700",
+    "#027948"
+   ],
+   [
+    "--green-800",
+    "#05603a"
+   ],
+   [
+    "--green-900",
+    "#054f31"
+   ],
+   [
+    "--indigo-25",
+    "#f5f8ff"
+   ],
+   [
+    "--indigo-50",
+    "#eef4ff"
+   ],
+   [
+    "--indigo-100",
+    "#e0eaff"
+   ],
+   [
+    "--indigo-200",
+    "#c7d7fe"
+   ],
+   [
+    "--indigo-300",
+    "#a4bcfd"
+   ],
+   [
+    "--indigo-400",
+    "#8098f9"
+   ],
+   [
+    "--indigo-500",
+    "#6172f3"
+   ],
+   [
+    "--indigo-600",
+    "#444ce7"
+   ],
+   [
+    "--indigo-700",
+    "#3538cd"
+   ],
+   [
+    "--indigo-800",
+    "#2d31a6"
+   ],
+   [
+    "--indigo-900",
+    "#2d3282"
+   ],
+   [
+    "--cyan-25",
+    "#f5feff"
+   ],
+   [
+    "--cyan-50",
+    "#ecfdff"
+   ],
+   [
+    "--cyan-100",
+    "#cff9fe"
+   ],
+   [
+    "--cyan-200",
+    "#a5f0fc"
+   ],
+   [
+    "--cyan-300",
+    "#67e3f9"
+   ],
+   [
+    "--cyan-400",
+    "#2ce"
+   ],
+   [
+    "--cyan-500",
+    "#06aed4"
+   ],
+   [
+    "--cyan-600",
+    "#088ab2"
+   ],
+   [
+    "--cyan-700",
+    "#0e7090"
+   ],
+   [
+    "--cyan-800",
+    "#155b75"
+   ],
+   [
+    "--cyan-900",
+    "#164c63"
+   ],
+   [
+    "--teal-25",
+    "#f6fefc"
+   ],
+   [
+    "--teal-50",
+    "#f0fdf9"
+   ],
+   [
+    "--teal-100",
+    "#ccfbef"
+   ],
+   [
+    "--teal-200",
+    "#99f6e0"
+   ],
+   [
+    "--teal-300",
+    "#5fe9d0"
+   ],
+   [
+    "--teal-400",
+    "#2ed3b7"
+   ],
+   [
+    "--teal-500",
+    "#15b79e"
+   ],
+   [
+    "--teal-600",
+    "#0e9384"
+   ],
+   [
+    "--teal-700",
+    "#107569"
+   ],
+   [
+    "--teal-800",
+    "#125d56"
+   ],
+   [
+    "--teal-900",
+    "#134e48"
+   ],
+   [
+    "--yellow-25",
+    "#fffcf5"
+   ],
+   [
+    "--yellow-50",
+    "#fffaeb"
+   ],
+   [
+    "--yellow-100",
+    "#fef7c3"
+   ],
+   [
+    "--yellow-200",
+    "#fedf89"
+   ],
+   [
+    "--yellow-300",
+    "#fec84b"
+   ],
+   [
+    "--yellow-400",
+    "#fdb022"
+   ],
+   [
+    "--yellow-500",
+    "#f79009"
+   ],
+   [
+    "--yellow-600",
+    "#dc6803"
+   ],
+   [
+    "--yellow-700",
+    "#b54708"
+   ],
+   [
+    "--yellow-800",
+    "#93370d"
+   ],
+   [
+    "--yellow-900",
+    "#792e0d"
+   ],
+   [
+    "--red-50",
+    "#fef3f2"
+   ],
+   [
+    "--red-100",
+    "#fee4e2"
+   ],
+   [
+    "--red-200",
+    "#fecdca"
+   ],
+   [
+    "--red-300",
+    "#fda29b"
+   ],
+   [
+    "--red-400",
+    "#f97066"
+   ],
+   [
+    "--red-500",
+    "#f04438"
+   ],
+   [
+    "--red-600",
+    "#d92d20"
+   ],
+   [
+    "--red-700",
+    "#b32318"
+   ],
+   [
+    "--red-800",
+    "#912018"
+   ],
+   [
+    "--red-900",
+    "#7a271a"
+   ],
+   [
+    "--blue-25",
+    "#f5faff"
+   ],
+   [
+    "--blue-50",
+    "#eff8ff"
+   ],
+   [
+    "--blue-100",
+    "#d1e9ff"
+   ],
+   [
+    "--blue-200",
+    "#b2ddff"
+   ],
+   [
+    "--blue-300",
+    "#84caff"
+   ],
+   [
+    "--blue-400",
+    "#53b1fd"
+   ],
+   [
+    "--blue-500",
+    "#2e90fa"
+   ],
+   [
+    "--blue-600",
+    "#1570ef"
+   ],
+   [
+    "--blue-700",
+    "#175cd3"
+   ],
+   [
+    "--blue-800",
+    "#1849a9"
+   ],
+   [
+    "--blue-900",
+    "#194185"
+   ],
+   [
+    "--fuchsia-25",
+    "#fefaff"
+   ],
+   [
+    "--fuchsia-50",
+    "#fdf4ff"
+   ],
+   [
+    "--fuchsia-100",
+    "#fbe8ff"
+   ],
+   [
+    "--fuchsia-200",
+    "#f6d0fe"
+   ],
+   [
+    "--fuchsia-300",
+    "#eeaafd"
+   ],
+   [
+    "--fuchsia-400",
+    "#e478fa"
+   ],
+   [
+    "--fuchsia-500",
+    "#d444f1"
+   ],
+   [
+    "--fuchsia-600",
+    "#ba24d5"
+   ],
+   [
+    "--fuchsia-700",
+    "#9f1ab1"
+   ],
+   [
+    "--fuchsia-800",
+    "#821890"
+   ],
+   [
+    "--fuchsia-900",
+    "#6f1877"
+   ],
+   [
+    "--orange-25",
+    "#fefaf5"
+   ],
+   [
+    "--orange-50",
+    "#fef6ee"
+   ],
+   [
+    "--orange-100",
+    "#fdead7"
+   ],
+   [
+    "--orange-200",
+    "#f9dbaf"
+   ],
+   [
+    "--orange-300",
+    "#f7b27a"
+   ],
+   [
+    "--orange-400",
+    "#f38744"
+   ],
+   [
+    "--orange-500",
+    "#ef6820"
+   ],
+   [
+    "--orange-600",
+    "#e04f16"
+   ],
+   [
+    "--orange-700",
+    "#b93815"
+   ],
+   [
+    "--orange-800",
+    "#932f19"
+   ],
+   [
+    "--orange-900",
+    "#772917"
+   ],
+   [
+    "--light-page-background",
+    "#fff"
+   ],
+   [
+    "--light-page-contrast",
+    "#000"
+   ],
+   [
+    "--light-layer-default",
+    "#fff"
+   ],
+   [
+    "--light-layer-neutral-1",
+    "#fcfcfd"
+   ],
+   [
+    "--light-layer-neutral-2",
+    "#f9fafb"
+   ],
+   [
+    "--light-layer-neutral-3",
+    "#f2f4f7"
+   ],
+   [
+    "--light-layer-brand-default",
+    "#7a5af8"
+   ],
+   [
+    "--light-layer-brand-light-1",
+    "#fafaff"
+   ],
+   [
+    "--light-layer-brand-light-2",
+    "#f4f3ff"
+   ],
+   [
+    "--light-layer-brand-light-3",
+    "#ebe9fe"
+   ],
+   [
+    "--light-layer-secondary-default",
+    "#d444f1"
+   ],
+   [
+    "--light-layer-secondary-light-1",
+    "#fefaff"
+   ],
+   [
+    "--light-layer-secondary-light-2",
+    "#fdf4ff"
+   ],
+   [
+    "--light-layer-secondary-light-3",
+    "#fbe8ff"
+   ],
+   [
+    "--light-layer-teal-default",
+    "#15b79e"
+   ],
+   [
+    "--light-layer-teal-light-1",
+    "#f6fefc"
+   ],
+   [
+    "--light-layer-teal-light-2",
+    "#f0fdf9"
+   ],
+   [
+    "--light-layer-teal-light-3",
+    "#ccfbef"
+   ],
+   [
+    "--light-layer-yellow-default",
+    "#f79009"
+   ],
+   [
+    "--light-layer-yellow-light-1",
+    "#fffcf5"
+   ],
+   [
+    "--light-layer-yellow-light-2",
+    "#fffaeb"
+   ],
+   [
+    "--light-layer-yellow-light-3",
+    "#fef7c3"
+   ],
+   [
+    "--light-layer-green-default",
+    "#12b76a"
+   ],
+   [
+    "--light-layer-green-light-1",
+    "#f6fef9"
+   ],
+   [
+    "--light-layer-green-light-2",
+    "#ecfdf3"
+   ],
+   [
+    "--light-layer-green-light-3",
+    "#d1fadf"
+   ],
+   [
+    "--light-layer-red-default",
+    "#f04438"
+   ],
+   [
+    "--light-layer-red-light-2",
+    "#fef3f2"
+   ],
+   [
+    "--light-layer-red-light-3",
+    "#fee4e2"
+   ],
+   [
+    "--light-text-primary",
+    "#101828"
+   ],
+   [
+    "--light-text-secondary",
+    "#344054"
+   ],
+   [
+    "--light-text-tertiary",
+    "#475467"
+   ],
+   [
+    "--light-text-muted",
+    "#667085"
+   ],
+   [
+    "--light-text-hint",
+    "#98a2b3"
+   ],
+   [
+    "--light-text-contrast",
+    "#fff"
+   ],
+   [
+    "--light-text-brand",
+    "#6938ef"
+   ],
+   [
+    "--light-text-teal",
+    "#0e9384"
+   ],
+   [
+    "--light-text-gradient",
+    "linear-gradient(45deg, #7a5af8 0%, #fbe8ff 100%)"
+   ],
+   [
+    "--light-interactive-primary-default",
+    "#7a5af8"
+   ],
+   [
+    "--light-interactive-primary-hover",
+    "#5925dc"
+   ],
+   [
+    "--light-interactive-secondary-default",
+    "#f4f3ff"
+   ],
+   [
+    "--light-interactive-secondary-hover",
+    "#d9d6fe"
+   ],
+   [
+    "--light-interactive-neutral-default",
+    "#fff"
+   ],
+   [
+    "--light-interactive-neutral-hover",
+    "#f9fafb"
+   ],
+   [
+    "--light-interactive-neutral-1-default",
+    "#f9fafb"
+   ],
+   [
+    "--light-interactive-neutral-1-hover",
+    "#f2f4f7"
+   ],
+   [
+    "--light-interactive-teal-default",
+    "#15b79e"
+   ],
+   [
+    "--light-interactive-teal-hover",
+    "#0e9384"
+   ],
+   [
+    "--light-interactive-contrast-default",
+    "#141415"
+   ],
+   [
+    "--light-interactive-contrast-hover",
+    "#373739"
+   ],
+   [
+    "--light-interactive-gradient-default",
+    "linear-gradient(45deg, #e6ff4b 0%, #48deff 100%)"
+   ],
+   [
+    "--light-interactive-gradient-hover",
+    "linear-gradient(45deg, #e6ff4b 0%, #48deff 100%), #0000001a"
+   ],
+   [
+    "--light-border-neutral-solid",
+    "#eaecf0"
+   ],
+   [
+    "--light-border-neutral-subtle",
+    "#f2f4f7"
+   ],
+   [
+    "--light-border-neutral-dark",
+    "#101828"
+   ],
+   [
+    "--light-border-brand-solid",
+    "#7a5af8"
+   ],
+   [
+    "--light-border-brand-subtle",
+    "#bdb4fe"
+   ],
+   [
+    "--light-border-secondary-solid",
+    "#d444f1"
+   ],
+   [
+    "--light-border-secondary-subtle",
+    "#eeaafd"
+   ],
+   [
+    "--light-border-gradient-solid",
+    "linear-gradient(97deg, #7a5af8 0%, #d444f1 100%)"
+   ],
+   [
+    "--light-border-gradient-subtle",
+    "linear-gradient(97deg, #bdb4fe 0%, #eeaafd 100%)"
+   ],
+   [
+    "--light-colors-header-purple",
+    "#ddd6fe"
+   ]
+  ],
+  "text": [
+   [
+    "#fafafd@0.78",
+    4262
+   ],
+   [
+    "#fafafa",
+    1385
+   ],
+   [
+    "#f3f5fc@0.51",
+    1102
+   ],
+   [
+    "#e5e5e6",
+    388
+   ],
+   [
+    "#ffffff",
+    225
+   ],
+   [
+    "#ffffff@0.70",
+    139
+   ],
+   [
+    "#c6c6c8",
+    110
+   ],
+   [
+    "#ffffff@0.80",
+    14
+   ],
+   [
+    "#53b1fd",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    629
+   ],
+   [
+    "#101011",
+    322
+   ],
+   [
+    "#141415",
+    153
+   ],
+   [
+    "#1a1a1a",
+    86
+   ],
+   [
+    "#1c001e",
+    53
+   ],
+   [
+    "#100630@0.50",
+    24
+   ],
+   [
+    "#7a5af8",
+    6
+   ],
+   [
+    "#f1f1f9@0.14",
+    6
+   ],
+   [
+    "#ffffff@0.05",
+    3
+   ],
+   [
+    "#ffffff@0.10",
+    0
+   ],
+   [
+    "#12b76a",
+    0
+   ],
+   [
+    "#175cd3",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.10",
+    12
+   ],
+   [
+    "1px #ffffff@0.08",
+    6
+   ],
+   [
+    "1px #ffffff@0.30",
+    6
+   ],
+   [
+    "1px #ffffff@0.04",
+    4
+   ],
+   [
+    "1px #242424",
+    2
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "1px #9b8afb",
+    1
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", sans-serif",
+    6843
+   ],
+   [
+    "dmSans, \"dmSans Fallback\", sans-serif",
+    763
+   ],
+   [
+    "\"DM Sans\"",
+    46
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    3840
+   ],
+   [
+    "16px/400",
+    1418
+   ],
+   [
+    "15px/400",
+    629
+   ],
+   [
+    "18px/400",
+    601
+   ],
+   [
+    "16px/500",
+    515
+   ],
+   [
+    "14px/500",
+    285
+   ],
+   [
+    "28px/500",
+    189
+   ],
+   [
+    "24px/500",
+    64
+   ],
+   [
+    "18px/500",
+    62
+   ],
+   [
+    "32px/500",
+    35
+   ],
+   [
+    "12px/500",
+    11
+   ],
+   [
+    "12px/400",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    23
+   ],
+   [
+    "8px",
+    19
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "9999px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.08) 0px -1px 0px 0px inset",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(122, 90, 248, 0.18)",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "760px",
+    15
+   ],
+   [
+    "650px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 152,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #fafafa"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Meet FredYour AI Teammate For MeetingsEmailsMessagesTasksYour AI Teamm",
+    "size": "24px",
+    "weight": "500",
+    "lh": "24.96px",
+    "ls": "normal",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 76
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Remembers. Never Re-Explain.",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 734
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Finds Answers",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 1856
+   },
+   {
+    "tag": "h2",
+    "text": "Fred Handles What's Next",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 3168
+   },
+   {
+    "tag": "h3",
+    "text": "AskFredAsk Fred anything. He finds answers across all your tools and g",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3528
+   },
+   {
+    "tag": "h3",
+    "text": "AskFred",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 3600
+   },
+   {
+    "tag": "h3",
+    "text": "FredBotsPut Fred in charge of recurring tasks. He handles the busywork",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4083
+   },
+   {
+    "tag": "h3",
+    "text": "FredBots",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 4155
+   },
+   {
+    "tag": "h3",
+    "text": "Live AssistFred gives answers, suggestions, and coaching in real time,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4315
+   },
+   {
+    "tag": "h3",
+    "text": "Live Assist",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 4387
+   },
+   {
+    "tag": "h3",
+    "text": "Voice AgentsSet it up once, and Fred takes routine calls and interview",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4547
+   },
+   {
+    "tag": "h3",
+    "text": "Voice Agents",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 4619
+   },
+   {
+    "tag": "h2",
+    "text": "Talk To Fred Wherever You Work",
+    "size": "24px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "-0.24px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 4914
+   },
+   {
+    "tag": "h2",
+    "text": "One Fred. Many Roles.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-0.64px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#e5e5e6",
+    "transform": "none",
+    "y": 5553
+   },
+   {
+    "tag": "h2",
+    "text": "Works With the Tools You Already Use",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 6309
+   },
+   {
+    "tag": "h3",
+    "text": "Meetings",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6572
+   },
+   {
+    "tag": "h3",
+    "text": "Email",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6735
+   },
+   {
+    "tag": "h3",
+    "text": "Collaboration",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 6898
+   },
+   {
+    "tag": "h3",
+    "text": "CRM",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7061
+   },
+   {
+    "tag": "h3",
+    "text": "Project Management",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7224
+   },
+   {
+    "tag": "h3",
+    "text": "ATS",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7387
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-Grade Security",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 7674
+   },
+   {
+    "tag": "h3",
+    "text": "ISO 42001",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 7997
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Type II",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 8156
+   },
+   {
+    "tag": "h3",
+    "text": "GDPR & Data Privacy",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 8315
+   },
+   {
+    "tag": "h3",
+    "text": "HIPAA & FERPA",
+    "size": "16px",
+    "weight": "500",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 8545
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by Teams Everywhere",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "capitalize",
+    "y": 8808
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "28px",
+    "weight": "500",
+    "lh": "40.32px",
+    "ls": "0.32px",
+    "family": "dmSans, \"dmSans Fallback\"",
+    "color": "#fafafa",
+    "transform": "none",
+    "y": 9291
+   },
+   {
+    "tag": "h3",
+    "text": "What is Fireflies?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9432
+   },
+   {
+    "tag": "h3",
+    "text": "What is an AI assistant for work?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9494
+   },
+   {
+    "tag": "h3",
+    "text": "What products does Fireflies offer?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9556
+   },
+   {
+    "tag": "h3",
+    "text": "How is Fireflies different from Otter, Granola, and other AI notetaker",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9618
+   },
+   {
+    "tag": "h3",
+    "text": "What are AI Skills?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9702
+   },
+   {
+    "tag": "h3",
+    "text": "What are Voice Agents?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9764
+   },
+   {
+    "tag": "h3",
+    "text": "What tools does Fireflies work with?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9826
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies connect with Claude or other AI tools?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9888
+   },
+   {
+    "tag": "h3",
+    "text": "Is my data safe with Fireflies?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9972
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies use my data to train AI models?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10034
+   },
+   {
+    "tag": "h3",
+    "text": "Does Fireflies record without people knowing?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10096
+   },
+   {
+    "tag": "h3",
+    "text": "Can Fireflies take notes without a bot joining the meeting?",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.68px",
+    "ls": "-0.16px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10158
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Meet Fireflies Scheduler: free booking links, set up by Fred. Get your",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8
+   },
+   {
+    "tag": "p",
+    "text": "Fred keeps the context from every meeting,so you never have to repeat ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.22px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 833
+   },
+   {
+    "tag": "p",
+    "text": "Fred records, transcribes, & summarizes meetings with notes, decisions",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 1284
+   },
+   {
+    "tag": "p",
+    "text": "Fred catches you up on email, drafts replies, sorts your inbox, and tr",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1388
+   },
+   {
+    "tag": "p",
+    "text": "Tag Fred in Slack. He answers, catches people up, and suggests next st",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1492
+   },
+   {
+    "tag": "p",
+    "text": "Fred turns your voice into clean text anywhere you work, with free unl",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#f3f5fc@0.51",
+    "transform": "none",
+    "y": 1596
+   },
+   {
+    "tag": "p",
+    "text": "Fred organizes your company's scattered knowledge into one searchable ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.22px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 1914
+   },
+   {
+    "tag": "p",
+    "text": "Fred organizes notes, documents, projects, and conversations, ready wh",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20.16px",
+    "ls": "-0.12px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fafafd@0.78",
+    "transform": "none",
+    "y": 2456
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started",
+    "bg": "#7a5af8",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "4px",
+    "pad": "8px 10px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 96
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 328
+   },
+   {
+    "text": "Request Demo",
+    "bg": "#f1f1f9@0.14",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.08",
+    "radius": "8px",
+    "pad": "14px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    "y": 390
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 2038
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 3390
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 5124
+   },
+   {
+    "text": "Get Started For Free",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 5671
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.30",
+    "radius": "8px",
+    "pad": "14px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.65) 0px 2px 8px 0px inset, rgb(52, 0, 255) 0px 0px 8px 0px inset",
+    "y": 10902
+   },
+   {
+    "text": "Request Demo",
+    "bg": "#f1f1f9@0.14",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.08",
+    "radius": "8px",
+    "pad": "14px 16px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(255, 255, 255, 0.35) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.22) 0px 0px 8px 0px inset",
+    "y": 10964
+   }
+  ]
+ }
+}

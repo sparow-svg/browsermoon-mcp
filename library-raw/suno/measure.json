@@ -1,0 +1,2228 @@
+{
+ "url": "https://www.suno.com",
+ "slug": "suno",
+ "measuredAt": "2026-12-21T10:09:00.431Z",
+ "desktop": {
+  "title": "Suno | AI Music Generator",
+  "lang": "en",
+  "pageHeight": 7780,
+  "bodyBg": "#101012",
+  "tokenVars": [
+   [
+    "--focus-text-inset-inline",
+    ".25rem"
+   ],
+   [
+    "--focus-text-inset-block",
+    ".125rem"
+   ]
+  ],
+  "text": [
+   [
+    "#c2c2c1",
+    3076
+   ],
+   [
+    "#fcfbf9",
+    1790
+   ],
+   [
+    "#a3a3a3",
+    1593
+   ],
+   [
+    "#f7f4ef",
+    886
+   ],
+   [
+    "#fcfaf8@0.60",
+    266
+   ],
+   [
+    "#ffffff",
+    251
+   ],
+   [
+    "#fbfbf9@0.50",
+    129
+   ],
+   [
+    "#ffffff@0.70",
+    111
+   ],
+   [
+    "#101012",
+    75
+   ],
+   [
+    "#000000",
+    58
+   ],
+   [
+    "#fcfbf9@0.70",
+    28
+   ],
+   [
+    "#ffffff@0.80",
+    23
+   ],
+   [
+    "#02d95c",
+    14
+   ],
+   [
+    "#fcfafa@0.40",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#101012",
+    990
+   ],
+   [
+    "#252529",
+    204
+   ],
+   [
+    "#000000@0.60",
+    116
+   ],
+   [
+    "#ffffff@0.04",
+    66
+   ],
+   [
+    "#1c1c1f@0.40",
+    14
+   ],
+   [
+    "#0f0f11@0.60",
+    12
+   ],
+   [
+    "#1c1c1f",
+    12
+   ],
+   [
+    "#0a0a0a@0.10",
+    8
+   ],
+   [
+    "#000000@0.40",
+    5
+   ],
+   [
+    "#ffffff",
+    2
+   ],
+   [
+    "#f7f4ef",
+    2
+   ],
+   [
+    "#000000",
+    2
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#1c1c1f@0.60",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    69
+   ],
+   [
+    "1px #ffffff@0.10",
+    10
+   ],
+   [
+    "1px #ffffff@0.15",
+    6
+   ],
+   [
+    "1px #ffffff@0.20",
+    4
+   ],
+   [
+    "6px #1c1c1f",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Neue Montreal Book\", ui-sans-serif, system-ui",
+    7106
+   ],
+   [
+    "\"Neue Montreal\", ui-sans-serif, system-ui",
+    711
+   ],
+   [
+    "\"Neue Montreal\", system-ui, -apple-system",
+    390
+   ],
+   [
+    "\"Editorial New\", ui-serif, Georgia",
+    118
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/400",
+    2940
+   ],
+   [
+    "14px/400",
+    2365
+   ],
+   [
+    "18px/400",
+    1555
+   ],
+   [
+    "18px/500",
+    448
+   ],
+   [
+    "12px/400",
+    211
+   ],
+   [
+    "14px/500",
+    132
+   ],
+   [
+    "15px/500",
+    119
+   ],
+   [
+    "66px/300",
+    118
+   ],
+   [
+    "12px/500",
+    111
+   ],
+   [
+    "16px/300",
+    99
+   ],
+   [
+    "17px/500",
+    55
+   ],
+   [
+    "11px/600",
+    30
+   ],
+   [
+    "72px/500",
+    25
+   ],
+   [
+    "16px/400",
+    24
+   ],
+   [
+    "24px/600",
+    22
+   ],
+   [
+    "24px/500",
+    20
+   ],
+   [
+    "140px/500",
+    19
+   ],
+   [
+    "11px/500",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    124
+   ],
+   [
+    "20px",
+    47
+   ],
+   [
+    "9999.01px",
+    24
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px ",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0p",
+    1
+   ],
+   [
+    "rgba(255, 176, 3, 0.06) -5.1279px 0px 40px 0px, rgba(254, 60, 125, 0.06) 5.1279px 0px 40px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.861559 -0.042336",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1240px",
+    6
+   ],
+   [
+    "854px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/80px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px"
+  ],
+  "nav": {
+   "h": 36,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f7f4ef"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Make a house song about q",
+    "size": "72px",
+    "weight": "500",
+    "lh": "72px",
+    "ls": "-0.96px",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 313
+   },
+   {
+    "tag": "h2",
+    "text": "Mind blowing song quality",
+    "size": "66px",
+    "weight": "300",
+    "lh": "70.884px",
+    "ls": "-1.32px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1004
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to make music your way",
+    "size": "66px",
+    "weight": "300",
+    "lh": "70.884px",
+    "ls": "-1.32px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1715
+   },
+   {
+    "tag": "h3",
+    "text": "v6.1, our newest model",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "h3",
+    "text": "Suno Studio",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "h3",
+    "text": "Voices",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "h3",
+    "text": "Stem separation",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2206
+   },
+   {
+    "tag": "h3",
+    "text": "Remix",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2657
+   },
+   {
+    "tag": "h3",
+    "text": "Custom models",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2657
+   },
+   {
+    "tag": "h3",
+    "text": "Music library",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2657
+   },
+   {
+    "tag": "h3",
+    "text": "Free AI music generator",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2657
+   },
+   {
+    "tag": "h3",
+    "text": "Share it with the world",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h3",
+    "text": "Granular creation controls",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h3",
+    "text": "Commercial rights to your songs",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h3",
+    "text": "Create everyday. Keep it all.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h2",
+    "text": "Start making music for free",
+    "size": "66px",
+    "weight": "300",
+    "lh": "70.884px",
+    "ls": "-1.32px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3470
+   },
+   {
+    "tag": "h2",
+    "text": "Free",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 3700
+   },
+   {
+    "tag": "h2",
+    "text": "Pro",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 3700
+   },
+   {
+    "tag": "h2",
+    "text": "Premier",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 3700
+   },
+   {
+    "tag": "h2",
+    "text": "Platinum",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 3700
+   },
+   {
+    "tag": "h2",
+    "text": "The #1 AI music app",
+    "size": "140px",
+    "weight": "500",
+    "lh": "121.8px",
+    "ls": "-3.68px",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 4854
+   },
+   {
+    "tag": "h2",
+    "text": "Explore and get inspired",
+    "size": "66px",
+    "weight": "300",
+    "lh": "70.884px",
+    "ls": "-1.32px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 5721
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 7142
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 7142
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 7142
+   },
+   {
+    "tag": "h1",
+    "text": "Ready to make music?",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.6px",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 340
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start with a simple prompt or dive into our pro editing tools, your ne",
+    "size": "16px",
+    "weight": "300",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 426
+   },
+   {
+    "tag": "p",
+    "text": "Whether you have a melody in your head, lyrics you've written, or just",
+    "size": "20px",
+    "weight": "400",
+    "lh": "22.6px",
+    "ls": "-0.2px",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#c2c2c1",
+    "transform": "none",
+    "y": 1099
+   },
+   {
+    "tag": "p",
+    "text": "Our most capable model yet, with fuller vocals, tighter arrangements a",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2240
+   },
+   {
+    "tag": "p",
+    "text": "A browser-based DAW for arranging, editing and mixing every part of a ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2240
+   },
+   {
+    "tag": "p",
+    "text": "Record a few seconds of your own voice, then hear it sing anything you",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2240
+   },
+   {
+    "tag": "p",
+    "text": "Pull any song apart into clean, time-aligned stems and carry them into",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2240
+   },
+   {
+    "tag": "p",
+    "text": "Take a song somewhere new. Change its style, rewrite the lyrics or reb",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2691
+   },
+   {
+    "tag": "p",
+    "text": "Train a model on your own recordings so every song it makes starts fro",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2691
+   }
+  ],
+  "btns": [
+   {
+    "text": "Join Suno for free",
+    "bg": "#f7f4ef",
+    "color": "#101012",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Advanced",
+    "bg": "#ffffff@0.05",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 569
+   },
+   {
+    "text": "Create",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 567
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Remix",
+    "bg": "#000000@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 10px",
+    "h": 28,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1451
+   },
+   {
+    "text": "Join Suno for free",
+    "bg": "#ffffff@0.10",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3907
+   },
+   {
+    "text": "Get Pro",
+    "bg": "#f7f4ef",
+    "color": "#101012",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3907
+   },
+   {
+    "text": "Get Premier",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3907
+   },
+   {
+    "text": "Get Platinum",
+    "bg": "#000000",
+    "color": "#101012",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 3907
+   },
+   {
+    "text": "Download on iPhone",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "12px 32px",
+    "h": 48,
+    "size": "17px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5375
+   },
+   {
+    "text": "Download on Android",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "12px 32px",
+    "h": 48,
+    "size": "17px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5375
+   },
+   {
+    "text": "Join Suno for free",
+    "bg": "#f7f4ef",
+    "color": "#101012",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 32px",
+    "h": 48,
+    "size": "17px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6974
+   },
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#fcfbf9",
+    "border": "1px #ffffff@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7708
+   },
+   {
+    "text": "Continue with Google",
+    "bg": "#252529",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 424
+   },
+   {
+    "text": "Continue with Apple",
+    "bg": "#252529",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 480
+   },
+   {
+    "text": "Continue with Phone",
+    "bg": "#252529",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "12px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 536
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(16, 16, 18)",
+ "mobile": {
+  "title": "Suno | AI Music Generator",
+  "lang": "en",
+  "pageHeight": 9632,
+  "bodyBg": "#101012",
+  "tokenVars": [
+   [
+    "--focus-text-inset-inline",
+    ".25rem"
+   ],
+   [
+    "--focus-text-inset-block",
+    ".125rem"
+   ]
+  ],
+  "text": [
+   [
+    "#f7f4ee@0.72",
+    2943
+   ],
+   [
+    "#fcfbf9",
+    1784
+   ],
+   [
+    "#a3a3a3",
+    1468
+   ],
+   [
+    "#f7f4ef",
+    1255
+   ],
+   [
+    "#c2c2c1",
+    544
+   ],
+   [
+    "#f7f4ef@0.64",
+    425
+   ],
+   [
+    "#fcfaf8@0.60",
+    266
+   ],
+   [
+    "#fbfbf9@0.50",
+    129
+   ],
+   [
+    "#ffffff@0.70",
+    111
+   ],
+   [
+    "#101012",
+    65
+   ],
+   [
+    "#000000",
+    58
+   ],
+   [
+    "#ffffff",
+    39
+   ],
+   [
+    "#fcfbf9@0.70",
+    28
+   ],
+   [
+    "#02d95c",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#101012",
+    1014
+   ],
+   [
+    "#ffffff@0.06",
+    274
+   ],
+   [
+    "#252529",
+    190
+   ],
+   [
+    "#ffffff@0.04",
+    176
+   ],
+   [
+    "#000000@0.60",
+    88
+   ],
+   [
+    "#1c1c1f@0.40",
+    41
+   ],
+   [
+    "#ffffff@0.12",
+    28
+   ],
+   [
+    "#101012@0.56",
+    26
+   ],
+   [
+    "#1c1c1f",
+    24
+   ],
+   [
+    "#000000",
+    16
+   ],
+   [
+    "#0f0f11@0.60",
+    10
+   ],
+   [
+    "#ffffff",
+    8
+   ],
+   [
+    "#f7f4ef",
+    7
+   ],
+   [
+    "#ffffff@0.10",
+    6
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    248
+   ],
+   [
+    "1px #ffffff@0.24",
+    60
+   ],
+   [
+    "1px #ffffff@0.10",
+    7
+   ],
+   [
+    "1px #ffffff@0.15",
+    6
+   ],
+   [
+    "1px #ffffff@0.20",
+    2
+   ],
+   [
+    "6px #1c1c1f",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Neue Montreal\", ui-sans-serif, system-ui",
+    4617
+   ],
+   [
+    "\"Neue Montreal Book\", ui-sans-serif, system-ui",
+    4007
+   ],
+   [
+    "\"Neue Montreal\", system-ui, -apple-system",
+    412
+   ],
+   [
+    "\"Editorial New\", ui-serif, Georgia",
+    118
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    3773
+   ],
+   [
+    "14px/500",
+    3042
+   ],
+   [
+    "14px/600",
+    741
+   ],
+   [
+    "12px/500",
+    446
+   ],
+   [
+    "18px/500",
+    290
+   ],
+   [
+    "12px/400",
+    211
+   ],
+   [
+    "18px/400",
+    163
+   ],
+   [
+    "40px/300",
+    118
+   ],
+   [
+    "16px/400",
+    111
+   ],
+   [
+    "17px/500",
+    55
+   ],
+   [
+    "11px/600",
+    30
+   ],
+   [
+    "40px/500",
+    29
+   ],
+   [
+    "20px/600",
+    27
+   ],
+   [
+    "24px/600",
+    22
+   ],
+   [
+    "80px/500",
+    19
+   ],
+   [
+    "17px/600",
+    19
+   ],
+   [
+    "15px/500",
+    14
+   ],
+   [
+    "16px/600",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "9999.01px",
+    567
+   ],
+   [
+    "12px",
+    180
+   ],
+   [
+    "3.35544e+07px",
+    136
+   ],
+   [
+    "20px",
+    26
+   ],
+   [
+    "4px",
+    9
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "23px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.32) 0px ",
+    60
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 122, 26, 0.32)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.861559 -0.042336",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1240px",
+    5
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "8px/24px",
+   "80px/0px",
+   "96px/0px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px",
+   "0px/120px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #f7f4ef"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Make any song you can imagine",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 100
+   },
+   {
+    "tag": "h2",
+    "text": "Mind blowing song quality",
+    "size": "40px",
+    "weight": "300",
+    "lh": "42.96px",
+    "ls": "-0.8px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 669
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to make music your way",
+    "size": "40px",
+    "weight": "300",
+    "lh": "42.96px",
+    "ls": "-0.8px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1161
+   },
+   {
+    "tag": "h3",
+    "text": "v6.1, our newest model",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1456
+   },
+   {
+    "tag": "h3",
+    "text": "Suno Studio",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1456
+   },
+   {
+    "tag": "h3",
+    "text": "Voices",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1822
+   },
+   {
+    "tag": "h3",
+    "text": "Stem separation",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 1822
+   },
+   {
+    "tag": "h3",
+    "text": "Remix",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2141
+   },
+   {
+    "tag": "h3",
+    "text": "Custom models",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2141
+   },
+   {
+    "tag": "h3",
+    "text": "Music library",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2479
+   },
+   {
+    "tag": "h3",
+    "text": "Free AI music generator",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2479
+   },
+   {
+    "tag": "h3",
+    "text": "Share it with the world",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2882
+   },
+   {
+    "tag": "h3",
+    "text": "Granular creation controls",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 2882
+   },
+   {
+    "tag": "h3",
+    "text": "Commercial rights to your songs",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3266
+   },
+   {
+    "tag": "h3",
+    "text": "Create everyday. Keep it all.",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3266
+   },
+   {
+    "tag": "h2",
+    "text": "Start making music for free",
+    "size": "40px",
+    "weight": "300",
+    "lh": "42.96px",
+    "ls": "-0.8px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 3587
+   },
+   {
+    "tag": "h2",
+    "text": "Free",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 3812
+   },
+   {
+    "tag": "h2",
+    "text": "Pro",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 4323
+   },
+   {
+    "tag": "h2",
+    "text": "Premier",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 4937
+   },
+   {
+    "tag": "h2",
+    "text": "Platinum",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 5709
+   },
+   {
+    "tag": "h2",
+    "text": "The #1 AI music app",
+    "size": "80px",
+    "weight": "500",
+    "lh": "72px",
+    "ls": "-3.68px",
+    "family": "\"Neue Montreal\", ui-sans-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 6756
+   },
+   {
+    "tag": "h2",
+    "text": "Explore and get inspired",
+    "size": "40px",
+    "weight": "300",
+    "lh": "42.96px",
+    "ls": "-0.8px",
+    "family": "\"Editorial New\", ui-serif",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 7670
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 8720
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 8720
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#fcfbf9",
+    "transform": "none",
+    "y": 9253
+   },
+   {
+    "tag": "h2",
+    "text": "Get the full app experience",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Neue Montreal\", system-ui",
+    "color": "#f7f4ef",
+    "transform": "none",
+    "y": 343
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Our most capable model yet, with fuller vocals, tighter arrangements a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 1518
+   },
+   {
+    "tag": "p",
+    "text": "A browser-based DAW for arranging, editing and mixing every part of a ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 1490
+   },
+   {
+    "tag": "p",
+    "text": "Record a few seconds of your own voice, then hear it sing anything you",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 1856
+   },
+   {
+    "tag": "p",
+    "text": "Pull any song apart into clean, time-aligned stems and carry them into",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 1856
+   },
+   {
+    "tag": "p",
+    "text": "Take a song somewhere new. Change its style, rewrite the lyrics or reb",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2175
+   },
+   {
+    "tag": "p",
+    "text": "Train a model on your own recordings so every song it makes starts fro",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2175
+   },
+   {
+    "tag": "p",
+    "text": "Browse songs by genre, mood and occasion, whether you need a reference",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2513
+   },
+   {
+    "tag": "p",
+    "text": "Make music for free every day with the AI song generator millions alre",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Neue Montreal Book\", ui-sans-serif",
+    "color": "#a3a3a3",
+    "transform": "none",
+    "y": 2541
+   }
+  ],
+  "btns": [
+   {
+    "text": "Open App",
+    "bg": "#f7f4ef",
+    "color": "#101012",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Song for my parent",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Anniversary song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Party anthem",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Worship song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "K-pop banger",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song in memory of someone",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Epic movie score",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Holiday jingle",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Funny song about a friend",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song about my pet",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Lo-fi chill track",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song for my best friend",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Never give up anthem",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song for my kid",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song about my life",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Rap about my city",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Breakup ballad",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Love song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Country ballad",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Birthday song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song for my parent",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Anniversary song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Party anthem",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Worship song",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "K-pop banger",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song in memory of someone",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Epic movie score",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Holiday jingle",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Funny song about a friend",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Song about my pet",
+    "bg": "#ffffff@0.06",
+    "color": "#f7f4ef",
+    "border": null,
+    "radius": "9999.01px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 208
+   }
+  ]
+ }
+}

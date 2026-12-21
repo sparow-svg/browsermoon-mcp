@@ -1,0 +1,3166 @@
+{
+ "url": "https://trigger.dev",
+ "slug": "triggerdev",
+ "measuredAt": "2026-12-21T10:19:30.685Z",
+ "desktop": {
+  "title": "Trigger.dev | Open source platform for durable AI agents",
+  "lang": "en",
+  "pageHeight": 12460,
+  "bodyBg": "#121317",
+  "tokenVars": [
+   [
+    "--cc-modal-border-radius",
+    ".375rem"
+   ],
+   [
+    "--cc-btn-border-radius",
+    ".375rem"
+   ],
+   [
+    "--cc-link-color",
+    "#b5b8c0"
+   ],
+   [
+    "--cc-modal-margin",
+    "1rem"
+   ],
+   [
+    "--cc-bg",
+    "#1c1e21"
+   ],
+   [
+    "--cc-primary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-secondary-color",
+    "#878c99"
+   ],
+   [
+    "--cc-btn-primary-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-primary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-primary-border-color",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-primary-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-primary-hover-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-primary-hover-border-color",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-secondary-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-secondary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-secondary-border-color",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-secondary-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-secondary-hover-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-secondary-hover-border-color",
+    "#5f6570"
+   ],
+   [
+    "--cc-separator-border-color",
+    "#272a2e"
+   ],
+   [
+    "--cc-toggle-on-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-toggle-off-bg",
+    "#525f6b"
+   ],
+   [
+    "--cc-toggle-on-knob-bg",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-off-knob-bg",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-enabled-icon-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-disabled-icon-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-readonly-bg",
+    "#343e45"
+   ],
+   [
+    "--cc-toggle-readonly-knob-bg",
+    "#5f6b72"
+   ],
+   [
+    "--cc-toggle-readonly-knob-icon-color",
+    "#343e45"
+   ],
+   [
+    "--cc-section-category-border",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-bg",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-border",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-hover-bg",
+    "#242c31"
+   ],
+   [
+    "--cc-cookie-category-block-hover-border",
+    "#232a2f"
+   ],
+   [
+    "--cc-cookie-category-expanded-block-hover-bg",
+    "#343e45"
+   ],
+   [
+    "--cc-overlay-bg",
+    "#000000a6"
+   ],
+   [
+    "--cc-webkit-scrollbar-bg",
+    "#1e2428"
+   ],
+   [
+    "--cc-webkit-scrollbar-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-footer-bg",
+    "#0c0e0f"
+   ],
+   [
+    "--cc-footer-color",
+    "#878c99"
+   ],
+   [
+    "--cc-footer-border-color",
+    "#060809"
+   ],
+   [
+    "--cc-pm-toggle-border-radius",
+    "4em"
+   ],
+   [
+    "--gutter",
+    "1.5rem"
+   ],
+   [
+    "--grid-gutter",
+    "1.5rem"
+   ],
+   [
+    "--measure",
+    "1416px"
+   ],
+   [
+    "--measure-narrow",
+    "900px"
+   ],
+   [
+    "--r1",
+    ".5rem"
+   ],
+   [
+    "--r2",
+    "1rem"
+   ],
+   [
+    "--r3",
+    "1.5rem"
+   ],
+   [
+    "--r4",
+    "2rem"
+   ],
+   [
+    "--r6",
+    "3rem"
+   ],
+   [
+    "--r8",
+    "clamp(2.5rem, 5vw, 4rem)"
+   ],
+   [
+    "--r12",
+    "clamp(3rem, 7vw, 6rem)"
+   ],
+   [
+    "--r28",
+    "clamp(6rem, 16vw, 14rem)"
+   ],
+   [
+    "--section-bg-panel",
+    "#0d0e12"
+   ],
+   [
+    "--section-bg-band",
+    "#15171a"
+   ],
+   [
+    "--primary",
+    "#a8ff53"
+   ],
+   [
+    "--text-bright",
+    "#e8e9ec"
+   ],
+   [
+    "--text-dimmed",
+    "#878c99"
+   ],
+   [
+    "--bright",
+    "#d7d9dd"
+   ],
+   [
+    "--grid-dimmed",
+    "#1c1e21"
+   ],
+   [
+    "--text-light-dimmed",
+    "#a4a8b0"
+   ],
+   [
+    "--charcoal-100",
+    "#e8e9ec"
+   ],
+   [
+    "--charcoal-200",
+    "#d7d9dd"
+   ],
+   [
+    "--charcoal-300",
+    "#b5b8c0"
+   ],
+   [
+    "--charcoal-400",
+    "#878c99"
+   ],
+   [
+    "--charcoal-500",
+    "#5f6570"
+   ],
+   [
+    "--charcoal-600",
+    "#3b3e45"
+   ],
+   [
+    "--charcoal-700",
+    "#272a2e"
+   ],
+   [
+    "--charcoal-800",
+    "#1a1b1f"
+   ],
+   [
+    "--charcoal-850",
+    "#15171a"
+   ],
+   [
+    "--aqua-100",
+    "#ddeefc"
+   ],
+   [
+    "--aqua-500",
+    "#479dec"
+   ],
+   [
+    "--lavender-500",
+    "#7655fd"
+   ]
+  ],
+  "text": [
+   [
+    "#878c99",
+    7601
+   ],
+   [
+    "#d7d9dd",
+    1413
+   ],
+   [
+    "#b5b8c0",
+    1299
+   ],
+   [
+    "#5f6570",
+    391
+   ],
+   [
+    "#e8e9ec",
+    322
+   ],
+   [
+    "#9c9af2",
+    322
+   ],
+   [
+    "#afec73",
+    165
+   ],
+   [
+    "#d9f07c",
+    140
+   ],
+   [
+    "#e888f8",
+    81
+   ],
+   [
+    "#121317",
+    49
+   ],
+   [
+    "#3080e0",
+    20
+   ],
+   [
+    "#a8ff53",
+    20
+   ],
+   [
+    "#fa3abf",
+    20
+   ],
+   [
+    "#3b3e45",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#121317",
+    205
+   ],
+   [
+    "#15171a",
+    43
+   ],
+   [
+    "#1a1a1e@0.50",
+    38
+   ],
+   [
+    "#1a1b1f",
+    35
+   ],
+   [
+    "#1c1e21",
+    2
+   ],
+   [
+    "#a8ff53",
+    1
+   ],
+   [
+    "#000000@0.10",
+    1
+   ],
+   [
+    "#000000@0.20",
+    1
+   ],
+   [
+    "#212327",
+    0
+   ],
+   [
+    "#4819bc@0.60",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #1c1e21",
+    57
+   ],
+   [
+    "1px #3b3e45",
+    7
+   ],
+   [
+    "1px #272a2e",
+    5
+   ],
+   [
+    "1px #babac4@0.10",
+    1
+   ],
+   [
+    "1px #b5b8c0@0.10",
+    1
+   ],
+   [
+    "1px #481abd",
+    1
+   ],
+   [
+    "1px #d8d8eb@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, ui-sans-serif, system-ui",
+    5616
+   ],
+   [
+    "Satoshi-Variable, sans-serif",
+    5125
+   ],
+   [
+    "\"Geist Mono\", monospace",
+    1177
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/500",
+    3489
+   ],
+   [
+    "16px/400",
+    3078
+   ],
+   [
+    "14px/400",
+    3027
+   ],
+   [
+    "30px/600",
+    490
+   ],
+   [
+    "37.44px/500",
+    274
+   ],
+   [
+    "24px/600",
+    231
+   ],
+   [
+    "14px/500",
+    218
+   ],
+   [
+    "18px/600",
+    206
+   ],
+   [
+    "20px/600",
+    205
+   ],
+   [
+    "18px/400",
+    157
+   ],
+   [
+    "36px/600",
+    113
+   ],
+   [
+    "20px/400",
+    106
+   ],
+   [
+    "30px/500",
+    94
+   ],
+   [
+    "16px/500",
+    61
+   ],
+   [
+    "13px/400",
+    57
+   ],
+   [
+    "60px/600",
+    48
+   ],
+   [
+    "12px/400",
+    42
+   ],
+   [
+    "48px/600",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    101
+   ],
+   [
+    "3.35544e+07px",
+    20
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.91756 -0.13663 0.151106 / 0.3) 0px 0px 0px 3px, rg",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "605px",
+    77
+   ],
+   [
+    "1224px",
+    34
+   ],
+   [
+    "1440px",
+    20
+   ],
+   [
+    "780px",
+    18
+   ],
+   [
+    "630px",
+    12
+   ],
+   [
+    "768px",
+    3
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "sticky",
+   "bg": "#121317",
+   "blur": "none",
+   "border": "1px #1c1e21"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build and deploy durable AI agents and workflows",
+    "size": "60px",
+    "weight": "600",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#e8e9ec",
+    "transform": "none",
+    "y": 450
+   },
+   {
+    "tag": "h2",
+    "text": "How it works",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h2",
+    "text": "Build invincible AI apps",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3123
+   },
+   {
+    "tag": "h3",
+    "text": "Autonomous agent",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h3",
+    "text": "Prompt chaining",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h3",
+    "text": "Routing",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h3",
+    "text": "Parallelization",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h3",
+    "text": "Orchestrator",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h3",
+    "text": "Evaluator-optimizer",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3461
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy and scale to any size",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3719
+   },
+   {
+    "tag": "h3",
+    "text": "Write simple, reliable code and never hit a timeout.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3919
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for what you use",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#3080e0",
+    "transform": "none",
+    "y": 4195
+   },
+   {
+    "tag": "h3",
+    "text": "No servers to manage",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#a8ff53",
+    "transform": "none",
+    "y": 4523
+   },
+   {
+    "tag": "h2",
+    "text": "Find and fix bugs fast",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4835
+   },
+   {
+    "tag": "h3",
+    "text": "Alerts for errors",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4916
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced filtering",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4916
+   },
+   {
+    "tag": "h3",
+    "text": "Versioning",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4916
+   },
+   {
+    "tag": "h2",
+    "text": "Bring your tasks to the foreground",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5369
+   },
+   {
+    "tag": "h3",
+    "text": "Display the status of your tasks anywhere in your app",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5560
+   },
+   {
+    "tag": "h3",
+    "text": "Stream LLM responses from your runs to your users",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6018
+   },
+   {
+    "tag": "h2",
+    "text": "True runtime freedom for developers",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6414
+   },
+   {
+    "tag": "h3",
+    "text": "Python",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6535
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6535
+   },
+   {
+    "tag": "h3",
+    "text": "Puppeteer",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6535
+   },
+   {
+    "tag": "h3",
+    "text": "esbuild",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6698
+   },
+   {
+    "tag": "h3",
+    "text": "FFmpeg",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6698
+   },
+   {
+    "tag": "h3",
+    "text": "apt-get",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6698
+   },
+   {
+    "tag": "h3",
+    "text": "additionalPackages",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6861
+   },
+   {
+    "tag": "h3",
+    "text": "audioWaveform",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6861
+   },
+   {
+    "tag": "h3",
+    "text": "Custom build extensions",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6861
+   },
+   {
+    "tag": "h2",
+    "text": "All the tools you need to ship",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7113
+   },
+   {
+    "tag": "h3",
+    "text": "Development",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7194
+   },
+   {
+    "tag": "h3",
+    "text": "Production",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7194
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7194
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable by default",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8276
+   },
+   {
+    "tag": "h4",
+    "text": "Task retrying",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8354
+   },
+   {
+    "tag": "h4",
+    "text": "catchError()",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8456
+   },
+   {
+    "tag": "h4",
+    "text": "retry.onThrow()",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8558
+   },
+   {
+    "tag": "h4",
+    "text": "retry.fetch()",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8660
+   },
+   {
+    "tag": "h4",
+    "text": "trigger.config",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8762
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Trigger.dev is the open source platform for building AI agents in Type",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#b5b8c0",
+    "transform": "none",
+    "y": 602
+   },
+   {
+    "tag": "p",
+    "text": "Build durable AI agents that survive refreshes, redeploys, and crashes",
+    "size": "30px",
+    "weight": "600",
+    "lh": "41.25px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 912
+   },
+   {
+    "tag": "p",
+    "text": "“We run millions of workflows a month on Trigger.dev: orchestration, c",
+    "size": "37.44px",
+    "weight": "500",
+    "lh": "46.8px",
+    "ls": "-0.936px",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#e8e9ec",
+    "transform": "none",
+    "y": 1814
+   },
+   {
+    "tag": "p",
+    "text": "Offload any long-running async AI tasks to our infrastructure. Create ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3159
+   },
+   {
+    "tag": "p",
+    "text": "AI agents that can use judgement to perform complex open-ended tasks.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3505
+   },
+   {
+    "tag": "p",
+    "text": "Chain AI prompts together to create multi-stage processing flows.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3505
+   },
+   {
+    "tag": "p",
+    "text": "Smart distribution of tasks to specialized AI models based on content ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3505
+   },
+   {
+    "tag": "p",
+    "text": "Concurrent execution of multiple AI tasks for simultaneous processing ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3505
+   }
+  ],
+  "btns": [
+   {
+    "text": "AI agents",
+    "bg": "#212327",
+    "color": "#d7d9dd",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 851
+   },
+   {
+    "text": "Webhooks",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Media processing",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Media generation",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Human in the loop",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Streaming",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Run Python",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Marketing",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Browser automation",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Scheduled tasks",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Concurrency",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Retries",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Semantic search",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "Email sequences",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 851
+   },
+   {
+    "text": "AI Prompts",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7243
+   },
+   {
+    "text": "Write tasks in regular code",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7295
+   },
+   {
+    "text": "Durable cron schedules",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7347
+   },
+   {
+    "text": "Realtime updates & streaming",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7399
+   },
+   {
+    "text": "React hooks",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7451
+   },
+   {
+    "text": "MCP Server",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7503
+   },
+   {
+    "text": "Python support",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7555
+   },
+   {
+    "text": "Max duration",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7607
+   },
+   {
+    "text": "Batch triggering",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7659
+   },
+   {
+    "text": "Typed, validated payloads",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7711
+   },
+   {
+    "text": "Waits",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7763
+   },
+   {
+    "text": "Durable webhooks",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7815
+   },
+   {
+    "text": "Wait for HTTP callback",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7867
+   },
+   {
+    "text": "Preview branches",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7919
+   },
+   {
+    "text": "Input Streams",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7971
+   },
+   {
+    "text": "Dev branches",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8023
+   },
+   {
+    "text": "Durable chat agents",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7243
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(18, 19, 23)",
+ "mobile": {
+  "title": "Trigger.dev | Open source platform for durable AI agents",
+  "lang": "en",
+  "pageHeight": 16707,
+  "bodyBg": "#121317",
+  "tokenVars": [
+   [
+    "--cc-modal-border-radius",
+    ".375rem"
+   ],
+   [
+    "--cc-btn-border-radius",
+    ".375rem"
+   ],
+   [
+    "--cc-link-color",
+    "#b5b8c0"
+   ],
+   [
+    "--cc-modal-margin",
+    "1rem"
+   ],
+   [
+    "--cc-bg",
+    "#1c1e21"
+   ],
+   [
+    "--cc-primary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-secondary-color",
+    "#878c99"
+   ],
+   [
+    "--cc-btn-primary-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-primary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-primary-border-color",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-primary-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-primary-hover-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-primary-hover-border-color",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-secondary-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-secondary-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-secondary-border-color",
+    "#3b3e45"
+   ],
+   [
+    "--cc-btn-secondary-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-btn-secondary-hover-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-btn-secondary-hover-border-color",
+    "#5f6570"
+   ],
+   [
+    "--cc-separator-border-color",
+    "#272a2e"
+   ],
+   [
+    "--cc-toggle-on-bg",
+    "#3b3e45"
+   ],
+   [
+    "--cc-toggle-off-bg",
+    "#525f6b"
+   ],
+   [
+    "--cc-toggle-on-knob-bg",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-off-knob-bg",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-enabled-icon-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-disabled-icon-color",
+    "#e8e9ec"
+   ],
+   [
+    "--cc-toggle-readonly-bg",
+    "#343e45"
+   ],
+   [
+    "--cc-toggle-readonly-knob-bg",
+    "#5f6b72"
+   ],
+   [
+    "--cc-toggle-readonly-knob-icon-color",
+    "#343e45"
+   ],
+   [
+    "--cc-section-category-border",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-bg",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-border",
+    "#1e2428"
+   ],
+   [
+    "--cc-cookie-category-block-hover-bg",
+    "#242c31"
+   ],
+   [
+    "--cc-cookie-category-block-hover-border",
+    "#232a2f"
+   ],
+   [
+    "--cc-cookie-category-expanded-block-hover-bg",
+    "#343e45"
+   ],
+   [
+    "--cc-overlay-bg",
+    "#000000a6"
+   ],
+   [
+    "--cc-webkit-scrollbar-bg",
+    "#1e2428"
+   ],
+   [
+    "--cc-webkit-scrollbar-hover-bg",
+    "#5f6570"
+   ],
+   [
+    "--cc-footer-bg",
+    "#0c0e0f"
+   ],
+   [
+    "--cc-footer-color",
+    "#878c99"
+   ],
+   [
+    "--cc-footer-border-color",
+    "#060809"
+   ],
+   [
+    "--cc-pm-toggle-border-radius",
+    "4em"
+   ],
+   [
+    "--gutter",
+    "1.5rem"
+   ],
+   [
+    "--grid-gutter",
+    "1.5rem"
+   ],
+   [
+    "--measure",
+    "1416px"
+   ],
+   [
+    "--measure-narrow",
+    "900px"
+   ],
+   [
+    "--r1",
+    ".5rem"
+   ],
+   [
+    "--r2",
+    "1rem"
+   ],
+   [
+    "--r3",
+    "1.5rem"
+   ],
+   [
+    "--r4",
+    "2rem"
+   ],
+   [
+    "--r6",
+    "3rem"
+   ],
+   [
+    "--r8",
+    "clamp(2.5rem, 5vw, 4rem)"
+   ],
+   [
+    "--r12",
+    "clamp(3rem, 7vw, 6rem)"
+   ],
+   [
+    "--r28",
+    "clamp(6rem, 16vw, 14rem)"
+   ],
+   [
+    "--section-bg-panel",
+    "#0d0e12"
+   ],
+   [
+    "--section-bg-band",
+    "#15171a"
+   ],
+   [
+    "--primary",
+    "#a8ff53"
+   ],
+   [
+    "--text-bright",
+    "#e8e9ec"
+   ],
+   [
+    "--text-dimmed",
+    "#878c99"
+   ],
+   [
+    "--bright",
+    "#d7d9dd"
+   ],
+   [
+    "--grid-dimmed",
+    "#1c1e21"
+   ],
+   [
+    "--text-light-dimmed",
+    "#a4a8b0"
+   ],
+   [
+    "--charcoal-100",
+    "#e8e9ec"
+   ],
+   [
+    "--charcoal-200",
+    "#d7d9dd"
+   ],
+   [
+    "--charcoal-300",
+    "#b5b8c0"
+   ],
+   [
+    "--charcoal-400",
+    "#878c99"
+   ],
+   [
+    "--charcoal-500",
+    "#5f6570"
+   ],
+   [
+    "--charcoal-600",
+    "#3b3e45"
+   ],
+   [
+    "--charcoal-700",
+    "#272a2e"
+   ],
+   [
+    "--charcoal-800",
+    "#1a1b1f"
+   ],
+   [
+    "--charcoal-850",
+    "#15171a"
+   ],
+   [
+    "--aqua-100",
+    "#ddeefc"
+   ],
+   [
+    "--aqua-500",
+    "#479dec"
+   ],
+   [
+    "--lavender-500",
+    "#7655fd"
+   ]
+  ],
+  "text": [
+   [
+    "#878c99",
+    7428
+   ],
+   [
+    "#d7d9dd",
+    1344
+   ],
+   [
+    "#b5b8c0",
+    1287
+   ],
+   [
+    "#5f6570",
+    391
+   ],
+   [
+    "#e8e9ec",
+    322
+   ],
+   [
+    "#9c9af2",
+    322
+   ],
+   [
+    "#afec73",
+    165
+   ],
+   [
+    "#d9f07c",
+    140
+   ],
+   [
+    "#e888f8",
+    81
+   ],
+   [
+    "#121317",
+    38
+   ],
+   [
+    "#3080e0",
+    20
+   ],
+   [
+    "#a8ff53",
+    20
+   ],
+   [
+    "#fa3abf",
+    20
+   ],
+   [
+    "#3b3e45",
+    20
+   ]
+  ],
+  "bg": [
+   [
+    "#121317",
+    231
+   ],
+   [
+    "#1a1a1e@0.50",
+    81
+   ],
+   [
+    "#15171a",
+    66
+   ],
+   [
+    "#1a1b1f",
+    30
+   ],
+   [
+    "#1c1e21",
+    3
+   ],
+   [
+    "#a8ff53",
+    3
+   ],
+   [
+    "#000000@0.10",
+    1
+   ],
+   [
+    "#000000@0.20",
+    1
+   ],
+   [
+    "#212327",
+    1
+   ],
+   [
+    "#4819bc@0.60",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #1c1e21",
+    60
+   ],
+   [
+    "1px #3b3e45",
+    6
+   ],
+   [
+    "1px #272a2e",
+    5
+   ],
+   [
+    "1px #babac4@0.10",
+    1
+   ],
+   [
+    "1px #b5b8c0@0.10",
+    1
+   ],
+   [
+    "1px #481abd",
+    1
+   ],
+   [
+    "1px #d8d8eb@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, ui-sans-serif, system-ui",
+    5492
+   ],
+   [
+    "Satoshi-Variable, sans-serif",
+    5017
+   ],
+   [
+    "\"Geist Mono\", monospace",
+    1144
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    5819
+   ],
+   [
+    "16px/500",
+    3337
+   ],
+   [
+    "24px/600",
+    603
+   ],
+   [
+    "16px/400",
+    352
+   ],
+   [
+    "22px/500",
+    274
+   ],
+   [
+    "20px/600",
+    231
+   ],
+   [
+    "14px/500",
+    217
+   ],
+   [
+    "16px/600",
+    206
+   ],
+   [
+    "18px/600",
+    205
+   ],
+   [
+    "24px/500",
+    94
+   ],
+   [
+    "12px/400",
+    76
+   ],
+   [
+    "18px/500",
+    72
+   ],
+   [
+    "18px/400",
+    72
+   ],
+   [
+    "30px/600",
+    48
+   ],
+   [
+    "13px/400",
+    25
+   ],
+   [
+    "32px/600",
+    19
+   ],
+   [
+    "10px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    91
+   ],
+   [
+    "3.35544e+07px",
+    20
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1224px",
+    34
+   ],
+   [
+    "1440px",
+    20
+   ],
+   [
+    "660px",
+    16
+   ],
+   [
+    "768px",
+    3
+   ],
+   [
+    "672px",
+    2
+   ],
+   [
+    "1222px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "sticky",
+   "bg": "#121317",
+   "blur": "none",
+   "border": "1px #1c1e21"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build and deploy durable AI agents and workflows",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#e8e9ec",
+    "transform": "none",
+    "y": 355
+   },
+   {
+    "tag": "h2",
+    "text": "How it works",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 2636
+   },
+   {
+    "tag": "h2",
+    "text": "Build invincible AI apps",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3039
+   },
+   {
+    "tag": "h3",
+    "text": "Autonomous agent",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h3",
+    "text": "Prompt chaining",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h3",
+    "text": "Routing",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h3",
+    "text": "Parallelization",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h3",
+    "text": "Orchestrator",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h3",
+    "text": "Evaluator-optimizer",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3364
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy and scale to any size",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3626
+   },
+   {
+    "tag": "h3",
+    "text": "Write simple, reliable code and never hit a timeout.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 3736
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for what you use",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#3080e0",
+    "transform": "none",
+    "y": 4039
+   },
+   {
+    "tag": "h3",
+    "text": "No servers to manage",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#a8ff53",
+    "transform": "none",
+    "y": 4388
+   },
+   {
+    "tag": "h2",
+    "text": "Find and fix bugs fast",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4803
+   },
+   {
+    "tag": "h3",
+    "text": "Alerts for errors",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 4880
+   },
+   {
+    "tag": "h3",
+    "text": "Advanced filtering",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5175
+   },
+   {
+    "tag": "h3",
+    "text": "Versioning",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5470
+   },
+   {
+    "tag": "h2",
+    "text": "Bring your tasks to the foreground",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5825
+   },
+   {
+    "tag": "h3",
+    "text": "Display the status of your tasks anywhere in your app",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 5994
+   },
+   {
+    "tag": "h3",
+    "text": "Stream LLM responses from your runs to your users",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 6527
+   },
+   {
+    "tag": "h2",
+    "text": "True runtime freedom for developers",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7080
+   },
+   {
+    "tag": "h3",
+    "text": "Python",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7245
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7394
+   },
+   {
+    "tag": "h3",
+    "text": "Puppeteer",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7543
+   },
+   {
+    "tag": "h3",
+    "text": "esbuild",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7692
+   },
+   {
+    "tag": "h3",
+    "text": "FFmpeg",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7821
+   },
+   {
+    "tag": "h3",
+    "text": "apt-get",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 7970
+   },
+   {
+    "tag": "h3",
+    "text": "additionalPackages",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8119
+   },
+   {
+    "tag": "h3",
+    "text": "audioWaveform",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8268
+   },
+   {
+    "tag": "h3",
+    "text": "Custom build extensions",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8417
+   },
+   {
+    "tag": "h2",
+    "text": "All the tools you need to ship",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8655
+   },
+   {
+    "tag": "h3",
+    "text": "Development",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 8785
+   },
+   {
+    "tag": "h3",
+    "text": "Production",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 9629
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 10425
+   },
+   {
+    "tag": "h2",
+    "text": "Reliable by default",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11245
+   },
+   {
+    "tag": "h4",
+    "text": "Task retrying",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11362
+   },
+   {
+    "tag": "h4",
+    "text": "catchError()",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11362
+   },
+   {
+    "tag": "h4",
+    "text": "retry.onThrow()",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11362
+   },
+   {
+    "tag": "h4",
+    "text": "retry.fetch()",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11362
+   },
+   {
+    "tag": "h4",
+    "text": "trigger.config",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#d7d9dd",
+    "transform": "none",
+    "y": 11362
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Trigger.dev is the open source platform for building AI agents in Type",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#b5b8c0",
+    "transform": "none",
+    "y": 443
+   },
+   {
+    "tag": "p",
+    "text": "Build durable AI agents that survive refreshes, redeploys, and crashes",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 777
+   },
+   {
+    "tag": "p",
+    "text": "“We run millions of workflows a month on Trigger.dev: orchestration, c",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "-0.55px",
+    "family": "Satoshi-Variable, sans-serif",
+    "color": "#e8e9ec",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "p",
+    "text": "Offload any long-running async AI tasks to our infrastructure. Create ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3071
+   },
+   {
+    "tag": "p",
+    "text": "AI agents that can use judgement to perform complex open-ended tasks.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3404
+   },
+   {
+    "tag": "p",
+    "text": "Chain AI prompts together to create multi-stage processing flows.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3404
+   },
+   {
+    "tag": "p",
+    "text": "Smart distribution of tasks to specialized AI models based on content ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3404
+   },
+   {
+    "tag": "p",
+    "text": "Concurrent execution of multiple AI tasks for simultaneous processing ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Geist, ui-sans-serif",
+    "color": "#878c99",
+    "transform": "none",
+    "y": 3404
+   }
+  ],
+  "btns": [
+   {
+    "text": "AI agents",
+    "bg": "#212327",
+    "color": "#d7d9dd",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 716
+   },
+   {
+    "text": "Webhooks",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Media processing",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Media generation",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Human in the loop",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Streaming",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Run Python",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Marketing",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Browser automation",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Scheduled tasks",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Concurrency",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Retries",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Semantic search",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Email sequences",
+    "bg": "#121317",
+    "color": "#b5b8c0",
+    "border": "1px #1c1e21",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "AI Prompts",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8828
+   },
+   {
+    "text": "Write tasks in regular code",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8876
+   },
+   {
+    "text": "Durable cron schedules",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8924
+   },
+   {
+    "text": "Realtime updates & streaming",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8972
+   },
+   {
+    "text": "React hooks",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9020
+   },
+   {
+    "text": "MCP Server",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9068
+   },
+   {
+    "text": "Python support",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9116
+   },
+   {
+    "text": "Max duration",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9164
+   },
+   {
+    "text": "Batch triggering",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9212
+   },
+   {
+    "text": "Typed, validated payloads",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9260
+   },
+   {
+    "text": "Waits",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9308
+   },
+   {
+    "text": "Durable webhooks",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9356
+   },
+   {
+    "text": "Wait for HTTP callback",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9404
+   },
+   {
+    "text": "Preview branches",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9452
+   },
+   {
+    "text": "Input Streams",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9500
+   },
+   {
+    "text": "Dev branches",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9548
+   },
+   {
+    "text": "Durable chat agents",
+    "bg": "#1a1a1e@0.50",
+    "color": "#d7d9dd",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9672
+   }
+  ]
+ }
+}

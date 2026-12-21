@@ -1,0 +1,1431 @@
+{
+ "url": "https://www.sierra.ai",
+ "slug": "sierra",
+ "measuredAt": "2026-12-21T10:12:39.250Z",
+ "desktop": {
+  "title": "Better customer experiences | Sierra",
+  "lang": "en-US",
+  "pageHeight": 8620,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#716f6c",
+    2361
+   ],
+   [
+    "#ffffff",
+    598
+   ],
+   [
+    "#302e2d",
+    508
+   ],
+   [
+    "#222222",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1700
+   ],
+   [
+    "#f6f5f3",
+    164
+   ],
+   [
+    "#345eb2",
+    5
+   ],
+   [
+    "#006838",
+    1
+   ],
+   [
+    "#625858@0.10",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#fafbff",
+    1
+   ],
+   [
+    "#ffffff@0.20",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.20",
+    4
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "gtAmerica, \"gtAmerica Fallback\"",
+    3477
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1646
+   ],
+   [
+    "14px/400",
+    1145
+   ],
+   [
+    "38px/400",
+    163
+   ],
+   [
+    "12px/400",
+    146
+   ],
+   [
+    "18px/400",
+    130
+   ],
+   [
+    "24px/400",
+    105
+   ],
+   [
+    "44px/400",
+    99
+   ],
+   [
+    "65px/400",
+    32
+   ],
+   [
+    "16px/500",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    39
+   ],
+   [
+    "3.35544e+07px",
+    18
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 79, 138, 0.01) ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1160px",
+    14
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ]
+  ],
+  "sections": [
+   "32px/0px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 120,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e4e0dc"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Better outcomes.Built on Sierra.",
+    "size": "65px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-1.3px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 512
+   },
+   {
+    "tag": "h2",
+    "text": "Leading brands succeed with Sierra",
+    "size": "38px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.38px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 900
+   },
+   {
+    "tag": "h2",
+    "text": "Standout customer experiences. Stronger growth.",
+    "size": "38px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.38px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 1782
+   },
+   {
+    "tag": "h3",
+    "text": "Increase the lifetime value of your customers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2002
+   },
+   {
+    "tag": "h3",
+    "text": "Empower every team",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2518
+   },
+   {
+    "tag": "h3",
+    "text": "Unify your channels",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2518
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for a job well done",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2518
+   },
+   {
+    "tag": "h2",
+    "text": "The results speak for themselves",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.44px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 3096
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Sierra",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.44px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 3110
+   },
+   {
+    "tag": "h3",
+    "text": "The agent-building agent",
+    "size": "38px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.38px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 4826
+   },
+   {
+    "tag": "h3",
+    "text": "Build",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5552
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5552
+   },
+   {
+    "tag": "h3",
+    "text": "Use AI to improve your AI",
+    "size": "38px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.38px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5840
+   },
+   {
+    "tag": "h3",
+    "text": "Explorer",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6284
+   },
+   {
+    "tag": "h3",
+    "text": "Monitors",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6284
+   },
+   {
+    "tag": "h3",
+    "text": "Experiments",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6284
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6284
+   },
+   {
+    "tag": "h3",
+    "text": "Turn conversations into outcomes",
+    "size": "38px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.38px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6548
+   },
+   {
+    "tag": "h3",
+    "text": "Long-horizon planning",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6992
+   },
+   {
+    "tag": "h3",
+    "text": "Customer context",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6992
+   },
+   {
+    "tag": "h3",
+    "text": "Outcome optimization",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6992
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive engagement",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6992
+   },
+   {
+    "tag": "h2",
+    "text": "Trust and reliability",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.44px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7256
+   },
+   {
+    "tag": "h2",
+    "text": "Discover what Sierra can do for you",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.44px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7664
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7964
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7964
+   },
+   {
+    "tag": "h3",
+    "text": "Customers",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7964
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7964
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Hi Kay, it's Dr. Patel's office. Emma's due for her 6 month well-child",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 652
+   },
+   {
+    "tag": "p",
+    "text": "Sierra helps the great companies of the world show up at their best.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 1898
+   },
+   {
+    "tag": "p",
+    "text": "Build powerful AI agents quickly—with or without engineering support.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2856
+   },
+   {
+    "tag": "p",
+    "text": "Deploy a single agent across chat, SMS, WhatsApp, email, voice, and Ch",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2856
+   },
+   {
+    "tag": "p",
+    "text": "Ensure you only pay for the value Sierra delivers with outcome-based p",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2856
+   },
+   {
+    "tag": "p",
+    "text": "Upload SOPs, transcripts, whiteboard photos, and audio recordings—or e",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 5584
+   },
+   {
+    "tag": "p",
+    "text": "Automate agent updates based on flagged issues and proactive insights,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 5584
+   },
+   {
+    "tag": "p",
+    "text": "Analyze agent performance with ChatGPT-style Deep Research for convers",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 6316
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 60
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafbff",
+    "color": "#222222",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 684
+   },
+   {
+    "text": "Customer stories",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 970
+   },
+   {
+    "text": "Ghostwriter",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4896
+   },
+   {
+    "text": "Insights",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5910
+   },
+   {
+    "text": "Horizon",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6618
+   },
+   {
+    "text": "Learn more",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7784
+   },
+   {
+    "text": "United States(English)",
+    "bg": "#ffffff",
+    "color": "#716f6c",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8484
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Better customer experiences | Sierra",
+  "lang": "en-US",
+  "pageHeight": 8813,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#716f6c",
+    2321
+   ],
+   [
+    "#302e2d",
+    508
+   ],
+   [
+    "#ffffff",
+    325
+   ],
+   [
+    "#222222",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1734
+   ],
+   [
+    "#f6f5f3",
+    213
+   ],
+   [
+    "#345eb2",
+    6
+   ],
+   [
+    "#006838",
+    4
+   ],
+   [
+    "#625858@0.10",
+    4
+   ],
+   [
+    "#fafbff",
+    4
+   ],
+   [
+    "#ffffff@0.10",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.20",
+    4
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "gtAmerica, \"gtAmerica Fallback\"",
+    3164
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1373
+   ],
+   [
+    "12px/400",
+    1105
+   ],
+   [
+    "24px/400",
+    163
+   ],
+   [
+    "10px/400",
+    146
+   ],
+   [
+    "16px/400",
+    130
+   ],
+   [
+    "20px/400",
+    105
+   ],
+   [
+    "26px/400",
+    99
+   ],
+   [
+    "32px/400",
+    32
+   ],
+   [
+    "14px/500",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    39
+   ],
+   [
+    "3.35544e+07px",
+    21
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "11.3939px",
+    2
+   ],
+   [
+    "15.1919px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 79, 138, 0.01) ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1160px",
+    17
+   ],
+   [
+    "1024px",
+    1
+   ]
+  ],
+  "sections": [
+   "8px/0px",
+   "48px/48px",
+   "48px/48px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "48px/48px",
+   "0px/0px",
+   "48px/48px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 112,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e4e0dc"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Better outcomes.Built on Sierra.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.64px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 239
+   },
+   {
+    "tag": "h2",
+    "text": "Leading brands succeed with Sierra",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 912
+   },
+   {
+    "tag": "h2",
+    "text": "Standout customer experiences. Stronger growth.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 1764
+   },
+   {
+    "tag": "h3",
+    "text": "Increase the lifetime value of your customers",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1956
+   },
+   {
+    "tag": "h3",
+    "text": "Empower every team",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2399
+   },
+   {
+    "tag": "h3",
+    "text": "Unify your channels",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2843
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for a job well done",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3286
+   },
+   {
+    "tag": "h2",
+    "text": "The results speak for themselves",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.26px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 3786
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Sierra",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.26px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 4224
+   },
+   {
+    "tag": "h3",
+    "text": "The agent-building agent",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5196
+   },
+   {
+    "tag": "h3",
+    "text": "Build",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5627
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5647
+   },
+   {
+    "tag": "h3",
+    "text": "Use AI to improve your AI",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 5893
+   },
+   {
+    "tag": "h3",
+    "text": "Explorer",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6323
+   },
+   {
+    "tag": "h3",
+    "text": "Monitors",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6323
+   },
+   {
+    "tag": "h3",
+    "text": "Experiments",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6323
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6323
+   },
+   {
+    "tag": "h3",
+    "text": "Turn conversations into outcomes",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.24px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6529
+   },
+   {
+    "tag": "h3",
+    "text": "Long-horizon planning",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7007
+   },
+   {
+    "tag": "h3",
+    "text": "Customer context",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7007
+   },
+   {
+    "tag": "h3",
+    "text": "Outcome optimization",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6987
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive engagement",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 6987
+   },
+   {
+    "tag": "h2",
+    "text": "Trust and reliability",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.26px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7213
+   },
+   {
+    "tag": "h2",
+    "text": "Discover what Sierra can do for you",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.26px",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7453
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7797
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 7797
+   },
+   {
+    "tag": "h3",
+    "text": "Customers",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 8257
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#302e2d",
+    "transform": "none",
+    "y": 8257
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Hi Kay, it's Dr. Patel's office. Emma's due for her 6 month well-child",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 775
+   },
+   {
+    "tag": "p",
+    "text": "Sierra helps the great companies of the world show up at their best.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 1860
+   },
+   {
+    "tag": "p",
+    "text": "Upload SOPs, transcripts, whiteboard photos, and audio recordings—or e",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 5657
+   },
+   {
+    "tag": "p",
+    "text": "Automate agent updates based on flagged issues and proactive insights,",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 5677
+   },
+   {
+    "tag": "p",
+    "text": "Analyze agent performance with ChatGPT-style Deep Research for convers",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 6353
+   },
+   {
+    "tag": "p",
+    "text": "Run multivariate tests to optimize conversation design and agent perfo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 6353
+   },
+   {
+    "tag": "p",
+    "text": "Understand every agent action — from tool calls, knowledge lookups, la",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 6353
+   },
+   {
+    "tag": "p",
+    "text": "Break complex outcomes into specific steps that improve over days or m",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "gtAmerica, \"gtAmerica Fallback\"",
+    "color": "#716f6c",
+    "transform": "none",
+    "y": 7037
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 62
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafbff",
+    "color": "#222222",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 339
+   },
+   {
+    "text": "Customer stories",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 984
+   },
+   {
+    "text": "Ghostwriter",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5240
+   },
+   {
+    "text": "Insights",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5937
+   },
+   {
+    "text": "Horizon",
+    "bg": "#625858@0.10",
+    "color": "#302e2d",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6601
+   },
+   {
+    "text": "Learn more",
+    "bg": "#006838",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7601
+   },
+   {
+    "text": "United States(English)",
+    "bg": "#ffffff",
+    "color": "#716f6c",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8621
+   }
+  ]
+ }
+}

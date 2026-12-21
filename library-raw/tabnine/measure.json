@@ -1,0 +1,1782 @@
+{
+ "url": "https://www.tabnine.com",
+ "slug": "tabnine",
+ "measuredAt": "2026-12-21T10:09:36.433Z",
+ "desktop": {
+  "title": "Agentic Quality Engineering Platform - Tricentis",
+  "lang": "en",
+  "pageHeight": 10610,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    3067
+   ],
+   [
+    "#343941",
+    3065
+   ],
+   [
+    "#1b365d",
+    377
+   ],
+   [
+    "#004c97",
+    282
+   ],
+   [
+    "#59c8e6",
+    241
+   ],
+   [
+    "#0087ae",
+    151
+   ],
+   [
+    "#ffb400",
+    149
+   ],
+   [
+    "#a7bbd0",
+    135
+   ],
+   [
+    "#898d8d",
+    81
+   ],
+   [
+    "#181816",
+    53
+   ],
+   [
+    "#ff6c0e",
+    35
+   ],
+   [
+    "#ffffff@0.70",
+    32
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    503
+   ],
+   [
+    "#001b41",
+    140
+   ],
+   [
+    "#1b365d",
+    8
+   ],
+   [
+    "#00020c",
+    6
+   ],
+   [
+    "#ffb400",
+    5
+   ],
+   [
+    "#004c97",
+    3
+   ],
+   [
+    "#ffffff@0.20",
+    2
+   ],
+   [
+    "#9c27b0@0.20",
+    1
+   ],
+   [
+    "#d2d755",
+    0
+   ],
+   [
+    "#ff6c0e",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    5
+   ],
+   [
+    "2px null",
+    5
+   ],
+   [
+    "1px #004c97@0.15",
+    4
+   ],
+   [
+    "2px #ffffff@0.30",
+    2
+   ],
+   [
+    "2px #ffffff",
+    1
+   ],
+   [
+    "2px #000000@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Open Sans\", sans-serif",
+    5011
+   ],
+   [
+    "\"Open Sans\", Calibri, Tahoma",
+    1697
+   ],
+   [
+    "\"Open Sans\", \"Fira Sans\", sans-serif",
+    1084
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2802
+   ],
+   [
+    "18px/400",
+    1090
+   ],
+   [
+    "16px/700",
+    763
+   ],
+   [
+    "16px/600",
+    317
+   ],
+   [
+    "24px/700",
+    308
+   ],
+   [
+    "14px/400",
+    306
+   ],
+   [
+    "14px/600",
+    305
+   ],
+   [
+    "20px/700",
+    288
+   ],
+   [
+    "24px/600",
+    248
+   ],
+   [
+    "38px/700",
+    227
+   ],
+   [
+    "18px/600",
+    218
+   ],
+   [
+    "34px/800",
+    173
+   ],
+   [
+    "11px/600",
+    133
+   ],
+   [
+    "22px/700",
+    112
+   ],
+   [
+    "13px/400",
+    91
+   ],
+   [
+    "15px/700",
+    86
+   ],
+   [
+    "13px/700",
+    61
+   ],
+   [
+    "20px/600",
+    53
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    15
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "9px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "42px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(1, 0, 39, 0.07) 0px 0px 15px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1262px",
+    18
+   ],
+   [
+    "1020px",
+    6
+   ],
+   [
+    "1230px",
+    4
+   ],
+   [
+    "800px",
+    2
+   ],
+   [
+    "748px",
+    2
+   ],
+   [
+    "813px",
+    1
+   ]
+  ],
+  "sections": [
+   "60px/60px",
+   "60px/60px",
+   "60px/48px",
+   "0px/0px",
+   "60px/48px",
+   "0px/0px",
+   "60px/60px",
+   "60px/60px",
+   "60px/48px",
+   "90px/90px",
+   "90px/90px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #1b365d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Agentic Quality Engineering Platform",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 327
+   },
+   {
+    "tag": "h1",
+    "text": "Ship AI-generated code with confidence",
+    "size": "68px",
+    "weight": "800",
+    "lh": "72px",
+    "ls": "-0.68px",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 356
+   },
+   {
+    "tag": "h4",
+    "text": "The compounding problem",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 1064
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic coding has outpaced traditional testing",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1093
+   },
+   {
+    "tag": "h4",
+    "text": "The Tricentis Agentic Quality Engineering Platform",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 1554
+   },
+   {
+    "tag": "h2",
+    "text": "Quality that moves at AI speed",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1575
+   },
+   {
+    "tag": "h3",
+    "text": "Tricentis Agentic Quality Engineering Platform",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1792
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workspace",
+    "size": "40px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": null,
+    "transform": "none",
+    "y": 2051
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workspace",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 3319
+   },
+   {
+    "tag": "h3",
+    "text": "Orchestrate your quality agents from one control plane",
+    "size": "38px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 3357
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Quality Intelligence",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 4124
+   },
+   {
+    "tag": "h3",
+    "text": "Know exactly what to test before you ship",
+    "size": "38px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4162
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Test Creation",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 4887
+   },
+   {
+    "tag": "h3",
+    "text": "Convert requirements to tests in seconds",
+    "size": "38px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 4925
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Test Automation",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 5620
+   },
+   {
+    "tag": "h3",
+    "text": "Turn natural language into enterprise-grade tests",
+    "size": "38px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5658
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Performance Testing",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 6383
+   },
+   {
+    "tag": "h3",
+    "text": "Stop waiting on a separate performance team",
+    "size": "38px",
+    "weight": "700",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 6421
+   },
+   {
+    "tag": "h4",
+    "text": "End-to-end agentic QE",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7490
+   },
+   {
+    "tag": "h4",
+    "text": "20 years of enterprise context",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7490
+   },
+   {
+    "tag": "h4",
+    "text": "190+ technologies covered",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7490
+   },
+   {
+    "tag": "h4",
+    "text": "Governance by design",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7818
+   },
+   {
+    "tag": "h4",
+    "text": "MCP-enabled and extensible",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7818
+   },
+   {
+    "tag": "h4",
+    "text": "Lower total cost of quality",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 7818
+   },
+   {
+    "tag": "h4",
+    "text": "Featured resources",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 8726
+   },
+   {
+    "tag": "h2",
+    "text": "Go deeper on agentic quality engineering",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 8755
+   },
+   {
+    "tag": "h4",
+    "text": "The Forrester Wave™: Autonomous Testing Platforms",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9347
+   },
+   {
+    "tag": "h4",
+    "text": "Gartner® Magic Quadrant™ for AI-Augmented Software Testing Tools",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9311
+   },
+   {
+    "tag": "h4",
+    "text": "Tricentis Agentic Quality Engineering Platform",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9383
+   },
+   {
+    "tag": "h3",
+    "text": "Turn quality from a bottleneck into your AI-speed unlock",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9705
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Introducing Tricentis One: Your unified control system for AI-driven s",
+    "size": "15px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 15
+   },
+   {
+    "tag": "p",
+    "text": "AI is accelerating how you build software, but is your quality enginee",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 588
+   },
+   {
+    "tag": "p",
+    "text": "If your developers are using AI assistants, you’re already shipping mo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1193
+   },
+   {
+    "tag": "p",
+    "text": "Deploy a team of specialized quality agents across your SDLC under a s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1629
+   },
+   {
+    "tag": "p",
+    "text": "Compress test cycles by deploying with agentic quality workflows that ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2923
+   },
+   {
+    "tag": "p",
+    "text": "Catch compounding AI code errors before they reach production by surfa",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2923
+   },
+   {
+    "tag": "p",
+    "text": "Calibrate governance to your AI business standards with configurable a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2923
+   },
+   {
+    "tag": "p",
+    "text": "AI Workspace is an engine that powers your agentic quality team. Defin",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#343941",
+    "transform": "none",
+    "y": 3511
+   }
+  ],
+  "btns": [
+   {
+    "text": "De",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 102
+   },
+   {
+    "text": "Fr",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 142
+   },
+   {
+    "text": "Ko",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 182
+   },
+   {
+    "text": "Ja",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 222
+   },
+   {
+    "text": "Es",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 262
+   },
+   {
+    "text": "Pt",
+    "bg": "#ffffff",
+    "color": "#181816",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 302
+   },
+   {
+    "text": "De",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10308
+   },
+   {
+    "text": "Fr",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10348
+   },
+   {
+    "text": "Ko",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10388
+   },
+   {
+    "text": "Ja",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10428
+   },
+   {
+    "text": "Es",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10468
+   },
+   {
+    "text": "Pt",
+    "bg": "#ffffff",
+    "color": "#1b365d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10508
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Agentic Quality Engineering Platform - Tricentis",
+  "lang": "en",
+  "pageHeight": 17789,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    3459
+   ],
+   [
+    "#343941",
+    3368
+   ],
+   [
+    "#004c97",
+    1097
+   ],
+   [
+    "#1b365d",
+    409
+   ],
+   [
+    "#59c8e6",
+    241
+   ],
+   [
+    "#0087ae",
+    200
+   ],
+   [
+    "#406997",
+    184
+   ],
+   [
+    "#ffb400",
+    149
+   ],
+   [
+    "#a7bbd0",
+    133
+   ],
+   [
+    "#ff6c0e",
+    122
+   ],
+   [
+    "#898d8d",
+    67
+   ],
+   [
+    "#ffffff@0.70",
+    32
+   ],
+   [
+    "#8596aa",
+    24
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    947
+   ],
+   [
+    "#001b41",
+    192
+   ],
+   [
+    "#1b365d",
+    26
+   ],
+   [
+    "#ffb400",
+    11
+   ],
+   [
+    "#004c97",
+    8
+   ],
+   [
+    "#162d51",
+    7
+   ],
+   [
+    "#ffffff@0.20",
+    5
+   ],
+   [
+    "#9c27b0@0.20",
+    2
+   ],
+   [
+    "#d2d755",
+    1
+   ],
+   [
+    "#ff6c0e",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    5
+   ],
+   [
+    "2px null",
+    5
+   ],
+   [
+    "1px #004c97@0.15",
+    4
+   ],
+   [
+    "2px #ffffff@0.30",
+    2
+   ],
+   [
+    "2px #ffffff",
+    1
+   ],
+   [
+    "2px #000000@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Open Sans\", sans-serif",
+    5384
+   ],
+   [
+    "\"Open Sans\", \"Fira Sans\", sans-serif",
+    2528
+   ],
+   [
+    "\"Open Sans\", Calibri, Tahoma",
+    1697
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2580
+   ],
+   [
+    "14px/400",
+    1129
+   ],
+   [
+    "16px/700",
+    979
+   ],
+   [
+    "18px/400",
+    826
+   ],
+   [
+    "15px/700",
+    803
+   ],
+   [
+    "14px/700",
+    602
+   ],
+   [
+    "13px/400",
+    387
+   ],
+   [
+    "20px/700",
+    311
+   ],
+   [
+    "16px/600",
+    299
+   ],
+   [
+    "20px/600",
+    248
+   ],
+   [
+    "32px/700",
+    227
+   ],
+   [
+    "22px/700",
+    158
+   ],
+   [
+    "14px/600",
+    151
+   ],
+   [
+    "24px/700",
+    149
+   ],
+   [
+    "11px/600",
+    133
+   ],
+   [
+    "18px/600",
+    131
+   ],
+   [
+    "34px/800",
+    87
+   ],
+   [
+    "14px/500",
+    86
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    22
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "9px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 8px 24px -16px, rgba(0, 0, 0, 0.03) 0px 1px 2px 0px",
+    5
+   ],
+   [
+    "rgba(1, 0, 39, 0.07) 0px 0px 15px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "999px",
+    17
+   ],
+   [
+    "1020px",
+    6
+   ],
+   [
+    "1440px",
+    5
+   ],
+   [
+    "1230px",
+    4
+   ],
+   [
+    "1262px",
+    2
+   ],
+   [
+    "800px",
+    2
+   ]
+  ],
+  "sections": [
+   "48px/48px",
+   "48px/48px",
+   "48px/32px",
+   "0px/0px",
+   "48px/32px",
+   "0px/0px",
+   "48px/48px",
+   "48px/48px",
+   "48px/32px",
+   "60px/60px",
+   "60px/60px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #1b365d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Agentic Quality Engineering Platform",
+    "size": "14px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 230
+   },
+   {
+    "tag": "h1",
+    "text": "Ship AI-generated code with confidence",
+    "size": "36px",
+    "weight": "800",
+    "lh": "46px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 254
+   },
+   {
+    "tag": "h4",
+    "text": "The compounding problem",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 1222
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic coding has outpaced traditional testing",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1251
+   },
+   {
+    "tag": "h4",
+    "text": "The Tricentis Agentic Quality Engineering Platform",
+    "size": "14px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 2594
+   },
+   {
+    "tag": "h2",
+    "text": "Quality that moves at AI speed",
+    "size": "26px",
+    "weight": "800",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 2648
+   },
+   {
+    "tag": "h3",
+    "text": "Tricentis Agentic Quality Engineering Platform",
+    "size": "22px",
+    "weight": "700",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2948
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workspace",
+    "size": "26px",
+    "weight": "700",
+    "lh": "29.9px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": null,
+    "transform": "none",
+    "y": 3211
+   },
+   {
+    "tag": "h4",
+    "text": "AI Workspace",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 6057
+   },
+   {
+    "tag": "h3",
+    "text": "Orchestrate your quality agents from one control plane",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 6095
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Quality Intelligence",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 7290
+   },
+   {
+    "tag": "h3",
+    "text": "Know exactly what to test before you ship",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7328
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Test Creation",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 8501
+   },
+   {
+    "tag": "h3",
+    "text": "Convert requirements to tests in seconds",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 8539
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Test Automation",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#59c8e6",
+    "transform": "none",
+    "y": 9656
+   },
+   {
+    "tag": "h3",
+    "text": "Turn natural language into enterprise-grade tests",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9694
+   },
+   {
+    "tag": "h4",
+    "text": "Agentic Performance Testing",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 10942
+   },
+   {
+    "tag": "h3",
+    "text": "Stop waiting on a separate performance team",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#1b365d",
+    "transform": "none",
+    "y": 11004
+   },
+   {
+    "tag": "h4",
+    "text": "End-to-end agentic QE",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 12638
+   },
+   {
+    "tag": "h4",
+    "text": "20 years of enterprise context",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 12918
+   },
+   {
+    "tag": "h4",
+    "text": "190+ technologies covered",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 13234
+   },
+   {
+    "tag": "h4",
+    "text": "Governance by design",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 13550
+   },
+   {
+    "tag": "h4",
+    "text": "MCP-enabled and extensible",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 13830
+   },
+   {
+    "tag": "h4",
+    "text": "Lower total cost of quality",
+    "size": "24px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffb400",
+    "transform": "none",
+    "y": 14146
+   },
+   {
+    "tag": "h4",
+    "text": "Featured resources",
+    "size": "20px",
+    "weight": "700",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#0087ae",
+    "transform": "none",
+    "y": 15205
+   },
+   {
+    "tag": "h2",
+    "text": "Go deeper on agentic quality engineering",
+    "size": "34px",
+    "weight": "800",
+    "lh": "42px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 15234
+   },
+   {
+    "tag": "h4",
+    "text": "The Forrester Wave™: Autonomous Testing Platforms",
+    "size": "20px",
+    "weight": "700",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 15765
+   },
+   {
+    "tag": "h4",
+    "text": "Gartner® Magic Quadrant™ for AI-Augmented Software Testing Tools",
+    "size": "20px",
+    "weight": "700",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 16085
+   },
+   {
+    "tag": "h4",
+    "text": "Tricentis Agentic Quality Engineering Platform",
+    "size": "20px",
+    "weight": "700",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 16410
+   },
+   {
+    "tag": "h3",
+    "text": "Turn quality from a bottleneck into your AI-speed unlock",
+    "size": "26px",
+    "weight": "800",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 16679
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Introducing Tricentis One: Your unified control system for AI-driven s",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10
+   },
+   {
+    "tag": "p",
+    "text": "AI is accelerating how you build software, but is your quality enginee",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 416
+   },
+   {
+    "tag": "p",
+    "text": "If your developers are using AI assistants, you’re already shipping mo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", Calibri",
+    "color": "#343941",
+    "transform": "none",
+    "y": 1393
+   },
+   {
+    "tag": "p",
+    "text": "Deploy a team of specialized quality agents across your SDLC under a s",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#343941",
+    "transform": "none",
+    "y": 2724
+   },
+   {
+    "tag": "p",
+    "text": "Compress test cycles by deploying with agentic quality workflows that ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5287
+   },
+   {
+    "tag": "p",
+    "text": "Catch compounding AI code errors before they reach production by surfa",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5505
+   },
+   {
+    "tag": "p",
+    "text": "Calibrate governance to your AI business standards with configurable a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5723
+   },
+   {
+    "tag": "p",
+    "text": "AI Workspace is an engine that powers your agentic quality team. Defin",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Open Sans\", sans-serif",
+    "color": "#343941",
+    "transform": "none",
+    "y": 6231
+   }
+  ],
+  "btns": [
+   {
+    "text": "De",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 216
+   },
+   {
+    "text": "Fr",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 261
+   },
+   {
+    "text": "Ko",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 306
+   },
+   {
+    "text": "Ja",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 351
+   },
+   {
+    "text": "Es",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 396
+   },
+   {
+    "text": "Pt",
+    "bg": "#ffffff",
+    "color": "#004c97",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 441
+   }
+  ]
+ }
+}

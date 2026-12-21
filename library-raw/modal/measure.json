@@ -1,0 +1,2021 @@
+{
+ "url": "https://modal.com",
+ "slug": "modal",
+ "measuredAt": "2026-12-21T10:05:18.943Z",
+ "desktop": {
+  "title": "Modal: The platform for production AI",
+  "lang": "en",
+  "pageHeight": 10669,
+  "bodyBg": "#181818",
+  "tokenVars": [],
+  "text": [
+   [
+    "#a8aba6",
+    3747
+   ],
+   [
+    "#e3e5e1",
+    1836
+   ],
+   [
+    "#10120f",
+    1246
+   ],
+   [
+    "#4b4d4a",
+    369
+   ],
+   [
+    "#000000",
+    110
+   ],
+   [
+    "#c4c7c1",
+    61
+   ],
+   [
+    "#6c6e6a",
+    51
+   ],
+   [
+    "#d3d6d0",
+    38
+   ],
+   [
+    "#7fee64",
+    34
+   ],
+   [
+    "#006280",
+    16
+   ],
+   [
+    "#ad75f7",
+    11
+   ],
+   [
+    "#d1d1d1",
+    8
+   ],
+   [
+    "#6a6a00",
+    8
+   ],
+   [
+    "#fdfd76",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#040804",
+    1118
+   ],
+   [
+    "#10120f",
+    249
+   ],
+   [
+    "#daded7",
+    139
+   ],
+   [
+    "#e3e5e1",
+    109
+   ],
+   [
+    "#131412",
+    106
+   ],
+   [
+    "#1a1c19",
+    28
+   ],
+   [
+    "#030803@0.90",
+    6
+   ],
+   [
+    "#ffffff@0.05",
+    4
+   ],
+   [
+    "#7fee64",
+    3
+   ],
+   [
+    "#56d8ff@0.20",
+    0
+   ],
+   [
+    "#ad75f7@0.10",
+    0
+   ],
+   [
+    "#fb7455@0.20",
+    0
+   ],
+   [
+    "#fdfd76@0.20",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    22
+   ],
+   [
+    "1px #ffffff@0.05",
+    15
+   ],
+   [
+    "1px #ffffff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC Diatype\", \"ABC Diatype Fallback\", Arial",
+    7401
+   ],
+   [
+    "\"DM Mono\", ui-monospace, monospace",
+    165
+   ],
+   [
+    "\"Inter Variable\", ui-sans-serif, system-ui",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2437
+   ],
+   [
+    "15px/400",
+    2131
+   ],
+   [
+    "18px/400",
+    939
+   ],
+   [
+    "28px/400",
+    919
+   ],
+   [
+    "10px/400",
+    362
+   ],
+   [
+    "16px/500",
+    275
+   ],
+   [
+    "38px/500",
+    185
+   ],
+   [
+    "14px/500",
+    110
+   ],
+   [
+    "12px/400",
+    70
+   ],
+   [
+    "14px/400",
+    38
+   ],
+   [
+    "13px/500",
+    33
+   ],
+   [
+    "60.0005px/500",
+    32
+   ],
+   [
+    "45px/500",
+    29
+   ],
+   [
+    "15px/500",
+    7
+   ],
+   [
+    "12px/500",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "7px",
+    45
+   ],
+   [
+    "48px",
+    37
+   ],
+   [
+    "3px",
+    20
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "7.58px",
+    1
+   ],
+   [
+    "5.25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0",
+    10
+   ],
+   [
+    "rgba(4, 8, 4, 0.5) 0px 1px 3px 0px, rgba(4, 8, 4, 0.6) 0px 2px 32px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(4, 8, 4, 0.4) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    2
+   ],
+   [
+    "rgb(127, 238, 100) 0px 0px 8px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1546px",
+    12
+   ],
+   [
+    "960px",
+    1
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "1344px",
+    1
+   ]
+  ],
+  "sections": [
+   "96px/104px",
+   "0px/144px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "144px/144px",
+   "144px/144px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e3e5e1"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Building blocks for production AI",
+    "size": "60.0005px",
+    "weight": "500",
+    "lh": "60.0005px",
+    "ls": "-0.600005px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 197
+   },
+   {
+    "tag": "h2",
+    "text": "Container infrastructure that won’t box you in",
+    "size": "38px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.38px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 949
+   },
+   {
+    "tag": "h3",
+    "text": "Accelerating inference from endpoint to engine",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1073
+   },
+   {
+    "tag": "h4",
+    "text": "Serverless model APIs",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1193
+   },
+   {
+    "tag": "h4",
+    "text": "Deploy dedicated inference",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1193
+   },
+   {
+    "tag": "h4",
+    "text": "Serve custom stacks",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1339
+   },
+   {
+    "tag": "h3",
+    "text": "Computers for agents",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1910
+   },
+   {
+    "tag": "h4",
+    "text": "Built for scale",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2054
+   },
+   {
+    "tag": "h4",
+    "text": "Active-resource pricing",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2054
+   },
+   {
+    "tag": "h4",
+    "text": "Consistently fast",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2200
+   },
+   {
+    "tag": "h3",
+    "text": "Reinforcement learning and research at scale",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2609
+   },
+   {
+    "tag": "h4",
+    "text": "Fine-tune on any framework",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2729
+   },
+   {
+    "tag": "h4",
+    "text": "Battle-tested OSS infra",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2729
+   },
+   {
+    "tag": "h4",
+    "text": "Elastic single or multi-node",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2897
+   },
+   {
+    "tag": "h3",
+    "text": "Build complex, compute-heavy applications.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3308
+   },
+   {
+    "tag": "h4",
+    "text": "Massively parallel compute",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3428
+   },
+   {
+    "tag": "h4",
+    "text": "Async batch jobs",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3428
+   },
+   {
+    "tag": "h4",
+    "text": "API gateways",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3574
+   },
+   {
+    "tag": "h2",
+    "text": "Infrastructure reimagined for the demands of AI workloads",
+    "size": "38px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.38px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4079
+   },
+   {
+    "tag": "h3",
+    "text": "Powerful primitives for end-to-end systems",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4790
+   },
+   {
+    "tag": "h3",
+    "text": "CDN-style storage for models, weights, and more",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4790
+   },
+   {
+    "tag": "h3",
+    "text": "Fast container scheduling and startup",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4790
+   },
+   {
+    "tag": "h2",
+    "text": "Capacity that scales with your ambition",
+    "size": "38px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.38px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5207
+   },
+   {
+    "tag": "h3",
+    "text": "Globally distributed capacity",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5916
+   },
+   {
+    "tag": "h3",
+    "text": "True, on-demand autoscaling",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5916
+   },
+   {
+    "tag": "h3",
+    "text": "Any GPU, any time",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5916
+   },
+   {
+    "tag": "h3",
+    "text": "Automated fleet health",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5916
+   },
+   {
+    "tag": "h2",
+    "text": "Production-ready from day one",
+    "size": "38px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.38px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6341
+   },
+   {
+    "tag": "h3",
+    "text": "Security and compliance for enterprise teams",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6961
+   },
+   {
+    "tag": "h3",
+    "text": "Out-of-the-box observability",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6961
+   },
+   {
+    "tag": "h3",
+    "text": "Maximum GPU utilization, billed by the second",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6961
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "38px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "-0.38px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 8496
+   },
+   {
+    "tag": "h3",
+    "text": "How agent harnesses reduce political censorship in open-weight models",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 8883
+   },
+   {
+    "tag": "h3",
+    "text": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 8883
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing the Modal for Life Sciences Grant Program",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 8883
+   },
+   {
+    "tag": "h2",
+    "text": "Ship your first app in minutes",
+    "size": "45px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.45px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 9514
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Cloud infrastructure for teams that train models, build agents, and se",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 281
+   },
+   {
+    "tag": "p",
+    "text": "Build, serve, and scale inference apps however your workload demands.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1105
+   },
+   {
+    "tag": "p",
+    "text": "OpenAI-compatible endpoints built for out-of-the-box performance.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1223
+   },
+   {
+    "tag": "p",
+    "text": "Tune model endpoints for the shape of your traffic on isolated, autosc",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1223
+   },
+   {
+    "tag": "p",
+    "text": "Bring your entire inference stack. Modal handles the infrastructure.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1369
+   },
+   {
+    "tag": "p",
+    "text": "From long running RL rollouts to interactive coding agents, Modal Sand",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1942
+   },
+   {
+    "tag": "p",
+    "text": "Create over a million Sandboxes in under a minute, and run up to 1M co",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 2084
+   },
+   {
+    "tag": "p",
+    "text": "Skip reserving CPU and memory: burst to your peak and pay only for wha",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 2084
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 32,
+    "size": "15px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 52
+   },
+   {
+    "text": "Get started",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 353
+   },
+   {
+    "text": "Contact us",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb",
+    "y": 353
+   },
+   {
+    "text": "Inference",
+    "bg": null,
+    "color": "#a8aba6",
+    "border": "1px null",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1069
+   },
+   {
+    "text": "Sandboxes",
+    "bg": null,
+    "color": "#a8aba6",
+    "border": "1px null",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1115
+   },
+   {
+    "text": "Training",
+    "bg": null,
+    "color": "#a8aba6",
+    "border": "1px null",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1161
+   },
+   {
+    "text": "Functions",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": "1px #ffffff@0.05",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1207
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 1475
+   },
+   {
+    "text": "See all models",
+    "bg": "#131412",
+    "color": "#e3e5e1",
+    "border": "1px #ffffff@0.05",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1649
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 2336
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 3033
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 4243
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 5327
+   },
+   {
+    "text": "Get started",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 9642
+   },
+   {
+    "text": "Contact us",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb",
+    "y": 9642
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(24, 24, 24)",
+ "mobile": {
+  "title": "Modal: The platform for production AI",
+  "lang": "en",
+  "pageHeight": 14581,
+  "bodyBg": "#181818",
+  "tokenVars": [],
+  "text": [
+   [
+    "#a8aba6",
+    3694
+   ],
+   [
+    "#e3e5e1",
+    1855
+   ],
+   [
+    "#10120f",
+    1246
+   ],
+   [
+    "#4b4d4a",
+    381
+   ],
+   [
+    "#000000",
+    210
+   ],
+   [
+    "#c4c7c1",
+    54
+   ],
+   [
+    "#d3d6d0",
+    38
+   ],
+   [
+    "#7fee64",
+    27
+   ],
+   [
+    "#006280",
+    16
+   ],
+   [
+    "#ad75f7",
+    11
+   ],
+   [
+    "#d1d1d1",
+    8
+   ],
+   [
+    "#fdfd76",
+    8
+   ],
+   [
+    "#6a6a00",
+    8
+   ],
+   [
+    "#b881ff",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#040804",
+    1136
+   ],
+   [
+    "#10120f",
+    244
+   ],
+   [
+    "#daded7",
+    159
+   ],
+   [
+    "#131412",
+    140
+   ],
+   [
+    "#e3e5e1",
+    95
+   ],
+   [
+    "#030803@0.90",
+    62
+   ],
+   [
+    "#1a1c19",
+    50
+   ],
+   [
+    "#ffffff@0.05",
+    8
+   ],
+   [
+    "#7fee64",
+    2
+   ],
+   [
+    "#56d8ff@0.20",
+    0
+   ],
+   [
+    "#ad75f7@0.10",
+    0
+   ],
+   [
+    "#fb7455@0.20",
+    0
+   ],
+   [
+    "#fdfd76@0.20",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    19
+   ],
+   [
+    "1px #ffffff@0.05",
+    15
+   ],
+   [
+    "1px #ffffff@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC Diatype\", \"ABC Diatype Fallback\", Arial",
+    7421
+   ],
+   [
+    "\"DM Mono\", ui-monospace, monospace",
+    166
+   ],
+   [
+    "\"Inter Variable\", ui-sans-serif, system-ui",
+    8
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2402
+   ],
+   [
+    "15px/400",
+    2044
+   ],
+   [
+    "17px/400",
+    939
+   ],
+   [
+    "21px/400",
+    919
+   ],
+   [
+    "10px/400",
+    362
+   ],
+   [
+    "16px/500",
+    275
+   ],
+   [
+    "14px/500",
+    210
+   ],
+   [
+    "31px/500",
+    185
+   ],
+   [
+    "12px/500",
+    77
+   ],
+   [
+    "12px/400",
+    38
+   ],
+   [
+    "19px/400",
+    36
+   ],
+   [
+    "16.4471px/400",
+    33
+   ],
+   [
+    "32px/500",
+    32
+   ],
+   [
+    "37px/500",
+    29
+   ],
+   [
+    "15px/500",
+    7
+   ],
+   [
+    "11px/500",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    29
+   ],
+   [
+    "48px",
+    27
+   ],
+   [
+    "7px",
+    26
+   ],
+   [
+    "3px",
+    12
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "7.58px",
+    1
+   ],
+   [
+    "5.25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    3
+   ],
+   [
+    "rgba(4, 8, 4, 0.5) 0px 1px 3px 0px, rgba(4, 8, 4, 0.6) 0px 2px 32px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(4, 8, 4, 0.4) 0px 1",
+    3
+   ],
+   [
+    "rgb(127, 238, 100) 0px 0px 8px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1546px",
+    12
+   ],
+   [
+    "760px",
+    1
+   ]
+  ],
+  "sections": [
+   "24px/62.4px",
+   "0px/64px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "72px/72px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e3e5e1"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Building blocks for production AI",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.32px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 125
+   },
+   {
+    "tag": "h2",
+    "text": "Container infrastructure that won’t box you in",
+    "size": "31px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1049
+   },
+   {
+    "tag": "h3",
+    "text": "Accelerating inference from endpoint to engine",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1173
+   },
+   {
+    "tag": "h4",
+    "text": "Serverless model APIs",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1606
+   },
+   {
+    "tag": "h4",
+    "text": "Deploy dedicated inference",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1698
+   },
+   {
+    "tag": "h4",
+    "text": "Serve custom stacks",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 1790
+   },
+   {
+    "tag": "h3",
+    "text": "Computers for agents",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2292
+   },
+   {
+    "tag": "h4",
+    "text": "Built for scale",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2724
+   },
+   {
+    "tag": "h4",
+    "text": "Active-resource pricing",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2816
+   },
+   {
+    "tag": "h4",
+    "text": "Consistently fast",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 2908
+   },
+   {
+    "tag": "h3",
+    "text": "Reinforcement learning and research at scale",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3132
+   },
+   {
+    "tag": "h4",
+    "text": "Fine-tune on any framework",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3588
+   },
+   {
+    "tag": "h4",
+    "text": "Battle-tested OSS infra",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3700
+   },
+   {
+    "tag": "h4",
+    "text": "Elastic single or multi-node",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 3792
+   },
+   {
+    "tag": "h3",
+    "text": "Build complex, compute-heavy applications.",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4016
+   },
+   {
+    "tag": "h4",
+    "text": "Massively parallel compute",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4448
+   },
+   {
+    "tag": "h4",
+    "text": "Async batch jobs",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4540
+   },
+   {
+    "tag": "h4",
+    "text": "API gateways",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4632
+   },
+   {
+    "tag": "h2",
+    "text": "Infrastructure reimagined for the demands of AI workloads",
+    "size": "31px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 4828
+   },
+   {
+    "tag": "h3",
+    "text": "Powerful primitives for end-to-end systems",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 5481
+   },
+   {
+    "tag": "h3",
+    "text": "CDN-style storage for models, weights, and more",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6066
+   },
+   {
+    "tag": "h3",
+    "text": "Fast container scheduling and startup",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6627
+   },
+   {
+    "tag": "h2",
+    "text": "Capacity that scales with your ambition",
+    "size": "31px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 6860
+   },
+   {
+    "tag": "h3",
+    "text": "Globally distributed capacity",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 7316
+   },
+   {
+    "tag": "h3",
+    "text": "True, on-demand autoscaling",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 7448
+   },
+   {
+    "tag": "h3",
+    "text": "Any GPU, any time",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 7580
+   },
+   {
+    "tag": "h3",
+    "text": "Automated fleet health",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 7712
+   },
+   {
+    "tag": "h2",
+    "text": "Production-ready from day one",
+    "size": "31px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 7953
+   },
+   {
+    "tag": "h3",
+    "text": "Security and compliance for enterprise teams",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 8594
+   },
+   {
+    "tag": "h3",
+    "text": "Out-of-the-box observability",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 9139
+   },
+   {
+    "tag": "h3",
+    "text": "Maximum GPU utilization, billed by the second",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 9684
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "31px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 11245
+   },
+   {
+    "tag": "h3",
+    "text": "How agent harnesses reduce political censorship in open-weight models",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 11562
+   },
+   {
+    "tag": "h3",
+    "text": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 11974
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing the Modal for Life Sciences Grant Program",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#10120f",
+    "transform": "none",
+    "y": 12386
+   },
+   {
+    "tag": "h2",
+    "text": "Ship your first app in minutes",
+    "size": "37px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-0.37px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#e3e5e1",
+    "transform": "none",
+    "y": 12671
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Cloud infrastructure for teams that train models, build agents, and se",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 213
+   },
+   {
+    "tag": "p",
+    "text": "Build, serve, and scale inference apps however your workload demands.",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1229
+   },
+   {
+    "tag": "p",
+    "text": "OpenAI-compatible endpoints built for out-of-the-box performance.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1634
+   },
+   {
+    "tag": "p",
+    "text": "Tune model endpoints for the shape of your traffic on isolated, autosc",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1726
+   },
+   {
+    "tag": "p",
+    "text": "Bring your entire inference stack. Modal handles the infrastructure.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 1818
+   },
+   {
+    "tag": "p",
+    "text": "From long running RL rollouts to interactive coding agents, Modal Sand",
+    "size": "17px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 2324
+   },
+   {
+    "tag": "p",
+    "text": "Create over a million Sandboxes in under a minute, and run up to 1M co",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 2752
+   },
+   {
+    "tag": "p",
+    "text": "Skip reserving CPU and memory: burst to your peak and pay only for wha",
+    "size": "15px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.15px",
+    "family": "\"ABC Diatype\", \"ABC Diatype Fallback\"",
+    "color": "#a8aba6",
+    "transform": "none",
+    "y": 2844
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "15px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb",
+    "y": 784
+   },
+   {
+    "text": "Sign up",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "15px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 784
+   },
+   {
+    "text": "Get started",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 309
+   },
+   {
+    "text": "Contact us",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb",
+    "y": 309
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 1890
+   },
+   {
+    "text": "See all models",
+    "bg": "#131412",
+    "color": "#e3e5e1",
+    "border": "1px #ffffff@0.05",
+    "radius": "48px",
+    "pad": "4px 12px",
+    "h": 34,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2170
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 3008
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 3892
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 5004
+   },
+   {
+    "text": "Learn more",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 6964
+   },
+   {
+    "text": "Get started",
+    "bg": "#e3e5e1",
+    "color": "#10120f",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0",
+    "y": 12783
+   },
+   {
+    "text": "Contact us",
+    "bg": "#ffffff@0.05",
+    "color": "#e3e5e1",
+    "border": null,
+    "radius": "48px",
+    "pad": "6px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb",
+    "y": 12783
+   }
+  ]
+ }
+}

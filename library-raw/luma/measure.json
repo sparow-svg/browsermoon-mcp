@@ -1,0 +1,1537 @@
+{
+ "url": "https://lumalabs.ai",
+ "slug": "luma",
+ "measuredAt": "2026-12-21T10:08:05.068Z",
+ "desktop": {
+  "title": "Luma | AI Agents for Creative Work",
+  "lang": "en",
+  "pageHeight": 8969,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--background",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--card",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--card-foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--popover",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--popover-foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--secondary-foreground",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--muted",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--muted-foreground",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--accent",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--accent-foreground",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--destructive",
+    "oklch(57.7% .245 27.325)"
+   ],
+   [
+    "--destructive-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--border",
+    "oklch(92.2% 0 0)"
+   ],
+   [
+    "--input",
+    "oklch(75% 0 0)"
+   ],
+   [
+    "--ring",
+    "oklch(70.8% 0 0)"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1023
+   ],
+   [
+    "#737373",
+    980
+   ],
+   [
+    "#8c8c8c",
+    693
+   ],
+   [
+    "#ffffff",
+    414
+   ],
+   [
+    "#ffffff@0.70",
+    64
+   ],
+   [
+    "#cccccc",
+    13
+   ],
+   [
+    "#a6a6a6",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1800
+   ],
+   [
+    "#000000",
+    512
+   ],
+   [
+    "#ffffff@0.80",
+    14
+   ],
+   [
+    "#000000@0.80",
+    7
+   ],
+   [
+    "#f2f2f2",
+    6
+   ],
+   [
+    "#ededed",
+    3
+   ],
+   [
+    "#0a0a0a",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    13
+   ],
+   [
+    "1px #737373",
+    4
+   ],
+   [
+    "1px #8c8c8c",
+    3
+   ],
+   [
+    "1px #e3e3e3",
+    2
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__graphik_7126cf, __graphik_Fallback_7126cf",
+    3195
+   ]
+  ],
+  "sizes": [
+   [
+    "22px/500",
+    1115
+   ],
+   [
+    "18px/400",
+    1091
+   ],
+   [
+    "14px/400",
+    236
+   ],
+   [
+    "14px/500",
+    177
+   ],
+   [
+    "52px/500",
+    146
+   ],
+   [
+    "16px/500",
+    109
+   ],
+   [
+    "14px/600",
+    100
+   ],
+   [
+    "16px/400",
+    82
+   ],
+   [
+    "48px/500",
+    62
+   ],
+   [
+    "32px/700",
+    35
+   ],
+   [
+    "32px/500",
+    30
+   ],
+   [
+    "18px/500",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    14
+   ],
+   [
+    "24px",
+    14
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "6.5px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    9
+   ],
+   [
+    "896px",
+    4
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/160px",
+   "0px/0px",
+   "160px/160px",
+   "0px/0px",
+   "160px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Luma is your creative partner",
+    "size": "52px",
+    "weight": "500",
+    "lh": "62.4px",
+    "ls": "-2.08px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 387
+   },
+   {
+    "tag": "h3",
+    "text": "What’s due this week?",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 837
+   },
+   {
+    "tag": "h2",
+    "text": "Where ideas become the work",
+    "size": "48px",
+    "weight": "500",
+    "lh": "57.6px",
+    "ls": "-1.92px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2257
+   },
+   {
+    "tag": "h3",
+    "text": "Luma",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3023
+   },
+   {
+    "tag": "h2",
+    "text": "Research",
+    "size": "48px",
+    "weight": "500",
+    "lh": "57.6px",
+    "ls": "-1.92px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3467
+   },
+   {
+    "tag": "h3",
+    "text": "The Open Physical AI Lab",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4234
+   },
+   {
+    "tag": "h3",
+    "text": "RAY3.2",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4724
+   },
+   {
+    "tag": "h3",
+    "text": "UNI-1",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4724
+   },
+   {
+    "tag": "h3",
+    "text": "Pushing the Limit of Efficient Inference-Time Scaling with Terminal Ve",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5266
+   },
+   {
+    "tag": "h3",
+    "text": "Ray3 Evaluation Report – State-of-the-Art Performance for Pro Video Ge",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5266
+   },
+   {
+    "tag": "h3",
+    "text": "Breaking the Algorithmic Ceiling in Pre-Training with Inductive Moment",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5266
+   },
+   {
+    "tag": "h2",
+    "text": "Recent News",
+    "size": "48px",
+    "weight": "500",
+    "lh": "57.6px",
+    "ls": "-1.92px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5678
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Luma Skills: Build a Creative Workflow Once, Run It Foreve",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6455
+   },
+   {
+    "tag": "h3",
+    "text": "Luma Introduces Ray3.2 Model & API: Complete Creative Control for Vide",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6804
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetic Yo",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6804
+   },
+   {
+    "tag": "h3",
+    "text": "Wonder Project and Luma Launch Innovative Dreams: Production Services ",
+    "size": "22px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.66px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6804
+   },
+   {
+    "tag": "h2",
+    "text": "Team & Community",
+    "size": "48px",
+    "weight": "500",
+    "lh": "57.6px",
+    "ls": "-1.92px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7279
+   },
+   {
+    "tag": "h3",
+    "text": "Careers",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8269
+   },
+   {
+    "tag": "h3",
+    "text": "Learning Center",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8269
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Our Mission is to build unified general intelligence that can generate",
+    "size": "52px",
+    "weight": "500",
+    "lh": "62.4px",
+    "ls": "-2.08px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1485
+   },
+   {
+    "tag": "p",
+    "text": "Work that's right for your brand, your audience, and this exact moment",
+    "size": "22px",
+    "weight": "500",
+    "lh": "28.6px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 2334
+   },
+   {
+    "tag": "p",
+    "text": "Agents research, generate, and refine across video, image, audio, and ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 3072
+   },
+   {
+    "tag": "p",
+    "text": "Speed like this doesn't come from a wrapper. We build the models under",
+    "size": "22px",
+    "weight": "500",
+    "lh": "28.6px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 3545
+   },
+   {
+    "tag": "p",
+    "text": "An open science effort to solve generalization in physical AI, built i",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 4282
+   },
+   {
+    "tag": "p",
+    "text": "Direct video the way you would direct a shoot. Ray 3.2 puts every fram",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 4772
+   },
+   {
+    "tag": "p",
+    "text": "Uni-1 is brand intelligence at the model level. It understands your br",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 4772
+   },
+   {
+    "tag": "p",
+    "text": "Model releases, partnerships, and what creative teams are making with ",
+    "size": "22px",
+    "weight": "500",
+    "lh": "28.6px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 5756
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign In",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 74
+   },
+   {
+    "text": "Sign In",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 74
+   },
+   {
+    "text": "Try for free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 32px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 581
+   },
+   {
+    "text": "Product Hero Shots",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1022
+   },
+   {
+    "text": "Paid Social Variants",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1022
+   },
+   {
+    "text": "Cut a Teaser",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1022
+   },
+   {
+    "text": "Try Free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1124
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1124
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3023
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4234
+   },
+   {
+    "text": "Discover Ray3.2",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4868
+   },
+   {
+    "text": "Discover Uni-1",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4868
+   },
+   {
+    "text": "All news",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5678
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Luma | AI Agents for Creative Work",
+  "lang": "en",
+  "pageHeight": 8909,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--background",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--card",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--card-foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--popover",
+    "oklch(100% 0 0)"
+   ],
+   [
+    "--popover-foreground",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--primary-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--secondary-foreground",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--muted",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--muted-foreground",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--accent",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--accent-foreground",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--destructive",
+    "oklch(57.7% .245 27.325)"
+   ],
+   [
+    "--destructive-foreground",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--border",
+    "oklch(92.2% 0 0)"
+   ],
+   [
+    "--input",
+    "oklch(75% 0 0)"
+   ],
+   [
+    "--ring",
+    "oklch(70.8% 0 0)"
+   ]
+  ],
+  "text": [
+   [
+    "#737373",
+    980
+   ],
+   [
+    "#000000",
+    976
+   ],
+   [
+    "#8c8c8c",
+    693
+   ],
+   [
+    "#ffffff",
+    414
+   ],
+   [
+    "#ffffff@0.70",
+    64
+   ],
+   [
+    "#a6a6a6",
+    64
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1782
+   ],
+   [
+    "#000000",
+    530
+   ],
+   [
+    "#000000@0.80",
+    19
+   ],
+   [
+    "#ffffff@0.80",
+    13
+   ],
+   [
+    "#f2f2f2",
+    5
+   ],
+   [
+    "#ededed",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #737373",
+    4
+   ],
+   [
+    "1px #8c8c8c",
+    3
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__graphik_7126cf, __graphik_Fallback_7126cf",
+    3191
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1147
+   ],
+   [
+    "18px/500",
+    1115
+   ],
+   [
+    "14px/400",
+    318
+   ],
+   [
+    "32px/500",
+    146
+   ],
+   [
+    "12px/600",
+    100
+   ],
+   [
+    "14px/500",
+    94
+   ],
+   [
+    "20px/500",
+    82
+   ],
+   [
+    "28px/500",
+    62
+   ],
+   [
+    "12px/500",
+    50
+   ],
+   [
+    "22px/700",
+    35
+   ],
+   [
+    "22px/500",
+    30
+   ],
+   [
+    "16px/500",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    15
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    9
+   ],
+   [
+    "896px",
+    4
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/80px",
+   "0px/0px",
+   "80px/80px",
+   "0px/0px",
+   "80px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Luma is your creative partner",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 376
+   },
+   {
+    "tag": "h3",
+    "text": "What’s due this week?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 755
+   },
+   {
+    "tag": "h2",
+    "text": "Where ideas become the work",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1888
+   },
+   {
+    "tag": "h3",
+    "text": "Luma",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2280
+   },
+   {
+    "tag": "h2",
+    "text": "Research",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2648
+   },
+   {
+    "tag": "h3",
+    "text": "The Open Physical AI Lab",
+    "size": "22px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3030
+   },
+   {
+    "tag": "h3",
+    "text": "RAY3.2",
+    "size": "22px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3416
+   },
+   {
+    "tag": "h3",
+    "text": "UNI-1",
+    "size": "22px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3824
+   },
+   {
+    "tag": "h3",
+    "text": "Pushing the Limit of Efficient Inference-Time Scaling with Terminal Ve",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4281
+   },
+   {
+    "tag": "h3",
+    "text": "Ray3 Evaluation Report – State-of-the-Art Performance for Pro Video Ge",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4607
+   },
+   {
+    "tag": "h3",
+    "text": "Breaking the Algorithmic Ceiling in Pre-Training with Inductive Moment",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4908
+   },
+   {
+    "tag": "h2",
+    "text": "Recent News",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5118
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing Luma Skills: Build a Creative Workflow Once, Run It Foreve",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5523
+   },
+   {
+    "tag": "h3",
+    "text": "Luma Introduces Ray3.2 Model & API: Complete Creative Control for Vide",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5824
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetic Yo",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6149
+   },
+   {
+    "tag": "h3",
+    "text": "Wonder Project and Luma Launch Innovative Dreams: Production Services ",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "-0.54px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6450
+   },
+   {
+    "tag": "h2",
+    "text": "Team & Community",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6712
+   },
+   {
+    "tag": "h3",
+    "text": "Careers",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7287
+   },
+   {
+    "tag": "h3",
+    "text": "Learning Center",
+    "size": "22px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "-0.88px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7937
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Our Mission is to build unified general intelligence that can generate",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1282
+   },
+   {
+    "tag": "p",
+    "text": "Work that's right for your brand, your audience, and this exact moment",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.72px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 1965
+   },
+   {
+    "tag": "p",
+    "text": "Agents research, generate, and refine across video, image, audio, and ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.48px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 2310
+   },
+   {
+    "tag": "p",
+    "text": "Speed like this doesn't come from a wrapper. We build the models under",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.72px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 2692
+   },
+   {
+    "tag": "p",
+    "text": "An open science effort to solve generalization in physical AI, built i",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.48px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 3060
+   },
+   {
+    "tag": "p",
+    "text": "Direct video the way you would direct a shoot. Ray 3.2 puts every fram",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.48px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 3446
+   },
+   {
+    "tag": "p",
+    "text": "Uni-1 is brand intelligence at the model level. It understands your br",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.48px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#8c8c8c",
+    "transform": "none",
+    "y": 3855
+   },
+   {
+    "tag": "p",
+    "text": "Model releases, partnerships, and what creative teams are making with ",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.72px",
+    "family": "__graphik_7126cf, __graphik_Fallback_7126cf",
+    "color": "#737373",
+    "transform": "none",
+    "y": 5162
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign In",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Sign In",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 56
+   },
+   {
+    "text": "Try for free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 516
+   },
+   {
+    "text": "Product Hero Shots",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 934
+   },
+   {
+    "text": "Paid Social Variants",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 934
+   },
+   {
+    "text": "Cut a Teaser",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 972
+   },
+   {
+    "text": "Try Free",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2456
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3140
+   },
+   {
+    "text": "Discover Ray3.2",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3548
+   },
+   {
+    "text": "Discover Uni-1",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3979
+   },
+   {
+    "text": "All news",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "0px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5220
+   }
+  ]
+ }
+}

@@ -1,0 +1,2281 @@
+{
+ "url": "https://www.windsurf.com",
+ "slug": "windsurf",
+ "measuredAt": "2026-12-21T10:09:13.809Z",
+ "desktop": {
+  "title": "Devin Desktop | Devin",
+  "lang": "en",
+  "pageHeight": 8897,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--color-dt-tint-faint",
+    "rgb(0 0 0 / .02)"
+   ],
+   [
+    "--color-text-primary",
+    "rgb(25 25 25)"
+   ],
+   [
+    "--color-text-secondary",
+    "rgb(25 25 25 / .56)"
+   ],
+   [
+    "--color-text-disabled",
+    "rgb(25 25 25 / .4)"
+   ],
+   [
+    "--color-text-always-white",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-text-accent-primary",
+    "rgb(49 124 255)"
+   ],
+   [
+    "--color-text-blue",
+    "rgb(51 125 244)"
+   ],
+   [
+    "--color-text-purple",
+    "rgb(149 108 222)"
+   ],
+   [
+    "--color-text-green",
+    "rgb(0 165 88)"
+   ],
+   [
+    "--color-text-orange",
+    "rgb(245 142 58)"
+   ],
+   [
+    "--color-bg-page",
+    "rgb(252 252 252)"
+   ],
+   [
+    "--color-tint-tertiary",
+    "rgb(0 0 0 / .04)"
+   ],
+   [
+    "--color-tint-secondary",
+    "rgb(0 0 0 / .06)"
+   ],
+   [
+    "--color-border-primary",
+    "rgb(0 0 0 / .08)"
+   ],
+   [
+    "--color-text-inverse",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-background",
+    "rgb(252 252 252)"
+   ],
+   [
+    "--color-surface",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-button",
+    "rgb(54 54 54)"
+   ],
+   [
+    "--color-accent",
+    "rgb(49 124 255)"
+   ],
+   [
+    "--color-border",
+    "rgb(0 0 0 / .06)"
+   ],
+   [
+    "--font-base-multiplier",
+    "1"
+   ],
+   [
+    "--fluid-36-60",
+    "calc(clamp(2.25rem, 1.5825rem + 2.8479vw, 4rem) * 1)"
+   ],
+   [
+    "--fluid-36-50",
+    "calc(clamp(2.25rem, 1rem + 2.2479vw, 4rem) * 1)"
+   ],
+   [
+    "--fluid-22-40",
+    "calc(clamp(1.375rem, 1.1019rem + 1.165vw, 3.625rem) * 1)"
+   ],
+   [
+    "--fluid-20-30",
+    "calc(clamp(1.25rem, 1.0983rem + .6472vw, 2.5rem) * 1)"
+   ],
+   [
+    "--fluid-18-30",
+    "calc(clamp(1.125rem, .943rem + .7767vw, 1.875rem) * 1)"
+   ],
+   [
+    "--fluid-16-22",
+    "calc(clamp(1rem, .909rem + .3883vw, 1.375rem) * 1)"
+   ],
+   [
+    "--fluid-16-18",
+    "calc(clamp(1rem, .9697rem + .1294vw, 1.125rem) * 1)"
+   ],
+   [
+    "--fluid-14-18",
+    "calc(clamp(.875rem, .8143rem + .2589vw, 1.125rem) * 1)"
+   ],
+   [
+    "--fluid-14-16",
+    "calc(clamp(.875rem, .8447rem + .1294vw, 1rem) * 1)"
+   ],
+   [
+    "--fluid-12-16",
+    "calc(clamp(.75rem, .6893rem + .2589vw, 1rem) * 1)"
+   ],
+   [
+    "--shadow-shadow-sm",
+    "0 0 0 / .05"
+   ],
+   [
+    "--shadow-shadow-2xl",
+    "0 0 0 / .25"
+   ],
+   [
+    "--shadow-shadow-lg",
+    "0 0 0 / .1"
+   ],
+   [
+    "--shadow-shadow-base",
+    "0 0 0 / .06"
+   ],
+   [
+    "--shadow-inner",
+    "inset 1px 1px 1px 0px #0000001a"
+   ],
+   [
+    "--shadow-L1",
+    "0px 1px 2px 0px rgb(0 0 0 / .05)"
+   ],
+   [
+    "--shadow-L2",
+    "0px 1px 3px 0px rgb(0 0 0 / .06), 0px 1px 2px 0px #0000000f"
+   ],
+   [
+    "--shadow-L3",
+    "0px 10px 15px -3px #0000000f"
+   ],
+   [
+    "--shadow-L4",
+    "0px 25px 50px -12px rgb(0 0 0 / .25)"
+   ],
+   [
+    "--shadow-L4-wax",
+    "0px 25px 50px -12px rgb(0 0 0 / .25)"
+   ]
+  ],
+  "text": [
+   [
+    "#191919",
+    5144
+   ],
+   [
+    "#191919@0.56",
+    2856
+   ],
+   [
+    "#191919@0.40",
+    744
+   ],
+   [
+    "#000000",
+    294
+   ],
+   [
+    "#3b3b3b",
+    167
+   ],
+   [
+    "#1f9d55",
+    139
+   ],
+   [
+    "#191919@0.45",
+    107
+   ],
+   [
+    "#ffffff",
+    87
+   ],
+   [
+    "#795e26",
+    82
+   ],
+   [
+    "#d9730d",
+    68
+   ],
+   [
+    "#317cff",
+    65
+   ],
+   [
+    "#9b9b9b",
+    54
+   ],
+   [
+    "#8c8c8c",
+    51
+   ],
+   [
+    "#a5a5a5",
+    42
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfcfc",
+    1210
+   ],
+   [
+    "#ffffff",
+    198
+   ],
+   [
+    "#f8f8f8",
+    42
+   ],
+   [
+    "#fbfbfa",
+    18
+   ],
+   [
+    "#000000@0.05",
+    5
+   ],
+   [
+    "#ffffff@0.94",
+    5
+   ],
+   [
+    "#f4f4f5",
+    4
+   ],
+   [
+    "#000000",
+    4
+   ],
+   [
+    "#000000@0.06",
+    3
+   ],
+   [
+    "#005fb8@0.05",
+    3
+   ],
+   [
+    "#191919",
+    1
+   ],
+   [
+    "#191919@0.40",
+    1
+   ],
+   [
+    "#000000@0.04",
+    1
+   ],
+   [
+    "#337df4@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.08",
+    45
+   ],
+   [
+    "1px #000000@0.06",
+    13
+   ],
+   [
+    "1px #000000@0.07",
+    5
+   ],
+   [
+    "1px #000000@0.14",
+    2
+   ],
+   [
+    "1px #317cff",
+    1
+   ],
+   [
+    "1px #000000@0.12",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "skandia, \"skandia Fallback\", system-ui",
+    5036
+   ],
+   [
+    "inter, interLatinExt, \"interLatinExt Fallback\"",
+    4279
+   ],
+   [
+    "ibmPlexMono, \"ibmPlexMono Fallback\", monospace",
+    652
+   ],
+   [
+    "geistMono, \"geistMono Fallback\", ui-monospace",
+    163
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3058
+   ],
+   [
+    "13px/400",
+    2865
+   ],
+   [
+    "12px/400",
+    1418
+   ],
+   [
+    "20px/400",
+    1357
+   ],
+   [
+    "13px/500",
+    340
+   ],
+   [
+    "12.5px/400",
+    217
+   ],
+   [
+    "32px/400",
+    177
+   ],
+   [
+    "11px/400",
+    153
+   ],
+   [
+    "36px/400",
+    141
+   ],
+   [
+    "16px/500",
+    119
+   ],
+   [
+    "14px/400",
+    115
+   ],
+   [
+    "64px/400",
+    69
+   ],
+   [
+    "11.5px/400",
+    40
+   ],
+   [
+    "12px/500",
+    33
+   ],
+   [
+    "12.5px/500",
+    12
+   ],
+   [
+    "11px/500",
+    6
+   ],
+   [
+    "10px/590",
+    6
+   ],
+   [
+    "15px/500",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    80
+   ],
+   [
+    "4px",
+    34
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "200px",
+    11
+   ],
+   [
+    "7px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px -1px 0px 0px inset",
+    10
+   ],
+   [
+    "rgb(251, 251, 250) 0px 0px 0px 1.5px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px -1px 6px -2px",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1.5px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) -1px 0px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 18px 40px -16px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1400px",
+    14
+   ],
+   [
+    "648px",
+    1
+   ]
+  ],
+  "sections": [
+   "140px/60px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 52,
+   "pos": "fixed",
+   "bg": "#fcfcfc",
+   "blur": "none",
+   "border": "0px #191919"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Devin Desktop",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 140
+   },
+   {
+    "tag": "h2",
+    "text": "One command centerfor every agent and model",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1604
+   },
+   {
+    "tag": "h2",
+    "text": "A team of agentsfor every engineer",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2202
+   },
+   {
+    "tag": "h2",
+    "text": "Your development environment,everywhere you go",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2800
+   },
+   {
+    "tag": "h3",
+    "text": "Coordinate your agent swarm",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3511
+   },
+   {
+    "tag": "h3",
+    "text": "Handoff between local and cloud agents",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3511
+   },
+   {
+    "tag": "h2",
+    "text": "Manage any agent in one place",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3710
+   },
+   {
+    "tag": "h3",
+    "text": "Instant codebase context",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4180
+   },
+   {
+    "tag": "h3",
+    "text": "Built-in Devin Review",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4180
+   },
+   {
+    "tag": "h3",
+    "text": "Cost-effective frontier results",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4180
+   },
+   {
+    "tag": "h3",
+    "text": "Tab, Tab, Ship",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4180
+   },
+   {
+    "tag": "h2",
+    "text": "Teams building with Devin Desktop",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4378
+   },
+   {
+    "tag": "h2",
+    "text": "Make Devin Desktop your own",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 5021
+   },
+   {
+    "tag": "h2",
+    "text": "Stop deprioritizingDo it all with Devin",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-1.92px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 5778
+   },
+   {
+    "tag": "h2",
+    "text": "Learn about our plans",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 6145
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by developers.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 6688
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "36px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.08px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 7095
+   },
+   {
+    "tag": "h2",
+    "text": "Surfaces",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Features",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Models",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8022
+   },
+   {
+    "tag": "h2",
+    "text": "Programs",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Explore",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Legal & Trust",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Social",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8290
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Manage any agent, locally or in the cloud, from one command center.Pla",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 199
+   },
+   {
+    "tag": "p",
+    "text": "Get the best from every model and agent. Using the Agent Client Protoc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 1685
+   },
+   {
+    "tag": "p",
+    "text": "You decide what to build, then agents write the code, chase the edge c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 2283
+   },
+   {
+    "tag": "p",
+    "text": "Close your laptop, open another. Your environment is still running wit",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 2880
+   },
+   {
+    "tag": "p",
+    "text": "Complete long running tasks with Devin coordinating subagents, each pr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 3543
+   },
+   {
+    "tag": "p",
+    "text": "Run sessions on your machine or in Devin Cloud, and move between them ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 3543
+   },
+   {
+    "tag": "p",
+    "text": "Finds the exact files and lines your agent needs in milliseconds with ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 4212
+   },
+   {
+    "tag": "p",
+    "text": "Rapidly review every diff using Devin Review from where you code",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 4212
+   }
+  ],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Download",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 28,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Download for MacOS",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 271
+   },
+   {
+    "text": "Devin Local",
+    "bg": "#000000@0.06",
+    "color": "#191919",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 28,
+    "size": "11.5px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1670
+   },
+   {
+    "text": "Devin Local",
+    "bg": "#000000@0.05",
+    "color": "#191919",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1503
+   },
+   {
+    "text": "Mark all as read",
+    "bg": "#ffffff",
+    "color": "#191919",
+    "border": "1px #000000@0.12",
+    "radius": "6px",
+    "pad": "3px 7px",
+    "h": 24,
+    "size": "11.5px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4079
+   },
+   {
+    "text": "Download for MacOS",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5962
+   },
+   {
+    "text": "Book a demo",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5962
+   },
+   {
+    "text": "Download",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6501
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6501
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6501
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6501
+   },
+   {
+    "text": "Contact us",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6501
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Devin Desktop | Devin",
+  "lang": "en",
+  "pageHeight": 14016,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--color-dt-tint-faint",
+    "rgb(0 0 0 / .02)"
+   ],
+   [
+    "--color-text-primary",
+    "rgb(25 25 25)"
+   ],
+   [
+    "--color-text-secondary",
+    "rgb(25 25 25 / .56)"
+   ],
+   [
+    "--color-text-disabled",
+    "rgb(25 25 25 / .4)"
+   ],
+   [
+    "--color-text-always-white",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-text-accent-primary",
+    "rgb(49 124 255)"
+   ],
+   [
+    "--color-text-blue",
+    "rgb(51 125 244)"
+   ],
+   [
+    "--color-text-purple",
+    "rgb(149 108 222)"
+   ],
+   [
+    "--color-text-green",
+    "rgb(0 165 88)"
+   ],
+   [
+    "--color-text-orange",
+    "rgb(245 142 58)"
+   ],
+   [
+    "--color-bg-page",
+    "rgb(252 252 252)"
+   ],
+   [
+    "--color-tint-tertiary",
+    "rgb(0 0 0 / .04)"
+   ],
+   [
+    "--color-tint-secondary",
+    "rgb(0 0 0 / .06)"
+   ],
+   [
+    "--color-border-primary",
+    "rgb(0 0 0 / .08)"
+   ],
+   [
+    "--color-text-inverse",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-background",
+    "rgb(252 252 252)"
+   ],
+   [
+    "--color-surface",
+    "rgb(255 255 255)"
+   ],
+   [
+    "--color-button",
+    "rgb(54 54 54)"
+   ],
+   [
+    "--color-accent",
+    "rgb(49 124 255)"
+   ],
+   [
+    "--color-border",
+    "rgb(0 0 0 / .06)"
+   ],
+   [
+    "--font-base-multiplier",
+    "1.2"
+   ],
+   [
+    "--fluid-36-60",
+    "calc(clamp(2.25rem, 1.5825rem + 2.8479vw, 4rem) * 1.2)"
+   ],
+   [
+    "--fluid-36-50",
+    "calc(clamp(2.25rem, 1rem + 2.2479vw, 4rem) * 1.2)"
+   ],
+   [
+    "--fluid-22-40",
+    "calc(clamp(1.375rem, 1.1019rem + 1.165vw, 3.625rem) * 1.2)"
+   ],
+   [
+    "--fluid-20-30",
+    "calc(clamp(1.25rem, 1.0983rem + .6472vw, 2.5rem) * 1.2)"
+   ],
+   [
+    "--fluid-18-30",
+    "calc(clamp(1.125rem, .943rem + .7767vw, 1.875rem) * 1.2)"
+   ],
+   [
+    "--fluid-16-22",
+    "calc(clamp(1rem, .909rem + .3883vw, 1.375rem) * 1.2)"
+   ],
+   [
+    "--fluid-16-18",
+    "calc(clamp(1rem, .9697rem + .1294vw, 1.125rem) * 1.2)"
+   ],
+   [
+    "--fluid-14-18",
+    "calc(clamp(.875rem, .8143rem + .2589vw, 1.125rem) * 1.2)"
+   ],
+   [
+    "--fluid-14-16",
+    "calc(clamp(.875rem, .8447rem + .1294vw, 1rem) * 1.2)"
+   ],
+   [
+    "--fluid-12-16",
+    "calc(clamp(.75rem, .6893rem + .2589vw, 1rem) * 1.2)"
+   ],
+   [
+    "--shadow-shadow-sm",
+    "0 0 0 / .05"
+   ],
+   [
+    "--shadow-shadow-2xl",
+    "0 0 0 / .25"
+   ],
+   [
+    "--shadow-shadow-lg",
+    "0 0 0 / .1"
+   ],
+   [
+    "--shadow-shadow-base",
+    "0 0 0 / .06"
+   ],
+   [
+    "--shadow-inner",
+    "inset 1px 1px 1px 0px #0000001a"
+   ],
+   [
+    "--shadow-L1",
+    "0px 1px 2px 0px rgb(0 0 0 / .05)"
+   ],
+   [
+    "--shadow-L2",
+    "0px 1px 3px 0px rgb(0 0 0 / .06), 0px 1px 2px 0px #0000000f"
+   ],
+   [
+    "--shadow-L3",
+    "0px 10px 15px -3px #0000000f"
+   ],
+   [
+    "--shadow-L4",
+    "0px 25px 50px -12px rgb(0 0 0 / .25)"
+   ],
+   [
+    "--shadow-L4-wax",
+    "0px 25px 50px -12px rgb(0 0 0 / .25)"
+   ]
+  ],
+  "text": [
+   [
+    "#191919",
+    5128
+   ],
+   [
+    "#191919@0.56",
+    2888
+   ],
+   [
+    "#191919@0.40",
+    800
+   ],
+   [
+    "#000000",
+    249
+   ],
+   [
+    "#3b3b3b",
+    167
+   ],
+   [
+    "#1f9d55",
+    139
+   ],
+   [
+    "#191919@0.45",
+    107
+   ],
+   [
+    "#795e26",
+    82
+   ],
+   [
+    "#d9730d",
+    68
+   ],
+   [
+    "#ffffff",
+    62
+   ],
+   [
+    "#9b9b9b",
+    54
+   ],
+   [
+    "#8c8c8c",
+    51
+   ],
+   [
+    "#a5a5a5",
+    42
+   ],
+   [
+    "#191919@0.66",
+    34
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfcfc",
+    1144
+   ],
+   [
+    "#ffffff",
+    269
+   ],
+   [
+    "#f8f8f8",
+    22
+   ],
+   [
+    "#ffffff@0.94",
+    16
+   ],
+   [
+    "#fbfbfa",
+    14
+   ],
+   [
+    "#f4f4f5",
+    13
+   ],
+   [
+    "#000000",
+    11
+   ],
+   [
+    "#005fb8@0.05",
+    8
+   ],
+   [
+    "#000000@0.05",
+    4
+   ],
+   [
+    "#000000@0.04",
+    4
+   ],
+   [
+    "#191919",
+    2
+   ],
+   [
+    "#000000@0.06",
+    2
+   ],
+   [
+    "#191919@0.40",
+    1
+   ],
+   [
+    "#337df4@0.10",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.08",
+    47
+   ],
+   [
+    "1px #000000@0.06",
+    8
+   ],
+   [
+    "1px #000000@0.07",
+    5
+   ],
+   [
+    "1px #000000@0.14",
+    2
+   ],
+   [
+    "1px #000000@0.12",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "skandia, \"skandia Fallback\", system-ui",
+    5038
+   ],
+   [
+    "inter, interLatinExt, \"interLatinExt Fallback\"",
+    4279
+   ],
+   [
+    "ibmPlexMono, \"ibmPlexMono Fallback\", monospace",
+    652
+   ],
+   [
+    "geistMono, \"geistMono Fallback\", ui-monospace",
+    118
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    3092
+   ],
+   [
+    "13px/400",
+    2865
+   ],
+   [
+    "12px/400",
+    1373
+   ],
+   [
+    "20px/400",
+    1357
+   ],
+   [
+    "13px/500",
+    340
+   ],
+   [
+    "12.5px/400",
+    217
+   ],
+   [
+    "24px/400",
+    177
+   ],
+   [
+    "11px/400",
+    153
+   ],
+   [
+    "32px/400",
+    141
+   ],
+   [
+    "16px/500",
+    119
+   ],
+   [
+    "40px/400",
+    69
+   ],
+   [
+    "14px/400",
+    46
+   ],
+   [
+    "11.5px/400",
+    40
+   ],
+   [
+    "15px/400",
+    37
+   ],
+   [
+    "12px/500",
+    33
+   ],
+   [
+    "12.5px/500",
+    12
+   ],
+   [
+    "11px/500",
+    6
+   ],
+   [
+    "10px/590",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    63
+   ],
+   [
+    "4px",
+    22
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "3.35544e+07px",
+    11
+   ],
+   [
+    "7px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "200px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px -1px 0px 0px inset",
+    10
+   ],
+   [
+    "rgb(251, 251, 250) 0px 0px 0px 1.5px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px -1px 6px -2px",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1.5px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) -1px 0px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 18px 40px -16px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1400px",
+    14
+   ],
+   [
+    "648px",
+    1
+   ]
+  ],
+  "sections": [
+   "100px/48px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "fixed",
+   "bg": "#fcfcfc",
+   "blur": "none",
+   "border": "0px #191919"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Devin Desktop",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 100
+   },
+   {
+    "tag": "h2",
+    "text": "One command centerfor every agent and model",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.48px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 834
+   },
+   {
+    "tag": "h2",
+    "text": "A team of agentsfor every engineer",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.48px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1344
+   },
+   {
+    "tag": "h2",
+    "text": "Your development environment,everywhere you go",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.48px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 1808
+   },
+   {
+    "tag": "h3",
+    "text": "Coordinate your agent swarm",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 2592
+   },
+   {
+    "tag": "h3",
+    "text": "Handoff between local and cloud agents",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3017
+   },
+   {
+    "tag": "h2",
+    "text": "Manage any agent in one place",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "-0.48px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3214
+   },
+   {
+    "tag": "h3",
+    "text": "Instant codebase context",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 3843
+   },
+   {
+    "tag": "h3",
+    "text": "Built-in Devin Review",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4312
+   },
+   {
+    "tag": "h3",
+    "text": "Cost-effective frontier results",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 4781
+   },
+   {
+    "tag": "h3",
+    "text": "Tab, Tab, Ship",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 5250
+   },
+   {
+    "tag": "h2",
+    "text": "Teams building with Devin Desktop",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 5423
+   },
+   {
+    "tag": "h2",
+    "text": "Make Devin Desktop your own",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 6240
+   },
+   {
+    "tag": "h2",
+    "text": "Stop deprioritizingDo it all with Devin",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-1.2px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 8816
+   },
+   {
+    "tag": "h2",
+    "text": "Learn about our plans",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 9222
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by developers.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 10721
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.96px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 11256
+   },
+   {
+    "tag": "h2",
+    "text": "Surfaces",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12435
+   },
+   {
+    "tag": "h2",
+    "text": "Features",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12435
+   },
+   {
+    "tag": "h2",
+    "text": "Platform",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12670
+   },
+   {
+    "tag": "h2",
+    "text": "Models",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12670
+   },
+   {
+    "tag": "h2",
+    "text": "Use cases",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12929
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 12929
+   },
+   {
+    "tag": "h2",
+    "text": "Programs",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13140
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13140
+   },
+   {
+    "tag": "h2",
+    "text": "Explore",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13350
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13350
+   },
+   {
+    "tag": "h2",
+    "text": "Legal & Trust",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13585
+   },
+   {
+    "tag": "h2",
+    "text": "Social",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919",
+    "transform": "none",
+    "y": 13585
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Manage any agent, locally or in the cloud, from one command center.Pla",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 154
+   },
+   {
+    "tag": "p",
+    "text": "Get the best from every model and agent. Using the Agent Client Protoc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 896
+   },
+   {
+    "tag": "p",
+    "text": "You decide what to build, then agents write the code, chase the edge c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 1405
+   },
+   {
+    "tag": "p",
+    "text": "Close your laptop, open another. Your environment is still running wit",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 1870
+   },
+   {
+    "tag": "p",
+    "text": "Complete long running tasks with Devin coordinating subagents, each pr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 2624
+   },
+   {
+    "tag": "p",
+    "text": "Run sessions on your machine or in Devin Cloud, and move between them ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 3073
+   },
+   {
+    "tag": "p",
+    "text": "Finds the exact files and lines your agent needs in milliseconds with ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 3875
+   },
+   {
+    "tag": "p",
+    "text": "Rapidly review every diff using Devin Review from where you code",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "skandia, \"skandia Fallback\"",
+    "color": "#191919@0.56",
+    "transform": "none",
+    "y": 4344
+   }
+  ],
+  "btns": [
+   {
+    "text": "Visit on desktop to download",
+    "bg": "#000000@0.04",
+    "color": "#191919@0.40",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 249
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 301
+   },
+   {
+    "text": "Devin Local",
+    "bg": "#000000@0.06",
+    "color": "#191919",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 16,
+    "size": "11.5px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1232
+   },
+   {
+    "text": "Devin Local",
+    "bg": "#000000@0.05",
+    "color": "#191919",
+    "border": null,
+    "radius": "6px",
+    "pad": "4px 8px",
+    "h": 18,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1136
+   },
+   {
+    "text": "Mark all as read",
+    "bg": "#ffffff",
+    "color": "#191919",
+    "border": "1px #000000@0.12",
+    "radius": "6px",
+    "pad": "3px 7px",
+    "h": 28,
+    "size": "11.5px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4199
+   },
+   {
+    "text": "Modal",
+    "bg": "#191919",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 16px",
+    "h": 39,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5540
+   },
+   {
+    "text": "Visit on desktop to download",
+    "bg": "#000000@0.04",
+    "color": "#191919@0.40",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8948
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9000
+   },
+   {
+    "text": "Book a demo",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9052
+   },
+   {
+    "text": "Download",
+    "bg": null,
+    "color": "#191919",
+    "border": "1px #000000@0.08",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9466
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9746
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10025
+   },
+   {
+    "text": "Select plan",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10305
+   },
+   {
+    "text": "Contact us",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10558
+   }
+  ]
+ }
+}

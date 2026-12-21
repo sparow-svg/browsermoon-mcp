@@ -1,0 +1,1939 @@
+{
+ "url": "https://www.together.ai",
+ "slug": "together",
+ "measuredAt": "2026-12-21T10:03:02.576Z",
+ "desktop": {
+  "title": "Together AI | The AI Native Cloud",
+  "lang": "en",
+  "pageHeight": 6342,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--brand--black",
+    "#000"
+   ],
+   [
+    "--_spacers---padding-global",
+    "3em"
+   ],
+   [
+    "--product--purple-02",
+    "#dfddfe"
+   ],
+   [
+    "--shades--black-opacity-70",
+    "#000000b3"
+   ],
+   [
+    "--shades--black-opacity-8",
+    "#00000014"
+   ],
+   [
+    "--shades--black-opacity-16",
+    "#00000029"
+   ],
+   [
+    "--shades--white-opacity-80",
+    "#fffc"
+   ],
+   [
+    "--shades--white-opacity-12",
+    "#ffffff1f"
+   ],
+   [
+    "--shades--white-opacity-8",
+    "#ffffff14"
+   ],
+   [
+    "--shades--black-opacity-32",
+    "#00000052"
+   ],
+   [
+    "--brand--brand-orange",
+    "#fc4c02"
+   ],
+   [
+    "--product--purple-01",
+    "#bdbbff"
+   ],
+   [
+    "--product--cyan-01",
+    "#70e9f0"
+   ],
+   [
+    "--product--blue-01",
+    "#9bcdf5"
+   ],
+   [
+    "--brand--dark-blue",
+    "#010120"
+   ],
+   [
+    "--_radius---4",
+    ".25em"
+   ],
+   [
+    "--shades--black-opacity-4",
+    "#0000000a"
+   ],
+   [
+    "--_spacers---spacers--100",
+    "6.25em"
+   ],
+   [
+    "--product--blue-02",
+    "#c1dff9"
+   ],
+   [
+    "--product--pink-02",
+    "#fde3f6"
+   ],
+   [
+    "--product--orange-02",
+    "#ffdccd"
+   ],
+   [
+    "--product--pink-01",
+    "#f7b0df"
+   ],
+   [
+    "--product--orange-01",
+    "#febea3"
+   ],
+   [
+    "--_spacers---spacers--80",
+    "5em"
+   ],
+   [
+    "--_radius---8",
+    ".5em"
+   ],
+   [
+    "--product--cyan-02",
+    "#c8f6f9"
+   ],
+   [
+    "--brand--brand-purple",
+    "#caaef5"
+   ],
+   [
+    "--_spacers---spacers--120",
+    "7.5em"
+   ],
+   [
+    "--shades--white-opacity-50",
+    "#ffffff80"
+   ],
+   [
+    "--_radius---16",
+    "1em"
+   ],
+   [
+    "--shades--white-opacity-4",
+    "#ffffff0a"
+   ],
+   [
+    "--shades--white-opacity-70",
+    "#ffffffb3"
+   ],
+   [
+    "--shades--white-opacity-40",
+    "#fff6"
+   ],
+   [
+    "--opacity--purple-16",
+    "#caaef529"
+   ],
+   [
+    "--opacity--cyan-40",
+    "#70e9f066"
+   ],
+   [
+    "--opacity--cyan-16",
+    "#70e9f029"
+   ],
+   [
+    "--opacity--blue-40",
+    "#9bcdf566"
+   ],
+   [
+    "--opacity--blue-16",
+    "#9bcdf529"
+   ],
+   [
+    "--product--purple-cards",
+    "#70549b"
+   ],
+   [
+    "--_radius---12",
+    ".75em"
+   ],
+   [
+    "--product--purple-03",
+    "#ede4fc"
+   ],
+   [
+    "--opacity--purple-8",
+    "#caaef514"
+   ],
+   [
+    "--shades--white-opacity-16",
+    "#ffffff29"
+   ],
+   [
+    "--_spacers---announcement-bar",
+    "0em"
+   ],
+   [
+    "--text--black-40",
+    "#0006"
+   ],
+   [
+    "--shades--white-opacity-32",
+    "#ffffff52"
+   ],
+   [
+    "--shades--black-opacity-90",
+    "#000000e6"
+   ],
+   [
+    "--shades--black-opacity-40",
+    "#0006"
+   ],
+   [
+    "--_compare-card---card-border",
+    "#00000014"
+   ],
+   [
+    "--_spacers---spacers--48",
+    "3em"
+   ],
+   [
+    "--shades--black-opacity-12",
+    "#0000001f"
+   ],
+   [
+    "--shades--black-opacity-80",
+    "#000c"
+   ],
+   [
+    "--shades--black-opacity-24",
+    "#0000003d"
+   ],
+   [
+    "--_radius---6",
+    ".375em"
+   ],
+   [
+    "--opacity--blue-8",
+    "#9bcdf514"
+   ],
+   [
+    "--shades--black-opacity-60",
+    "#0009"
+   ],
+   [
+    "--product--blue-00",
+    "#197ecf"
+   ],
+   [
+    "--product--cyan-03",
+    "#ebfbfc"
+   ],
+   [
+    "--promo-price",
+    "#689d61"
+   ],
+   [
+    "--product--indigo-01",
+    "#8ea1ff"
+   ],
+   [
+    "--product--coral-01",
+    "#ff9569"
+   ],
+   [
+    "--brand--brand-magneta",
+    "#ef2cc1"
+   ],
+   [
+    "--shades--black-opacity-50",
+    "#00000080"
+   ],
+   [
+    "--shades--white-opacity-90",
+    "#ffffffe6"
+   ],
+   [
+    "--shades--white-opacity-60",
+    "#fff9"
+   ],
+   [
+    "--shades--white-opacity-24",
+    "#ffffff3d"
+   ],
+   [
+    "--size-container-min",
+    "992px"
+   ],
+   [
+    "--size-container-max",
+    "1440px"
+   ],
+   [
+    "--size-container",
+    "clamp(992px, 100vw, 1440px)"
+   ],
+   [
+    "--size-font",
+    "calc(clamp(992px, 100vw, 1440px) / (1440 / 16))"
+   ],
+   [
+    "--gradient-blue-3",
+    "linear-gradient(180deg, #fff 15.93%, #f6fafd 26.07%, #e5f3ff 73.05%)"
+   ],
+   [
+    "--gradients-white-gradient-footer",
+    "linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, 0.85) 100%)"
+   ],
+   [
+    "--gradients-dark-blue-gradient-footer",
+    "linear-gradient(180deg, #151531 0%, rgba(21, 21, 49, 0.9) 100%)"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    9816
+   ],
+   [
+    "#000000",
+    3784
+   ],
+   [
+    "#000000@0.40",
+    249
+   ],
+   [
+    "#000000@0.70",
+    151
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff@0.08",
+    1091
+   ],
+   [
+    "#ffffff",
+    355
+   ],
+   [
+    "#010120",
+    132
+   ],
+   [
+    "#000000",
+    66
+   ],
+   [
+    "#ffffff@0.12",
+    53
+   ],
+   [
+    "#071d64@0.04",
+    15
+   ],
+   [
+    "#000000@0.04",
+    6
+   ],
+   [
+    "#bdbbff",
+    4
+   ],
+   [
+    "#c8f6f9",
+    4
+   ],
+   [
+    "#000000@0.08",
+    2
+   ],
+   [
+    "#70e9f0@0.40",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.08",
+    113
+   ],
+   [
+    "1px #071d64@0.09",
+    60
+   ],
+   [
+    "4px #000000@0.04",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "\"The Future\", Arial, sans-serif",
+    9795
+   ],
+   [
+    "\"PP Neue Montreal Mono\", Georgia, sans-serif",
+    4205
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/500",
+    7273
+   ],
+   [
+    "11px/500",
+    3156
+   ],
+   [
+    "13px/500",
+    1009
+   ],
+   [
+    "14px/400",
+    807
+   ],
+   [
+    "16px/400",
+    543
+   ],
+   [
+    "22px/500",
+    430
+   ],
+   [
+    "28px/500",
+    257
+   ],
+   [
+    "18px/400",
+    208
+   ],
+   [
+    "40px/500",
+    203
+   ],
+   [
+    "10px/400",
+    40
+   ],
+   [
+    "64px/500",
+    39
+   ],
+   [
+    "16px/500",
+    35
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    386
+   ],
+   [
+    "8px",
+    70
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(1, 1, 32, 0.1) -10px 0px 75px 0px",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    10
+   ],
+   [
+    "656px",
+    2
+   ],
+   [
+    "890px",
+    1
+   ],
+   [
+    "2500px",
+    1
+   ]
+  ],
+  "sections": [
+   "136px/32px",
+   "80px/80px",
+   "80px/80px",
+   "120px/120px",
+   "100px/100px",
+   "0px/0px",
+   "100px/100px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build what's nexton the AI Native Cloud",
+    "size": "64px",
+    "weight": "500",
+    "lh": "70.4px",
+    "ls": "-1.92px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 243
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with the most optimized open source models",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 804
+   },
+   {
+    "tag": "h2",
+    "text": "The Together AI Platform",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1494
+   },
+   {
+    "tag": "h2",
+    "text": "Grounded in cutting-edge research",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2550
+   },
+   {
+    "tag": "h2",
+    "text": "AI natives build on Together AI",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3368
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new at Together AI",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4255
+   },
+   {
+    "tag": "h2",
+    "text": "Start building on Together AI",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.8px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5119
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Explore top-performing models across text, image, video, code, and voi",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 872
+   },
+   {
+    "tag": "p",
+    "text": "Powering every step of the AI development journey—from experimentation",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1562
+   },
+   {
+    "tag": "p",
+    "text": "The fastest way to run open-source models on demand. Powered by cuttin",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 1840
+   },
+   {
+    "tag": "p",
+    "text": "Last year we built megakernels. This year we deleted them: The road to",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2823
+   },
+   {
+    "tag": "p",
+    "text": "To Infinity and Beyond: ThunderKittens Now on NVIDIA Vera Rubin NVL72!",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2835
+   },
+   {
+    "tag": "p",
+    "text": "ThunderAgent: 2x Faster Agentic Inference for Synthetic Data Generatio",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2823
+   },
+   {
+    "tag": "p",
+    "text": "Together AI at ICML 2026: frontier research across the full stack",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2835
+   },
+   {
+    "tag": "p",
+    "text": "ParallelKernelBench: Frontier LLMs can't write fast multi-GPU kernels ",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "-0.18px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2835
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign in",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 30
+   },
+   {
+    "text": "Get API Key",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 463
+   },
+   {
+    "text": "Contact Sales",
+    "bg": "#000000@0.08",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 463
+   },
+   {
+    "text": "Browse models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 927
+   },
+   {
+    "text": "Try models",
+    "bg": "#000000@0.08",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 927
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1922
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3036
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Together AI | The AI Native Cloud",
+  "lang": "en",
+  "pageHeight": 7089,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--brand--black",
+    "#000"
+   ],
+   [
+    "--_spacers---padding-global",
+    "3em"
+   ],
+   [
+    "--product--purple-02",
+    "#dfddfe"
+   ],
+   [
+    "--shades--black-opacity-70",
+    "#000000b3"
+   ],
+   [
+    "--shades--black-opacity-8",
+    "#00000014"
+   ],
+   [
+    "--shades--black-opacity-16",
+    "#00000029"
+   ],
+   [
+    "--shades--white-opacity-80",
+    "#fffc"
+   ],
+   [
+    "--shades--white-opacity-12",
+    "#ffffff1f"
+   ],
+   [
+    "--shades--white-opacity-8",
+    "#ffffff14"
+   ],
+   [
+    "--shades--black-opacity-32",
+    "#00000052"
+   ],
+   [
+    "--brand--brand-orange",
+    "#fc4c02"
+   ],
+   [
+    "--product--purple-01",
+    "#bdbbff"
+   ],
+   [
+    "--product--cyan-01",
+    "#70e9f0"
+   ],
+   [
+    "--product--blue-01",
+    "#9bcdf5"
+   ],
+   [
+    "--brand--dark-blue",
+    "#010120"
+   ],
+   [
+    "--_radius---4",
+    ".25em"
+   ],
+   [
+    "--shades--black-opacity-4",
+    "#0000000a"
+   ],
+   [
+    "--_spacers---spacers--100",
+    "6.25em"
+   ],
+   [
+    "--product--blue-02",
+    "#c1dff9"
+   ],
+   [
+    "--product--pink-02",
+    "#fde3f6"
+   ],
+   [
+    "--product--orange-02",
+    "#ffdccd"
+   ],
+   [
+    "--product--pink-01",
+    "#f7b0df"
+   ],
+   [
+    "--product--orange-01",
+    "#febea3"
+   ],
+   [
+    "--_spacers---spacers--80",
+    "5em"
+   ],
+   [
+    "--_radius---8",
+    ".5em"
+   ],
+   [
+    "--product--cyan-02",
+    "#c8f6f9"
+   ],
+   [
+    "--brand--brand-purple",
+    "#caaef5"
+   ],
+   [
+    "--_spacers---spacers--120",
+    "7.5em"
+   ],
+   [
+    "--shades--white-opacity-50",
+    "#ffffff80"
+   ],
+   [
+    "--_radius---16",
+    "1em"
+   ],
+   [
+    "--shades--white-opacity-4",
+    "#ffffff0a"
+   ],
+   [
+    "--shades--white-opacity-70",
+    "#ffffffb3"
+   ],
+   [
+    "--shades--white-opacity-40",
+    "#fff6"
+   ],
+   [
+    "--opacity--purple-16",
+    "#caaef529"
+   ],
+   [
+    "--opacity--cyan-40",
+    "#70e9f066"
+   ],
+   [
+    "--opacity--cyan-16",
+    "#70e9f029"
+   ],
+   [
+    "--opacity--blue-40",
+    "#9bcdf566"
+   ],
+   [
+    "--opacity--blue-16",
+    "#9bcdf529"
+   ],
+   [
+    "--product--purple-cards",
+    "#70549b"
+   ],
+   [
+    "--_radius---12",
+    ".75em"
+   ],
+   [
+    "--product--purple-03",
+    "#ede4fc"
+   ],
+   [
+    "--opacity--purple-8",
+    "#caaef514"
+   ],
+   [
+    "--shades--white-opacity-16",
+    "#ffffff29"
+   ],
+   [
+    "--_spacers---announcement-bar",
+    "0em"
+   ],
+   [
+    "--text--black-40",
+    "#0006"
+   ],
+   [
+    "--shades--white-opacity-32",
+    "#ffffff52"
+   ],
+   [
+    "--shades--black-opacity-90",
+    "#000000e6"
+   ],
+   [
+    "--shades--black-opacity-40",
+    "#0006"
+   ],
+   [
+    "--_compare-card---card-border",
+    "#00000014"
+   ],
+   [
+    "--_spacers---spacers--48",
+    "3em"
+   ],
+   [
+    "--shades--black-opacity-12",
+    "#0000001f"
+   ],
+   [
+    "--shades--black-opacity-80",
+    "#000c"
+   ],
+   [
+    "--shades--black-opacity-24",
+    "#0000003d"
+   ],
+   [
+    "--_radius---6",
+    ".375em"
+   ],
+   [
+    "--opacity--blue-8",
+    "#9bcdf514"
+   ],
+   [
+    "--shades--black-opacity-60",
+    "#0009"
+   ],
+   [
+    "--product--blue-00",
+    "#197ecf"
+   ],
+   [
+    "--product--cyan-03",
+    "#ebfbfc"
+   ],
+   [
+    "--promo-price",
+    "#689d61"
+   ],
+   [
+    "--product--indigo-01",
+    "#8ea1ff"
+   ],
+   [
+    "--product--coral-01",
+    "#ff9569"
+   ],
+   [
+    "--brand--brand-magneta",
+    "#ef2cc1"
+   ],
+   [
+    "--shades--black-opacity-50",
+    "#00000080"
+   ],
+   [
+    "--shades--white-opacity-90",
+    "#ffffffe6"
+   ],
+   [
+    "--shades--white-opacity-60",
+    "#fff9"
+   ],
+   [
+    "--shades--white-opacity-24",
+    "#ffffff3d"
+   ],
+   [
+    "--size-container-min",
+    "390px"
+   ],
+   [
+    "--size-container-max",
+    "479px"
+   ],
+   [
+    "--size-container",
+    "clamp(390px, 100vw, 479px)"
+   ],
+   [
+    "--size-font",
+    "calc(clamp(390px, 100vw, 479px) / (390 / 16))"
+   ],
+   [
+    "--gradient-blue-3",
+    "linear-gradient(180deg, #fff 15.93%, #f6fafd 26.07%, #e5f3ff 73.05%)"
+   ],
+   [
+    "--gradients-white-gradient-footer",
+    "linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, 0.85) 100%)"
+   ],
+   [
+    "--gradients-dark-blue-gradient-footer",
+    "linear-gradient(180deg, #151531 0%, rgba(21, 21, 49, 0.9) 100%)"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2822
+   ],
+   [
+    "#ffffff",
+    852
+   ],
+   [
+    "#000000@0.40",
+    249
+   ],
+   [
+    "#000000@0.70",
+    151
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    600
+   ],
+   [
+    "#010120",
+    164
+   ],
+   [
+    "#000000",
+    105
+   ],
+   [
+    "#ffffff@0.08",
+    87
+   ],
+   [
+    "#071d64@0.04",
+    24
+   ],
+   [
+    "#000000@0.04",
+    10
+   ],
+   [
+    "#000000@0.08",
+    8
+   ],
+   [
+    "#ffffff@0.12",
+    6
+   ],
+   [
+    "#70e9f0@0.40",
+    4
+   ],
+   [
+    "#c8f6f9",
+    1
+   ],
+   [
+    "#bdbbff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.08",
+    112
+   ],
+   [
+    "1px #071d64@0.09",
+    60
+   ]
+  ],
+  "fonts": [
+   [
+    "\"The Future\", Arial, sans-serif",
+    3199
+   ],
+   [
+    "\"PP Neue Montreal Mono\", Georgia, sans-serif",
+    875
+   ]
+  ],
+  "sizes": [
+   [
+    "11.2px/500",
+    1032
+   ],
+   [
+    "16px/500",
+    582
+   ],
+   [
+    "12px/400",
+    494
+   ],
+   [
+    "11px/500",
+    416
+   ],
+   [
+    "18px/500",
+    356
+   ],
+   [
+    "9.1px/500",
+    249
+   ],
+   [
+    "20px/500",
+    228
+   ],
+   [
+    "16px/400",
+    208
+   ],
+   [
+    "28px/500",
+    196
+   ],
+   [
+    "7.7px/500",
+    144
+   ],
+   [
+    "10px/500",
+    40
+   ],
+   [
+    "38px/500",
+    39
+   ],
+   [
+    "12px/500",
+    35
+   ],
+   [
+    "17.122px/500",
+    29
+   ],
+   [
+    "13px/500",
+    26
+   ]
+  ],
+  "radii": [
+   [
+    "2.8px",
+    108
+   ],
+   [
+    "5.6px",
+    60
+   ],
+   [
+    "4px",
+    30
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "3.80488px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(1, 1, 32, 0.1) -10px 0px 75px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "656px",
+    1
+   ],
+   [
+    "2500px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "136px/0px",
+   "40px/40px",
+   "40px/40px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build what's nexton the AI Native Cloud",
+    "size": "38px",
+    "weight": "500",
+    "lh": "41.8px",
+    "ls": "-1.14px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h2",
+    "text": "Get started with the most optimized open source models",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 671
+   },
+   {
+    "tag": "h2",
+    "text": "The Together AI Platform",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1219
+   },
+   {
+    "tag": "h2",
+    "text": "Grounded in cutting-edge research",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2324
+   },
+   {
+    "tag": "h2",
+    "text": "AI natives build on Together AI",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3487
+   },
+   {
+    "tag": "h2",
+    "text": "What’s new at Together AI",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4711
+   },
+   {
+    "tag": "h2",
+    "text": "Start building on Together AI",
+    "size": "28px",
+    "weight": "500",
+    "lh": "32.2px",
+    "ls": "-0.84px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6006
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Explore top-performing models across text, image, video, code, and voi",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 788
+   },
+   {
+    "tag": "p",
+    "text": "Powering every step of the AI development journey—from experimentation",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1271
+   },
+   {
+    "tag": "p",
+    "text": "The fastest way to run open-source models on demand. Powered by cuttin",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 1515
+   },
+   {
+    "tag": "p",
+    "text": "Last year we built megakernels. This year we deleted them: The road to",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2564
+   },
+   {
+    "tag": "p",
+    "text": "To Infinity and Beyond: ThunderKittens Now on NVIDIA Vera Rubin NVL72!",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3063
+   },
+   {
+    "tag": "p",
+    "text": "See how Together AI powers customers building the next generation of A",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "\"The Future\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3572
+   },
+   {
+    "tag": "p",
+    "text": "Learn how Cursor partnered with Together AI to deliver real-time, low-",
+    "size": "20px",
+    "weight": "500",
+    "lh": "23px",
+    "ls": "-0.2px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3795
+   },
+   {
+    "tag": "p",
+    "text": "How Greptile reviews every pull request at the speed teams ship on Tog",
+    "size": "20px",
+    "weight": "500",
+    "lh": "23px",
+    "ls": "-0.2px",
+    "family": "\"The Future\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4327
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign in",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Get API Key",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 363
+   },
+   {
+    "text": "Contact Sales",
+    "bg": "#000000@0.08",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 363
+   },
+   {
+    "text": "Browse models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 861
+   },
+   {
+    "text": "Try models",
+    "bg": "#000000@0.08",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 861
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1610
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2689
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2929
+   },
+   {
+    "text": "Read More",
+    "bg": "#ffffff@0.12",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3168
+   },
+   {
+    "text": "View All Stories",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4491
+   },
+   {
+    "text": "All blog posts",
+    "bg": "#000000@0.08",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5818
+   },
+   {
+    "text": "Get Started now",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6152
+   }
+  ]
+ }
+}

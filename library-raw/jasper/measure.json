@@ -1,0 +1,3218 @@
+{
+ "url": "https://www.jasper.ai",
+ "slug": "jasper",
+ "measuredAt": "2026-12-21T10:01:40.738Z",
+ "desktop": {
+  "title": "Put AI agents to work for marketing | Jasper",
+  "lang": "en",
+  "pageHeight": 10884,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_theme---background",
+    "white"
+   ],
+   [
+    "--_text-style---font-family",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_theme---text",
+    "#00063d"
+   ],
+   [
+    "--_text-style---font-size",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--_text-style---font-weight",
+    "450"
+   ],
+   [
+    "--_text-style---letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_typography---font--secondary-family",
+    "Feature, Georgia, sans-serif"
+   ],
+   [
+    "--_typography---font--secondary-regular",
+    "450"
+   ],
+   [
+    "--_typography---font--primary-family",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_text-style---margin-top<deleted|variable-7dc2babc-9f66-5460-f83b-288cb6e5215f>",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_text-style---margin-bottom",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_typography---font--secondary-medium",
+    "500"
+   ],
+   [
+    "--_typography---letter-spacing--0-03em",
+    "-.03em"
+   ],
+   [
+    "--_spacing---space--6",
+    "clamp(2rem, 1.8056894889103183rem + 0.7714561234329798vw, 2.5rem)"
+   ],
+   [
+    "--_spacing---space--7",
+    "clamp(3rem, 3rem + 0vw, 3rem)"
+   ],
+   [
+    "--swatch--flame-700",
+    "#801a10"
+   ],
+   [
+    "--_typography---font--mono-family",
+    "\"ABC ROM Mono\", Arial, sans-serif"
+   ],
+   [
+    "--_spacing---space--2",
+    "clamp(0.75rem, 0.75rem + 0vw, 0.75rem)"
+   ],
+   [
+    "--site--gutter",
+    "1rem"
+   ],
+   [
+    "--_gap---size",
+    "1rem"
+   ],
+   [
+    "--_theme---background-2<deleted|variable-89fdd2f8-9862-956e-a344-f522b46626b6>",
+    "#f2f2f3"
+   ],
+   [
+    "--_spacing---space--1",
+    "clamp(0.5rem, 0.5rem + 0vw, 0.5rem)"
+   ],
+   [
+    "--_spacing---space--3",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--_spacing---space--4",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_spacing---space--5",
+    "clamp(2rem, 2rem + 0vw, 2rem)"
+   ],
+   [
+    "--_spacing---space--8",
+    "clamp(4rem, 4rem + 0vw, 4rem)"
+   ],
+   [
+    "--_typography---font--primary-regular",
+    "450"
+   ],
+   [
+    "--_typography---font--primary-medium",
+    "500"
+   ],
+   [
+    "--radius--small",
+    ".5rem"
+   ],
+   [
+    "--radius--main",
+    "1rem"
+   ],
+   [
+    "--radius--round",
+    "100vw"
+   ],
+   [
+    "--_spacing---section-space--main",
+    "clamp(4rem, 3.142857142857143rem + 4.285714285714286vw, 7rem)"
+   ],
+   [
+    "--border-width--main",
+    ".0625rem"
+   ],
+   [
+    "--_theme---border",
+    "#00063d"
+   ],
+   [
+    "--_spacing---space--3-5",
+    "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+   ],
+   [
+    "--_button-style---border",
+    "#fa4028"
+   ],
+   [
+    "--_button-style---background",
+    "#fa4028"
+   ],
+   [
+    "--_theme---button-tertiary--border",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-tertiary--background",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-tertiary--text",
+    "white"
+   ],
+   [
+    "--_theme---button-tertiary--color",
+    "white"
+   ],
+   [
+    "--_theme---button-secondary--text",
+    "#00063d"
+   ],
+   [
+    "--_button-style---border-hover",
+    "#801a10"
+   ],
+   [
+    "--_button-style---background-hover",
+    "#801a10"
+   ],
+   [
+    "--_button-style---text-hover",
+    "#fffdfc"
+   ],
+   [
+    "--_theme---button-tertiary--border-hover",
+    "#0011a7"
+   ],
+   [
+    "--_theme---button-tertiary--background-hover",
+    "#0011a7"
+   ],
+   [
+    "--_theme---button-tertiary--text-hover",
+    "white"
+   ],
+   [
+    "--swatch--flame-400",
+    "#ffb3a3"
+   ],
+   [
+    "--swatch--blue-800",
+    "#00063d"
+   ],
+   [
+    "--swatch--dark-900",
+    "#262627"
+   ],
+   [
+    "--_typography---font-size--text-small",
+    "clamp(0.875rem, 0.875rem + 0vw, 0.875rem)"
+   ],
+   [
+    "--swatch--green-600",
+    "#45ff00"
+   ],
+   [
+    "--swatch--green-800",
+    "#103a00"
+   ],
+   [
+    "--_typography---font-size--h4",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_typography---font-size--h3",
+    "clamp(1.75rem, 1.75rem + 0vw, 1.75rem)"
+   ],
+   [
+    "--_typography---font-size--h5",
+    "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+   ],
+   [
+    "--_typography---font-size--text-large",
+    "clamp(1.125rem, 1.125rem + 0vw, 1.125rem)"
+   ],
+   [
+    "--_spacing---section-space--xsmall",
+    "clamp(5rem, 5rem + 0vw, 5rem)"
+   ],
+   [
+    "--swatch--flame-500",
+    "#fa7560"
+   ],
+   [
+    "--swatch--blue-500",
+    "#0095ff"
+   ],
+   [
+    "--site--margin",
+    "clamp(1rem, 0.41706846673095466rem + 2.3143683702989395vw, 2.5rem)"
+   ],
+   [
+    "--swatch--flame-300",
+    "#ffe8e2"
+   ],
+   [
+    "--swatch--green-400",
+    "#d2ffc1"
+   ],
+   [
+    "--swatch--yellow-500",
+    "#fffbb7"
+   ],
+   [
+    "--swatch--blue-300",
+    "#ceebff"
+   ],
+   [
+    "--swatch--flame-600",
+    "#fa4028"
+   ],
+   [
+    "--swatch--pink-400",
+    "#ffe6f3"
+   ],
+   [
+    "--swatch--pink-500",
+    "#ffb3de"
+   ],
+   [
+    "--_spacing---section-space--none",
+    "0px"
+   ],
+   [
+    "--_spacing---section-space--large",
+    "clamp(7rem, 5.785714285714286rem + 6.071428571428571vw, 11.25rem)"
+   ],
+   [
+    "--_spacing---section-space--xxs",
+    "clamp(1rem, 0.41706846673095466rem + 2.3143683702989395vw, 2.5rem)"
+   ],
+   [
+    "--_spacing---section-space--page-top",
+    "clamp(6.25rem, 5.535714285714286rem + 3.571428571428571vw, 8.75rem)"
+   ],
+   [
+    "--_typography---letter-spacing--0-01em",
+    "-.01em"
+   ],
+   [
+    "--_typography---font--secondary-thin",
+    "400"
+   ],
+   [
+    "--swatch--dark-100",
+    "#f2f2f3"
+   ],
+   [
+    "--swatch--yellow-400",
+    "#fffdd9"
+   ],
+   [
+    "--swatch--blue-400",
+    "#81cbff"
+   ],
+   [
+    "--swatch--green-300",
+    "#e6ffd9"
+   ],
+   [
+    "--swatch--yellow-300",
+    "#fffeef"
+   ],
+   [
+    "--swatch--green-500",
+    "#96ff6f"
+   ],
+   [
+    "--swatch--blue-600",
+    "#0043d3"
+   ],
+   [
+    "--swatch--violet-400",
+    "#e7e3f7"
+   ],
+   [
+    "--swatch--blue-700",
+    "#0011a7"
+   ],
+   [
+    "--_ns-2-0---color--red-100",
+    "#fff0e8"
+   ],
+   [
+    "--_ns-2-0---color--blue-100",
+    "#eef8ff"
+   ],
+   [
+    "--_ns-2-0---color--green-100",
+    "#e6fcf0"
+   ],
+   [
+    "--swatch--yellow-600",
+    "#fff67d"
+   ],
+   [
+    "--swatch--pink-300",
+    "#fff9fc"
+   ],
+   [
+    "--swatch--green-700",
+    "#207a00"
+   ],
+   [
+    "--swatch--violet-600",
+    "#7c5ac4"
+   ],
+   [
+    "--swatch--violet-700",
+    "#391e7e"
+   ],
+   [
+    "--swatch--violet-500",
+    "#b5a9e3"
+   ],
+   [
+    "--swatch--yellow-700",
+    "#fff133"
+   ],
+   [
+    "--swatch--yellow-800",
+    "#a69f00"
+   ],
+   [
+    "--swatch--pink-600",
+    "#ff80c8"
+   ],
+   [
+    "--swatch--pink-700",
+    "#f6c"
+   ],
+   [
+    "--swatch--pink-800",
+    "#5a003c"
+   ],
+   [
+    "--swatch--flame-800",
+    "#410d07"
+   ],
+   [
+    "--swatch--dark-900-faded",
+    "#1f1d1e33"
+   ],
+   [
+    "--accessible-components--dark-grey",
+    "#9b9b9b"
+   ],
+   [
+    "--accessible-components--dodger-blue",
+    "#1378d1"
+   ],
+   [
+    "--_spacing---space--9",
+    "clamp(5rem, 5rem + 0vw, 5rem)"
+   ],
+   [
+    "--swatch--brand-text",
+    "#00063d"
+   ],
+   [
+    "--_typography---font--mono-regular",
+    "450"
+   ],
+   [
+    "--_typography---font-size--text-main",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--swatch--dark-700",
+    "#5e5d5f"
+   ],
+   [
+    "--swatch--dark-200",
+    "#e0e0e1"
+   ],
+   [
+    "--_ns-2-0---color--blue-700",
+    "#00063d"
+   ],
+   [
+    "--swatch--flame-200",
+    "#fff7f5"
+   ],
+   [
+    "--swatch--dark-50",
+    "#f9f9f9"
+   ],
+   [
+    "--swatch--dark-600",
+    "#7d7d7e"
+   ],
+   [
+    "--swatch--blue-200",
+    "#e4f4ff"
+   ],
+   [
+    "--swatch--dark-800",
+    "#515052"
+   ],
+   [
+    "--_typography---font-size--text-tiny",
+    "clamp(0.75rem, 0.75rem + 0vw, 0.75rem)"
+   ],
+   [
+    "--swatch--dark-150",
+    "#ededed"
+   ],
+   [
+    "--swatch--violet-300",
+    "#faf9ff"
+   ],
+   [
+    "--swatch--flame-100",
+    "#fffdfc"
+   ],
+   [
+    "--swatch--dark-300",
+    "#cfcfd0"
+   ],
+   [
+    "--column-margin--0",
+    "0px"
+   ],
+   [
+    "--swatch--light-200",
+    "#f2f2f3"
+   ],
+   [
+    "--_ns-2-0---color--red-500",
+    "#fa4028"
+   ],
+   [
+    "--_ns-2-0---color--white",
+    "#fff"
+   ],
+   [
+    "--_ns-2-0---font--body",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_ns-2-0---color--gray-600",
+    "#424b5e"
+   ],
+   [
+    "--swatch--dark-400",
+    "#bbbabc"
+   ],
+   [
+    "--_theme---selection--background",
+    "#fa4028"
+   ],
+   [
+    "--_spacing---section-space--small",
+    "clamp(3rem, 2.142857142857143rem + 4.285714285714286vw, 6rem)"
+   ],
+   [
+    "--_theme---button-primary--background",
+    "#fa4028"
+   ],
+   [
+    "--_theme---button-primary--border",
+    "#fa4028"
+   ],
+   [
+    "--swatch--violet-800",
+    "#1b0e3c"
+   ],
+   [
+    "--swatch--dark-900-faded<deleted|variable-557e4305-722f-6eb9-d262-0c2d58b51adb>",
+    "#1f1d1e33"
+   ],
+   [
+    "--_theme---button-secondary--background-hover",
+    "#00063d"
+   ],
+   [
+    "--_typography---font-size--h2",
+    "clamp(2.375rem, 2.375rem + 0vw, 2.375rem)"
+   ],
+   [
+    "--_theme---selection--text",
+    "white"
+   ],
+   [
+    "--swatch--dark-500",
+    "#9b9b9b"
+   ],
+   [
+    "--_typography---font-size--h1",
+    "clamp(2.375rem, 1.9863789778206364rem + 1.5429122468659595vw, 3.375rem)"
+   ],
+   [
+    "--_typography---font-size--display",
+    "clamp(2.5rem, 1.5284474445515912rem + 3.857280617164899vw, 5rem)"
+   ],
+   [
+    "--_ns-2-0---font--heading",
+    "Feature, Georgia, sans-serif"
+   ],
+   [
+    "--_ns-2-0---color--blue-500",
+    "#0053d3"
+   ],
+   [
+    "--_ns-2-0---color--blue-200",
+    "#c5e7ff"
+   ],
+   [
+    "--_ns-2-0---color--gray-400",
+    "#bac1cf"
+   ],
+   [
+    "--_ns-2-0---color--blue-400",
+    "#0190ff"
+   ],
+   [
+    "--_ns-2-0---color--pink-300",
+    "#ffa6e0"
+   ],
+   [
+    "--_ns-2-0---color--green-500",
+    "#10ab5c"
+   ],
+   [
+    "--_ns-2-0---color--yellow-400",
+    "#f4ab0b"
+   ],
+   [
+    "--_ns-2-0---color--gray-100",
+    "#f9fafa"
+   ],
+   [
+    "--_ns-2-0---color--red-200",
+    "#feded0"
+   ],
+   [
+    "--_ns-2-0---color--red-600",
+    "#a22014"
+   ],
+   [
+    "--_ns-2-0---color--green-200",
+    "#a6f6cb"
+   ],
+   [
+    "--_ns-2-0---color--gray-300",
+    "#dcdfe5"
+   ],
+   [
+    "--_theme---background-secondary",
+    "#f2f2f3"
+   ],
+   [
+    "--_text-style---trim-top",
+    ".38em"
+   ],
+   [
+    "--_text-style---trim-bottom",
+    ".38em"
+   ],
+   [
+    "--site--width",
+    "90rem"
+   ],
+   [
+    "--focus--width",
+    ".125rem"
+   ],
+   [
+    "--focus--offset-inner",
+    "-.125rem"
+   ],
+   [
+    "--focus--offset-outer",
+    ".1875rem"
+   ],
+   [
+    "--_theme---button-primary--text",
+    "white"
+   ],
+   [
+    "--_theme---button-primary--background-hover",
+    "#801a10"
+   ],
+   [
+    "--_theme---button-primary--border-hover",
+    "#801a10"
+   ],
+   [
+    "--_theme---button-primary--text-hover",
+    "#fffdfc"
+   ],
+   [
+    "--_theme---button-secondary--background",
+    "transparent"
+   ],
+   [
+    "--_theme---button-secondary--border",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-secondary--border-hover",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-secondary--text-hover",
+    "white"
+   ],
+   [
+    "--swatch--yellow-200",
+    "#fffef4"
+   ],
+   [
+    "--_typography---font--primary-trim-top",
+    ".38em"
+   ],
+   [
+    "--_typography---font--primary-trim-bottom",
+    ".38em"
+   ],
+   [
+    "--_typography---font--secondary-trim-top",
+    ".43em"
+   ],
+   [
+    "--_typography---font--secondary-trim-bottom",
+    ".57em"
+   ],
+   [
+    "--_typography---font--mono-trim-top",
+    ".38em"
+   ],
+   [
+    "--_typography---font--mono-trim-bottom",
+    ".38em"
+   ],
+   [
+    "--_typography---letter-spacing--0-02em",
+    "-.02em"
+   ],
+   [
+    "--_typography---letter-spacing--0em",
+    "0em"
+   ],
+   [
+    "--_typography---font-size--h6",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--value-location--custom-code",
+    "0px"
+   ],
+   [
+    "--value-location--fluid-builder",
+    "0px"
+   ],
+   [
+    "--_typography---text-transform--capitalize",
+    "0px"
+   ],
+   [
+    "--site--max-width",
+    "min(90rem, 100vw)"
+   ],
+   [
+    "--site--gutter-total",
+    "calc(1rem * (12 - 1))"
+   ],
+   [
+    "--is-variable-font",
+    "0"
+   ]
+  ],
+  "text": [
+   [
+    "#00063d",
+    4814
+   ],
+   [
+    "#ffffff",
+    4508
+   ]
+  ],
+  "bg": [
+   [
+    "#00063d",
+    838
+   ],
+   [
+    "#000000",
+    221
+   ],
+   [
+    "#ffffff",
+    215
+   ],
+   [
+    "#c5e7ff",
+    124
+   ],
+   [
+    "#feded0",
+    46
+   ],
+   [
+    "#fa4028",
+    33
+   ],
+   [
+    "#f9fafa",
+    1
+   ],
+   [
+    "#0190ff",
+    0
+   ],
+   [
+    "#ff66cc",
+    0
+   ],
+   [
+    "#f4ab0b",
+    0
+   ],
+   [
+    "#ac9efb",
+    0
+   ],
+   [
+    "#10ab5c",
+    0
+   ],
+   [
+    "#fda989",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #00063d",
+    29
+   ],
+   [
+    "1px #b2b4c5",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC ROM\", Arial, sans-serif",
+    7713
+   ],
+   [
+    "Feature, Georgia, sans-serif",
+    1609
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    5323
+   ],
+   [
+    "16px/450",
+    1040
+   ],
+   [
+    "32px/400",
+    639
+   ],
+   [
+    "48px/400",
+    583
+   ],
+   [
+    "16px/400",
+    570
+   ],
+   [
+    "18px/500",
+    439
+   ],
+   [
+    "14px/500",
+    254
+   ],
+   [
+    "64px/400",
+    225
+   ],
+   [
+    "88px/400",
+    109
+   ],
+   [
+    "18px/450",
+    70
+   ],
+   [
+    "24px/450",
+    33
+   ],
+   [
+    "56px/400",
+    20
+   ],
+   [
+    "16px/500",
+    10
+   ],
+   [
+    "14px/600",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(0, 6, 61) 24px 24px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1480px",
+    10
+   ],
+   [
+    "840px",
+    9
+   ],
+   [
+    "680px",
+    6
+   ],
+   [
+    "1110px",
+    2
+   ],
+   [
+    "1360px",
+    1
+   ]
+  ],
+  "sections": [
+   "136px/0px",
+   "56px/56px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px"
+  ],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Applied AI for Enterprise Marketing",
+    "size": "88px",
+    "weight": "400",
+    "lh": "96.8px",
+    "ls": "-4px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 216
+   },
+   {
+    "tag": "h2",
+    "text": "World-class marketing teams trust Jasper",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1064
+   },
+   {
+    "tag": "h2",
+    "text": "Put AI to work across your marketing organization",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1373
+   },
+   {
+    "tag": "h3",
+    "text": "Strategy",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1757
+   },
+   {
+    "tag": "h3",
+    "text": "Context",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1757
+   },
+   {
+    "tag": "h3",
+    "text": "Agents",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1757
+   },
+   {
+    "tag": "h3",
+    "text": "Integrations & MCP",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1757
+   },
+   {
+    "tag": "h2",
+    "text": "You’re using AI but the needle isn’t moving",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2363
+   },
+   {
+    "tag": "h3",
+    "text": "Start with the work, not the software",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2677
+   },
+   {
+    "tag": "h3",
+    "text": "Turn AI search visibility into action and results",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2899
+   },
+   {
+    "tag": "h3",
+    "text": "Get campaigns to market faster, with greater control",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3054
+   },
+   {
+    "tag": "h3",
+    "text": "Extend your reach across markets",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3209
+   },
+   {
+    "tag": "h3",
+    "text": "Data, integrations and MCP complete the loop",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3324
+   },
+   {
+    "tag": "h2",
+    "text": "Proven strategies, real results",
+    "size": "88px",
+    "weight": "400",
+    "lh": "96.8px",
+    "ls": "-4px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h2",
+    "text": "From AI chaos to coordinated execution",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5016
+   },
+   {
+    "tag": "h3",
+    "text": "Product Marketers",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5474
+   },
+   {
+    "tag": "h3",
+    "text": "Performance Marketers",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5474
+   },
+   {
+    "tag": "h3",
+    "text": "PR & Comms Marketer",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5474
+   },
+   {
+    "tag": "h3",
+    "text": "Brand Marketers",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5791
+   },
+   {
+    "tag": "h3",
+    "text": "Content Marketers",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5766
+   },
+   {
+    "tag": "h3",
+    "text": "Field Marketers",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 5791
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security for AI-powered marketing",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 6259
+   },
+   {
+    "tag": "h2",
+    "text": "Learn more about AI in enterprise marketing",
+    "size": "88px",
+    "weight": "400",
+    "lh": "96.8px",
+    "ls": "-4px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 6915
+   },
+   {
+    "tag": "h3",
+    "text": "The State of AI in Marketing 2026",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "From Insight to Action: Why Marketers Need Agents to Win AI Search",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Jasper Named a Tech Innovator by Gartner",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "The GEO Operating Playbook",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Forrester: The Total Economic Impact of Jasper",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Scaling AI for the Enterprise",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "AI Tools Don’t Scale, Systems Do",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "The State of AI in Marketing 2026",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "From Insight to Action: Why Marketers Need Agents to Win AI Search",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Jasper Named a Tech Innovator by Gartner",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "The GEO Operating Playbook",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Forrester: The Total Economic Impact of Jasper",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "Scaling AI for the Enterprise",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h3",
+    "text": "AI Tools Don’t Scale, Systems Do",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7265
+   },
+   {
+    "tag": "h2",
+    "text": "Identify where AI can make the biggest impact",
+    "size": "64px",
+    "weight": "400",
+    "lh": "70.4px",
+    "ls": "-2.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8144
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions about Jasper",
+    "size": "48px",
+    "weight": "400",
+    "lh": "55.2px",
+    "ls": "-1.5px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8744
+   },
+   {
+    "tag": "h3",
+    "text": "How is Jasper different from ChatGPT, Claude, or Gemini?",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8785
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Grow your brand’s visibility. Scale your team’s impact. Keep every mov",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 425
+   },
+   {
+    "tag": "p",
+    "text": "Jasper combines forward-deployed experts, context, governance and agen",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1529
+   },
+   {
+    "tag": "p",
+    "text": "Identify where AI can add value and build the workflows to get you the",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2045
+   },
+   {
+    "tag": "p",
+    "text": "Generate high-quality, on-brand content across every tool in your stac",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2070
+   },
+   {
+    "tag": "p",
+    "text": "Using AI for individual tasks only gets you so far. Jasper helps you t",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2519
+   },
+   {
+    "tag": "p",
+    "text": "Jasper’s experts work with you to identify the best place to start, as",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2725
+   },
+   {
+    "tag": "p",
+    "text": "Find where your brand is absent or misrepresented in AI answers. Conne",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2987
+   },
+   {
+    "tag": "p",
+    "text": "Connect company knowledge, content creation, and review in workflows t",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3142
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 482
+   },
+   {
+    "text": "Explore the Platform",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1612
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6498
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8384
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#ffffff",
+    "color": "#00063d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10500
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Put AI agents to work for marketing | Jasper",
+  "lang": "en",
+  "pageHeight": 15987,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_theme---background",
+    "white"
+   ],
+   [
+    "--_text-style---font-family",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_theme---text",
+    "#00063d"
+   ],
+   [
+    "--_text-style---font-size",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--_text-style---font-weight",
+    "450"
+   ],
+   [
+    "--_text-style---letter-spacing",
+    "-.01em"
+   ],
+   [
+    "--_typography---font--secondary-family",
+    "Feature, Georgia, sans-serif"
+   ],
+   [
+    "--_typography---font--secondary-regular",
+    "450"
+   ],
+   [
+    "--_typography---font--primary-family",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_text-style---margin-top<deleted|variable-7dc2babc-9f66-5460-f83b-288cb6e5215f>",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_text-style---margin-bottom",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_typography---font--secondary-medium",
+    "500"
+   ],
+   [
+    "--_typography---letter-spacing--0-03em",
+    "-.03em"
+   ],
+   [
+    "--_spacing---space--6",
+    "clamp(2rem, 1.8056894889103183rem + 0.7714561234329798vw, 2.5rem)"
+   ],
+   [
+    "--_spacing---space--7",
+    "clamp(3rem, 3rem + 0vw, 3rem)"
+   ],
+   [
+    "--swatch--flame-700",
+    "#801a10"
+   ],
+   [
+    "--_typography---font--mono-family",
+    "\"ABC ROM Mono\", Arial, sans-serif"
+   ],
+   [
+    "--_spacing---space--2",
+    "clamp(0.75rem, 0.75rem + 0vw, 0.75rem)"
+   ],
+   [
+    "--site--gutter",
+    "1rem"
+   ],
+   [
+    "--_gap---size",
+    "1rem"
+   ],
+   [
+    "--_theme---background-2<deleted|variable-89fdd2f8-9862-956e-a344-f522b46626b6>",
+    "#f2f2f3"
+   ],
+   [
+    "--_spacing---space--1",
+    "clamp(0.5rem, 0.5rem + 0vw, 0.5rem)"
+   ],
+   [
+    "--_spacing---space--3",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--_spacing---space--4",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_spacing---space--5",
+    "clamp(2rem, 2rem + 0vw, 2rem)"
+   ],
+   [
+    "--_spacing---space--8",
+    "clamp(4rem, 4rem + 0vw, 4rem)"
+   ],
+   [
+    "--_typography---font--primary-regular",
+    "450"
+   ],
+   [
+    "--_typography---font--primary-medium",
+    "500"
+   ],
+   [
+    "--radius--small",
+    ".5rem"
+   ],
+   [
+    "--radius--main",
+    "1rem"
+   ],
+   [
+    "--radius--round",
+    "100vw"
+   ],
+   [
+    "--_spacing---section-space--main",
+    "clamp(4rem, 3.142857142857143rem + 4.285714285714286vw, 7rem)"
+   ],
+   [
+    "--border-width--main",
+    ".0625rem"
+   ],
+   [
+    "--_theme---border",
+    "#00063d"
+   ],
+   [
+    "--_spacing---space--3-5",
+    "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+   ],
+   [
+    "--_button-style---border",
+    "#fa4028"
+   ],
+   [
+    "--_button-style---background",
+    "#fa4028"
+   ],
+   [
+    "--_theme---button-tertiary--border",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-tertiary--background",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-tertiary--text",
+    "white"
+   ],
+   [
+    "--_theme---button-tertiary--color",
+    "white"
+   ],
+   [
+    "--_theme---button-secondary--text",
+    "#00063d"
+   ],
+   [
+    "--_button-style---border-hover",
+    "#801a10"
+   ],
+   [
+    "--_button-style---background-hover",
+    "#801a10"
+   ],
+   [
+    "--_button-style---text-hover",
+    "#fffdfc"
+   ],
+   [
+    "--_theme---button-tertiary--border-hover",
+    "#0011a7"
+   ],
+   [
+    "--_theme---button-tertiary--background-hover",
+    "#0011a7"
+   ],
+   [
+    "--_theme---button-tertiary--text-hover",
+    "white"
+   ],
+   [
+    "--swatch--flame-400",
+    "#ffb3a3"
+   ],
+   [
+    "--swatch--blue-800",
+    "#00063d"
+   ],
+   [
+    "--swatch--dark-900",
+    "#262627"
+   ],
+   [
+    "--_typography---font-size--text-small",
+    "clamp(0.875rem, 0.875rem + 0vw, 0.875rem)"
+   ],
+   [
+    "--swatch--green-600",
+    "#45ff00"
+   ],
+   [
+    "--swatch--green-800",
+    "#103a00"
+   ],
+   [
+    "--_typography---font-size--h4",
+    "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)"
+   ],
+   [
+    "--_typography---font-size--h3",
+    "clamp(1.75rem, 1.75rem + 0vw, 1.75rem)"
+   ],
+   [
+    "--_typography---font-size--h5",
+    "clamp(1.25rem, 1.25rem + 0vw, 1.25rem)"
+   ],
+   [
+    "--_typography---font-size--text-large",
+    "clamp(1.125rem, 1.125rem + 0vw, 1.125rem)"
+   ],
+   [
+    "--_spacing---section-space--xsmall",
+    "clamp(5rem, 5rem + 0vw, 5rem)"
+   ],
+   [
+    "--swatch--flame-500",
+    "#fa7560"
+   ],
+   [
+    "--swatch--blue-500",
+    "#0095ff"
+   ],
+   [
+    "--site--margin",
+    "clamp(1rem, 0.41706846673095466rem + 2.3143683702989395vw, 2.5rem)"
+   ],
+   [
+    "--swatch--flame-300",
+    "#ffe8e2"
+   ],
+   [
+    "--swatch--green-400",
+    "#d2ffc1"
+   ],
+   [
+    "--swatch--yellow-500",
+    "#fffbb7"
+   ],
+   [
+    "--swatch--blue-300",
+    "#ceebff"
+   ],
+   [
+    "--swatch--flame-600",
+    "#fa4028"
+   ],
+   [
+    "--swatch--pink-400",
+    "#ffe6f3"
+   ],
+   [
+    "--swatch--pink-500",
+    "#ffb3de"
+   ],
+   [
+    "--_spacing---section-space--none",
+    "0px"
+   ],
+   [
+    "--_spacing---section-space--large",
+    "clamp(7rem, 5.785714285714286rem + 6.071428571428571vw, 11.25rem)"
+   ],
+   [
+    "--_spacing---section-space--xxs",
+    "clamp(1rem, 0.41706846673095466rem + 2.3143683702989395vw, 2.5rem)"
+   ],
+   [
+    "--_spacing---section-space--page-top",
+    "clamp(6.25rem, 5.535714285714286rem + 3.571428571428571vw, 8.75rem)"
+   ],
+   [
+    "--_typography---letter-spacing--0-01em",
+    "-.01em"
+   ],
+   [
+    "--_typography---font--secondary-thin",
+    "400"
+   ],
+   [
+    "--swatch--dark-100",
+    "#f2f2f3"
+   ],
+   [
+    "--swatch--yellow-400",
+    "#fffdd9"
+   ],
+   [
+    "--swatch--blue-400",
+    "#81cbff"
+   ],
+   [
+    "--swatch--green-300",
+    "#e6ffd9"
+   ],
+   [
+    "--swatch--yellow-300",
+    "#fffeef"
+   ],
+   [
+    "--swatch--green-500",
+    "#96ff6f"
+   ],
+   [
+    "--swatch--blue-600",
+    "#0043d3"
+   ],
+   [
+    "--swatch--violet-400",
+    "#e7e3f7"
+   ],
+   [
+    "--swatch--blue-700",
+    "#0011a7"
+   ],
+   [
+    "--_ns-2-0---color--red-100",
+    "#fff0e8"
+   ],
+   [
+    "--_ns-2-0---color--blue-100",
+    "#eef8ff"
+   ],
+   [
+    "--_ns-2-0---color--green-100",
+    "#e6fcf0"
+   ],
+   [
+    "--swatch--yellow-600",
+    "#fff67d"
+   ],
+   [
+    "--swatch--pink-300",
+    "#fff9fc"
+   ],
+   [
+    "--swatch--green-700",
+    "#207a00"
+   ],
+   [
+    "--swatch--violet-600",
+    "#7c5ac4"
+   ],
+   [
+    "--swatch--violet-700",
+    "#391e7e"
+   ],
+   [
+    "--swatch--violet-500",
+    "#b5a9e3"
+   ],
+   [
+    "--swatch--yellow-700",
+    "#fff133"
+   ],
+   [
+    "--swatch--yellow-800",
+    "#a69f00"
+   ],
+   [
+    "--swatch--pink-600",
+    "#ff80c8"
+   ],
+   [
+    "--swatch--pink-700",
+    "#f6c"
+   ],
+   [
+    "--swatch--pink-800",
+    "#5a003c"
+   ],
+   [
+    "--swatch--flame-800",
+    "#410d07"
+   ],
+   [
+    "--swatch--dark-900-faded",
+    "#1f1d1e33"
+   ],
+   [
+    "--accessible-components--dark-grey",
+    "#9b9b9b"
+   ],
+   [
+    "--accessible-components--dodger-blue",
+    "#1378d1"
+   ],
+   [
+    "--_spacing---space--9",
+    "clamp(5rem, 5rem + 0vw, 5rem)"
+   ],
+   [
+    "--swatch--brand-text",
+    "#00063d"
+   ],
+   [
+    "--_typography---font--mono-regular",
+    "450"
+   ],
+   [
+    "--_typography---font-size--text-main",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--swatch--dark-700",
+    "#5e5d5f"
+   ],
+   [
+    "--swatch--dark-200",
+    "#e0e0e1"
+   ],
+   [
+    "--_ns-2-0---color--blue-700",
+    "#00063d"
+   ],
+   [
+    "--swatch--flame-200",
+    "#fff7f5"
+   ],
+   [
+    "--swatch--dark-50",
+    "#f9f9f9"
+   ],
+   [
+    "--swatch--dark-600",
+    "#7d7d7e"
+   ],
+   [
+    "--swatch--blue-200",
+    "#e4f4ff"
+   ],
+   [
+    "--swatch--dark-800",
+    "#515052"
+   ],
+   [
+    "--_typography---font-size--text-tiny",
+    "clamp(0.75rem, 0.75rem + 0vw, 0.75rem)"
+   ],
+   [
+    "--swatch--dark-150",
+    "#ededed"
+   ],
+   [
+    "--swatch--violet-300",
+    "#faf9ff"
+   ],
+   [
+    "--swatch--flame-100",
+    "#fffdfc"
+   ],
+   [
+    "--swatch--dark-300",
+    "#cfcfd0"
+   ],
+   [
+    "--column-margin--0",
+    "0px"
+   ],
+   [
+    "--swatch--light-200",
+    "#f2f2f3"
+   ],
+   [
+    "--_ns-2-0---color--red-500",
+    "#fa4028"
+   ],
+   [
+    "--_ns-2-0---color--white",
+    "#fff"
+   ],
+   [
+    "--_ns-2-0---font--body",
+    "\"ABC ROM\", Arial, sans-serif"
+   ],
+   [
+    "--_ns-2-0---color--gray-600",
+    "#424b5e"
+   ],
+   [
+    "--swatch--dark-400",
+    "#bbbabc"
+   ],
+   [
+    "--_theme---selection--background",
+    "#fa4028"
+   ],
+   [
+    "--_spacing---section-space--small",
+    "clamp(3rem, 2.142857142857143rem + 4.285714285714286vw, 6rem)"
+   ],
+   [
+    "--_theme---button-primary--background",
+    "#fa4028"
+   ],
+   [
+    "--_theme---button-primary--border",
+    "#fa4028"
+   ],
+   [
+    "--swatch--violet-800",
+    "#1b0e3c"
+   ],
+   [
+    "--swatch--dark-900-faded<deleted|variable-557e4305-722f-6eb9-d262-0c2d58b51adb>",
+    "#1f1d1e33"
+   ],
+   [
+    "--_theme---button-secondary--background-hover",
+    "#00063d"
+   ],
+   [
+    "--_typography---font-size--h2",
+    "clamp(2.375rem, 2.375rem + 0vw, 2.375rem)"
+   ],
+   [
+    "--_theme---selection--text",
+    "white"
+   ],
+   [
+    "--swatch--dark-500",
+    "#9b9b9b"
+   ],
+   [
+    "--_typography---font-size--h1",
+    "clamp(2.375rem, 1.9863789778206364rem + 1.5429122468659595vw, 3.375rem)"
+   ],
+   [
+    "--_typography---font-size--display",
+    "clamp(2.5rem, 1.5284474445515912rem + 3.857280617164899vw, 5rem)"
+   ],
+   [
+    "--_ns-2-0---font--heading",
+    "Feature, Georgia, sans-serif"
+   ],
+   [
+    "--_ns-2-0---color--blue-500",
+    "#0053d3"
+   ],
+   [
+    "--_ns-2-0---color--blue-200",
+    "#c5e7ff"
+   ],
+   [
+    "--_ns-2-0---color--gray-400",
+    "#bac1cf"
+   ],
+   [
+    "--_ns-2-0---color--blue-400",
+    "#0190ff"
+   ],
+   [
+    "--_ns-2-0---color--pink-300",
+    "#ffa6e0"
+   ],
+   [
+    "--_ns-2-0---color--green-500",
+    "#10ab5c"
+   ],
+   [
+    "--_ns-2-0---color--yellow-400",
+    "#f4ab0b"
+   ],
+   [
+    "--_ns-2-0---color--gray-100",
+    "#f9fafa"
+   ],
+   [
+    "--_ns-2-0---color--red-200",
+    "#feded0"
+   ],
+   [
+    "--_ns-2-0---color--red-600",
+    "#a22014"
+   ],
+   [
+    "--_ns-2-0---color--green-200",
+    "#a6f6cb"
+   ],
+   [
+    "--_ns-2-0---color--gray-300",
+    "#dcdfe5"
+   ],
+   [
+    "--_theme---background-secondary",
+    "#f2f2f3"
+   ],
+   [
+    "--_text-style---trim-top",
+    ".38em"
+   ],
+   [
+    "--_text-style---trim-bottom",
+    ".38em"
+   ],
+   [
+    "--site--width",
+    "90rem"
+   ],
+   [
+    "--focus--width",
+    ".125rem"
+   ],
+   [
+    "--focus--offset-inner",
+    "-.125rem"
+   ],
+   [
+    "--focus--offset-outer",
+    ".1875rem"
+   ],
+   [
+    "--_theme---button-primary--text",
+    "white"
+   ],
+   [
+    "--_theme---button-primary--background-hover",
+    "#801a10"
+   ],
+   [
+    "--_theme---button-primary--border-hover",
+    "#801a10"
+   ],
+   [
+    "--_theme---button-primary--text-hover",
+    "#fffdfc"
+   ],
+   [
+    "--_theme---button-secondary--background",
+    "transparent"
+   ],
+   [
+    "--_theme---button-secondary--border",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-secondary--border-hover",
+    "#00063d"
+   ],
+   [
+    "--_theme---button-secondary--text-hover",
+    "white"
+   ],
+   [
+    "--swatch--yellow-200",
+    "#fffef4"
+   ],
+   [
+    "--_typography---font--primary-trim-top",
+    ".38em"
+   ],
+   [
+    "--_typography---font--primary-trim-bottom",
+    ".38em"
+   ],
+   [
+    "--_typography---font--secondary-trim-top",
+    ".43em"
+   ],
+   [
+    "--_typography---font--secondary-trim-bottom",
+    ".57em"
+   ],
+   [
+    "--_typography---font--mono-trim-top",
+    ".38em"
+   ],
+   [
+    "--_typography---font--mono-trim-bottom",
+    ".38em"
+   ],
+   [
+    "--_typography---letter-spacing--0-02em",
+    "-.02em"
+   ],
+   [
+    "--_typography---letter-spacing--0em",
+    "0em"
+   ],
+   [
+    "--_typography---font-size--h6",
+    "clamp(1rem, 1rem + 0vw, 1rem)"
+   ],
+   [
+    "--value-location--custom-code",
+    "0px"
+   ],
+   [
+    "--value-location--fluid-builder",
+    "0px"
+   ],
+   [
+    "--_typography---text-transform--capitalize",
+    "0px"
+   ],
+   [
+    "--site--max-width",
+    "min(90rem, 100vw)"
+   ],
+   [
+    "--site--gutter-total",
+    "calc(1rem * (12 - 1))"
+   ],
+   [
+    "--is-variable-font",
+    "0"
+   ]
+  ],
+  "text": [
+   [
+    "#00063d",
+    5953
+   ],
+   [
+    "#ffffff",
+    4792
+   ],
+   [
+    "#424b5e",
+    1124
+   ],
+   [
+    "#81cbff",
+    20
+   ],
+   [
+    "#ffe8e2",
+    18
+   ],
+   [
+    "#a22014",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#00063d",
+    895
+   ],
+   [
+    "#ffffff",
+    352
+   ],
+   [
+    "#000000",
+    148
+   ],
+   [
+    "#c5e7ff",
+    75
+   ],
+   [
+    "#fff7f5",
+    44
+   ],
+   [
+    "#feded0",
+    39
+   ],
+   [
+    "#fa4028",
+    34
+   ],
+   [
+    "#ceebff",
+    16
+   ],
+   [
+    "#e6ffd9",
+    14
+   ],
+   [
+    "#0043d3",
+    8
+   ],
+   [
+    "#fff0e8",
+    8
+   ],
+   [
+    "#eef8ff",
+    7
+   ],
+   [
+    "#ffe8e2",
+    7
+   ],
+   [
+    "#e6fcf0",
+    6
+   ]
+  ],
+  "border": [
+   [
+    "1px #00063d",
+    29
+   ],
+   [
+    "1px #0043d3",
+    8
+   ],
+   [
+    "1px #1f1d1e@0.20",
+    2
+   ],
+   [
+    "1px #fa4028",
+    1
+   ],
+   [
+    "1px #b2b4c5",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"ABC ROM\", Arial, sans-serif",
+    9984
+   ],
+   [
+    "Feature, Georgia, sans-serif",
+    1895
+   ],
+   [
+    "\"ABC ROM Mono\", Arial, sans-serif",
+    38
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5893
+   ],
+   [
+    "16px/450",
+    2831
+   ],
+   [
+    "24px/400",
+    657
+   ],
+   [
+    "30px/400",
+    583
+   ],
+   [
+    "18px/500",
+    439
+   ],
+   [
+    "14px/450",
+    342
+   ],
+   [
+    "14px/500",
+    303
+   ],
+   [
+    "38px/400",
+    225
+   ],
+   [
+    "24px/450",
+    193
+   ],
+   [
+    "18px/450",
+    183
+   ],
+   [
+    "40px/400",
+    109
+   ],
+   [
+    "20px/450",
+    41
+   ],
+   [
+    "28px/450",
+    40
+   ],
+   [
+    "12px/500",
+    27
+   ],
+   [
+    "32px/400",
+    20
+   ],
+   [
+    "22px/400",
+    14
+   ],
+   [
+    "16px/500",
+    10
+   ],
+   [
+    "14px/600",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(0, 6, 61) 8px 8px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1480px",
+    10
+   ],
+   [
+    "840px",
+    9
+   ],
+   [
+    "680px",
+    6
+   ],
+   [
+    "1110px",
+    2
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "120px/0px",
+   "40px/40px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px",
+   "56px/56px"
+  ],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Applied AI for Enterprise Marketing",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-1.25px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 227
+   },
+   {
+    "tag": "h2",
+    "text": "World-class marketing teams trust Jasper",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 794
+   },
+   {
+    "tag": "h2",
+    "text": "Put AI to work across your marketing organization",
+    "size": "38px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1051
+   },
+   {
+    "tag": "h3",
+    "text": "Strategy",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1415
+   },
+   {
+    "tag": "h3",
+    "text": "Context",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1822
+   },
+   {
+    "tag": "h3",
+    "text": "Agents",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2207
+   },
+   {
+    "tag": "h3",
+    "text": "Integrations & MCP",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2592
+   },
+   {
+    "tag": "h2",
+    "text": "You’re using AI but the needle isn’t moving",
+    "size": "38px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3074
+   },
+   {
+    "tag": "h3",
+    "text": "Start with the work, not the software",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3800
+   },
+   {
+    "tag": "h3",
+    "text": "Turn AI search visibility into action and results",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 4066
+   },
+   {
+    "tag": "h3",
+    "text": "Get campaigns to market faster, with greater control",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 4193
+   },
+   {
+    "tag": "h3",
+    "text": "Extend your reach across markets",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 4320
+   },
+   {
+    "tag": "h3",
+    "text": "Data, integrations and MCP complete the loop",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 4417
+   },
+   {
+    "tag": "h2",
+    "text": "Proven strategies, real results",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-1.25px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4589
+   },
+   {
+    "tag": "h2",
+    "text": "From AI chaos to coordinated execution",
+    "size": "38px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 6918
+   },
+   {
+    "tag": "h3",
+    "text": "Product Marketers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 7336
+   },
+   {
+    "tag": "h3",
+    "text": "Performance Marketers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 7585
+   },
+   {
+    "tag": "h3",
+    "text": "PR & Comms Marketer",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 7833
+   },
+   {
+    "tag": "h3",
+    "text": "Brand Marketers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8082
+   },
+   {
+    "tag": "h3",
+    "text": "Content Marketers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8331
+   },
+   {
+    "tag": "h3",
+    "text": "Field Marketers",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8580
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security for AI-powered marketing",
+    "size": "38px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 8913
+   },
+   {
+    "tag": "h2",
+    "text": "Learn more about AI in enterprise marketing",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-1.25px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 9470
+   },
+   {
+    "tag": "h3",
+    "text": "The State of AI in Marketing 2026",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "From Insight to Action: Why Marketers Need Agents to Win AI Search",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Jasper Named a Tech Innovator by Gartner",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "The GEO Operating Playbook",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Forrester: The Total Economic Impact of Jasper",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Scaling AI for the Enterprise",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "AI Tools Don’t Scale, Systems Do",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "The State of AI in Marketing 2026",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "From Insight to Action: Why Marketers Need Agents to Win AI Search",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Jasper Named a Tech Innovator by Gartner",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "The GEO Operating Playbook",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Forrester: The Total Economic Impact of Jasper",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "Scaling AI for the Enterprise",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h3",
+    "text": "AI Tools Don’t Scale, Systems Do",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9703
+   },
+   {
+    "tag": "h2",
+    "text": "Identify where AI can make the biggest impact",
+    "size": "38px",
+    "weight": "400",
+    "lh": "41.8px",
+    "ls": "-1px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 10438
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions about Jasper",
+    "size": "30px",
+    "weight": "400",
+    "lh": "34.5px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 10994
+   },
+   {
+    "tag": "h3",
+    "text": "How is Jasper different from ChatGPT, Claude, or Gemini?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.75px",
+    "family": "Feature, Georgia",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 11144
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Measure how your brand performs across every major AI answer engine, p",
+    "size": "16px",
+    "weight": "450",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 635
+   },
+   {
+    "tag": "p",
+    "text": "Learn what AI is saying about your brand, where the gaps are, and what",
+    "size": "14px",
+    "weight": "450",
+    "lh": "16.8px",
+    "ls": "-0.14px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 548
+   },
+   {
+    "tag": "p",
+    "text": "Scan your website and public content to learn how consistently you sco",
+    "size": "14px",
+    "weight": "450",
+    "lh": "16.8px",
+    "ls": "-0.14px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 708
+   },
+   {
+    "tag": "p",
+    "text": "Grow your brand’s visibility. Scale your team’s impact. Keep every mov",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 327
+   },
+   {
+    "tag": "p",
+    "text": "Jasper combines forward-deployed experts, context, governance and agen",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1188
+   },
+   {
+    "tag": "p",
+    "text": "Identify where AI can add value and build the workflows to get you the",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 1693
+   },
+   {
+    "tag": "p",
+    "text": "Generate high-quality, on-brand content across every tool in your stac",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 2870
+   },
+   {
+    "tag": "p",
+    "text": "Using AI for individual tasks only gets you so far. Jasper helps you t",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.25px",
+    "family": "\"ABC ROM\", Arial",
+    "color": "#00063d",
+    "transform": "none",
+    "y": 3169
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 344
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 396
+   },
+   {
+    "text": "Explore the Platform",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1302
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9205
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#00063d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10689
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#ffffff",
+    "color": "#00063d",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 14px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 15503
+   }
+  ]
+ }
+}

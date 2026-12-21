@@ -1,0 +1,4038 @@
+{
+ "url": "https://www.clay.com",
+ "slug": "clay",
+ "measuredAt": "2026-12-21T10:15:25.794Z",
+ "desktop": {
+  "title": "Clay | Build systems to grow revenue",
+  "lang": "en",
+  "pageHeight": 10267,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--loam---web-library_color---neutral--black<deleted|variable-c36ac7e1-8fbe-02c8-b299-0725f37835b2>",
+    "#1d1c1a"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-md<deleted|variable-3827e11e-d6de-b750-0856-4c4d5e1bb735>",
+    "1.25rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-sm<deleted|variable-9571b88c-f7e6-8499-c3a7-32a45a896135>",
+    "1.1rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-xs<deleted|variable-38530925-3ceb-57ba-088c-852cfb39886b>",
+    "1.1rem"
+   ],
+   [
+    "--loam---web-library_components---card--border-radius",
+    "0rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-md<deleted|variable-d3d68428-70a0-977a-0d70-9c457da2b393>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-sm<deleted|variable-72d16686-a186-d070-910a-692704466993>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-xs<deleted|variable-23972735-f258-b87d-6bd1-1d87d97061ab>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_swatches---neutrals--black",
+    "#000"
+   ],
+   [
+    "--loam---web-library_swatches---neutrals--white",
+    "#fefdfb"
+   ],
+   [
+    "--loam---web-library_components---button--vertical-padding",
+    ".7em"
+   ],
+   [
+    "--loam---web-library_components---button--horizontal-padding",
+    "1em"
+   ],
+   [
+    "--loam---web-library_components---button--border-radius",
+    ".5rem"
+   ],
+   [
+    "--loam---web-library---colors--primary-action",
+    "#000"
+   ],
+   [
+    "--loam---web-library_components---button--font",
+    "Roobert, Arial, sans-serif"
+   ],
+   [
+    "--loam---web-library_components---button--font-size",
+    "1rem"
+   ],
+   [
+    "--loam---web-library_components---button--line-height",
+    "1.3em"
+   ],
+   [
+    "--loam---web-library_components---button--font-weight",
+    "400"
+   ],
+   [
+    "--loam---web-library_components---button--letter-spacing",
+    "0em"
+   ],
+   [
+    "--loam---web-library---colors--text",
+    "#000"
+   ],
+   [
+    "--loam---web-library_color---secondary--yellow<deleted|variable-9968a3b0-2914-6749-6f13-da8b7daee1ee>",
+    "#f8d47a"
+   ],
+   [
+    "--loam---web-library_color---secondary--blue<deleted|variable-79ac7cfe-5399-ceee-c3b8-67b92fc66a66>",
+    "#0073e6"
+   ],
+   [
+    "--loam---web-library_size---2rem",
+    "2rem"
+   ],
+   [
+    "--loam---web-library_size---3rem",
+    "3rem"
+   ],
+   [
+    "--loam---web-library_layout---spacing--margin-md",
+    "2em"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-main",
+    "40px"
+   ],
+   [
+    "--loam---web-library---colors--border<deleted|variable-153c7f1c-5103-5586-e137-6fbaee48816e>",
+    "#302f2c"
+   ],
+   [
+    "--loam---web-library_layout---spacing--margin-sm",
+    "1em"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--400",
+    "#3859f9"
+   ],
+   [
+    "--loam---web-library_swatches---lemon--300",
+    "#fcbe11"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--400",
+    "#cc089e"
+   ],
+   [
+    "--loam---web-library_color---neutral--dark-gray<deleted|variable-de016915-e214-0c44-8dc6-99c5e63efd24>",
+    "#302f2c"
+   ],
+   [
+    "--loam---web-library---colors--background",
+    "#fefdfb"
+   ],
+   [
+    "--loam---web-library_components---container--max-width",
+    "calc(90*1rem)"
+   ],
+   [
+    "--loam---web-library_size---1rem<deleted|variable-3c645c3e-b052-b047-6eda-1a769561b8ef>",
+    "1rem"
+   ],
+   [
+    "--loam---web-library_size---1-5rem<deleted|variable-146589cc-aa2e-3bc2-53f5-3d60513477a2>",
+    "1.5rem"
+   ],
+   [
+    "--loam---web-library_size---5rem<deleted|variable-f904182c-04e2-ed66-2493-1ea4d1d21d01>",
+    "5rem"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--bottom-margin",
+    "1.5em"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--font",
+    "\"Roobert mono\", Arial, sans-serif"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--font-weight",
+    "500"
+   ],
+   [
+    "--loam---web-library_size---0-75rem<deleted|variable-542c8d19-850e-821d-31d4-748e41fb5473>",
+    ".75rem"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-sm",
+    "8px"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-md",
+    "24px"
+   ],
+   [
+    "--fonts--body-font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--paragraph--default",
+    "1rem"
+   ],
+   [
+    "--fonts--heading-font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--heading-–-h1--line-height",
+    "1em"
+   ],
+   [
+    "--heading-–-h1--font-size",
+    "3.75rem"
+   ],
+   [
+    "--heading-–-h2--font-size",
+    "2.75rem"
+   ],
+   [
+    "--heading-–-h2--line-height",
+    "1.1em"
+   ],
+   [
+    "--heading-–-h3--font-size",
+    "2rem"
+   ],
+   [
+    "--heading-–-h3--line-height",
+    "1.1em"
+   ],
+   [
+    "--heading-–-h4--font-size",
+    "1.5rem"
+   ],
+   [
+    "--heading-–-h4--line-height",
+    "1.2em"
+   ],
+   [
+    "--color--blue-500<deleted|variable-ebe93488-89c6-a5cd-d5e1-dded8473b4b5>",
+    "#038ff7"
+   ],
+   [
+    "--_swatches---color--black",
+    "#000"
+   ],
+   [
+    "--_swatches---color--oat-700",
+    "#85817a"
+   ],
+   [
+    "--color--clay-black<deleted|variable-26800bf5>",
+    "#000"
+   ],
+   [
+    "--archive--medium-purple<deleted|variable-7fcb262b>",
+    "#9170e6"
+   ],
+   [
+    "--loam---web-library_swatches---oat--400",
+    "#7b7974"
+   ],
+   [
+    "--archive--slate-grey<deleted|variable-1ed44f93>",
+    "#676d7e"
+   ],
+   [
+    "--loam---web-library_swatches---oat--200",
+    "#f4f3f0"
+   ],
+   [
+    "--loam---web-library_swatches---oat--300",
+    "#d1cdc7"
+   ],
+   [
+    "--archive--dark-grey<deleted|variable-eb42266a>",
+    "#a0a0a0"
+   ],
+   [
+    "--_swatches---color--oat-600",
+    "#9f9b93"
+   ],
+   [
+    "--_swatches---color--oat-800",
+    "#55534e"
+   ],
+   [
+    "--_theme--chips---background",
+    "#002f67"
+   ],
+   [
+    "--_theme--chips---text",
+    "white"
+   ],
+   [
+    "--_swatches---color--grey-700",
+    "#525a69"
+   ],
+   [
+    "--_typography---paragraph-regular--font-size",
+    "1rem"
+   ],
+   [
+    "--_swatches---color--grey-900",
+    "#282c35"
+   ],
+   [
+    "--_swatches---color--oat-100",
+    "#f9f8f6"
+   ],
+   [
+    "--spacing--0-5rem",
+    ".5rem"
+   ],
+   [
+    "--spacing--1rem",
+    "1rem"
+   ],
+   [
+    "--_swatches---color--oat-200",
+    "#f3f2ed"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-200",
+    "#f4f3f0"
+   ],
+   [
+    "--_swatches---color--oat-400",
+    "#dad4c8"
+   ],
+   [
+    "--_swatches---color--ube-600",
+    "#7934f0"
+   ],
+   [
+    "--_swatches---color--oat-300",
+    "#eee9df"
+   ],
+   [
+    "--loam---web-library_swatches---lime--300",
+    "#cbd810"
+   ],
+   [
+    "--_theme--terra-card---foreground",
+    "#7b7974"
+   ],
+   [
+    "--_theme--terra-card---button-light",
+    "white"
+   ],
+   [
+    "--_theme--terra-card---text-primary",
+    "#1b1a18"
+   ],
+   [
+    "--_typography---paragraph-medium--font-size",
+    "1.25rem"
+   ],
+   [
+    "--_swatches---color--tangarine-600",
+    "#fa6900"
+   ],
+   [
+    "--loam---web-library_swatches---lemon--200",
+    "#fae188"
+   ],
+   [
+    "--spacing--4rem",
+    "4rem"
+   ],
+   [
+    "--spacing--1-25rem",
+    "1.25rem"
+   ],
+   [
+    "--spacing--3rem",
+    "3rem"
+   ],
+   [
+    "--_swatches---color--grey-200",
+    "#e6e8ec"
+   ],
+   [
+    "--_swatches---color--grey-50",
+    "#f7f8f9"
+   ],
+   [
+    "--spacing--2rem",
+    "2rem"
+   ],
+   [
+    "--spacing--1-5rem",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--ube-500",
+    "#8b5cf6"
+   ],
+   [
+    "--_swatches---color--ube-100",
+    "#e9e4ff"
+   ],
+   [
+    "--_swatches---color--grey-100",
+    "#eff1f3"
+   ],
+   [
+    "--spacing--5rem",
+    "5rem"
+   ],
+   [
+    "--_layout---radius--medium",
+    "2rem"
+   ],
+   [
+    "--_swatches---color--grey-300",
+    "#d6d9df"
+   ],
+   [
+    "--spacing--0-25rem",
+    ".25rem"
+   ],
+   [
+    "--_swatches---color--blueberry-600",
+    "#0667d9"
+   ],
+   [
+    "--layout--section-padding-lg",
+    "6rem"
+   ],
+   [
+    "--layout--section-padding-md",
+    "4rem"
+   ],
+   [
+    "--layout--section-padding-sm",
+    "3rem"
+   ],
+   [
+    "--spacing--8rem",
+    "8rem"
+   ],
+   [
+    "--_swatches---color--grey-border<deleted|variable-21448b64-1391-d1a2-0faa-3eb7fb0cf75f>",
+    "#e6e8ec"
+   ],
+   [
+    "--_swatches---color--blueberry-900",
+    "#002f67"
+   ],
+   [
+    "--spacing--2-5rem",
+    "2.5rem"
+   ],
+   [
+    "--layout--section-padding-xs",
+    "3rem"
+   ],
+   [
+    "--layout--section-padding-xl",
+    "8rem"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-100",
+    "#fefdfb"
+   ],
+   [
+    "--_layout---radius--large",
+    "3rem"
+   ],
+   [
+    "--_layout---section-vertical--small",
+    "3rem"
+   ],
+   [
+    "--_layout---section-vertical--medium",
+    "6rem"
+   ],
+   [
+    "--layout--row-col-gap",
+    "1.5rem"
+   ],
+   [
+    "--loam---web-library_layout--restart---radius--medium",
+    "2rem"
+   ],
+   [
+    "--paragraph--small",
+    ".875rem"
+   ],
+   [
+    "--radius--small",
+    ".5rem"
+   ],
+   [
+    "--_theme--appearance---border",
+    "#e0dedc"
+   ],
+   [
+    "--_layout---radius--small",
+    ".75rem"
+   ],
+   [
+    "--_swatches---color--grey-500",
+    "#979da9"
+   ],
+   [
+    "--form--gap",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--pomegranate-700",
+    "#b21a3f"
+   ],
+   [
+    "--_swatches---color--pomegranate-100",
+    "#ffebec"
+   ],
+   [
+    "--_layout---radius--regular",
+    "1.5rem"
+   ],
+   [
+    "--spacing--6rem",
+    "6rem"
+   ],
+   [
+    "--_swatches---color--matcha-500",
+    "#0dac65"
+   ],
+   [
+    "--radius--medium",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--blueberry-100",
+    "#d7ebfe"
+   ],
+   [
+    "--paragraph--large",
+    "1.25rem"
+   ],
+   [
+    "--_swatches---color--matcha-100",
+    "#dbffe0"
+   ],
+   [
+    "--_swatches---color--lemon-100",
+    "#fff8d2"
+   ],
+   [
+    "--color--grey-medium<deleted|variable-8c6b4a1d-24b1-aa41-3363-37e53d4709f8>",
+    "#a2a8b7"
+   ],
+   [
+    "--_swatches---color--grey-600",
+    "#717989"
+   ],
+   [
+    "--fonts--secondary-font-family",
+    "\"Canela Web\", sans-serif"
+   ],
+   [
+    "--spacing--0-75rem",
+    ".75rem"
+   ],
+   [
+    "--color--green-600<deleted|variable-1be72259-5255-72a7-9424-f413d6a9c046>",
+    "#047e4a"
+   ],
+   [
+    "--heading-h0--font-size",
+    "4rem"
+   ],
+   [
+    "--heading-h0--line-height",
+    "1em"
+   ],
+   [
+    "--_swatches---color--matcha-900",
+    "#03331d"
+   ],
+   [
+    "--_swatches---color--ube-300",
+    "#c1b0ff"
+   ],
+   [
+    "--_swatches---color--ube-200",
+    "#d8d0ff"
+   ],
+   [
+    "--_swatches---color--blueberry-500",
+    "#0382f7"
+   ],
+   [
+    "--_swatches---color--blueberry-700",
+    "#0053b5"
+   ],
+   [
+    "--_swatches---color--blueberry-200",
+    "#bee0ff"
+   ],
+   [
+    "--loam---web-library_swatches---oat--100",
+    "#fefdfb"
+   ],
+   [
+    "--_swatches---color--oat-50",
+    "#fffcfa"
+   ],
+   [
+    "--_swatches---color--slushie-800",
+    "#0089ad"
+   ],
+   [
+    "--_swatches---color--matcha-600",
+    "#078a52"
+   ],
+   [
+    "--radius--large",
+    "2.5rem"
+   ],
+   [
+    "--_swatches---color--oat-500",
+    "#c0bbaf"
+   ],
+   [
+    "--_swatches---color--grey-400",
+    "#bfc4cd"
+   ],
+   [
+    "--_swatches---color--grey-800",
+    "#3c414d"
+   ],
+   [
+    "--loam---web-library_typography---fonts--secondary-font",
+    "\"Roobert mono\", Arial, sans-serif"
+   ],
+   [
+    "--_swatches---color--grey-950",
+    "#16181f"
+   ],
+   [
+    "--loam---web-library_border-radius---radius-sm",
+    ".75rem"
+   ],
+   [
+    "--loam---web-library_swatches---oat--500",
+    "#000"
+   ],
+   [
+    "--_swatches---color--lemon-300",
+    "#fadf7c"
+   ],
+   [
+    "--_swatches---color--lemon-700",
+    "#d08a11"
+   ],
+   [
+    "--_swatches---color--lemon-600",
+    "#fdad15"
+   ],
+   [
+    "--_swatches---color--matcha-300",
+    "#84e7a5"
+   ],
+   [
+    "--loam---web-library---colors--primary-accent",
+    "#3859f9"
+   ],
+   [
+    "--_swatches---color--matcha-700",
+    "#02693e"
+   ],
+   [
+    "--_swatches---color--dragonfruit-900",
+    "#8b045c"
+   ],
+   [
+    "--spacing--4-5rem",
+    "4.5rem"
+   ],
+   [
+    "--_swatches---color--dragonfruit-600",
+    "#ff52c2"
+   ],
+   [
+    "--_swatches---color--blueberry-950",
+    "#001e4b"
+   ],
+   [
+    "--_swatches---color--matcha-800",
+    "#02492a"
+   ],
+   [
+    "--_swatches---color--pomegranate-500",
+    "#e94d68"
+   ],
+   [
+    "--_swatches---color--pomegranate-600",
+    "#dd2c53"
+   ],
+   [
+    "--_swatches---color--tangarine-700",
+    "#c34e1b"
+   ],
+   [
+    "--loam---web-library_swatches---ube--400",
+    "#6d4cd6"
+   ],
+   [
+    "--_swatches---color--ube-700",
+    "#5c15cc"
+   ],
+   [
+    "--_swatches---color--dragonfruit-700",
+    "#f90ba6"
+   ],
+   [
+    "--_swatches---color--matcha-200",
+    "#bcf4ca"
+   ],
+   [
+    "--_swatches---color--lemon-500",
+    "#fbbd41"
+   ],
+   [
+    "--_swatches---color--slushie-900",
+    "#005870"
+   ],
+   [
+    "--_swatches---color--dragonfruit-200",
+    "#ffd1f1"
+   ],
+   [
+    "--_swatches---color--tangarine-500",
+    "#fc8936"
+   ],
+   [
+    "--spacing--0-875rem",
+    ".875rem"
+   ],
+   [
+    "--loam---web-library_swatches---lime--200",
+    "#eef673"
+   ],
+   [
+    "--loam---web-library_swatches---ube--200",
+    "#c8bbfb"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--500",
+    "#45012e"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--200",
+    "#bedffd"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--200",
+    "#f8b9e3"
+   ],
+   [
+    "--loam---web-library_terra-swatches---blueberry--blueberry-400",
+    "#395afa"
+   ],
+   [
+    "--loam---web-library_terra-swatches---dragonfruit--dragonfruit-400",
+    "#cc089e"
+   ],
+   [
+    "--loam---web-library_terra-swatches---ube--ube-400",
+    "#6d4cd6"
+   ],
+   [
+    "--loam---web-library_terra-swatches---slushie--slushie-400",
+    "#008bad"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--300",
+    "#429dff"
+   ],
+   [
+    "--_swatches---color--slushie-600",
+    "#2abeea"
+   ],
+   [
+    "--loam---web-library_border-radius---radius-xs",
+    ".5rem"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-400",
+    "#7b7974"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-500",
+    "#1b1a18"
+   ],
+   [
+    "--loam---web-library_swatches---slushie--400",
+    "#008aad"
+   ],
+   [
+    "--loam---web-library_sizes---1-25rem",
+    "1.25rem"
+   ],
+   [
+    "--loam---web-library_swatches---pomegranate--500",
+    "#390307"
+   ],
+   [
+    "--_layout---card--large",
+    "3rem"
+   ],
+   [
+    "--_typography---h1--font-size",
+    "5.5rem"
+   ],
+   [
+    "--_typography---h1--font-weight",
+    "575"
+   ],
+   [
+    "--_typography---h1--letter-spacing",
+    "-.04em"
+   ],
+   [
+    "--_typography---h2--font-size",
+    "4.5rem"
+   ],
+   [
+    "--_typography---paragraph-medium--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_theme--terra-card---background-one",
+    "#f4f3f0"
+   ],
+   [
+    "--loam---web-library_swatches---lime--400",
+    "#7f7f00"
+   ],
+   [
+    "--_layout---card--regular",
+    "1.5rem"
+   ],
+   [
+    "--_layout---gap--small",
+    "1rem"
+   ],
+   [
+    "--_typography---h2--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---h2--letter-spacing",
+    "-.03em"
+   ],
+   [
+    "--_layout---gap--regular",
+    "1.25rem"
+   ],
+   [
+    "--_theme--terra-card---text-secondary",
+    "#f4f3f0"
+   ],
+   [
+    "--_theme--terra-card---background-three",
+    "white"
+   ],
+   [
+    "--_theme--terra-card---background-two",
+    "#f4f3f0"
+   ],
+   [
+    "--_typography---paragraph-regular--letter-spacing",
+    "0em"
+   ],
+   [
+    "--loam---web-library_terra-swatches---slushie--slushie-300",
+    "#3bd3fd"
+   ],
+   [
+    "--loam---web-library_terra-swatches---ube--ube-200",
+    "#c8bbfb"
+   ],
+   [
+    "--_typography---h3--font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--_typography---h3--font-size",
+    "3rem"
+   ],
+   [
+    "--_typography---h3--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---h3--letter-spacing",
+    "-.04em"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    3385
+   ],
+   [
+    "#1b1a18",
+    820
+   ],
+   [
+    "#55534e",
+    580
+   ],
+   [
+    "#381005",
+    368
+   ],
+   [
+    "#102b03",
+    347
+   ],
+   [
+    "#46022f",
+    346
+   ],
+   [
+    "#fefdfb",
+    316
+   ],
+   [
+    "#001433",
+    299
+   ],
+   [
+    "#ffffff",
+    207
+   ],
+   [
+    "#7b7974",
+    47
+   ],
+   [
+    "#008bad",
+    38
+   ],
+   [
+    "#395afa",
+    25
+   ],
+   [
+    "#b53d0a",
+    21
+   ],
+   [
+    "#cc089e",
+    17
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1133
+   ],
+   [
+    "#f4f3f0",
+    271
+   ],
+   [
+    "#fffdf9",
+    148
+   ],
+   [
+    "#fefdfb",
+    108
+   ],
+   [
+    "#035d44",
+    104
+   ],
+   [
+    "#f0f8ff",
+    67
+   ],
+   [
+    "#fff3ed",
+    67
+   ],
+   [
+    "#fcfee2",
+    67
+   ],
+   [
+    "#fff0fa",
+    67
+   ],
+   [
+    "#3bd3fd",
+    36
+   ],
+   [
+    "#fcbabe",
+    8
+   ],
+   [
+    "#000000@0.25",
+    8
+   ],
+   [
+    "#e0dedc",
+    5
+   ],
+   [
+    "#d0d0d0@0.12",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    72
+   ],
+   [
+    "1px null",
+    13
+   ],
+   [
+    "1px #f0f8ff",
+    4
+   ],
+   [
+    "1px #fff3ed",
+    4
+   ],
+   [
+    "1px #fcfee2",
+    4
+   ],
+   [
+    "1px #fff0fa",
+    4
+   ],
+   [
+    "1px #f4f3f0",
+    2
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roobertvf, Arial, sans-serif",
+    6829
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    2070
+   ],
+   [
+    "14px/400",
+    1201
+   ],
+   [
+    "16px/400",
+    828
+   ],
+   [
+    "16px/500",
+    812
+   ],
+   [
+    "24px/400",
+    442
+   ],
+   [
+    "9.6px/500",
+    303
+   ],
+   [
+    "48px/500",
+    302
+   ],
+   [
+    "20px/400",
+    283
+   ],
+   [
+    "12px/600",
+    139
+   ],
+   [
+    "14px/500",
+    133
+   ],
+   [
+    "23.2px/500",
+    51
+   ],
+   [
+    "44px/500",
+    41
+   ],
+   [
+    "20px/500",
+    33
+   ],
+   [
+    "14px/700",
+    33
+   ],
+   [
+    "16px/600",
+    31
+   ],
+   [
+    "88px/575",
+    29
+   ],
+   [
+    "72px/500",
+    27
+   ],
+   [
+    "13.92px/500",
+    26
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    129
+   ],
+   [
+    "12px",
+    64
+   ],
+   [
+    "1600px",
+    16
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "48px",
+    11
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "6.4px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgb(240, 248, 255) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 243, 237) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(252, 254, 226) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 240, 250) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(244, 243, 240) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 20px 64px 24px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 12px 24px -12px, rgba(209, 205, 199, 0.6) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    9
+   ],
+   [
+    "640px",
+    4
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "1184px",
+    1
+   ],
+   [
+    "2000px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/64px",
+   "64px/64px",
+   "0px/0px",
+   "48px/48px",
+   "64px/48px",
+   "0px/64px",
+   "64px/64px",
+   "64px/96px"
+  ],
+  "nav": {
+   "h": 58,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build systems to grow revenue",
+    "size": "88px",
+    "weight": "575",
+    "lh": "88px",
+    "ls": "-3.52px",
+    "family": "Roobertvf, Arial",
+    "color": "#fefdfb",
+    "transform": "none",
+    "y": 596
+   },
+   {
+    "tag": "h2",
+    "text": "GTM engineers build on Clay",
+    "size": "72px",
+    "weight": "500",
+    "lh": "72px",
+    "ls": "-2.16px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1416
+   },
+   {
+    "tag": "h3",
+    "text": "What do you want to build?",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2484
+   },
+   {
+    "tag": "h3",
+    "text": "Get data from the most complete data marketplace",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#001433",
+    "transform": "none",
+    "y": 3051
+   },
+   {
+    "tag": "h3",
+    "text": "Put agents that know your business to work",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#381005",
+    "transform": "none",
+    "y": 3774
+   },
+   {
+    "tag": "h3",
+    "text": "Build GTM plays on a visual canvas",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#102b03",
+    "transform": "none",
+    "y": 4497
+   },
+   {
+    "tag": "h3",
+    "text": "Launch new plays as fast as you have ideas",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#46022f",
+    "transform": "none",
+    "y": 5220
+   },
+   {
+    "tag": "h3",
+    "text": "Build systems that make reps more productive",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#1b1a18",
+    "transform": "none",
+    "y": 5977
+   },
+   {
+    "tag": "h3",
+    "text": "Hear from the teams that grow with Clay",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6912
+   },
+   {
+    "tag": "h3",
+    "text": "Learn more about GTM engineering",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.92px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7717
+   },
+   {
+    "tag": "h3",
+    "text": "Use Clay and Claude to build your GTM growth engine",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8246
+   },
+   {
+    "tag": "h3",
+    "text": "Get started with Clay",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7880
+   },
+   {
+    "tag": "h3",
+    "text": "How Clay Uses Clay: ABM campaigns to break into Tier 1 accounts",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8232
+   },
+   {
+    "tag": "h3",
+    "text": "GTM Engineering: What It Is, How It Works, and How to Hire",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8475
+   },
+   {
+    "tag": "h3",
+    "text": "How to hire a go-to-market engineer for the agentic GTM era",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8494
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your growth ideas into reality today",
+    "size": "44px",
+    "weight": "500",
+    "lh": "48.4px",
+    "ls": "-0.88px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8827
+   },
+   {
+    "tag": "h3",
+    "text": "Use cases",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9405
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9405
+   },
+   {
+    "tag": "h3",
+    "text": "Blog",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9405
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9405
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9405
+   },
+   {
+    "tag": "h3",
+    "text": "Customers",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9800
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "12px",
+    "weight": "600",
+    "lh": "13.2px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9800
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Infrastructure to get any data, run agentic workflows, and launch GTM ",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#fefdfb",
+    "transform": "none",
+    "y": 607
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has one of the most practical and exciting applications of AI, i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1133
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has become the orchestration layer for everything GTM. Salesforc",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 993
+   },
+   {
+    "tag": "p",
+    "text": "“Clay 3x'd our enrichment rate and unlocked AI-powered GTM workflows t",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1174
+   },
+   {
+    "tag": "p",
+    "text": "“In our first AI Hackathon week, we unlocked data across YouTube, Ads,",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1000
+   },
+   {
+    "tag": "p",
+    "text": "“I love using and working with Clay because its extensive customizatio",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1038
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has one of the most practical and exciting applications of AI, i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1133
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has become the orchestration layer for everything GTM. Salesforc",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 993
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a demo",
+    "bg": "#f3f2ed",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "8px 16px",
+    "h": 39,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "8px 16px",
+    "h": 39,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "9px 18px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 725
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#cbd810",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "9px 18px",
+    "h": 47,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 725
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#aaebfd",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1668
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Clay | Build systems to grow revenue",
+  "lang": "en",
+  "pageHeight": 11239,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--loam---web-library_color---neutral--black<deleted|variable-c36ac7e1-8fbe-02c8-b299-0725f37835b2>",
+    "#1d1c1a"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-md<deleted|variable-3827e11e-d6de-b750-0856-4c4d5e1bb735>",
+    "1.25rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-sm<deleted|variable-9571b88c-f7e6-8499-c3a7-32a45a896135>",
+    "1.1rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-lg--font-size-xs<deleted|variable-38530925-3ceb-57ba-088c-852cfb39886b>",
+    "1.1rem"
+   ],
+   [
+    "--loam---web-library_components---card--border-radius",
+    "0rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-md<deleted|variable-d3d68428-70a0-977a-0d70-9c457da2b393>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-sm<deleted|variable-72d16686-a186-d070-910a-692704466993>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_typography---type-paragraph-sm--font-size-xs<deleted|variable-23972735-f258-b87d-6bd1-1d87d97061ab>",
+    ".9rem"
+   ],
+   [
+    "--loam---web-library_swatches---neutrals--black",
+    "#000"
+   ],
+   [
+    "--loam---web-library_swatches---neutrals--white",
+    "#fefdfb"
+   ],
+   [
+    "--loam---web-library_components---button--vertical-padding",
+    ".7em"
+   ],
+   [
+    "--loam---web-library_components---button--horizontal-padding",
+    "1em"
+   ],
+   [
+    "--loam---web-library_components---button--border-radius",
+    ".5rem"
+   ],
+   [
+    "--loam---web-library---colors--primary-action",
+    "#000"
+   ],
+   [
+    "--loam---web-library_components---button--font",
+    "Roobert, Arial, sans-serif"
+   ],
+   [
+    "--loam---web-library_components---button--font-size",
+    "1rem"
+   ],
+   [
+    "--loam---web-library_components---button--line-height",
+    "1.3em"
+   ],
+   [
+    "--loam---web-library_components---button--font-weight",
+    "400"
+   ],
+   [
+    "--loam---web-library_components---button--letter-spacing",
+    "0em"
+   ],
+   [
+    "--loam---web-library---colors--text",
+    "#000"
+   ],
+   [
+    "--loam---web-library_color---secondary--yellow<deleted|variable-9968a3b0-2914-6749-6f13-da8b7daee1ee>",
+    "#f8d47a"
+   ],
+   [
+    "--loam---web-library_color---secondary--blue<deleted|variable-79ac7cfe-5399-ceee-c3b8-67b92fc66a66>",
+    "#0073e6"
+   ],
+   [
+    "--loam---web-library_size---2rem",
+    "2rem"
+   ],
+   [
+    "--loam---web-library_size---3rem",
+    "3rem"
+   ],
+   [
+    "--loam---web-library_layout---spacing--margin-md",
+    "2em"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-main",
+    "40px"
+   ],
+   [
+    "--loam---web-library---colors--border<deleted|variable-153c7f1c-5103-5586-e137-6fbaee48816e>",
+    "#302f2c"
+   ],
+   [
+    "--loam---web-library_layout---spacing--margin-sm",
+    "1em"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--400",
+    "#3859f9"
+   ],
+   [
+    "--loam---web-library_swatches---lemon--300",
+    "#fcbe11"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--400",
+    "#cc089e"
+   ],
+   [
+    "--loam---web-library_color---neutral--dark-gray<deleted|variable-de016915-e214-0c44-8dc6-99c5e63efd24>",
+    "#302f2c"
+   ],
+   [
+    "--loam---web-library---colors--background",
+    "#fefdfb"
+   ],
+   [
+    "--loam---web-library_components---container--max-width",
+    "calc(90*1rem)"
+   ],
+   [
+    "--loam---web-library_size---1rem<deleted|variable-3c645c3e-b052-b047-6eda-1a769561b8ef>",
+    "1rem"
+   ],
+   [
+    "--loam---web-library_size---1-5rem<deleted|variable-146589cc-aa2e-3bc2-53f5-3d60513477a2>",
+    "1.5rem"
+   ],
+   [
+    "--loam---web-library_size---5rem<deleted|variable-f904182c-04e2-ed66-2493-1ea4d1d21d01>",
+    "5rem"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--bottom-margin",
+    "1.5em"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--font",
+    "\"Roobert mono\", Arial, sans-serif"
+   ],
+   [
+    "--loam---web-library_typography---eyebrow--font-weight",
+    "500"
+   ],
+   [
+    "--loam---web-library_size---0-75rem<deleted|variable-542c8d19-850e-821d-31d4-748e41fb5473>",
+    ".75rem"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-sm",
+    "8px"
+   ],
+   [
+    "--loam---web-library_layout---grid--gap-md",
+    "24px"
+   ],
+   [
+    "--fonts--body-font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--paragraph--default",
+    "1rem"
+   ],
+   [
+    "--fonts--heading-font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--heading-–-h1--line-height",
+    "1em"
+   ],
+   [
+    "--heading-–-h1--font-size",
+    "3.75rem"
+   ],
+   [
+    "--heading-–-h2--font-size",
+    "2.75rem"
+   ],
+   [
+    "--heading-–-h2--line-height",
+    "1.1em"
+   ],
+   [
+    "--heading-–-h3--font-size",
+    "2rem"
+   ],
+   [
+    "--heading-–-h3--line-height",
+    "1.1em"
+   ],
+   [
+    "--heading-–-h4--font-size",
+    "1.5rem"
+   ],
+   [
+    "--heading-–-h4--line-height",
+    "1.2em"
+   ],
+   [
+    "--color--blue-500<deleted|variable-ebe93488-89c6-a5cd-d5e1-dded8473b4b5>",
+    "#038ff7"
+   ],
+   [
+    "--_swatches---color--black",
+    "#000"
+   ],
+   [
+    "--_swatches---color--oat-700",
+    "#85817a"
+   ],
+   [
+    "--color--clay-black<deleted|variable-26800bf5>",
+    "#000"
+   ],
+   [
+    "--archive--medium-purple<deleted|variable-7fcb262b>",
+    "#9170e6"
+   ],
+   [
+    "--loam---web-library_swatches---oat--400",
+    "#7b7974"
+   ],
+   [
+    "--archive--slate-grey<deleted|variable-1ed44f93>",
+    "#676d7e"
+   ],
+   [
+    "--loam---web-library_swatches---oat--200",
+    "#f4f3f0"
+   ],
+   [
+    "--loam---web-library_swatches---oat--300",
+    "#d1cdc7"
+   ],
+   [
+    "--archive--dark-grey<deleted|variable-eb42266a>",
+    "#a0a0a0"
+   ],
+   [
+    "--_swatches---color--oat-600",
+    "#9f9b93"
+   ],
+   [
+    "--_swatches---color--oat-800",
+    "#55534e"
+   ],
+   [
+    "--_theme--chips---background",
+    "#002f67"
+   ],
+   [
+    "--_theme--chips---text",
+    "white"
+   ],
+   [
+    "--_swatches---color--grey-700",
+    "#525a69"
+   ],
+   [
+    "--_typography---paragraph-regular--font-size",
+    "1rem"
+   ],
+   [
+    "--_swatches---color--grey-900",
+    "#282c35"
+   ],
+   [
+    "--_swatches---color--oat-100",
+    "#f9f8f6"
+   ],
+   [
+    "--spacing--0-5rem",
+    ".5rem"
+   ],
+   [
+    "--spacing--1rem",
+    "1rem"
+   ],
+   [
+    "--_swatches---color--oat-200",
+    "#f3f2ed"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-200",
+    "#f4f3f0"
+   ],
+   [
+    "--_swatches---color--oat-400",
+    "#dad4c8"
+   ],
+   [
+    "--_swatches---color--ube-600",
+    "#7934f0"
+   ],
+   [
+    "--_swatches---color--oat-300",
+    "#eee9df"
+   ],
+   [
+    "--loam---web-library_swatches---lime--300",
+    "#cbd810"
+   ],
+   [
+    "--_theme--terra-card---foreground",
+    "#7b7974"
+   ],
+   [
+    "--_theme--terra-card---button-light",
+    "white"
+   ],
+   [
+    "--_theme--terra-card---text-primary",
+    "#1b1a18"
+   ],
+   [
+    "--_typography---paragraph-medium--font-size",
+    "1.25rem"
+   ],
+   [
+    "--_swatches---color--tangarine-600",
+    "#fa6900"
+   ],
+   [
+    "--loam---web-library_swatches---lemon--200",
+    "#fae188"
+   ],
+   [
+    "--spacing--4rem",
+    "4rem"
+   ],
+   [
+    "--spacing--1-25rem",
+    "1.25rem"
+   ],
+   [
+    "--spacing--3rem",
+    "3rem"
+   ],
+   [
+    "--_swatches---color--grey-200",
+    "#e6e8ec"
+   ],
+   [
+    "--_swatches---color--grey-50",
+    "#f7f8f9"
+   ],
+   [
+    "--spacing--2rem",
+    "2rem"
+   ],
+   [
+    "--spacing--1-5rem",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--ube-500",
+    "#8b5cf6"
+   ],
+   [
+    "--_swatches---color--ube-100",
+    "#e9e4ff"
+   ],
+   [
+    "--_swatches---color--grey-100",
+    "#eff1f3"
+   ],
+   [
+    "--spacing--5rem",
+    "5rem"
+   ],
+   [
+    "--_layout---radius--medium",
+    "2rem"
+   ],
+   [
+    "--_swatches---color--grey-300",
+    "#d6d9df"
+   ],
+   [
+    "--spacing--0-25rem",
+    ".25rem"
+   ],
+   [
+    "--_swatches---color--blueberry-600",
+    "#0667d9"
+   ],
+   [
+    "--layout--section-padding-lg",
+    "6rem"
+   ],
+   [
+    "--layout--section-padding-md",
+    "4rem"
+   ],
+   [
+    "--layout--section-padding-sm",
+    "3rem"
+   ],
+   [
+    "--spacing--8rem",
+    "8rem"
+   ],
+   [
+    "--_swatches---color--grey-border<deleted|variable-21448b64-1391-d1a2-0faa-3eb7fb0cf75f>",
+    "#e6e8ec"
+   ],
+   [
+    "--_swatches---color--blueberry-900",
+    "#002f67"
+   ],
+   [
+    "--spacing--2-5rem",
+    "2.5rem"
+   ],
+   [
+    "--layout--section-padding-xs",
+    "3rem"
+   ],
+   [
+    "--layout--section-padding-xl",
+    "8rem"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-100",
+    "#fefdfb"
+   ],
+   [
+    "--_layout---radius--large",
+    "3rem"
+   ],
+   [
+    "--_layout---section-vertical--small",
+    "3rem"
+   ],
+   [
+    "--_layout---section-vertical--medium",
+    "6rem"
+   ],
+   [
+    "--layout--row-col-gap",
+    "1.5rem"
+   ],
+   [
+    "--loam---web-library_layout--restart---radius--medium",
+    "2rem"
+   ],
+   [
+    "--paragraph--small",
+    ".875rem"
+   ],
+   [
+    "--radius--small",
+    ".5rem"
+   ],
+   [
+    "--_theme--appearance---border",
+    "#e0dedc"
+   ],
+   [
+    "--_layout---radius--small",
+    ".75rem"
+   ],
+   [
+    "--_swatches---color--grey-500",
+    "#979da9"
+   ],
+   [
+    "--form--gap",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--pomegranate-700",
+    "#b21a3f"
+   ],
+   [
+    "--_swatches---color--pomegranate-100",
+    "#ffebec"
+   ],
+   [
+    "--_layout---radius--regular",
+    "1.5rem"
+   ],
+   [
+    "--spacing--6rem",
+    "6rem"
+   ],
+   [
+    "--_swatches---color--matcha-500",
+    "#0dac65"
+   ],
+   [
+    "--radius--medium",
+    "1.5rem"
+   ],
+   [
+    "--_swatches---color--blueberry-100",
+    "#d7ebfe"
+   ],
+   [
+    "--paragraph--large",
+    "1.25rem"
+   ],
+   [
+    "--_swatches---color--matcha-100",
+    "#dbffe0"
+   ],
+   [
+    "--_swatches---color--lemon-100",
+    "#fff8d2"
+   ],
+   [
+    "--color--grey-medium<deleted|variable-8c6b4a1d-24b1-aa41-3363-37e53d4709f8>",
+    "#a2a8b7"
+   ],
+   [
+    "--_swatches---color--grey-600",
+    "#717989"
+   ],
+   [
+    "--fonts--secondary-font-family",
+    "\"Canela Web\", sans-serif"
+   ],
+   [
+    "--spacing--0-75rem",
+    ".75rem"
+   ],
+   [
+    "--color--green-600<deleted|variable-1be72259-5255-72a7-9424-f413d6a9c046>",
+    "#047e4a"
+   ],
+   [
+    "--heading-h0--font-size",
+    "4rem"
+   ],
+   [
+    "--heading-h0--line-height",
+    "1em"
+   ],
+   [
+    "--_swatches---color--matcha-900",
+    "#03331d"
+   ],
+   [
+    "--_swatches---color--ube-300",
+    "#c1b0ff"
+   ],
+   [
+    "--_swatches---color--ube-200",
+    "#d8d0ff"
+   ],
+   [
+    "--_swatches---color--blueberry-500",
+    "#0382f7"
+   ],
+   [
+    "--_swatches---color--blueberry-700",
+    "#0053b5"
+   ],
+   [
+    "--_swatches---color--blueberry-200",
+    "#bee0ff"
+   ],
+   [
+    "--loam---web-library_swatches---oat--100",
+    "#fefdfb"
+   ],
+   [
+    "--_swatches---color--oat-50",
+    "#fffcfa"
+   ],
+   [
+    "--_swatches---color--slushie-800",
+    "#0089ad"
+   ],
+   [
+    "--_swatches---color--matcha-600",
+    "#078a52"
+   ],
+   [
+    "--radius--large",
+    "2.5rem"
+   ],
+   [
+    "--_swatches---color--oat-500",
+    "#c0bbaf"
+   ],
+   [
+    "--_swatches---color--grey-400",
+    "#bfc4cd"
+   ],
+   [
+    "--_swatches---color--grey-800",
+    "#3c414d"
+   ],
+   [
+    "--loam---web-library_typography---fonts--secondary-font",
+    "\"Roobert mono\", Arial, sans-serif"
+   ],
+   [
+    "--_swatches---color--grey-950",
+    "#16181f"
+   ],
+   [
+    "--loam---web-library_border-radius---radius-sm",
+    ".75rem"
+   ],
+   [
+    "--loam---web-library_swatches---oat--500",
+    "#000"
+   ],
+   [
+    "--_swatches---color--lemon-300",
+    "#fadf7c"
+   ],
+   [
+    "--_swatches---color--lemon-700",
+    "#d08a11"
+   ],
+   [
+    "--_swatches---color--lemon-600",
+    "#fdad15"
+   ],
+   [
+    "--_swatches---color--matcha-300",
+    "#84e7a5"
+   ],
+   [
+    "--loam---web-library---colors--primary-accent",
+    "#3859f9"
+   ],
+   [
+    "--_swatches---color--matcha-700",
+    "#02693e"
+   ],
+   [
+    "--_swatches---color--dragonfruit-900",
+    "#8b045c"
+   ],
+   [
+    "--spacing--4-5rem",
+    "4.5rem"
+   ],
+   [
+    "--_swatches---color--dragonfruit-600",
+    "#ff52c2"
+   ],
+   [
+    "--_swatches---color--blueberry-950",
+    "#001e4b"
+   ],
+   [
+    "--_swatches---color--matcha-800",
+    "#02492a"
+   ],
+   [
+    "--_swatches---color--pomegranate-500",
+    "#e94d68"
+   ],
+   [
+    "--_swatches---color--pomegranate-600",
+    "#dd2c53"
+   ],
+   [
+    "--_swatches---color--tangarine-700",
+    "#c34e1b"
+   ],
+   [
+    "--loam---web-library_swatches---ube--400",
+    "#6d4cd6"
+   ],
+   [
+    "--_swatches---color--ube-700",
+    "#5c15cc"
+   ],
+   [
+    "--_swatches---color--dragonfruit-700",
+    "#f90ba6"
+   ],
+   [
+    "--_swatches---color--matcha-200",
+    "#bcf4ca"
+   ],
+   [
+    "--_swatches---color--lemon-500",
+    "#fbbd41"
+   ],
+   [
+    "--_swatches---color--slushie-900",
+    "#005870"
+   ],
+   [
+    "--_swatches---color--dragonfruit-200",
+    "#ffd1f1"
+   ],
+   [
+    "--_swatches---color--tangarine-500",
+    "#fc8936"
+   ],
+   [
+    "--spacing--0-875rem",
+    ".875rem"
+   ],
+   [
+    "--loam---web-library_swatches---lime--200",
+    "#eef673"
+   ],
+   [
+    "--loam---web-library_swatches---ube--200",
+    "#c8bbfb"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--500",
+    "#45012e"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--200",
+    "#bedffd"
+   ],
+   [
+    "--loam---web-library_swatches---dragonfruit--200",
+    "#f8b9e3"
+   ],
+   [
+    "--loam---web-library_terra-swatches---blueberry--blueberry-400",
+    "#395afa"
+   ],
+   [
+    "--loam---web-library_terra-swatches---dragonfruit--dragonfruit-400",
+    "#cc089e"
+   ],
+   [
+    "--loam---web-library_terra-swatches---ube--ube-400",
+    "#6d4cd6"
+   ],
+   [
+    "--loam---web-library_terra-swatches---slushie--slushie-400",
+    "#008bad"
+   ],
+   [
+    "--loam---web-library_swatches---blueberry--300",
+    "#429dff"
+   ],
+   [
+    "--_swatches---color--slushie-600",
+    "#2abeea"
+   ],
+   [
+    "--loam---web-library_border-radius---radius-xs",
+    ".5rem"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-400",
+    "#7b7974"
+   ],
+   [
+    "--loam---web-library_terra-swatches---oat--oat-500",
+    "#1b1a18"
+   ],
+   [
+    "--loam---web-library_swatches---slushie--400",
+    "#008aad"
+   ],
+   [
+    "--loam---web-library_sizes---1-25rem",
+    "1.25rem"
+   ],
+   [
+    "--loam---web-library_swatches---pomegranate--500",
+    "#390307"
+   ],
+   [
+    "--_layout---card--large",
+    "3rem"
+   ],
+   [
+    "--_typography---h1--font-size",
+    "5.5rem"
+   ],
+   [
+    "--_typography---h1--font-weight",
+    "575"
+   ],
+   [
+    "--_typography---h1--letter-spacing",
+    "-.04em"
+   ],
+   [
+    "--_typography---h2--font-size",
+    "4.5rem"
+   ],
+   [
+    "--_typography---paragraph-medium--letter-spacing",
+    "0em"
+   ],
+   [
+    "--_theme--terra-card---background-one",
+    "#f4f3f0"
+   ],
+   [
+    "--loam---web-library_swatches---lime--400",
+    "#7f7f00"
+   ],
+   [
+    "--_layout---card--regular",
+    "1.5rem"
+   ],
+   [
+    "--_layout---gap--small",
+    "1rem"
+   ],
+   [
+    "--_typography---h2--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---h2--letter-spacing",
+    "-.03em"
+   ],
+   [
+    "--_layout---gap--regular",
+    "1.25rem"
+   ],
+   [
+    "--_theme--terra-card---text-secondary",
+    "#f4f3f0"
+   ],
+   [
+    "--_theme--terra-card---background-three",
+    "white"
+   ],
+   [
+    "--_theme--terra-card---background-two",
+    "#f4f3f0"
+   ],
+   [
+    "--_typography---paragraph-regular--letter-spacing",
+    "0em"
+   ],
+   [
+    "--loam---web-library_terra-swatches---slushie--slushie-300",
+    "#3bd3fd"
+   ],
+   [
+    "--loam---web-library_terra-swatches---ube--ube-200",
+    "#c8bbfb"
+   ],
+   [
+    "--_typography---h3--font",
+    "Roobertvf, Arial, sans-serif"
+   ],
+   [
+    "--_typography---h3--font-size",
+    "3rem"
+   ],
+   [
+    "--_typography---h3--font-weight",
+    "500"
+   ],
+   [
+    "--_typography---h3--letter-spacing",
+    "-.04em"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    3301
+   ],
+   [
+    "#1b1a18",
+    820
+   ],
+   [
+    "#55534e",
+    580
+   ],
+   [
+    "#381005",
+    368
+   ],
+   [
+    "#102b03",
+    347
+   ],
+   [
+    "#46022f",
+    346
+   ],
+   [
+    "#fefdfb",
+    316
+   ],
+   [
+    "#001433",
+    299
+   ],
+   [
+    "#ffffff",
+    191
+   ],
+   [
+    "#7b7974",
+    47
+   ],
+   [
+    "#008bad",
+    38
+   ],
+   [
+    "#395afa",
+    25
+   ],
+   [
+    "#b53d0a",
+    21
+   ],
+   [
+    "#cc089e",
+    17
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1137
+   ],
+   [
+    "#f4f3f0",
+    411
+   ],
+   [
+    "#fefdfb",
+    354
+   ],
+   [
+    "#fffdf9",
+    161
+   ],
+   [
+    "#f0f8ff",
+    83
+   ],
+   [
+    "#fcfee2",
+    79
+   ],
+   [
+    "#fff3ed",
+    78
+   ],
+   [
+    "#fff0fa",
+    77
+   ],
+   [
+    "#035d44",
+    57
+   ],
+   [
+    "#3bd3fd",
+    31
+   ],
+   [
+    "#fcbabe",
+    20
+   ],
+   [
+    "#000000@0.25",
+    20
+   ],
+   [
+    "#006147",
+    20
+   ],
+   [
+    "#e0dedc",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    72
+   ],
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #f0f8ff",
+    4
+   ],
+   [
+    "1px #fff3ed",
+    4
+   ],
+   [
+    "1px #fcfee2",
+    4
+   ],
+   [
+    "1px #fff0fa",
+    4
+   ],
+   [
+    "1px #ffffff@0.20",
+    1
+   ],
+   [
+    "1px #000000",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roobertvf, Arial, sans-serif",
+    6729
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    2070
+   ],
+   [
+    "14px/400",
+    1201
+   ],
+   [
+    "16px/400",
+    841
+   ],
+   [
+    "13.92px/500",
+    526
+   ],
+   [
+    "20px/400",
+    442
+   ],
+   [
+    "32px/500",
+    343
+   ],
+   [
+    "16px/500",
+    322
+   ],
+   [
+    "9.6px/500",
+    303
+   ],
+   [
+    "18px/400",
+    135
+   ],
+   [
+    "13.92px/400",
+    135
+   ],
+   [
+    "12px/600",
+    101
+   ],
+   [
+    "14px/500",
+    55
+   ],
+   [
+    "23.2px/500",
+    51
+   ],
+   [
+    "10.44px/600",
+    38
+   ],
+   [
+    "18px/500",
+    33
+   ],
+   [
+    "14px/700",
+    33
+   ],
+   [
+    "16px/600",
+    31
+   ],
+   [
+    "41.6px/575",
+    29
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    129
+   ],
+   [
+    "12px",
+    61
+   ],
+   [
+    "14px",
+    28
+   ],
+   [
+    "1600px",
+    16
+   ],
+   [
+    "28px",
+    9
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "6.4px",
+    2
+   ],
+   [
+    "10.08px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgb(240, 248, 255) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 243, 237) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(252, 254, 226) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 240, 250) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(244, 243, 240) 0px 0px 0px 2px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 20px 64px 24px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 12px 24px -12px, rgba(209, 205, 199, 0.6) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    9
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "1184px",
+    1
+   ],
+   [
+    "2000px",
+    1
+   ],
+   [
+    "720px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/40px",
+   "40px/40px",
+   "0px/0px",
+   "32px/32px",
+   "40px/32px",
+   "0px/40px",
+   "40px/40px",
+   "40px/48px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build systems to grow revenue",
+    "size": "41.6px",
+    "weight": "575",
+    "lh": "41.6px",
+    "ls": "-1.664px",
+    "family": "Roobertvf, Arial",
+    "color": "#fefdfb",
+    "transform": "none",
+    "y": 221
+   },
+   {
+    "tag": "h2",
+    "text": "GTM engineers build on Clay",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.2px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1094
+   },
+   {
+    "tag": "h3",
+    "text": "What do you want to build?",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1816
+   },
+   {
+    "tag": "h3",
+    "text": "Get data from the most complete data marketplace",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#001433",
+    "transform": "none",
+    "y": 2326
+   },
+   {
+    "tag": "h3",
+    "text": "Put agents that know your business to work",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#381005",
+    "transform": "none",
+    "y": 3263
+   },
+   {
+    "tag": "h3",
+    "text": "Build GTM plays on a visual canvas",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#102b03",
+    "transform": "none",
+    "y": 4139
+   },
+   {
+    "tag": "h3",
+    "text": "Launch new plays as fast as you have ideas",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#46022f",
+    "transform": "none",
+    "y": 5025
+   },
+   {
+    "tag": "h3",
+    "text": "Build systems that make reps more productive",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#1b1a18",
+    "transform": "none",
+    "y": 5906
+   },
+   {
+    "tag": "h3",
+    "text": "Hear from the teams that grow with Clay",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6569
+   },
+   {
+    "tag": "h3",
+    "text": "Learn more about GTM engineering",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6931
+   },
+   {
+    "tag": "h3",
+    "text": "Use Clay and Claude to build your GTM growth engine",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7336
+   },
+   {
+    "tag": "h3",
+    "text": "Get started with Clay",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7488
+   },
+   {
+    "tag": "h3",
+    "text": "How Clay Uses Clay: ABM campaigns to break into Tier 1 accounts",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8004
+   },
+   {
+    "tag": "h3",
+    "text": "GTM Engineering: What It Is, How It Works, and How to Hire",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8530
+   },
+   {
+    "tag": "h3",
+    "text": "How to hire a go-to-market engineer for the agentic GTM era",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9236
+   },
+   {
+    "tag": "h2",
+    "text": "Turn your growth ideas into reality today",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9473
+   },
+   {
+    "tag": "h3",
+    "text": "Use cases",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9926
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 9926
+   },
+   {
+    "tag": "h3",
+    "text": "Blog",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10308
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10308
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10533
+   },
+   {
+    "tag": "h3",
+    "text": "Customers",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10533
+   },
+   {
+    "tag": "h3",
+    "text": "Legal",
+    "size": "12px",
+    "weight": "600",
+    "lh": "14.4px",
+    "ls": "1.44px",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 10798
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Infrastructure to get any data, run agentic workflows, and launch GTM ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#fefdfb",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has one of the most practical and exciting applications of AI, i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 875
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has become the orchestration layer for everything GTM. Salesforc",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 739
+   },
+   {
+    "tag": "p",
+    "text": "“Clay 3x'd our enrichment rate and unlocked AI-powered GTM workflows t",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 908
+   },
+   {
+    "tag": "p",
+    "text": "“In our first AI Hackathon week, we unlocked data across YouTube, Ads,",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 747
+   },
+   {
+    "tag": "p",
+    "text": "“I love using and working with Clay because its extensive customizatio",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 782
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has one of the most practical and exciting applications of AI, i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 875
+   },
+   {
+    "tag": "p",
+    "text": "“Clay has become the orchestration layer for everything GTM. Salesforc",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "family": "Roobertvf, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 739
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a demo",
+    "bg": "#f3f2ed",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "8px 16px",
+    "h": 39,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8
+   },
+   {
+    "text": "Start free trial",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "8px 16px",
+    "h": 42,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 418
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#cbd810",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "12px",
+    "pad": "8px 16px",
+    "h": 42,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 470
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#aaebfd",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "TAM Sourcing",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Inbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Lead Scoring",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Automated Outbound",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "CRM Enrichment",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Launch Ads",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   },
+   {
+    "text": "Rep Productivity",
+    "bg": "#f4f3f0",
+    "color": "#1b1a18",
+    "border": null,
+    "radius": "12px",
+    "pad": "10px 16px",
+    "h": 41,
+    "size": "13.92px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1284
+   }
+  ]
+ }
+}

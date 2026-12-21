@@ -1,0 +1,3888 @@
+{
+ "url": "https://www.glean.com",
+ "slug": "glean",
+ "measuredAt": "2026-12-21T10:12:01.049Z",
+ "desktop": {
+  "title": "Glean – Enterprise AI that Works | Agents, Assistant & Search",
+  "lang": "en-US",
+  "pageHeight": 12274,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(255,255,255,0)"
+   ],
+   [
+    "--osano-theme",
+    "classic"
+   ],
+   [
+    "--osano-button-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-pill-background-color",
+    "#EBE0FE"
+   ],
+   [
+    "--osano-pill-foreground-color",
+    "#3E1A7F"
+   ],
+   [
+    "--osano-button-close-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--grey-333",
+    "#333"
+   ],
+   [
+    "--_typography---font-family--neutral",
+    "\"Polysans Neutral\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---font-size--heading-xl",
+    "4.125rem"
+   ],
+   [
+    "--_typography---letter-spacing--medium",
+    "-.04em"
+   ],
+   [
+    "--_typography---font-size--heading-lg",
+    "3.5rem"
+   ],
+   [
+    "--_typography---font-size--heading-md",
+    "2.5rem"
+   ],
+   [
+    "--_typography---letter-spacing--small",
+    "-.02em"
+   ],
+   [
+    "--_typography---font-size--heading-sm",
+    "2rem"
+   ],
+   [
+    "--_typography---font-size--heading-xs",
+    "1.5rem"
+   ],
+   [
+    "--_typography---font-size--heading-xxs",
+    "1.25rem"
+   ],
+   [
+    "--_colors---primary--pure-black",
+    "#1d1d1d"
+   ],
+   [
+    "--_typography---font-size--body-default",
+    "1rem"
+   ],
+   [
+    "--blue-600",
+    "#131bd4"
+   ],
+   [
+    "--drop-shadow",
+    "#815ee4"
+   ],
+   [
+    "--primary-ultramarine",
+    "#343ced"
+   ],
+   [
+    "--white-smoke-3",
+    "#f8f8f8"
+   ],
+   [
+    "--navy",
+    "#300876"
+   ],
+   [
+    "--ghost-white",
+    "#f6f3fe"
+   ],
+   [
+    "--midnight-blue",
+    "#0a0227"
+   ],
+   [
+    "--hover-ultramarine-2",
+    "#f9f8fe"
+   ],
+   [
+    "--secondary-grey",
+    "#828282"
+   ],
+   [
+    "--blue-500",
+    "#343ced"
+   ],
+   [
+    "--blue-100",
+    "#e2e3fb"
+   ],
+   [
+    "--hover-ultramarine",
+    "#f9f7fe"
+   ],
+   [
+    "--orange-500",
+    "#ff935f"
+   ],
+   [
+    "--_spacing---xxs",
+    "1rem"
+   ],
+   [
+    "--_spacing---medium",
+    "2.5rem"
+   ],
+   [
+    "--_colors---primary--nested-surface",
+    "#d8d9de"
+   ],
+   [
+    "--blue-700",
+    "#0e149f"
+   ],
+   [
+    "--_colors---primary--white",
+    "#fafafa"
+   ],
+   [
+    "--_typography---font-family--median",
+    "\"Polysans Median\", Arial, sans-serif"
+   ],
+   [
+    "--gray-800",
+    "#262626"
+   ],
+   [
+    "--bright-green",
+    "#d8fd49"
+   ],
+   [
+    "--gray-700",
+    "#4b4b4b"
+   ],
+   [
+    "--_colors---primary--text-primary",
+    "#272834"
+   ],
+   [
+    "--blue-200",
+    "#babdf8"
+   ],
+   [
+    "--blue-300",
+    "#9297f4"
+   ],
+   [
+    "--blue-400",
+    "#5d63f1"
+   ],
+   [
+    "--blue-800",
+    "#090e6a"
+   ],
+   [
+    "--blue-900",
+    "#050735"
+   ],
+   [
+    "--yellow-100",
+    "#fbf3d7"
+   ],
+   [
+    "--yellow-200",
+    "#f8e9b0"
+   ],
+   [
+    "--yellow-300",
+    "#fee58f"
+   ],
+   [
+    "--yellow-400",
+    "#ffdf69"
+   ],
+   [
+    "--yelllow-500",
+    "#f9ce35"
+   ],
+   [
+    "--yellow-600",
+    "#cda515"
+   ],
+   [
+    "--yellow-700",
+    "#9a7b10"
+   ],
+   [
+    "--yellow-800",
+    "#67520a"
+   ],
+   [
+    "--yellow-900",
+    "#332905"
+   ],
+   [
+    "--orange-100",
+    "#ffe9df"
+   ],
+   [
+    "--orange-200",
+    "#ffd4bf"
+   ],
+   [
+    "--orange-300",
+    "#ffbe9f"
+   ],
+   [
+    "--orange-400",
+    "#ffa97f"
+   ],
+   [
+    "--orange-600",
+    "#ef601b"
+   ],
+   [
+    "--orange-700",
+    "#d24400"
+   ],
+   [
+    "--orange-800",
+    "#8c2d00"
+   ],
+   [
+    "--orange-900",
+    "#461700"
+   ],
+   [
+    "--green-100",
+    "#eff5cf"
+   ],
+   [
+    "--green-300",
+    "#d0e26f"
+   ],
+   [
+    "--green-400",
+    "#b2c854"
+   ],
+   [
+    "--green-500",
+    "#a2ba25"
+   ],
+   [
+    "--green-600",
+    "#82951e"
+   ],
+   [
+    "--green-700",
+    "#617016"
+   ],
+   [
+    "--green-800",
+    "#414a0f"
+   ],
+   [
+    "--green-900",
+    "#202507"
+   ],
+   [
+    "--pink-100",
+    "#f9e0f2"
+   ],
+   [
+    "--pink-200",
+    "#f3bde2"
+   ],
+   [
+    "--pink-300",
+    "#ee9dd4"
+   ],
+   [
+    "--pink-400",
+    "#e87cc5"
+   ],
+   [
+    "--pink-500",
+    "#e25bb7"
+   ],
+   [
+    "--pink-600",
+    "#dd2ca5"
+   ],
+   [
+    "--pink-700",
+    "#a21d77"
+   ],
+   [
+    "--pink-800",
+    "#6c134f"
+   ],
+   [
+    "--pink-900",
+    "#360a28"
+   ],
+   [
+    "--ivory-25",
+    "#fbf9f5"
+   ],
+   [
+    "--ivory-50",
+    "#f6f3eb"
+   ],
+   [
+    "--ivory-100",
+    "#e8e1cd"
+   ],
+   [
+    "--ivory-200",
+    "#dbcfaf"
+   ],
+   [
+    "--ivory-300",
+    "#cdbd91"
+   ],
+   [
+    "--ivory-400",
+    "#c0ab72"
+   ],
+   [
+    "--ivory-500",
+    "#b29954"
+   ],
+   [
+    "--ivory-600",
+    "#978044"
+   ],
+   [
+    "--ivory-700",
+    "#796736"
+   ],
+   [
+    "--ivory-800",
+    "#554827"
+   ],
+   [
+    "--ivory-900",
+    "#1e1a0e"
+   ],
+   [
+    "--gray-25",
+    "#f4f4f4"
+   ],
+   [
+    "--gray-50",
+    "#e1e1e1"
+   ],
+   [
+    "--gray-100",
+    "#cecece"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2661
+   ],
+   [
+    "#727272",
+    1265
+   ],
+   [
+    "#4f5064",
+    966
+   ],
+   [
+    "#000000@0.56",
+    750
+   ],
+   [
+    "#333333",
+    538
+   ],
+   [
+    "#1d1d1d",
+    531
+   ],
+   [
+    "#000000",
+    446
+   ],
+   [
+    "#000000@0.50",
+    416
+   ],
+   [
+    "#ffffff@0.70",
+    390
+   ],
+   [
+    "#8c8c8c",
+    203
+   ],
+   [
+    "#343ced",
+    167
+   ],
+   [
+    "#1c1b1b",
+    167
+   ],
+   [
+    "#fefefe",
+    136
+   ],
+   [
+    "#404040",
+    115
+   ]
+  ],
+  "bg": [
+   [
+    "#fbf6f4",
+    266
+   ],
+   [
+    "#fafafa",
+    113
+   ],
+   [
+    "#000000@0.60",
+    88
+   ],
+   [
+    "#ffffff",
+    81
+   ],
+   [
+    "#f7f1ea",
+    28
+   ],
+   [
+    "#ffffff@0.12",
+    17
+   ],
+   [
+    "#fffcfa",
+    9
+   ],
+   [
+    "#343ced",
+    6
+   ],
+   [
+    "#d8fd49",
+    5
+   ],
+   [
+    "#000000",
+    2
+   ],
+   [
+    "#f6f6f6",
+    1
+   ],
+   [
+    "#343ced@0.40",
+    1
+   ],
+   [
+    "#1d1d1d",
+    0
+   ],
+   [
+    "#1b1b1b",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    25
+   ],
+   [
+    "1px null",
+    22
+   ],
+   [
+    "1px #c0c0c0",
+    17
+   ],
+   [
+    "1px #d2d2d2",
+    6
+   ],
+   [
+    "1px #d8d9de",
+    5
+   ],
+   [
+    "1px #d2d2d2@0.82",
+    4
+   ],
+   [
+    "1px #000000",
+    3
+   ],
+   [
+    "2px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Polysans Slim\", Arial, sans-serif",
+    5507
+   ],
+   [
+    "\"Polysans Neutral\", Arial, sans-serif",
+    2394
+   ],
+   [
+    "\"Polysans Neutral Mono\", Arial, sans-serif",
+    666
+   ],
+   [
+    "\"Polysans Slim\", sans-serif",
+    257
+   ],
+   [
+    "\"PT Serif\", serif",
+    115
+   ],
+   [
+    "Inter, Arial, sans-serif",
+    57
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2973
+   ],
+   [
+    "24px/400",
+    2378
+   ],
+   [
+    "20px/400",
+    1501
+   ],
+   [
+    "40px/400",
+    736
+   ],
+   [
+    "14px/400",
+    465
+   ],
+   [
+    "15px/400",
+    203
+   ],
+   [
+    "32px/400",
+    128
+   ],
+   [
+    "22px/400",
+    115
+   ],
+   [
+    "12px/400",
+    87
+   ],
+   [
+    "16px/300",
+    85
+   ],
+   [
+    "18px/400",
+    65
+   ],
+   [
+    "10px/400",
+    57
+   ],
+   [
+    "56px/400",
+    56
+   ],
+   [
+    "50px/400",
+    53
+   ],
+   [
+    "16px/500",
+    38
+   ],
+   [
+    "16px/700",
+    34
+   ],
+   [
+    "66px/400",
+    28
+   ],
+   [
+    "20px/500",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    50
+   ],
+   [
+    "64px",
+    36
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.03) 0px 8px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1376px",
+    16
+   ],
+   [
+    "1248px",
+    9
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "795px",
+    1
+   ],
+   [
+    "864px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 125,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #333333"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Complete context that makes AI work at enterprise scale.",
+    "size": "56px",
+    "weight": "400",
+    "lh": "53.76px",
+    "ls": "-2.4px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 229
+   },
+   {
+    "tag": "h2",
+    "text": "The world's leading enterprises put AI to work with Glean.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 1123
+   },
+   {
+    "tag": "h2",
+    "text": "AI adoption is accelerating. AI costs are accelerating faster.Glean is",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-1.6px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 1764
+   },
+   {
+    "tag": "h2",
+    "text": "Glean turns company knowledge into action without runaway model spend.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-1.6px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 2600
+   },
+   {
+    "tag": "h2",
+    "text": "Built for enterprise from day one. AI only works in the enterprise whe",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-1.6px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 3156
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise AI people actually use. Flexible across models, trusted acr",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 3863
+   },
+   {
+    "tag": "h3",
+    "text": "40+ Unique LLMs (and growing!)",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4043
+   },
+   {
+    "tag": "h3",
+    "text": "110 hours Saved per user/year",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4043
+   },
+   {
+    "tag": "h3",
+    "text": "93% Enterprise adoption in < 2 years",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4043
+   },
+   {
+    "tag": "h3",
+    "text": "275+ Connects to work apps and data sources",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "h3",
+    "text": "3+ billion Searches across documents and knowledge objects",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "h3",
+    "text": "99.9%+ Uptime across core search and AI services",
+    "size": "66px",
+    "weight": "400",
+    "lh": "58.08px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4241
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise AI that speaks your industry's language.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "46px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4591
+   },
+   {
+    "tag": "h3",
+    "text": "Glean unifies client and market context to make high-stakes decisions ",
+    "size": "32px",
+    "weight": "400",
+    "lh": "36.8px",
+    "ls": "-0.64px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4839
+   },
+   {
+    "tag": "h2",
+    "text": "Transforming every department with Enterprise AI.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "45.6px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 5870
+   },
+   {
+    "tag": "h3",
+    "text": "14k Employees",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6176
+   },
+   {
+    "tag": "h3",
+    "text": "1st AI platform adopted worldwide",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6176
+   },
+   {
+    "tag": "h3",
+    "text": "500k+ monthly survey responses",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6176
+   },
+   {
+    "tag": "h3",
+    "text": "1.5+ hours saved weekly per user",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6538
+   },
+   {
+    "tag": "h3",
+    "text": "80% adoption",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6538
+   },
+   {
+    "tag": "h3",
+    "text": "3.4k+ agents",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6538
+   },
+   {
+    "tag": "h3",
+    "text": "100+ years centralized",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6635
+   },
+   {
+    "tag": "h3",
+    "text": "3 weeks to go-live",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6635
+   },
+   {
+    "tag": "h3",
+    "text": "5 month enterprise integration.",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6635
+   },
+   {
+    "tag": "h3",
+    "text": "20k+ employees trained",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6732
+   },
+   {
+    "tag": "h3",
+    "text": "2.7k+ agents and counting",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6732
+   },
+   {
+    "tag": "h3",
+    "text": "Hybrid AI governance",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6732
+   },
+   {
+    "tag": "h3",
+    "text": "100M users served",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6828
+   },
+   {
+    "tag": "h3",
+    "text": "2-3 hours saved weekly per user",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6828
+   },
+   {
+    "tag": "h3",
+    "text": "90%+ adoption in some teams",
+    "size": "50px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6828
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by today’s leaders",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 7022
+   },
+   {
+    "tag": "h2",
+    "text": "From knowledge to action. One platform for Enterprise AI.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-1.6px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 7869
+   },
+   {
+    "tag": "h2",
+    "text": "We help you face the future of work.",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9146
+   },
+   {
+    "tag": "h3",
+    "text": "Learn from the Glean community",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10266
+   },
+   {
+    "tag": "h3",
+    "text": "Expert help, from strategy to rollout",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10266
+   },
+   {
+    "tag": "h3",
+    "text": "Answers when you need them",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10266
+   },
+   {
+    "tag": "h2",
+    "text": "Latest and greatest from Glean",
+    "size": "40px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10527
+   },
+   {
+    "tag": "h3",
+    "text": "The intelligence era is here: Efficient, governed, and proactive AI po",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10874
+   },
+   {
+    "tag": "h3",
+    "text": "The token economy: How enterprise AI architecture impacts cost and uti",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10874
+   },
+   {
+    "tag": "h3",
+    "text": "Glean Named a Market Shaper in the Gartner Emerging Market Quadrant fo",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 10874
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "See how teams are deploying agents and building AI-native workflows to",
+    "size": "16px",
+    "weight": "300",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1395
+   },
+   {
+    "tag": "p",
+    "text": "Surface client, product, and market context in one cited view",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.4px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 4989
+   },
+   {
+    "tag": "p",
+    "text": "Draft decision-ready analyses, research briefs, and account summaries",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.4px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 5094
+   },
+   {
+    "tag": "p",
+    "text": "Put AI to work in regulated workflows with the controls banks require",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.4px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 5199
+   },
+   {
+    "tag": "p",
+    "text": "“The vision was to marry enterprise knowledge with world knowledge to ",
+    "size": "22px",
+    "weight": "400",
+    "lh": "28.6px",
+    "ls": "normal",
+    "family": "\"PT Serif\", serif",
+    "color": "#404040",
+    "transform": "none",
+    "y": 5389
+   },
+   {
+    "tag": "p",
+    "text": "Glean became Booking.com’s first AI platform adopted company-wide, hel",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 6296
+   },
+   {
+    "tag": "p",
+    "text": "Glean connects Zillow’s people, projects, and knowledge so teams can o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 6658
+   },
+   {
+    "tag": "p",
+    "text": "Glean helps TIME’s sales and editorial teams search a century of conte",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 6755
+   }
+  ],
+  "btns": [
+   {
+    "text": "Manage Preferences",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 42,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 806
+   },
+   {
+    "text": "Close this consent banner",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 650
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 69
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#343ced",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 43,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 392
+   },
+   {
+    "text": "Register for Glean:GO replays",
+    "bg": "#343ced",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 43,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1456
+   },
+   {
+    "text": "Read the announcement blog",
+    "bg": "#343ced@0.40",
+    "color": "#fefefe",
+    "border": "1px #343ced",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 43,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1456
+   },
+   {
+    "text": "Explore Glean Protect",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3396
+   },
+   {
+    "text": "See customer stories",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5917
+   },
+   {
+    "text": "Explore the platform",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7869
+   },
+   {
+    "text": "Discover Work AI Institute",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9146
+   },
+   {
+    "text": "Get a demoGet a demo",
+    "bg": "#1d1d1d",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "100px",
+    "pad": "10px 24px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11098
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Glean – Enterprise AI that Works | Agents, Assistant & Search",
+  "lang": "en-US",
+  "pageHeight": 17376,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--osano-clear-dialog-background",
+    "rgba(255,255,255,0)"
+   ],
+   [
+    "--osano-theme",
+    "classic"
+   ],
+   [
+    "--osano-button-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-background-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-info-dialog-overlay-color",
+    "rgba(0,0,0,0.45)"
+   ],
+   [
+    "--osano-link-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-off-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-toggle-off-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-toggle-on-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-toggle-on-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-widget-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-widget-outline-color",
+    "#29246a"
+   ],
+   [
+    "--osano-widget-fill-color",
+    "#fff"
+   ],
+   [
+    "--osano-pill-background-color",
+    "#EBE0FE"
+   ],
+   [
+    "--osano-pill-foreground-color",
+    "#3E1A7F"
+   ],
+   [
+    "--osano-button-close-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-button-accept-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-accept-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-accept-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-deny-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-deny-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-deny-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-reject-all-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-manage-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-button-manage-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-button-manage-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-link-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-close-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color",
+    "#e1dfd7"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-button-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-button-border-color",
+    "#343ced"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-gpc-background-color",
+    "#343ced"
+   ],
+   [
+    "--osano-dialog-gpc-border-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-foreground-color",
+    "#FFFFFF"
+   ],
+   [
+    "--osano-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-info-dialog-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-gpc-border-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-info-dialog-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-gpc-border-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-foreground-color",
+    "#058a5e"
+   ],
+   [
+    "--osano-gpc-color",
+    "#37cd84"
+   ],
+   [
+    "--osano-gpc-background-color-hover",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-background-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-info-dialog-foreground-color",
+    "#000000"
+   ],
+   [
+    "--osano-toggle-off-background-color",
+    "#d2cfff"
+   ],
+   [
+    "--osano-toggle-button-off-color",
+    "#ffffff"
+   ],
+   [
+    "--osano-toggle-on-background-color",
+    "#37cd8f"
+   ],
+   [
+    "--osano-toggle-button-on-color",
+    "#f4f4f4"
+   ],
+   [
+    "--osano-button-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-dialog-background-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-dialog-foreground-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-link-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-off-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-toggle-on-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-gpc-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-toggle-off-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-off-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-toggle-on-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-button-accept-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-accept-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-accept-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-deny-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-deny-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-reject-all-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-button-manage-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-button-manage-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-hover",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-background-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-button-foreground-color-focus",
+    "#ebebeb"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-info-dialog-toggle-off-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-contrast",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-contrast",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-hover",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-hover",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-focus",
+    "#4850ff"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-focus",
+    "#cdcbc3"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-track-color-disabled",
+    "#a19f97"
+   ],
+   [
+    "--osano-info-dialog-toggle-on-thumb-color-disabled",
+    "#747cff"
+   ],
+   [
+    "--osano-info-dialog-link-color-contrast",
+    "#ebebeb"
+   ],
+   [
+    "--grey-333",
+    "#333"
+   ],
+   [
+    "--_typography---font-family--neutral",
+    "\"Polysans Neutral\", Arial, sans-serif"
+   ],
+   [
+    "--_typography---font-size--heading-xl",
+    "4.125rem"
+   ],
+   [
+    "--_typography---letter-spacing--medium",
+    "-.04em"
+   ],
+   [
+    "--_typography---font-size--heading-lg",
+    "3.5rem"
+   ],
+   [
+    "--_typography---font-size--heading-md",
+    "2.5rem"
+   ],
+   [
+    "--_typography---letter-spacing--small",
+    "-.02em"
+   ],
+   [
+    "--_typography---font-size--heading-sm",
+    "2rem"
+   ],
+   [
+    "--_typography---font-size--heading-xs",
+    "1.5rem"
+   ],
+   [
+    "--_typography---font-size--heading-xxs",
+    "1.25rem"
+   ],
+   [
+    "--_colors---primary--pure-black",
+    "#1d1d1d"
+   ],
+   [
+    "--_typography---font-size--body-default",
+    "1rem"
+   ],
+   [
+    "--blue-600",
+    "#131bd4"
+   ],
+   [
+    "--drop-shadow",
+    "#815ee4"
+   ],
+   [
+    "--primary-ultramarine",
+    "#343ced"
+   ],
+   [
+    "--white-smoke-3",
+    "#f8f8f8"
+   ],
+   [
+    "--navy",
+    "#300876"
+   ],
+   [
+    "--ghost-white",
+    "#f6f3fe"
+   ],
+   [
+    "--midnight-blue",
+    "#0a0227"
+   ],
+   [
+    "--hover-ultramarine-2",
+    "#f9f8fe"
+   ],
+   [
+    "--secondary-grey",
+    "#828282"
+   ],
+   [
+    "--blue-500",
+    "#343ced"
+   ],
+   [
+    "--blue-100",
+    "#e2e3fb"
+   ],
+   [
+    "--hover-ultramarine",
+    "#f9f7fe"
+   ],
+   [
+    "--orange-500",
+    "#ff935f"
+   ],
+   [
+    "--_spacing---xxs",
+    "1rem"
+   ],
+   [
+    "--_spacing---medium",
+    "2.5rem"
+   ],
+   [
+    "--_colors---primary--nested-surface",
+    "#d8d9de"
+   ],
+   [
+    "--blue-700",
+    "#0e149f"
+   ],
+   [
+    "--_colors---primary--white",
+    "#fafafa"
+   ],
+   [
+    "--_typography---font-family--median",
+    "\"Polysans Median\", Arial, sans-serif"
+   ],
+   [
+    "--gray-800",
+    "#262626"
+   ],
+   [
+    "--bright-green",
+    "#d8fd49"
+   ],
+   [
+    "--gray-700",
+    "#4b4b4b"
+   ],
+   [
+    "--_colors---primary--text-primary",
+    "#272834"
+   ],
+   [
+    "--blue-200",
+    "#babdf8"
+   ],
+   [
+    "--blue-300",
+    "#9297f4"
+   ],
+   [
+    "--blue-400",
+    "#5d63f1"
+   ],
+   [
+    "--blue-800",
+    "#090e6a"
+   ],
+   [
+    "--blue-900",
+    "#050735"
+   ],
+   [
+    "--yellow-100",
+    "#fbf3d7"
+   ],
+   [
+    "--yellow-200",
+    "#f8e9b0"
+   ],
+   [
+    "--yellow-300",
+    "#fee58f"
+   ],
+   [
+    "--yellow-400",
+    "#ffdf69"
+   ],
+   [
+    "--yelllow-500",
+    "#f9ce35"
+   ],
+   [
+    "--yellow-600",
+    "#cda515"
+   ],
+   [
+    "--yellow-700",
+    "#9a7b10"
+   ],
+   [
+    "--yellow-800",
+    "#67520a"
+   ],
+   [
+    "--yellow-900",
+    "#332905"
+   ],
+   [
+    "--orange-100",
+    "#ffe9df"
+   ],
+   [
+    "--orange-200",
+    "#ffd4bf"
+   ],
+   [
+    "--orange-300",
+    "#ffbe9f"
+   ],
+   [
+    "--orange-400",
+    "#ffa97f"
+   ],
+   [
+    "--orange-600",
+    "#ef601b"
+   ],
+   [
+    "--orange-700",
+    "#d24400"
+   ],
+   [
+    "--orange-800",
+    "#8c2d00"
+   ],
+   [
+    "--orange-900",
+    "#461700"
+   ],
+   [
+    "--green-100",
+    "#eff5cf"
+   ],
+   [
+    "--green-300",
+    "#d0e26f"
+   ],
+   [
+    "--green-400",
+    "#b2c854"
+   ],
+   [
+    "--green-500",
+    "#a2ba25"
+   ],
+   [
+    "--green-600",
+    "#82951e"
+   ],
+   [
+    "--green-700",
+    "#617016"
+   ],
+   [
+    "--green-800",
+    "#414a0f"
+   ],
+   [
+    "--green-900",
+    "#202507"
+   ],
+   [
+    "--pink-100",
+    "#f9e0f2"
+   ],
+   [
+    "--pink-200",
+    "#f3bde2"
+   ],
+   [
+    "--pink-300",
+    "#ee9dd4"
+   ],
+   [
+    "--pink-400",
+    "#e87cc5"
+   ],
+   [
+    "--pink-500",
+    "#e25bb7"
+   ],
+   [
+    "--pink-600",
+    "#dd2ca5"
+   ],
+   [
+    "--pink-700",
+    "#a21d77"
+   ],
+   [
+    "--pink-800",
+    "#6c134f"
+   ],
+   [
+    "--pink-900",
+    "#360a28"
+   ],
+   [
+    "--ivory-25",
+    "#fbf9f5"
+   ],
+   [
+    "--ivory-50",
+    "#f6f3eb"
+   ],
+   [
+    "--ivory-100",
+    "#e8e1cd"
+   ],
+   [
+    "--ivory-200",
+    "#dbcfaf"
+   ],
+   [
+    "--ivory-300",
+    "#cdbd91"
+   ],
+   [
+    "--ivory-400",
+    "#c0ab72"
+   ],
+   [
+    "--ivory-500",
+    "#b29954"
+   ],
+   [
+    "--ivory-600",
+    "#978044"
+   ],
+   [
+    "--ivory-700",
+    "#796736"
+   ],
+   [
+    "--ivory-800",
+    "#554827"
+   ],
+   [
+    "--ivory-900",
+    "#1e1a0e"
+   ],
+   [
+    "--gray-25",
+    "#f4f4f4"
+   ],
+   [
+    "--gray-50",
+    "#e1e1e1"
+   ],
+   [
+    "--gray-100",
+    "#cecece"
+   ]
+  ],
+  "text": [
+   [
+    "#4f5064",
+    966
+   ],
+   [
+    "#727272",
+    961
+   ],
+   [
+    "#000000@0.56",
+    750
+   ],
+   [
+    "#1d1d1d",
+    531
+   ],
+   [
+    "#333333",
+    519
+   ],
+   [
+    "#ffffff",
+    480
+   ],
+   [
+    "#8c8c8c",
+    478
+   ],
+   [
+    "#000000",
+    455
+   ],
+   [
+    "#000000@0.50",
+    416
+   ],
+   [
+    "#1c1b1b",
+    167
+   ],
+   [
+    "#343ced",
+    137
+   ],
+   [
+    "#fefefe",
+    116
+   ],
+   [
+    "#404040",
+    115
+   ],
+   [
+    "#1b1b1b",
+    57
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    258
+   ],
+   [
+    "#fafafa",
+    201
+   ],
+   [
+    "#fbf6f4",
+    155
+   ],
+   [
+    "#000000",
+    109
+   ],
+   [
+    "#f7f1ea",
+    29
+   ],
+   [
+    "#ffffff@0.12",
+    23
+   ],
+   [
+    "#fffcfa",
+    14
+   ],
+   [
+    "#343ced",
+    10
+   ],
+   [
+    "#0b0f4a",
+    4
+   ],
+   [
+    "#f6f6f6",
+    3
+   ],
+   [
+    "#343ced@0.40",
+    1
+   ],
+   [
+    "#1d1d1d",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #c0c0c0",
+    23
+   ],
+   [
+    "1px null",
+    21
+   ],
+   [
+    "1px #d2d2d2",
+    6
+   ],
+   [
+    "1px #d8d9de",
+    5
+   ],
+   [
+    "1px #000000",
+    3
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "2px null",
+    1
+   ],
+   [
+    "1px #ffffff@0.12",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Polysans Slim\", Arial, sans-serif",
+    3764
+   ],
+   [
+    "\"Polysans Neutral\", Arial, sans-serif",
+    1977
+   ],
+   [
+    "\"Polysans Slim\", sans-serif",
+    257
+   ],
+   [
+    "\"Polysans Neutral Mono\", Arial, sans-serif",
+    159
+   ],
+   [
+    "\"PT Serif\", serif",
+    115
+   ],
+   [
+    "Inter, Arial, sans-serif",
+    57
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1223
+   ],
+   [
+    "15px/400",
+    1219
+   ],
+   [
+    "16px/400",
+    1159
+   ],
+   [
+    "20px/400",
+    1081
+   ],
+   [
+    "24px/400",
+    578
+   ],
+   [
+    "12px/400",
+    310
+   ],
+   [
+    "18px/400",
+    225
+   ],
+   [
+    "28px/400",
+    223
+   ],
+   [
+    "16px/300",
+    85
+   ],
+   [
+    "32px/400",
+    81
+   ],
+   [
+    "10px/400",
+    57
+   ],
+   [
+    "14px/500",
+    38
+   ],
+   [
+    "12px/700",
+    34
+   ],
+   [
+    "13px/400",
+    22
+   ],
+   [
+    "18px/500",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    26
+   ],
+   [
+    "64px",
+    11
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "999px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.03) 0px 8px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1376px",
+    15
+   ],
+   [
+    "1248px",
+    8
+   ],
+   [
+    "600px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ],
+   [
+    "795px",
+    1
+   ],
+   [
+    "864px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 155,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #333333"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Complete context that makes AI work at enterprise scale.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "-0.56px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 262
+   },
+   {
+    "tag": "h2",
+    "text": "The world's leading enterprises put AI to work with Glean.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "14.4px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 697
+   },
+   {
+    "tag": "h2",
+    "text": "AI adoption is accelerating. AI costs are accelerating faster.Glean is",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.36px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 1342
+   },
+   {
+    "tag": "h2",
+    "text": "Glean turns company knowledge into action without runaway model spend.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.36px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 2353
+   },
+   {
+    "tag": "h2",
+    "text": "Built for enterprise from day one. AI only works in the enterprise whe",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.36px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 3210
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise AI people actually use. Flexible across models, trusted acr",
+    "size": "28px",
+    "weight": "400",
+    "lh": "29.12px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 4120
+   },
+   {
+    "tag": "h3",
+    "text": "40+ Unique LLMs (and growing!)",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4309
+   },
+   {
+    "tag": "h3",
+    "text": "110 hours Saved per user/year",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4309
+   },
+   {
+    "tag": "h3",
+    "text": "93% Enterprise adoption in < 2 years",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4461
+   },
+   {
+    "tag": "h3",
+    "text": "275+ Connects to work apps and data sources",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4461
+   },
+   {
+    "tag": "h3",
+    "text": "3+ billion Searches across documents and knowledge objects",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4623
+   },
+   {
+    "tag": "h3",
+    "text": "99.9%+ Uptime across core search and AI services",
+    "size": "32px",
+    "weight": "400",
+    "lh": "28.16px",
+    "ls": "-0.025px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4623
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise AI that speaks your industry's language.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.6px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 4849
+   },
+   {
+    "tag": "h3",
+    "text": "Glean unifies client and market context to make high-stakes decisions ",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.6px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5578
+   },
+   {
+    "tag": "h2",
+    "text": "Transforming every department with Enterprise AI.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "31.92px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 6475
+   },
+   {
+    "tag": "h3",
+    "text": "14k Employees",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6987
+   },
+   {
+    "tag": "h3",
+    "text": "1st AI platform adopted worldwide",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7066
+   },
+   {
+    "tag": "h3",
+    "text": "500k+ monthly survey responses",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7145
+   },
+   {
+    "tag": "h3",
+    "text": "1.5+ hours saved weekly per user",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7552
+   },
+   {
+    "tag": "h3",
+    "text": "80% adoption",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7631
+   },
+   {
+    "tag": "h3",
+    "text": "3.4k+ agents",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7710
+   },
+   {
+    "tag": "h3",
+    "text": "100+ years centralized",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7728
+   },
+   {
+    "tag": "h3",
+    "text": "3 weeks to go-live",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7806
+   },
+   {
+    "tag": "h3",
+    "text": "5 month enterprise integration.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7885
+   },
+   {
+    "tag": "h3",
+    "text": "20k+ employees trained",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7886
+   },
+   {
+    "tag": "h3",
+    "text": "2.7k+ agents and counting",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7965
+   },
+   {
+    "tag": "h3",
+    "text": "Hybrid AI governance",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8044
+   },
+   {
+    "tag": "h3",
+    "text": "100M users served",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8063
+   },
+   {
+    "tag": "h3",
+    "text": "2-3 hours saved weekly per user",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8141
+   },
+   {
+    "tag": "h3",
+    "text": "90%+ adoption in some teams",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.09375px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8220
+   },
+   {
+    "tag": "h2",
+    "text": "From knowledge to action. One platform for Enterprise AI.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.36px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 8191
+   },
+   {
+    "tag": "h2",
+    "text": "We help you face the future of work.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10658
+   },
+   {
+    "tag": "h3",
+    "text": "Learn from the Glean community",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 12347
+   },
+   {
+    "tag": "h3",
+    "text": "Expert help, from strategy to rollout",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 12479
+   },
+   {
+    "tag": "h3",
+    "text": "Answers when you need them",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 12612
+   },
+   {
+    "tag": "h2",
+    "text": "Latest and greatest from Glean",
+    "size": "28px",
+    "weight": "400",
+    "lh": "29.12px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#333333",
+    "transform": "none",
+    "y": 12760
+   },
+   {
+    "tag": "h3",
+    "text": "The intelligence era is here: Efficient, governed, and proactive AI po",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 13094
+   },
+   {
+    "tag": "h3",
+    "text": "The token economy: How enterprise AI architecture impacts cost and uti",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 13508
+   },
+   {
+    "tag": "h3",
+    "text": "Glean Named a Market Shaper in the Gartner Emerging Market Quadrant fo",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.8px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 13923
+   },
+   {
+    "tag": "h2",
+    "text": "See Enterprise AI in action",
+    "size": "24px",
+    "weight": "400",
+    "lh": "27.6px",
+    "ls": "-0.48px",
+    "family": "\"Polysans Neutral\", Arial",
+    "color": "#1d1d1d",
+    "transform": "none",
+    "y": 14243
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "See how teams are deploying agents and building AI-native workflows to",
+    "size": "16px",
+    "weight": "300",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1079
+   },
+   {
+    "tag": "p",
+    "text": "Surface client, product, and market context in one cited view",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.36px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 5703
+   },
+   {
+    "tag": "p",
+    "text": "Draft decision-ready analyses, research briefs, and account summaries",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.36px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 5791
+   },
+   {
+    "tag": "p",
+    "text": "Put AI to work in regulated workflows with the controls banks require",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.36px",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#727272",
+    "transform": "none",
+    "y": 5903
+   },
+   {
+    "tag": "p",
+    "text": "“The vision was to marry enterprise knowledge with world knowledge to ",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"PT Serif\", serif",
+    "color": "#404040",
+    "transform": "none",
+    "y": 6073
+   },
+   {
+    "tag": "p",
+    "text": "Glean became Booking.com’s first AI platform adopted company-wide, hel",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 7231
+   },
+   {
+    "tag": "p",
+    "text": "Glean connects Zillow’s people, projects, and knowledge so teams can o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 7797
+   },
+   {
+    "tag": "p",
+    "text": "Glean helps TIME’s sales and editorial teams search a century of conte",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "\"Polysans Slim\", Arial",
+    "color": "#000000@0.56",
+    "transform": "none",
+    "y": 7972
+   }
+  ],
+  "btns": [
+   {
+    "text": "Manage Preferences",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "8px 16px",
+    "h": 30,
+    "size": "12px",
+    "weight": "700",
+    "shadow": null,
+    "y": 795
+   },
+   {
+    "text": "Close this consent banner",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 24,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 714
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 91
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#343ced",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 386
+   },
+   {
+    "text": "Register for Glean:GO replays",
+    "bg": "#343ced",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1161
+   },
+   {
+    "text": "Read the announcement blog",
+    "bg": "#343ced@0.40",
+    "color": "#fefefe",
+    "border": "1px #343ced",
+    "radius": "64px",
+    "pad": "8px 24px",
+    "h": 38,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1207
+   },
+   {
+    "text": "Explore Glean Protect",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3379
+   },
+   {
+    "text": "See customer stories",
+    "bg": "#000000",
+    "color": "#fefefe",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6693
+   },
+   {
+    "text": "Discover Work AI Institute",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "64px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10735
+   },
+   {
+    "text": "Get a demoGet a demo",
+    "bg": "#1d1d1d",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "100px",
+    "pad": "10px 24px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 14286
+   }
+  ]
+ }
+}
