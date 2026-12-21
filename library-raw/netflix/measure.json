@@ -1,0 +1,1254 @@
+{
+ "url": "https://www.netflix.com",
+ "slug": "netflix",
+ "measuredAt": "2026-12-21T09:25:25.269Z",
+ "desktop": {
+  "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+  "lang": "en",
+  "pageHeight": 3152,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    2380
+   ],
+   [
+    "#ffffff@0.70",
+    676
+   ],
+   [
+    "#ffffff@0.50",
+    70
+   ],
+   [
+    "#414141",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#232323",
+    250
+   ],
+   [
+    "#2d2d2d",
+    127
+   ],
+   [
+    "#000000",
+    43
+   ],
+   [
+    "#161616@0.70",
+    13
+   ],
+   [
+    "#2b2b2b",
+    10
+   ],
+   [
+    "#3a3a3a",
+    10
+   ],
+   [
+    "#3c3c3c",
+    10
+   ],
+   [
+    "#323232",
+    10
+   ],
+   [
+    "#282828",
+    10
+   ],
+   [
+    "#e50914",
+    6
+   ],
+   [
+    "#808080@0.40",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #808080@0.70",
+    4
+   ],
+   [
+    "4px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Netflix Sans\", \"Helvetica Neue\", \"Segoe UI\"",
+    3128
+   ]
+  ],
+  "sizes": [
+   [
+    "24px/400",
+    1751
+   ],
+   [
+    "16px/400",
+    728
+   ],
+   [
+    "14px/400",
+    284
+   ],
+   [
+    "24px/500",
+    172
+   ],
+   [
+    "13px/400",
+    70
+   ],
+   [
+    "20px/500",
+    68
+   ],
+   [
+    "56px/700",
+    36
+   ],
+   [
+    "16px/500",
+    10
+   ],
+   [
+    "14px/500",
+    7
+   ],
+   [
+    "100px/700",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    44
+   ],
+   [
+    "2px",
+    22
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "50% 100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    4
+   ],
+   [
+    "783px",
+    2
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 88,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Unlimited movies, TV shows, and more",
+    "size": "56px",
+    "weight": "700",
+    "lh": "70px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 258
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to watch? Enter your email to create or restart your membership.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 471
+   },
+   {
+    "tag": "h3",
+    "text": "The Netflix you love for just $8.99.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 872
+   },
+   {
+    "tag": "h2",
+    "text": "Trending Now",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 997
+   },
+   {
+    "tag": "h2",
+    "text": "More Reasons to Join",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1375
+   },
+   {
+    "tag": "h3",
+    "text": "Enjoy on your TV",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1445
+   },
+   {
+    "tag": "h3",
+    "text": "Download your shows to watch offline",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1445
+   },
+   {
+    "tag": "h3",
+    "text": "Watch everywhere",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1445
+   },
+   {
+    "tag": "h3",
+    "text": "Create profiles for kids",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1445
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "24px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1793
+   },
+   {
+    "tag": "h3",
+    "text": "What is Netflix?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1839
+   },
+   {
+    "tag": "h3",
+    "text": "How much does Netflix cost?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1931
+   },
+   {
+    "tag": "h3",
+    "text": "Where can I watch?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2023
+   },
+   {
+    "tag": "h3",
+    "text": "How do I cancel?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2115
+   },
+   {
+    "tag": "h3",
+    "text": "What can I watch on Netflix?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2207
+   },
+   {
+    "tag": "h3",
+    "text": "Is Netflix good for kids?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2299
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to watch? Enter your email to create or restart your membership.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2455
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray p",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1491
+   },
+   {
+    "tag": "p",
+    "text": "Save your favorites easily and always have something to watch.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1551
+   },
+   {
+    "tag": "p",
+    "text": "Stream unlimited movies and TV shows on your phone, tablet, laptop, an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1491
+   },
+   {
+    "tag": "p",
+    "text": "Send kids on adventures with their favorite characters in a space made",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1521
+   },
+   {
+    "tag": "p",
+    "text": "This page is protected by Google reCAPTCHA to ensure you're not a bot.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3036
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign In",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 28
+   },
+   {
+    "text": "Get Started",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 56,
+    "size": "24px",
+    "weight": "500",
+    "shadow": null,
+    "y": 511
+   },
+   {
+    "text": "Learn More",
+    "bg": "#808080@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 875
+   },
+   {
+    "text": "Give Me Some Sugah11",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Bad Day22",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "The Murder of JonBenét Ramsey33",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Collect & Praise44",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "The Body55",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Pride and Prejudice66",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Steps77",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "The Gospel of Christmas88",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "The Mosquito Bowl99",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "War Machine1010",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 252,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1051
+   },
+   {
+    "text": "Get Started",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 56,
+    "size": "24px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2495
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+  "lang": "en",
+  "pageHeight": 3892,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    2402
+   ],
+   [
+    "#ffffff@0.70",
+    676
+   ],
+   [
+    "#ffffff@0.50",
+    70
+   ],
+   [
+    "#414141",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#232323",
+    289
+   ],
+   [
+    "#2d2d2d",
+    97
+   ],
+   [
+    "#000000",
+    55
+   ],
+   [
+    "#161616@0.70",
+    25
+   ],
+   [
+    "#e50914",
+    12
+   ],
+   [
+    "#2b2b2b",
+    12
+   ],
+   [
+    "#3a3a3a",
+    12
+   ],
+   [
+    "#3c3c3c",
+    12
+   ],
+   [
+    "#323232",
+    12
+   ],
+   [
+    "#282828",
+    12
+   ],
+   [
+    "#808080@0.40",
+    3
+   ],
+   [
+    "#ffffff@0.10",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #808080@0.70",
+    4
+   ],
+   [
+    "4px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Netflix Sans\", \"Helvetica Neue\", \"Segoe UI\"",
+    3150
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    1751
+   ],
+   [
+    "16px/400",
+    782
+   ],
+   [
+    "14px/400",
+    284
+   ],
+   [
+    "20px/500",
+    128
+   ],
+   [
+    "18px/500",
+    80
+   ],
+   [
+    "13px/400",
+    70
+   ],
+   [
+    "32px/700",
+    36
+   ],
+   [
+    "16px/500",
+    10
+   ],
+   [
+    "14px/500",
+    7
+   ],
+   [
+    "64px/700",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    44
+   ],
+   [
+    "2px",
+    22
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "50% 100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    4
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 80,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Unlimited movies, TV shows, and more",
+    "size": "32px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 150
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to watch? Enter your email to create or restart your membership.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 274
+   },
+   {
+    "tag": "h3",
+    "text": "The Netflix you love for just $8.99.",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 676
+   },
+   {
+    "tag": "h2",
+    "text": "Trending Now",
+    "size": "18px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 910
+   },
+   {
+    "tag": "h2",
+    "text": "More Reasons to Join",
+    "size": "18px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1167
+   },
+   {
+    "tag": "h3",
+    "text": "Enjoy on your TV",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1226
+   },
+   {
+    "tag": "h3",
+    "text": "Download your shows to watch offline",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1431
+   },
+   {
+    "tag": "h3",
+    "text": "Watch everywhere",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1641
+   },
+   {
+    "tag": "h3",
+    "text": "Create profiles for kids",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1826
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "size": "18px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2055
+   },
+   {
+    "tag": "h3",
+    "text": "What is Netflix?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2094
+   },
+   {
+    "tag": "h3",
+    "text": "How much does Netflix cost?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2174
+   },
+   {
+    "tag": "h3",
+    "text": "Where can I watch?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2254
+   },
+   {
+    "tag": "h3",
+    "text": "How do I cancel?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2334
+   },
+   {
+    "tag": "h3",
+    "text": "What can I watch on Netflix?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2414
+   },
+   {
+    "tag": "h3",
+    "text": "Is Netflix good for kids?",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2494
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to watch? Enter your email to create or restart your membership.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2630
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray p",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1259
+   },
+   {
+    "tag": "p",
+    "text": "Save your favorites easily and always have something to watch.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1489
+   },
+   {
+    "tag": "p",
+    "text": "Stream unlimited movies and TV shows on your phone, tablet, laptop, an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1674
+   },
+   {
+    "tag": "p",
+    "text": "Send kids on adventures with their favorite characters in a space made",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.70",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "p",
+    "text": "This page is protected by Google reCAPTCHA to ensure you're not a bot.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "normal",
+    "family": "\"Netflix Sans\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.50",
+    "transform": "none",
+    "y": 3757
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign In",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 24
+   },
+   {
+    "text": "Get Started",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 402
+   },
+   {
+    "text": "Learn More",
+    "bg": "#808080@0.40",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 782
+   },
+   {
+    "text": "Give Me Some Sugah11",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "The Hunting Wives22",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Bad Day33",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "The Murder of JonBenét Ramsey44",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "From55",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Raising The Cannons66",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Collect & Praise77",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "The Body88",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Tyson Fury vs. Anthony Joshua99",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "The Super Mario Galaxy Movie1010",
+    "bg": "#232323",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 157,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 950
+   },
+   {
+    "text": "Get Started",
+    "bg": "#e50914",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "18px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2758
+   }
+  ]
+ }
+}

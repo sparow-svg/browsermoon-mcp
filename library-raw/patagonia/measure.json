@@ -1,0 +1,185 @@
+{
+ "url": "https://www.patagonia.com",
+ "slug": "patagonia",
+ "measuredAt": "2026-12-21T09:26:48.079Z",
+ "desktop": {
+  "title": "Patagonia Outdoor Clothing & Gear",
+  "lang": "",
+  "pageHeight": 1120,
+  "bodyBg": "#f1f1f1",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    461
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "AvenirNextLTW02-Regular, \"Helvetica Neue\", Helvetica",
+    430
+   ],
+   [
+    "\"Avenir Next LT W02 Bold\", \"Helvetica Neue\", Helvetica",
+    31
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    406
+   ],
+   [
+    "28px/700",
+    24
+   ],
+   [
+    "48px/700",
+    20
+   ],
+   [
+    "16px/700",
+    11
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "790px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "We’re working on it.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "normal",
+    "family": "\"Avenir Next LT W02 Bold\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 106
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We’ve got our hands full at the moment, but we should be up and moving",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "AvenirNextLTW02-Regular, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 230
+   },
+   {
+    "tag": "p",
+    "text": "If you live in the United States or Canada and need to contact us imme",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "AvenirNextLTW02-Regular, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 426
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgb(241, 241, 241)",
+ "mobile": {
+  "title": "Patagonia Outdoor Clothing & Gear",
+  "lang": "",
+  "pageHeight": 1028,
+  "bodyBg": "#f1f1f1",
+  "tokenVars": [],
+  "text": [
+   [
+    "#000000",
+    461
+   ]
+  ],
+  "bg": [],
+  "border": [],
+  "fonts": [
+   [
+    "AvenirNextLTW02-Regular, \"Helvetica Neue\", Helvetica",
+    430
+   ],
+   [
+    "\"Avenir Next LT W02 Bold\", \"Helvetica Neue\", Helvetica",
+    31
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    406
+   ],
+   [
+    "16px/700",
+    35
+   ],
+   [
+    "28px/700",
+    20
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "We’re working on it.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "64px",
+    "ls": "normal",
+    "family": "\"Avenir Next LT W02 Bold\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 74
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We’ve got our hands full at the moment, but we should be up and moving",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "AvenirNextLTW02-Regular, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 198
+   },
+   {
+    "tag": "p",
+    "text": "If you live in the United States or Canada and need to contact us imme",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "AvenirNextLTW02-Regular, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 394
+   }
+  ],
+  "btns": []
+ }
+}

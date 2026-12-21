@@ -1,0 +1,1679 @@
+{
+ "url": "https://www.squarespace.com",
+ "slug": "squarespace",
+ "measuredAt": "2026-12-21T09:21:02.149Z",
+ "desktop": {
+  "title": "Website Builder – Easily Create Your Own Website — Squarespace",
+  "lang": "en-US",
+  "pageHeight": 7867,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    13858
+   ],
+   [
+    "#898989",
+    1041
+   ],
+   [
+    "#000000",
+    413
+   ],
+   [
+    "#dddddd",
+    69
+   ],
+   [
+    "#adadad",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1831
+   ],
+   [
+    "#ffffff",
+    380
+   ],
+   [
+    "#2f2f2f",
+    103
+   ],
+   [
+    "#ffffff@0.20",
+    4
+   ],
+   [
+    "#242424@0.90",
+    4
+   ],
+   [
+    "#0072f0",
+    0
+   ],
+   [
+    "#000000@0.08",
+    0
+   ],
+   [
+    "#d9d9d9",
+    0
+   ],
+   [
+    "#ffffff@0.30",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #dddddd",
+    3
+   ],
+   [
+    "20px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Clarkson, Helvetica, sans-serif",
+    15110
+   ],
+   [
+    "\"Clarkson Serif\", Helvetica, sans-serif",
+    282
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    11633
+   ],
+   [
+    "12px/400",
+    1042
+   ],
+   [
+    "13px/400",
+    980
+   ],
+   [
+    "20px/500",
+    921
+   ],
+   [
+    "26px/400",
+    315
+   ],
+   [
+    "40px/400",
+    254
+   ],
+   [
+    "15px/500",
+    92
+   ],
+   [
+    "14px/500",
+    85
+   ],
+   [
+    "56px/300",
+    35
+   ],
+   [
+    "64px/300",
+    26
+   ],
+   [
+    "40px/300",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    40
+   ],
+   [
+    "100px",
+    10
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "120px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.1) 0px 5px 40px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "660px",
+    7
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/120px",
+   "0px/0px",
+   "0px/240px",
+   "0px/120px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/120px",
+   "0px/0px",
+   "120px/40px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A website makes it real",
+    "size": "64px",
+    "weight": "300",
+    "lh": "66.5601px",
+    "ls": "-3.84px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 240
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your business",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1495
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Invoice clients",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Get booked",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Collect donations",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Monetize your content",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Post your ideas",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Showcase your work",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Invoice clients",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Get booked",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Collect donations",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Monetize your content",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Post your ideas",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Showcase your work",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-0.52px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1769
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need on one platform",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2466
+   },
+   {
+    "tag": "h3",
+    "text": "Extensions",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Squarespace Payments",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Squarespace Capital",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Website Editing",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Design Intelligence",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Business Email",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Domains",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h3",
+    "text": "Search & AI Optimization",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2656
+   },
+   {
+    "tag": "h2",
+    "text": "Getting started has never been easier with AI",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3304
+   },
+   {
+    "tag": "h3",
+    "text": "Blueprint AI Builder",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3867
+   },
+   {
+    "tag": "h3",
+    "text": "Professional Templates",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3867
+   },
+   {
+    "tag": "h2",
+    "text": "Find the perfect domain for your website",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4339
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 14 million entrepreneurs worldwide",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4860
+   },
+   {
+    "tag": "h2",
+    "text": "How to build a website",
+    "size": "40px",
+    "weight": "400",
+    "lh": "43.2px",
+    "ls": "-1.6px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5887
+   },
+   {
+    "tag": "h3",
+    "text": "Start your free website trial",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5995
+   },
+   {
+    "tag": "h3",
+    "text": "Customize your website design",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6134
+   },
+   {
+    "tag": "h3",
+    "text": "Add pages and features to your website",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6273
+   },
+   {
+    "tag": "h3",
+    "text": "Create your content",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.2px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6412
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Join millions of entrepreneurs who run their business on Squarespace.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#dddddd",
+    "transform": "none",
+    "y": 1066
+   },
+   {
+    "tag": "p",
+    "text": "Promote your experiences and offerings, collect attendee information, ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Merchandise your products, accept payments, manage orders and shipping",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Legitimize your business and get paid with professional proposals, con",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Seamless appointment booking, automated calendar management, and integ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Create fundraising campaigns, accept donations on your website, and se",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Offer exclusive access to your work, earn recurring revenue, and engag",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   },
+   {
+    "tag": "p",
+    "text": "Launch a blog, grow your readership, and add paywalls to monetize acce",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1809
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to Main Content→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "24px 24px",
+    "h": 48,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Get started→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "23px 28px",
+    "h": 60,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Get Started→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "23px 28px",
+    "h": 60,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 405
+   },
+   {
+    "text": "Get started→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "23px 28px",
+    "h": 60,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6759
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Website Builder – Easily Create Your Own Website — Squarespace",
+  "lang": "en-US",
+  "pageHeight": 6582,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    13596
+   ],
+   [
+    "#000000",
+    419
+   ],
+   [
+    "#898989",
+    79
+   ],
+   [
+    "#dddddd",
+    69
+   ],
+   [
+    "#5a5a5a",
+    43
+   ],
+   [
+    "#adadad",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    1729
+   ],
+   [
+    "#ffffff",
+    523
+   ],
+   [
+    "#2f2f2f",
+    415
+   ],
+   [
+    "#f5f5f4",
+    32
+   ],
+   [
+    "#dfddd8",
+    21
+   ],
+   [
+    "#200603",
+    21
+   ],
+   [
+    "#000000@0.05",
+    9
+   ],
+   [
+    "#242424@0.90",
+    7
+   ],
+   [
+    "#222222",
+    2
+   ],
+   [
+    "#000000@0.08",
+    2
+   ],
+   [
+    "#ffffff@0.30",
+    1
+   ],
+   [
+    "#0072f0",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #dddddd",
+    3
+   ],
+   [
+    "20px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Clarkson, Helvetica, sans-serif",
+    13935
+   ],
+   [
+    "\"Clarkson Serif\", Helvetica, sans-serif",
+    282
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    11465
+   ],
+   [
+    "12px/400",
+    905
+   ],
+   [
+    "18px/500",
+    880
+   ],
+   [
+    "20px/400",
+    315
+   ],
+   [
+    "26px/400",
+    265
+   ],
+   [
+    "13px/400",
+    152
+   ],
+   [
+    "15px/500",
+    110
+   ],
+   [
+    "14px/500",
+    55
+   ],
+   [
+    "40px/400",
+    35
+   ],
+   [
+    "42.4066px/300",
+    26
+   ],
+   [
+    "26px/300",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    11
+   ],
+   [
+    "100px",
+    10
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "120px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 16px 0px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.1) 0px 5px 40px 0px",
+    1
+   ]
+  ],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "0px/80px",
+   "0px/0px",
+   "0px/0px",
+   "0px/80px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/80px",
+   "0px/0px",
+   "80px/40px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A website makes it real",
+    "size": "42.4066px",
+    "weight": "300",
+    "lh": "44.1028px",
+    "ls": "-2.54439px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your business",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 873
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Invoice clients",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Get booked",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Collect donations",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Monetize your content",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Post your ideas",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Showcase your work",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Invoice clients",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Get booked",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Collect donations",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Monetize your content",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Post your ideas",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Showcase your work",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Offer services",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h3",
+    "text": "Sell products",
+    "size": "20px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.4px",
+    "family": "\"Clarkson Serif\", Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1100
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need on one platform",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1710
+   },
+   {
+    "tag": "h3",
+    "text": "Extensions",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Squarespace Payments",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Squarespace Capital",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Website Editing",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Design Intelligence",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Business Email",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Domains",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h3",
+    "text": "Search & AI Optimization",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h2",
+    "text": "Start with a website template designed for your business",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2467
+   },
+   {
+    "tag": "h2",
+    "text": "Find the perfect domain for your website",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3248
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 14 million entrepreneurs worldwide",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3743
+   },
+   {
+    "tag": "h2",
+    "text": "How to build a website",
+    "size": "26px",
+    "weight": "400",
+    "lh": "28.08px",
+    "ls": "-1.04px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4640
+   },
+   {
+    "tag": "h3",
+    "text": "Start your free website trial",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4717
+   },
+   {
+    "tag": "h3",
+    "text": "Customize your website design",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4895
+   },
+   {
+    "tag": "h3",
+    "text": "Add pages and features to your website",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5053
+   },
+   {
+    "tag": "h3",
+    "text": "Create your content",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5253
+   },
+   {
+    "tag": "h3",
+    "text": "Publish and grow with business tools",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5390
+   },
+   {
+    "tag": "h3",
+    "text": "Start selling online",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.18px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5590
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Join millions of entrepreneurs who run their business on Squarespace.",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#dddddd",
+    "transform": "none",
+    "y": 529
+   },
+   {
+    "tag": "p",
+    "text": "Promote your experiences and offerings, collect attendee information, ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Merchandise your products, accept payments, manage orders and shipping",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Legitimize your business and get paid with professional proposals, con",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Seamless appointment booking, automated calendar management, and integ",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Create fundraising campaigns, accept donations on your website, and se",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Offer exclusive access to your work, earn recurring revenue, and engag",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   },
+   {
+    "tag": "p",
+    "text": "Launch a blog, grow your readership, and add paywalls to monetize acce",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.015px",
+    "family": "Clarkson, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1134
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to Main Content→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 12px",
+    "h": 24,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Get Started→",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "23px 28px",
+    "h": 60,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 272
+   },
+   {
+    "text": "Start with this template→",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "23px 28px",
+    "h": 60,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3108
+   },
+   {
+    "text": "English",
+    "bg": "#222222",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6261
+   }
+  ]
+ }
+}

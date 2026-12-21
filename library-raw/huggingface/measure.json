@@ -1,0 +1,1923 @@
+{
+ "url": "https://huggingface.co",
+ "slug": "huggingface",
+ "measuredAt": "2026-12-21T09:12:54.115Z",
+ "desktop": {
+  "title": "Hugging Face – The AI community building the future.",
+  "lang": "en",
+  "pageHeight": 5986,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#6a7282",
+    1219
+   ],
+   [
+    "#000000",
+    1035
+   ],
+   [
+    "#99a1af",
+    724
+   ],
+   [
+    "#ffffff",
+    403
+   ],
+   [
+    "#e5e7eb",
+    296
+   ],
+   [
+    "#4a5565",
+    205
+   ],
+   [
+    "#d1d4dc@0.80",
+    101
+   ],
+   [
+    "#101828",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    156
+   ],
+   [
+    "#0b0f19",
+    90
+   ],
+   [
+    "#ffffff@0.80",
+    85
+   ],
+   [
+    "#ffffff@0.40",
+    52
+   ],
+   [
+    "#f9fafb",
+    11
+   ],
+   [
+    "#ffffff@0.10",
+    4
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#e5e7eb",
+    1
+   ],
+   [
+    "#101828",
+    1
+   ],
+   [
+    "#ffffff@0.45",
+    0
+   ],
+   [
+    "#f3f4f6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f4f6",
+    36
+   ],
+   [
+    "1px #e5e7eb",
+    14
+   ],
+   [
+    "1px #ffffff@0.05",
+    7
+   ],
+   [
+    "1px #ffffff@0.10",
+    6
+   ],
+   [
+    "1px null",
+    5
+   ],
+   [
+    "1px #4a5565",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Source Sans Pro\", -apple-system, BlinkMacSystemFont",
+    3636
+   ],
+   [
+    "\"IBM Plex Mono\", ui-monospace, SFMono-Regular",
+    362
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1687
+   ],
+   [
+    "14px/400",
+    490
+   ],
+   [
+    "15.04px/400",
+    421
+   ],
+   [
+    "18px/400",
+    330
+   ],
+   [
+    "13.4px/400",
+    257
+   ],
+   [
+    "14px/600",
+    234
+   ],
+   [
+    "20px/700",
+    138
+   ],
+   [
+    "20px/600",
+    79
+   ],
+   [
+    "30px/700",
+    61
+   ],
+   [
+    "12px/600",
+    58
+   ],
+   [
+    "16px/600",
+    54
+   ],
+   [
+    "18px/600",
+    49
+   ],
+   [
+    "24px/600",
+    43
+   ],
+   [
+    "48px/700",
+    37
+   ],
+   [
+    "13.2px/400",
+    25
+   ],
+   [
+    "12px/400",
+    23
+   ],
+   [
+    "18px/700",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    41
+   ],
+   [
+    "25.6px",
+    12
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "3.35544e+07px",
+    5
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    6
+   ],
+   [
+    "1024px",
+    2
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "56px/0px",
+   "80px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The AI community building the future.",
+    "size": "48px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 337
+   },
+   {
+    "tag": "h2",
+    "text": "Models",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 907
+   },
+   {
+    "tag": "h4",
+    "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 976
+   },
+   {
+    "tag": "h4",
+    "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1047
+   },
+   {
+    "tag": "h4",
+    "text": "meta-models/Muse-Glimmer-1.5-30B",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1119
+   },
+   {
+    "tag": "h4",
+    "text": "Qwen/Qwen4-35B-A3B",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1190
+   },
+   {
+    "tag": "h4",
+    "text": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1262
+   },
+   {
+    "tag": "h2",
+    "text": "Spaces",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 907
+   },
+   {
+    "tag": "h4",
+    "text": "Harness Leaderboard",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 980
+   },
+   {
+    "tag": "h4",
+    "text": "BFS Best Face Swap",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1052
+   },
+   {
+    "tag": "h4",
+    "text": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1124
+   },
+   {
+    "tag": "h4",
+    "text": "MiniMax-H3-Image",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1196
+   },
+   {
+    "tag": "h4",
+    "text": "ACE Music V1 Flash",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1268
+   },
+   {
+    "tag": "h2",
+    "text": "Datasets",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 907
+   },
+   {
+    "tag": "h4",
+    "text": "google/physical-engineerings-last-exam",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 976
+   },
+   {
+    "tag": "h4",
+    "text": "harness-hub/UltraTerminal",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1047
+   },
+   {
+    "tag": "h4",
+    "text": "cyberplayground-bench/cyberplayground",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1119
+   },
+   {
+    "tag": "h4",
+    "text": "DSFFGFG456/fable-5-coding-and-debugging-traces",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1190
+   },
+   {
+    "tag": "h4",
+    "text": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1262
+   },
+   {
+    "tag": "h2",
+    "text": "The Home of Machine Learning",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1651
+   },
+   {
+    "tag": "h3",
+    "text": "The collaboration platform",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1846
+   },
+   {
+    "tag": "h3",
+    "text": "Move faster",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1846
+   },
+   {
+    "tag": "h3",
+    "text": "Explore all modalities",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2298
+   },
+   {
+    "tag": "h3",
+    "text": "Build your portfolio",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2298
+   },
+   {
+    "tag": "h2",
+    "text": "Accelerate your ML",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2781
+   },
+   {
+    "tag": "h3",
+    "text": "Team & Enterprise",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#e5e7eb",
+    "transform": "none",
+    "y": 3069
+   },
+   {
+    "tag": "h3",
+    "text": "Inference Providers",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3472
+   },
+   {
+    "tag": "h3",
+    "text": "Compute",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3472
+   },
+   {
+    "tag": "h2",
+    "text": "More than 400,000 organizations are using Hugging Face",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 3993
+   },
+   {
+    "tag": "h4",
+    "text": "Ai2",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4058
+   },
+   {
+    "tag": "h4",
+    "text": "AI at Meta",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4058
+   },
+   {
+    "tag": "h4",
+    "text": "Amazon",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4058
+   },
+   {
+    "tag": "h4",
+    "text": "Google",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4058
+   },
+   {
+    "tag": "h4",
+    "text": "Intel",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4126
+   },
+   {
+    "tag": "h4",
+    "text": "Microsoft",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4126
+   },
+   {
+    "tag": "h4",
+    "text": "Grammarly",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4126
+   },
+   {
+    "tag": "h4",
+    "text": "Writer",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4126
+   },
+   {
+    "tag": "h2",
+    "text": "Our Open Source",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4490
+   },
+   {
+    "tag": "h4",
+    "text": "Transformers",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4701
+   },
+   {
+    "tag": "h4",
+    "text": "Diffusers",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4749
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The platform where the machine learning community collaborates on mode",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#d1d4dc@0.80",
+    "transform": "none",
+    "y": 473
+   },
+   {
+    "tag": "p",
+    "text": "Host and collaborate on unlimited public models, datasets and applicat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 1874
+   },
+   {
+    "tag": "p",
+    "text": "Give your team the most advanced platform to build AI with enterprise-",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#99a1af",
+    "transform": "none",
+    "y": 3117
+   },
+   {
+    "tag": "p",
+    "text": "Access 45,000+ models from leading AI providers through a single, unif",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 3520
+   },
+   {
+    "tag": "p",
+    "text": "Deploy on optimized Inference Endpoints or update your Spaces applicat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 3520
+   },
+   {
+    "tag": "p",
+    "text": "We are building the foundation of ML tooling with the community.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 4534
+   },
+   {
+    "tag": "p",
+    "text": "Making AI for Robotics more accessible with end-to-end learning",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 5291
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign Up",
+    "bg": "#101828",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "4px 12px",
+    "h": 30,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Explore AI Apps",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #4a5565",
+    "radius": "3.35544e+07px",
+    "pad": "0px 21.6px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 573
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#101828",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 10px",
+    "h": 29,
+    "size": "15.04px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2298
+   },
+   {
+    "text": "Getting started",
+    "bg": "#e5e7eb",
+    "color": "#101828",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3245
+   },
+   {
+    "text": "Single Sign-On",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3045
+   },
+   {
+    "text": "Regions",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2981
+   },
+   {
+    "text": "Priority Support",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3227
+   },
+   {
+    "text": "Audit Logs",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3168
+   },
+   {
+    "text": "Resource Groups",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3187
+   },
+   {
+    "text": "Private Datasets Viewer",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3061
+   },
+   {
+    "text": "Explore Models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3600
+   },
+   {
+    "text": "View pricing",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3600
+   },
+   {
+    "text": "System theme",
+    "bg": "#ffffff",
+    "color": "#6a7282",
+    "border": "1px #f3f4f6",
+    "radius": "3.35544e+07px",
+    "pad": "4px 10px",
+    "h": 30,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5630
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(11, 15, 25)",
+ "mobile": {
+  "title": "Hugging Face – The AI community building the future.",
+  "lang": "en",
+  "pageHeight": 9073,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#6a7282",
+    1003
+   ],
+   [
+    "#000000",
+    923
+   ],
+   [
+    "#99a1af",
+    693
+   ],
+   [
+    "#ffffff",
+    311
+   ],
+   [
+    "#e5e7eb",
+    296
+   ],
+   [
+    "#4a5565",
+    205
+   ],
+   [
+    "#d1d4dc@0.80",
+    101
+   ],
+   [
+    "#101828",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    244
+   ],
+   [
+    "#ffffff@0.40",
+    113
+   ],
+   [
+    "#ffffff@0.80",
+    75
+   ],
+   [
+    "#0b0f19",
+    68
+   ],
+   [
+    "#f9fafb",
+    29
+   ],
+   [
+    "#000000",
+    2
+   ],
+   [
+    "#e5e7eb",
+    1
+   ],
+   [
+    "#ffffff@0.10",
+    1
+   ],
+   [
+    "#101828",
+    1
+   ],
+   [
+    "#ffffff@0.45",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f4f6",
+    32
+   ],
+   [
+    "1px #e5e7eb",
+    14
+   ],
+   [
+    "1px #ffffff@0.05",
+    7
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #4a5565",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Source Sans Pro\", -apple-system, BlinkMacSystemFont",
+    3191
+   ],
+   [
+    "\"IBM Plex Mono\", ui-monospace, SFMono-Regular",
+    356
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1104
+   ],
+   [
+    "14px/400",
+    905
+   ],
+   [
+    "15.04px/400",
+    419
+   ],
+   [
+    "13.4px/400",
+    257
+   ],
+   [
+    "18px/400",
+    206
+   ],
+   [
+    "14px/600",
+    149
+   ],
+   [
+    "18px/700",
+    88
+   ],
+   [
+    "20px/600",
+    79
+   ],
+   [
+    "30px/700",
+    61
+   ],
+   [
+    "12px/600",
+    58
+   ],
+   [
+    "16px/600",
+    54
+   ],
+   [
+    "18px/600",
+    49
+   ],
+   [
+    "24px/600",
+    43
+   ],
+   [
+    "36px/700",
+    37
+   ],
+   [
+    "20px/700",
+    21
+   ],
+   [
+    "12px/400",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    35
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "25.6px",
+    8
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1024px",
+    2
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "8px/0px",
+   "48px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The AI community building the future.",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 219
+   },
+   {
+    "tag": "h2",
+    "text": "Models",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 861
+   },
+   {
+    "tag": "h4",
+    "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 930
+   },
+   {
+    "tag": "h4",
+    "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1001
+   },
+   {
+    "tag": "h4",
+    "text": "meta-models/Muse-Glimmer-1.5-30B",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1073
+   },
+   {
+    "tag": "h4",
+    "text": "Qwen/Qwen4-35B-A3B",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1144
+   },
+   {
+    "tag": "h4",
+    "text": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1216
+   },
+   {
+    "tag": "h2",
+    "text": "Spaces",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1360
+   },
+   {
+    "tag": "h4",
+    "text": "Harness Leaderboard",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1434
+   },
+   {
+    "tag": "h4",
+    "text": "BFS Best Face Swap",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1506
+   },
+   {
+    "tag": "h4",
+    "text": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1578
+   },
+   {
+    "tag": "h4",
+    "text": "MiniMax-H3-Image",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1650
+   },
+   {
+    "tag": "h4",
+    "text": "ACE Music V1 Flash",
+    "size": "14px",
+    "weight": "600",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1722
+   },
+   {
+    "tag": "h2",
+    "text": "Datasets",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1862
+   },
+   {
+    "tag": "h4",
+    "text": "google/physical-engineerings-last-exam",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1931
+   },
+   {
+    "tag": "h4",
+    "text": "harness-hub/UltraTerminal",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2003
+   },
+   {
+    "tag": "h4",
+    "text": "cyberplayground-bench/cyberplayground",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2074
+   },
+   {
+    "tag": "h4",
+    "text": "DSFFGFG456/fable-5-coding-and-debugging-traces",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2146
+   },
+   {
+    "tag": "h4",
+    "text": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "size": "15.04px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"IBM Plex Mono\", ui-monospace",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2217
+   },
+   {
+    "tag": "h2",
+    "text": "The Home of Machine Learning",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2536
+   },
+   {
+    "tag": "h3",
+    "text": "The collaboration platform",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2731
+   },
+   {
+    "tag": "h3",
+    "text": "Move faster",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3147
+   },
+   {
+    "tag": "h3",
+    "text": "Explore all modalities",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3553
+   },
+   {
+    "tag": "h3",
+    "text": "Build your portfolio",
+    "size": "20px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3959
+   },
+   {
+    "tag": "h2",
+    "text": "Accelerate your ML",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4420
+   },
+   {
+    "tag": "h3",
+    "text": "Team & Enterprise",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#e5e7eb",
+    "transform": "none",
+    "y": 4698
+   },
+   {
+    "tag": "h3",
+    "text": "Inference Providers",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5127
+   },
+   {
+    "tag": "h3",
+    "text": "Compute",
+    "size": "24px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5565
+   },
+   {
+    "tag": "h2",
+    "text": "More than 400,000 organizations are using Hugging Face",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 5973
+   },
+   {
+    "tag": "h4",
+    "text": "Ai2",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6062
+   },
+   {
+    "tag": "h4",
+    "text": "AI at Meta",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6130
+   },
+   {
+    "tag": "h4",
+    "text": "Amazon",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6197
+   },
+   {
+    "tag": "h4",
+    "text": "Google",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6265
+   },
+   {
+    "tag": "h4",
+    "text": "Intel",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6332
+   },
+   {
+    "tag": "h4",
+    "text": "Microsoft",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6400
+   },
+   {
+    "tag": "h4",
+    "text": "Grammarly",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6467
+   },
+   {
+    "tag": "h4",
+    "text": "Writer",
+    "size": "16px",
+    "weight": "600",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6535
+   },
+   {
+    "tag": "h2",
+    "text": "Our Open Source",
+    "size": "30px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6891
+   },
+   {
+    "tag": "h4",
+    "text": "Transformers",
+    "size": "18px",
+    "weight": "700",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7106
+   },
+   {
+    "tag": "h4",
+    "text": "Diffusers",
+    "size": "18px",
+    "weight": "700",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7106
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The platform where the machine learning community collaborates on mode",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#d1d4dc@0.80",
+    "transform": "none",
+    "y": 331
+   },
+   {
+    "tag": "p",
+    "text": "Host and collaborate on unlimited public models, datasets and applicat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 2759
+   },
+   {
+    "tag": "p",
+    "text": "Give your team the most advanced platform to build AI with enterprise-",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#99a1af",
+    "transform": "none",
+    "y": 4746
+   },
+   {
+    "tag": "p",
+    "text": "Access 45,000+ models from leading AI providers through a single, unif",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 5175
+   },
+   {
+    "tag": "p",
+    "text": "Deploy on optimized Inference Endpoints or update your Spaces applicat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 5613
+   },
+   {
+    "tag": "p",
+    "text": "We are building the foundation of ML tooling with the community.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Source Sans Pro\", -apple-system",
+    "color": "#6a7282",
+    "transform": "none",
+    "y": 6935
+   }
+  ],
+  "btns": [
+   {
+    "text": "Explore AI Apps",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #4a5565",
+    "radius": "3.35544e+07px",
+    "pad": "0px 21.6px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 439
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#101828",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "3.35544e+07px",
+    "pad": "6px 10px",
+    "h": 29,
+    "size": "15.04px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3959
+   },
+   {
+    "text": "Getting started",
+    "bg": "#e5e7eb",
+    "color": "#101828",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4842
+   },
+   {
+    "text": "Explore Models",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5271
+   },
+   {
+    "text": "View pricing",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "8px",
+    "pad": "4px 14px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5709
+   },
+   {
+    "text": "System theme",
+    "bg": "#ffffff",
+    "color": "#6a7282",
+    "border": "1px #f3f4f6",
+    "radius": "3.35544e+07px",
+    "pad": "4px 10px",
+    "h": 30,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8011
+   }
+  ]
+ }
+}

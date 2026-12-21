@@ -1,0 +1,1178 @@
+{
+ "url": "https://runwayml.com",
+ "slug": "runway",
+ "measuredAt": "2026-12-21T09:12:02.726Z",
+ "desktop": {
+  "title": "Runway | Intelligent tools for scaling content and teams.",
+  "lang": "en",
+  "pageHeight": 5123,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    1224
+   ],
+   [
+    "#404040",
+    851
+   ],
+   [
+    "#6b7280",
+    450
+   ],
+   [
+    "#0c0c0c",
+    373
+   ],
+   [
+    "#ffffff@0.60",
+    334
+   ],
+   [
+    "#999999",
+    159
+   ],
+   [
+    "#1a1a1a",
+    127
+   ],
+   [
+    "#666e7a",
+    70
+   ],
+   [
+    "#7c7c7c",
+    66
+   ],
+   [
+    "#ffffff@0.90",
+    32
+   ]
+  ],
+  "bg": [
+   [
+    "#0c0c0c",
+    294
+   ],
+   [
+    "#ffffff",
+    250
+   ],
+   [
+    "#000000@0.20",
+    114
+   ],
+   [
+    "#2b22fa",
+    9
+   ],
+   [
+    "#eef1f5",
+    3
+   ],
+   [
+    "#262626",
+    2
+   ],
+   [
+    "#f7f7f7",
+    1
+   ],
+   [
+    "#f7f7f7@0.05",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e7eb",
+    2
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ],
+   [
+    "1px #ffffff@0.95",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "abcNormal, \"abcNormal Fallback\"",
+    3686
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1240
+   ],
+   [
+    "16px/400",
+    866
+   ],
+   [
+    "24px/400",
+    700
+   ],
+   [
+    "14px/600",
+    192
+   ],
+   [
+    "11px/450",
+    159
+   ],
+   [
+    "16px/500",
+    122
+   ],
+   [
+    "56px/400",
+    119
+   ],
+   [
+    "24px/500",
+    75
+   ],
+   [
+    "13px/400",
+    70
+   ],
+   [
+    "12px/400",
+    66
+   ],
+   [
+    "20px/400",
+    32
+   ],
+   [
+    "40px/400",
+    26
+   ],
+   [
+    "16px/600",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    12
+   ],
+   [
+    "8px",
+    9
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1600px",
+    11
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "100px/100px",
+   "100px/100px",
+   "0px/0px",
+   "0px/0px",
+   "40px/0px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Intelligent tools for scaling content and teams.",
+    "size": "56px",
+    "weight": "400",
+    "lh": "61.6px",
+    "ls": "-0.84px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 410
+   },
+   {
+    "tag": "h2",
+    "text": "Three platforms built on-top of the same Real-World Intelligence model",
+    "size": "56px",
+    "weight": "400",
+    "lh": "61.6px",
+    "ls": "-0.84px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 1000
+   },
+   {
+    "tag": "h3",
+    "text": "Runway Creative",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.18px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1179
+   },
+   {
+    "tag": "h3",
+    "text": "Runway Dev",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.18px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1179
+   },
+   {
+    "tag": "h3",
+    "text": "Runway MCP",
+    "size": "24px",
+    "weight": "500",
+    "lh": "27.6px",
+    "ls": "-0.18px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1179
+   },
+   {
+    "tag": "h4",
+    "text": "GWM-1",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 2946
+   },
+   {
+    "tag": "h4",
+    "text": "Gen-4.5",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 3084
+   },
+   {
+    "tag": "h4",
+    "text": "General World Models",
+    "size": "20px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 3204
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Runway is building foundational Real-World Intelligence that is changi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 549
+   },
+   {
+    "tag": "p",
+    "text": "Your complete Creative Suite with everything you need, to make anythin",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.18px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 1511
+   },
+   {
+    "tag": "p",
+    "text": "An all-in-one cloud-based creative platform that offers endless ways t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1617
+   },
+   {
+    "tag": "p",
+    "text": "Used by 60m+ creatives around the world. Try free, cancel anytime.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#7c7c7c",
+    "transform": "none",
+    "y": 1754
+   },
+   {
+    "tag": "p",
+    "text": "The AI media platform for developers to build with the best models fro",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-0.18px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 1511
+   },
+   {
+    "tag": "p",
+    "text": "The API platform with Runway's expertise built in. Access the best mod",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1617
+   },
+   {
+    "tag": "p",
+    "text": "Connect Runway to your AI agent. Generate with Gen-4.5, Seedance and m",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1617
+   },
+   {
+    "tag": "p",
+    "text": "A state-of-the-art General World Model built to interact with the real",
+    "size": "14px",
+    "weight": "400",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2974
+   }
+  ],
+  "btns": [
+   {
+    "text": "Enterprise Sales",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 66
+   },
+   {
+    "text": "Login",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 66
+   },
+   {
+    "text": "Try Runway",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 66
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#f7f7f7@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Try Runway for free",
+    "bg": "#f7f7f7",
+    "color": "#0c0c0c",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 624
+   },
+   {
+    "text": "Try now",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Learn more",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "For Enterprise",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Get API Key",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "View documentation",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "For Enterprise",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Add to ChatGPT",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Learn more",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f7f7f7@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3167
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Runway | Intelligent tools for scaling content and teams.",
+  "lang": "en",
+  "pageHeight": 9366,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    1149
+   ],
+   [
+    "#404040",
+    851
+   ],
+   [
+    "#6b7280",
+    450
+   ],
+   [
+    "#0c0c0c",
+    341
+   ],
+   [
+    "#ffffff@0.60",
+    334
+   ],
+   [
+    "#999999",
+    159
+   ],
+   [
+    "#1a1a1a",
+    106
+   ],
+   [
+    "#7c7c7c",
+    91
+   ],
+   [
+    "#666e7a",
+    70
+   ],
+   [
+    "#ffffff@0.90",
+    32
+   ]
+  ],
+  "bg": [
+   [
+    "#0c0c0c",
+    380
+   ],
+   [
+    "#ffffff",
+    122
+   ],
+   [
+    "#000000@0.20",
+    57
+   ],
+   [
+    "#f6f6f6",
+    8
+   ],
+   [
+    "#eef1f5",
+    5
+   ],
+   [
+    "#262626",
+    4
+   ],
+   [
+    "#f7f7f7",
+    2
+   ],
+   [
+    "#f7f7f7@0.05",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e5e7eb",
+    2
+   ],
+   [
+    "1px #000000@0.10",
+    1
+   ],
+   [
+    "1px #ffffff@0.95",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "abcNormal, \"abcNormal Fallback\"",
+    3583
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    986
+   ],
+   [
+    "22px/400",
+    624
+   ],
+   [
+    "12px/400",
+    415
+   ],
+   [
+    "20px/400",
+    328
+   ],
+   [
+    "18px/400",
+    271
+   ],
+   [
+    "16px/400",
+    242
+   ],
+   [
+    "14px/600",
+    165
+   ],
+   [
+    "11px/450",
+    159
+   ],
+   [
+    "24px/400",
+    133
+   ],
+   [
+    "36px/400",
+    119
+   ],
+   [
+    "22px/500",
+    75
+   ],
+   [
+    "40px/400",
+    26
+   ],
+   [
+    "15.9999px/500",
+    21
+   ],
+   [
+    "16px/600",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    11
+   ],
+   [
+    "8px",
+    9
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1600px",
+    10
+   ],
+   [
+    "1280px",
+    1
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1024px",
+    1
+   ]
+  ],
+  "sections": [
+   "72px/0px",
+   "0px/0px",
+   "0px/0px",
+   "100px/100px",
+   "100px/100px",
+   "0px/0px",
+   "0px/0px",
+   "40px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Intelligent tools for scaling content and teams.",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.54px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 357
+   },
+   {
+    "tag": "h2",
+    "text": "Three platforms built on-top of the same Real-World Intelligence model",
+    "size": "36px",
+    "weight": "400",
+    "lh": "39.6px",
+    "ls": "-0.54px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 1006
+   },
+   {
+    "tag": "h3",
+    "text": "Runway Creative",
+    "size": "22px",
+    "weight": "500",
+    "lh": "25.3px",
+    "ls": "-0.54px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1220
+   },
+   {
+    "tag": "h3",
+    "text": "Runway Dev",
+    "size": "22px",
+    "weight": "500",
+    "lh": "25.3px",
+    "ls": "-0.54px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1798
+   },
+   {
+    "tag": "h3",
+    "text": "Runway MCP",
+    "size": "22px",
+    "weight": "500",
+    "lh": "25.3px",
+    "ls": "-0.54px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 2356
+   },
+   {
+    "tag": "h4",
+    "text": "GWM-1",
+    "size": "18px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 4118
+   },
+   {
+    "tag": "h4",
+    "text": "Gen-4.5",
+    "size": "18px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 4246
+   },
+   {
+    "tag": "h4",
+    "text": "General World Models",
+    "size": "18px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.90",
+    "transform": "none",
+    "y": 4359
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Runway is building foundational Real-World Intelligence that is changi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 492
+   },
+   {
+    "tag": "p",
+    "text": "Your complete Creative Suite with everything you need, to make anythin",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.15px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 1491
+   },
+   {
+    "tag": "p",
+    "text": "An all-in-one cloud-based creative platform that offers endless ways t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 1582
+   },
+   {
+    "tag": "p",
+    "text": "Used by 60m+ creatives around the world. Try free, cancel anytime.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#7c7c7c",
+    "transform": "none",
+    "y": 1740
+   },
+   {
+    "tag": "p",
+    "text": "The AI media platform for developers to build with the best models fro",
+    "size": "20px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "-0.15px",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#0c0c0c",
+    "transform": "none",
+    "y": 2068
+   },
+   {
+    "tag": "p",
+    "text": "The API platform with Runway's expertise built in. Access the best mod",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 2159
+   },
+   {
+    "tag": "p",
+    "text": "Connect Runway to your AI agent. Generate with Gen-4.5, Seedance and m",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21.7px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#404040",
+    "transform": "none",
+    "y": 2692
+   },
+   {
+    "tag": "p",
+    "text": "A state-of-the-art General World Model built to interact with the real",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "abcNormal, \"abcNormal Fallback\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 4144
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try app",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Try Runway",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 88
+   },
+   {
+    "text": "Try Runway for free",
+    "bg": "#f7f7f7",
+    "color": "#0c0c0c",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 644
+   },
+   {
+    "text": "Try now",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1692
+   },
+   {
+    "text": "Learn more",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1692
+   },
+   {
+    "text": "For Enterprise",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1692
+   },
+   {
+    "text": "Get API Key",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2248
+   },
+   {
+    "text": "View documentation",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2248
+   },
+   {
+    "text": "For Enterprise",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2288
+   },
+   {
+    "text": "Add to ChatGPT",
+    "bg": "#262626",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2781
+   },
+   {
+    "text": "Learn more",
+    "bg": "#eef1f5",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2781
+   },
+   {
+    "text": "Learn more",
+    "bg": "#f7f7f7@0.05",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "6px 10px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3969
+   }
+  ]
+ }
+}

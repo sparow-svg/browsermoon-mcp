@@ -1,0 +1,2641 @@
+{
+ "url": "https://www.heygen.com",
+ "slug": "heygen",
+ "measuredAt": "2026-12-21T09:13:20.693Z",
+ "desktop": {
+  "title": "HeyGen: Create AI Videos with Your Personal Avatar",
+  "lang": "en-us",
+  "pageHeight": 18915,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--gradient-brand-shared",
+    "linear-gradient(90deg,#00c3ff -25.18%,#fff 115.52%)"
+   ],
+   [
+    "--gradient-brand-dark-shared",
+    "linear-gradient(90deg,#0099e6 -25.18%,#1d3fd8 115.52%)"
+   ],
+   [
+    "--gradient-avatarV",
+    "linear-gradient(106.8deg,#7a77ff 31.354%,#e68cff 127.38%,#f3a6ff 188.79%)"
+   ],
+   [
+    "--gradient-homePill",
+    "linear-gradient(127deg,#f3a6ff 12%,#00c4ff 70%,#35c838 89%)"
+   ],
+   [
+    "--background",
+    "#fff"
+   ],
+   [
+    "--foreground",
+    "#171717"
+   ],
+   [
+    "--mobile-nav-height",
+    "64px"
+   ],
+   [
+    "--mobile-nav-overlap",
+    "64px"
+   ],
+   [
+    "--app-banner-h",
+    "0px"
+   ],
+   [
+    "--font-sans",
+    "\"TT Norms Pro\",Arial,Helvetica,sans-serif"
+   ],
+   [
+    "--font-abc-solar-display",
+    "\"ABC Solar Display\",\"TT Norms Pro\",Arial,Helvetica,sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#333333",
+    6480
+   ],
+   [
+    "#000000@0.70",
+    2318
+   ],
+   [
+    "#000000",
+    1965
+   ],
+   [
+    "#171717",
+    791
+   ],
+   [
+    "#99a1af",
+    709
+   ],
+   [
+    "#ffffff",
+    244
+   ],
+   [
+    "#033337",
+    215
+   ],
+   [
+    "#323232@0.80",
+    196
+   ],
+   [
+    "#ffffff@0.95",
+    101
+   ],
+   [
+    "#00779c",
+    72
+   ],
+   [
+    "#00c3ff",
+    60
+   ],
+   [
+    "#023237@0.80",
+    60
+   ],
+   [
+    "#262626",
+    56
+   ],
+   [
+    "#1e1e1e",
+    51
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    638
+   ],
+   [
+    "#dff8ff",
+    214
+   ],
+   [
+    "#fafafa",
+    171
+   ],
+   [
+    "#f2f2f2",
+    122
+   ],
+   [
+    "#e4f8e5",
+    70
+   ],
+   [
+    "#000000@0.05",
+    69
+   ],
+   [
+    "#f9ecff",
+    54
+   ],
+   [
+    "#000000",
+    49
+   ],
+   [
+    "#67d5ff",
+    24
+   ],
+   [
+    "#e8ecee",
+    20
+   ],
+   [
+    "#fbfaf9",
+    19
+   ],
+   [
+    "#00c3ff",
+    6
+   ],
+   [
+    "#ffffff@0.70",
+    5
+   ],
+   [
+    "#35c838",
+    3
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    14
+   ],
+   [
+    "1px #000000@0.10",
+    10
+   ],
+   [
+    "1px #000000@0.05",
+    6
+   ],
+   [
+    "1px #272727@0.05",
+    5
+   ],
+   [
+    "2px null",
+    3
+   ],
+   [
+    "1px #f2f2f2",
+    3
+   ],
+   [
+    "2px #00c3ff",
+    1
+   ],
+   [
+    "1px #313131@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"TT Norms Pro\", sans-serif",
+    6450
+   ],
+   [
+    "\"TT Norms Pro\", Arial, Helvetica",
+    5255
+   ],
+   [
+    "\"ABC Solar Display\", \"TT Norms Pro\", Arial",
+    1679
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5819
+   ],
+   [
+    "14px/400",
+    1707
+   ],
+   [
+    "18px/400",
+    1459
+   ],
+   [
+    "15px/400",
+    1022
+   ],
+   [
+    "18px/500",
+    611
+   ],
+   [
+    "18px/700",
+    512
+   ],
+   [
+    "14px/500",
+    290
+   ],
+   [
+    "24px/700",
+    274
+   ],
+   [
+    "56px/700",
+    270
+   ],
+   [
+    "30px/700",
+    266
+   ],
+   [
+    "16px/700",
+    263
+   ],
+   [
+    "16px/500",
+    154
+   ],
+   [
+    "14px/700",
+    144
+   ],
+   [
+    "32px/700",
+    141
+   ],
+   [
+    "15px/700",
+    116
+   ],
+   [
+    "20px/700",
+    105
+   ],
+   [
+    "12px/500",
+    71
+   ],
+   [
+    "60px/700",
+    63
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    37
+   ],
+   [
+    "20px",
+    33
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "40px",
+    23
+   ],
+   [
+    "30px",
+    18
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "1000px",
+    7
+   ],
+   [
+    "27px",
+    5
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "48px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4",
+    2
+   ]
+  ],
+  "widths": [
+   [
+    "1408px",
+    12
+   ],
+   [
+    "600px",
+    9
+   ],
+   [
+    "1280px",
+    7
+   ],
+   [
+    "1208px",
+    7
+   ],
+   [
+    "700px",
+    7
+   ],
+   [
+    "880px",
+    4
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "80px/40px",
+   "0px/60px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "0px/0px",
+   "120px/120px",
+   "120px/120px",
+   "0px/0px",
+   "120px/120px",
+   "120px/120px"
+  ],
+  "nav": {
+   "h": 84,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #171717"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI videos starring you, made in minutes",
+    "size": "60px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 234
+   },
+   {
+    "tag": "h2",
+    "text": "The most lifelike avatars in AI video",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1546
+   },
+   {
+    "tag": "h3",
+    "text": "Character consistency",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2211
+   },
+   {
+    "tag": "h3",
+    "text": "Trained on your behavior",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2211
+   },
+   {
+    "tag": "h3",
+    "text": "Multiple angles",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2827
+   },
+   {
+    "tag": "h3",
+    "text": "Accurate lip-sync",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2827
+   },
+   {
+    "tag": "h3",
+    "text": "Voice-synced emotion",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2827
+   },
+   {
+    "tag": "h2",
+    "text": "Avatar 6: Talking Avatars That Are More Like You",
+    "size": "44px",
+    "weight": "700",
+    "lh": "46.2px",
+    "ls": "-1.1px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3534
+   },
+   {
+    "tag": "h2",
+    "text": "From idea to finished video with just a prompt",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4338
+   },
+   {
+    "tag": "h3",
+    "text": "Fully editable",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5258
+   },
+   {
+    "tag": "h3",
+    "text": "Visuals that connect",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5258
+   },
+   {
+    "tag": "h3",
+    "text": "Lifelike A-roll",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5258
+   },
+   {
+    "tag": "h2",
+    "text": "All your creative needs in one environment",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5965
+   },
+   {
+    "tag": "h3",
+    "text": "Script-driven control",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7191
+   },
+   {
+    "tag": "h3",
+    "text": "Studio-grade realism",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7191
+   },
+   {
+    "tag": "h3",
+    "text": "Team-ready workflow",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7191
+   },
+   {
+    "tag": "h2",
+    "text": "Break language barriers in one click",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7898
+   },
+   {
+    "tag": "h3",
+    "text": "Effortless translation",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9060
+   },
+   {
+    "tag": "h3",
+    "text": "Perfect lip-sync",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9060
+   },
+   {
+    "tag": "h3",
+    "text": "Built for global scale",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9060
+   },
+   {
+    "tag": "h2",
+    "text": "Powerful AI tools for any creator",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 9757
+   },
+   {
+    "tag": "h3",
+    "text": "Text to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10243
+   },
+   {
+    "tag": "h3",
+    "text": "Image to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10243
+   },
+   {
+    "tag": "h3",
+    "text": "Audio to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10243
+   },
+   {
+    "tag": "h3",
+    "text": "AI Video Generator",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10621
+   },
+   {
+    "tag": "h3",
+    "text": "AI Avatars",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10621
+   },
+   {
+    "tag": "h3",
+    "text": "PPT/PDF to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 10621
+   },
+   {
+    "tag": "h2",
+    "text": "Built on verification, grounded in trust",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11108
+   },
+   {
+    "tag": "h3",
+    "text": "Verified identity, every avatar",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11489
+   },
+   {
+    "tag": "h3",
+    "text": "Moderation that holds up",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11489
+   },
+   {
+    "tag": "h3",
+    "text": "Security, stress-tested",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11489
+   },
+   {
+    "tag": "h2",
+    "text": "What's new at HeyGen",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 12184
+   },
+   {
+    "tag": "h3",
+    "text": "Avatar 6, our smartest, most powerful model yet",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12665
+   },
+   {
+    "tag": "h3",
+    "text": "HeyGen doubles to $200M ARR in eight months",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12665
+   },
+   {
+    "tag": "h3",
+    "text": "Meet HyperFrames, a new way of prompting",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12665
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing HeyGen for Developers",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12665
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0 is now inside HeyGen",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12665
+   },
+   {
+    "tag": "h2",
+    "text": "HeyGen Community",
+    "size": "56px",
+    "weight": "700",
+    "lh": "58.8px",
+    "ls": "-1.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 13231
+   },
+   {
+    "tag": "h2",
+    "text": "Powering ambitious teams worldwide",
+    "size": "60px",
+    "weight": "700",
+    "lh": "63px",
+    "ls": "-1.5px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 14018
+   },
+   {
+    "tag": "h2",
+    "text": "FAQs",
+    "size": "40px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "0.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 14951
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Character consistency is what separates a useful avatar from a gimmick",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 1635
+   },
+   {
+    "tag": "p",
+    "text": "Avatar 6 maintains a single, coherent identity across every video you ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2261
+   },
+   {
+    "tag": "p",
+    "text": "Avatar 6 learns how you talk, gesture, and move, then generates video ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2261
+   },
+   {
+    "tag": "p",
+    "text": "Wide shots, medium frames, and close-ups, all consistent, all from one",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2877
+   },
+   {
+    "tag": "p",
+    "text": "Phoneme-level accuracy across every supported language. What you hear ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2877
+   },
+   {
+    "tag": "p",
+    "text": "Fluid upper-body motion, responsive gestures, and consistent movement ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2877
+   },
+   {
+    "tag": "p",
+    "text": "From a single photo, Avatar 6 reproduces how a person looks, speaks, a",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22.5px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 3703
+   },
+   {
+    "tag": "p",
+    "text": "Type your idea. Click generate. Get a share-ready video faster than yo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 4486
+   }
+  ],
+  "btns": [
+   {
+    "text": "Book a demo",
+    "bg": "#d9d9d9",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 37
+   },
+   {
+    "text": "Sign in",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 37
+   },
+   {
+    "text": "Get started for freeStart free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "20px",
+    "weight": "700",
+    "shadow": null,
+    "y": 429
+   },
+   {
+    "text": "Connect MCPMCP",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000@0.10",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 429
+   },
+   {
+    "text": "Social Content",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 498,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 493
+   },
+   {
+    "text": "Online Courses",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 498,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 493
+   },
+   {
+    "text": "Finance",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 498,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 493
+   },
+   {
+    "text": "Real Estate",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 498,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 493
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1740
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#033337",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3122
+   },
+   {
+    "text": "←",
+    "bg": "#ffffff@0.90",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4897
+   },
+   {
+    "text": "→",
+    "bg": "#ffffff@0.90",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4897
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#3e2b4e",
+    "color": "#f3a6ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5553
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#233717",
+    "color": "#35c838",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 7486
+   },
+   {
+    "text": "English",
+    "bg": "#ffffff",
+    "color": "#0e404f",
+    "border": "2px #00c3ff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 8863
+   },
+   {
+    "text": "German",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8863
+   },
+   {
+    "text": "Korean",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8863
+   },
+   {
+    "text": "Spanish",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 8863
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#033337",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 9355
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 9900
+   },
+   {
+    "text": "Learn more",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 11341
+   },
+   {
+    "text": "All updates",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 12283
+   },
+   {
+    "text": "←",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12885
+   },
+   {
+    "text": "→",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12885
+   },
+   {
+    "text": "View all events",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 13356
+   },
+   {
+    "text": "←",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13672
+   },
+   {
+    "text": "→",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13672
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 17904
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "HeyGen: Create AI Videos with Your Personal Avatar",
+  "lang": "en-us",
+  "pageHeight": 25547,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--gradient-brand-shared",
+    "linear-gradient(90deg,#00c3ff -25.18%,#fff 115.52%)"
+   ],
+   [
+    "--gradient-brand-dark-shared",
+    "linear-gradient(90deg,#0099e6 -25.18%,#1d3fd8 115.52%)"
+   ],
+   [
+    "--gradient-avatarV",
+    "linear-gradient(106.8deg,#7a77ff 31.354%,#e68cff 127.38%,#f3a6ff 188.79%)"
+   ],
+   [
+    "--gradient-homePill",
+    "linear-gradient(127deg,#f3a6ff 12%,#00c4ff 70%,#35c838 89%)"
+   ],
+   [
+    "--background",
+    "#fff"
+   ],
+   [
+    "--foreground",
+    "#171717"
+   ],
+   [
+    "--mobile-nav-height",
+    "64px"
+   ],
+   [
+    "--mobile-nav-overlap",
+    "64px"
+   ],
+   [
+    "--app-banner-h",
+    "60px"
+   ],
+   [
+    "--font-sans",
+    "\"TT Norms Pro\",Arial,Helvetica,sans-serif"
+   ],
+   [
+    "--font-abc-solar-display",
+    "\"ABC Solar Display\",\"TT Norms Pro\",Arial,Helvetica,sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#333333",
+    6480
+   ],
+   [
+    "#000000@0.70",
+    2318
+   ],
+   [
+    "#000000",
+    1949
+   ],
+   [
+    "#171717",
+    787
+   ],
+   [
+    "#99a1af",
+    709
+   ],
+   [
+    "#ffffff",
+    248
+   ],
+   [
+    "#033337",
+    213
+   ],
+   [
+    "#323232@0.80",
+    196
+   ],
+   [
+    "#ffffff@0.95",
+    101
+   ],
+   [
+    "#00779c",
+    72
+   ],
+   [
+    "#00c3ff",
+    60
+   ],
+   [
+    "#023237@0.80",
+    60
+   ],
+   [
+    "#1e1e1e",
+    51
+   ],
+   [
+    "#0e404f",
+    26
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    825
+   ],
+   [
+    "#dff8ff",
+    322
+   ],
+   [
+    "#f2f2f2",
+    211
+   ],
+   [
+    "#fafafa",
+    129
+   ],
+   [
+    "#000000",
+    81
+   ],
+   [
+    "#e8ecee",
+    61
+   ],
+   [
+    "#e4f8e5",
+    53
+   ],
+   [
+    "#f9ecff",
+    53
+   ],
+   [
+    "#000000@0.05",
+    37
+   ],
+   [
+    "#67d5ff",
+    16
+   ],
+   [
+    "#00c3ff",
+    14
+   ],
+   [
+    "#fbfaf9",
+    8
+   ],
+   [
+    "#35c838",
+    7
+   ],
+   [
+    "#f3a6ff",
+    7
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    14
+   ],
+   [
+    "1px #000000@0.10",
+    9
+   ],
+   [
+    "1px #000000@0.05",
+    6
+   ],
+   [
+    "1px #272727@0.05",
+    5
+   ],
+   [
+    "2px null",
+    3
+   ],
+   [
+    "1px #f2f2f2",
+    3
+   ],
+   [
+    "2px #00c3ff",
+    1
+   ],
+   [
+    "1px #313131@0.10",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"TT Norms Pro\", sans-serif",
+    6370
+   ],
+   [
+    "\"TT Norms Pro\", Arial, Helvetica",
+    5284
+   ],
+   [
+    "\"ABC Solar Display\", \"TT Norms Pro\", Arial",
+    1679
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    5890
+   ],
+   [
+    "16px/400",
+    3917
+   ],
+   [
+    "18px/500",
+    521
+   ],
+   [
+    "16px/700",
+    416
+   ],
+   [
+    "18px/700",
+    346
+   ],
+   [
+    "32px/700",
+    314
+   ],
+   [
+    "30px/700",
+    266
+   ],
+   [
+    "24px/700",
+    219
+   ],
+   [
+    "15px/400",
+    200
+   ],
+   [
+    "22px/700",
+    196
+   ],
+   [
+    "16px/500",
+    173
+   ],
+   [
+    "13px/500",
+    166
+   ],
+   [
+    "14px/700",
+    124
+   ],
+   [
+    "14px/500",
+    124
+   ],
+   [
+    "15px/700",
+    116
+   ],
+   [
+    "20px/700",
+    105
+   ],
+   [
+    "40px/700",
+    73
+   ],
+   [
+    "12px/500",
+    71
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    34
+   ],
+   [
+    "20px",
+    33
+   ],
+   [
+    "40px",
+    23
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "30px",
+    13
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "10px",
+    6
+   ],
+   [
+    "1000px",
+    6
+   ],
+   [
+    "27px",
+    5
+   ],
+   [
+    "48px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1408px",
+    12
+   ],
+   [
+    "600px",
+    9
+   ],
+   [
+    "1208px",
+    7
+   ],
+   [
+    "700px",
+    7
+   ],
+   [
+    "880px",
+    4
+   ],
+   [
+    "660px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "30px/40px",
+   "0px/60px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "80px/80px",
+   "0px/0px",
+   "120px/120px",
+   "120px/120px",
+   "0px/0px",
+   "80px/80px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #171717"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI videos starring you, made in minutes",
+    "size": "31px",
+    "weight": "400",
+    "lh": "31px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 263
+   },
+   {
+    "tag": "h2",
+    "text": "The most lifelike avatars in AI video",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 1645
+   },
+   {
+    "tag": "h3",
+    "text": "Character consistency",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2282
+   },
+   {
+    "tag": "h3",
+    "text": "Trained on your behavior",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2960
+   },
+   {
+    "tag": "h3",
+    "text": "Multiple angles",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3590
+   },
+   {
+    "tag": "h3",
+    "text": "Accurate lip-sync",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4166
+   },
+   {
+    "tag": "h3",
+    "text": "Voice-synced emotion",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4742
+   },
+   {
+    "tag": "h2",
+    "text": "Avatar 6: Talking Avatars That Are More Like You",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5475
+   },
+   {
+    "tag": "h2",
+    "text": "From idea to finished video with just a prompt",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 6202
+   },
+   {
+    "tag": "h3",
+    "text": "Fully editable",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6785
+   },
+   {
+    "tag": "h3",
+    "text": "Visuals that connect",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7061
+   },
+   {
+    "tag": "h3",
+    "text": "Lifelike A-roll",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7337
+   },
+   {
+    "tag": "h2",
+    "text": "All your creative needs in one environment",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 8016
+   },
+   {
+    "tag": "h3",
+    "text": "Script-driven control",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8590
+   },
+   {
+    "tag": "h3",
+    "text": "Studio-grade realism",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8866
+   },
+   {
+    "tag": "h3",
+    "text": "Team-ready workflow",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9142
+   },
+   {
+    "tag": "h2",
+    "text": "Break language barriers in one click",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 9851
+   },
+   {
+    "tag": "h3",
+    "text": "Effortless translation",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10678
+   },
+   {
+    "tag": "h3",
+    "text": "Perfect lip-sync",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10978
+   },
+   {
+    "tag": "h3",
+    "text": "Built for global scale",
+    "size": "30px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11254
+   },
+   {
+    "tag": "h2",
+    "text": "Powerful AI tools for any creator",
+    "size": "40px",
+    "weight": "700",
+    "lh": "42px",
+    "ls": "-1px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 11963
+   },
+   {
+    "tag": "h3",
+    "text": "Text to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 12509
+   },
+   {
+    "tag": "h3",
+    "text": "Image to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 12926
+   },
+   {
+    "tag": "h3",
+    "text": "Audio to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 13323
+   },
+   {
+    "tag": "h3",
+    "text": "AI Video Generator",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 13721
+   },
+   {
+    "tag": "h3",
+    "text": "AI Avatars",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 14138
+   },
+   {
+    "tag": "h3",
+    "text": "PPT/PDF to Video",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 14555
+   },
+   {
+    "tag": "h2",
+    "text": "Built on verification, grounded in trust",
+    "size": "40px",
+    "weight": "700",
+    "lh": "42px",
+    "ls": "-1px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 15075
+   },
+   {
+    "tag": "h3",
+    "text": "Verified identity, every avatar",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 15478
+   },
+   {
+    "tag": "h3",
+    "text": "Moderation that holds up",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 15699
+   },
+   {
+    "tag": "h3",
+    "text": "Security, stress-tested",
+    "size": "24px",
+    "weight": "700",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 15939
+   },
+   {
+    "tag": "h2",
+    "text": "What's new at HeyGen",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 16666
+   },
+   {
+    "tag": "h3",
+    "text": "Avatar 6, our smartest, most powerful model yet",
+    "size": "22px",
+    "weight": "700",
+    "lh": "24.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 17199
+   },
+   {
+    "tag": "h3",
+    "text": "HeyGen doubles to $200M ARR in eight months",
+    "size": "22px",
+    "weight": "700",
+    "lh": "24.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 17199
+   },
+   {
+    "tag": "h3",
+    "text": "Meet HyperFrames, a new way of prompting",
+    "size": "22px",
+    "weight": "700",
+    "lh": "24.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 17199
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing HeyGen for Developers",
+    "size": "22px",
+    "weight": "700",
+    "lh": "24.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 17199
+   },
+   {
+    "tag": "h3",
+    "text": "Seedance 2.0 is now inside HeyGen",
+    "size": "22px",
+    "weight": "700",
+    "lh": "24.2px",
+    "ls": "normal",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 17199
+   },
+   {
+    "tag": "h2",
+    "text": "HeyGen Community",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 17700
+   },
+   {
+    "tag": "h2",
+    "text": "Powering ambitious teams worldwide",
+    "size": "32px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "-0.8px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 18488
+   },
+   {
+    "tag": "h2",
+    "text": "FAQs",
+    "size": "30px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"ABC Solar Display\", \"TT Norms Pro\"",
+    "color": "#333333",
+    "transform": "none",
+    "y": 19583
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Character consistency is what separates a useful avatar from a gimmick",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 1742
+   },
+   {
+    "tag": "p",
+    "text": "Avatar 6 maintains a single, coherent identity across every video you ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 2362
+   },
+   {
+    "tag": "p",
+    "text": "Avatar 6 learns how you talk, gesture, and move, then generates video ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 3040
+   },
+   {
+    "tag": "p",
+    "text": "Wide shots, medium frames, and close-ups, all consistent, all from one",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 3640
+   },
+   {
+    "tag": "p",
+    "text": "Phoneme-level accuracy across every supported language. What you hear ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 4216
+   },
+   {
+    "tag": "p",
+    "text": "Fluid upper-body motion, responsive gestures, and consistent movement ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#000000@0.70",
+    "transform": "none",
+    "y": 4822
+   },
+   {
+    "tag": "p",
+    "text": "From a single photo, Avatar 6 reproduces how a person looks, speaks, a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 5606
+   },
+   {
+    "tag": "p",
+    "text": "Type your idea. Click generate. Get a share-ready video faster than yo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "-0.16px",
+    "family": "\"TT Norms Pro\", sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 6333
+   }
+  ],
+  "btns": [
+   {
+    "text": "Open",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 20px",
+    "h": 37,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign in",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 72
+   },
+   {
+    "text": "Get started for freeStart free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "20px",
+    "weight": "700",
+    "shadow": null,
+    "y": 395
+   },
+   {
+    "text": "Social Content",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 520,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 512
+   },
+   {
+    "text": "Online Courses",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 520,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 512
+   },
+   {
+    "text": "Finance",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 520,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 512
+   },
+   {
+    "text": "Real Estate",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "30px",
+    "pad": "0px 0px",
+    "h": 520,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 512
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#000000",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 1861
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#033337",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 5155
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#3e2b4e",
+    "color": "#f3a6ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 7696
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#233717",
+    "color": "#35c838",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 9531
+   },
+   {
+    "text": "English",
+    "bg": "#ffffff",
+    "color": "#0e404f",
+    "border": "2px #00c3ff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 10555
+   },
+   {
+    "text": "German",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 10555
+   },
+   {
+    "text": "Korean",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 10555
+   },
+   {
+    "text": "Spanish",
+    "bg": "#ffffff@0.70",
+    "color": "#0e404f",
+    "border": "2px null",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 52,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 10555
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#033337",
+    "color": "#00c3ff",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 11613
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 12177
+   },
+   {
+    "text": "Learn more",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 15330
+   },
+   {
+    "text": "All updates",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 16860
+   },
+   {
+    "text": "←",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17434
+   },
+   {
+    "text": "→",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17434
+   },
+   {
+    "text": "View all events",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 17906
+   },
+   {
+    "text": "←",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18222
+   },
+   {
+    "text": "→",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": "1px #000000@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "18px",
+    "weight": "400",
+    "shadow": null,
+    "y": 18222
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#00c3ff",
+    "color": "#033337",
+    "border": null,
+    "radius": "12px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 23427
+   }
+  ]
+ }
+}

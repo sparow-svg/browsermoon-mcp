@@ -1,0 +1,1888 @@
+{
+ "url": "https://www.twilio.com",
+ "slug": "twilio",
+ "measuredAt": "2026-12-21T09:22:53.132Z",
+ "desktop": {
+  "title": "Conversational AI and APIs for SMS, Email, Voice | Twilio",
+  "lang": "en",
+  "pageHeight": 6017,
+  "bodyBg": "#000d25",
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--font-family-text",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-family-mono",
+    "Twilio Sans Mono,monospace"
+   ],
+   [
+    "--font-family-buffalo",
+    "Buffalo"
+   ],
+   [
+    "--font-family-default",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-book",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extra-bold",
+    "700"
+   ],
+   [
+    "--font-weight-titles",
+    "400"
+   ],
+   [
+    "--font-size-00",
+    "1rem"
+   ],
+   [
+    "--font-size-10",
+    "1.2rem"
+   ],
+   [
+    "--font-size-20",
+    "1.4rem"
+   ],
+   [
+    "--font-size-25",
+    "1.5rem"
+   ],
+   [
+    "--font-size-30",
+    "1.6rem"
+   ],
+   [
+    "--font-size-40",
+    "1.8rem"
+   ],
+   [
+    "--font-size-50",
+    "2rem"
+   ],
+   [
+    "--font-size-55",
+    "2.2rem"
+   ],
+   [
+    "--font-size-60",
+    "2.4rem"
+   ],
+   [
+    "--font-size-65",
+    "2.6rem"
+   ],
+   [
+    "--font-size-68",
+    "2.8rem"
+   ],
+   [
+    "--font-size-70",
+    "3.2rem"
+   ],
+   [
+    "--font-size-75",
+    "4rem"
+   ],
+   [
+    "--font-size-78",
+    "3.6rem"
+   ],
+   [
+    "--font-size-80",
+    "4rem"
+   ],
+   [
+    "--font-size-85",
+    "4.4rem"
+   ],
+   [
+    "--font-size-90",
+    "4.8rem"
+   ],
+   [
+    "--font-size-100",
+    "5.6rem"
+   ],
+   [
+    "--font-copy-extra-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-small",
+    "1.4rem"
+   ],
+   [
+    "--font-copy-medium",
+    "1.6rem"
+   ],
+   [
+    "--font-copy-large",
+    "1.8rem"
+   ],
+   [
+    "--font-copy-extra-large",
+    "2rem"
+   ],
+   [
+    "--font-copy-xxl",
+    "2.4rem"
+   ],
+   [
+    "--font-copy-default",
+    "1.6rem"
+   ],
+   [
+    "--font-title-super-text",
+    "1.6rem"
+   ],
+   [
+    "--font-title-xxs",
+    "1.8rem"
+   ],
+   [
+    "--font-title-extra-small",
+    "2rem"
+   ],
+   [
+    "--font-title-small",
+    "2.8rem"
+   ],
+   [
+    "--font-title-medium",
+    "4rem"
+   ],
+   [
+    "--font-title-large",
+    "4.8rem"
+   ],
+   [
+    "--font-title-extra-large",
+    "5.6rem"
+   ],
+   [
+    "--color-accessible-red-dark-theme",
+    "239 34 58"
+   ],
+   [
+    "--spacing-size-1",
+    "0.8rem"
+   ],
+   [
+    "--spacing-size-2",
+    "1.2rem"
+   ],
+   [
+    "--spacing-size-3",
+    "1.6rem"
+   ],
+   [
+    "--spacing-size-4",
+    "2.4rem"
+   ],
+   [
+    "--spacing-size-5",
+    "3.2rem"
+   ],
+   [
+    "--spacing-size-6",
+    "4.8rem"
+   ],
+   [
+    "--spacing-size-7",
+    "6.4rem"
+   ],
+   [
+    "--spacing-size-8",
+    "9.6rem"
+   ],
+   [
+    "--spacing-size-9",
+    "12.8rem"
+   ],
+   [
+    "--radius-small",
+    "0.2rem"
+   ],
+   [
+    "--radius-checkbox",
+    "0.2rem"
+   ],
+   [
+    "--radius-base",
+    "0.4rem"
+   ],
+   [
+    "--radius-large",
+    "1rem"
+   ],
+   [
+    "--radius-extra-large",
+    "2rem"
+   ],
+   [
+    "--radius-2x-large",
+    "5rem"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-thin",
+    "0.1rem"
+   ],
+   [
+    "--border-light",
+    "0.2rem"
+   ],
+   [
+    "--border-medium",
+    "0.4rem"
+   ],
+   [
+    "--shadow-image",
+    "0 4px 16px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--shadow-card",
+    "0 8px 24px 0 rgb(18 28 45/0.1)"
+   ],
+   [
+    "--shadow-navigation",
+    "0 14px 25px 0 rgb(18 28 45/0.12)"
+   ],
+   [
+    "--shadow-large",
+    "0 16px 60px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--filter-shadow",
+    "drop-shadow(0 0.6rem 1.2rem rgba(13,21,55,.1))"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2333
+   ],
+   [
+    "#cacdd8",
+    810
+   ],
+   [
+    "#000d25",
+    528
+   ],
+   [
+    "#565b73",
+    526
+   ],
+   [
+    "#ef223a",
+    62
+   ],
+   [
+    "#191f36",
+    49
+   ],
+   [
+    "#000000",
+    24
+   ],
+   [
+    "#0d122b",
+    22
+   ],
+   [
+    "#1866ee",
+    13
+   ],
+   [
+    "#0263e0",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#000d25",
+    982
+   ],
+   [
+    "#191f36",
+    65
+   ],
+   [
+    "#e8e8e8",
+    26
+   ],
+   [
+    "#ffffff",
+    20
+   ],
+   [
+    "#000000",
+    19
+   ],
+   [
+    "#1866ee",
+    6
+   ],
+   [
+    "#f3f4f7",
+    5
+   ],
+   [
+    "#0d122b",
+    1
+   ],
+   [
+    "#ef223a",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"Whitney SSm\", helvetica, arial",
+    3737
+   ],
+   [
+    "Whitney-Book, Helvetica, sans-serif",
+    554
+   ],
+   [
+    "Buffalo",
+    56
+   ],
+   [
+    "Whitney-Book",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1399
+   ],
+   [
+    "20px/400",
+    629
+   ],
+   [
+    "18px/400",
+    438
+   ],
+   [
+    "16px/400",
+    427
+   ],
+   [
+    "18px/600",
+    397
+   ],
+   [
+    "28px/400",
+    221
+   ],
+   [
+    "40px/700",
+    181
+   ],
+   [
+    "16px/500",
+    174
+   ],
+   [
+    "12px/400",
+    103
+   ],
+   [
+    "14px/500",
+    86
+   ],
+   [
+    "14px/600",
+    77
+   ],
+   [
+    "72px/400",
+    56
+   ],
+   [
+    "20px/700",
+    54
+   ],
+   [
+    "56px/700",
+    44
+   ],
+   [
+    "12px/500",
+    39
+   ],
+   [
+    "0px/400",
+    28
+   ],
+   [
+    "20px/600",
+    7
+   ],
+   [
+    "64px/700",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    14
+   ],
+   [
+    "4px",
+    9
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    2
+   ],
+   [
+    "rgb(221, 224, 230) 0px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(24, 102, 238) 0px 0px 0px 2px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    26
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "1600px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ],
+   [
+    "1208px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "96px/32px",
+   "0px/0px",
+   "64px/64px",
+   "32px/0px",
+   "64px/64px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 112,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000d25"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The platform for conversations in the AI era",
+    "size": "56px",
+    "weight": "700",
+    "lh": "66px",
+    "ls": "-1.68px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 207
+   },
+   {
+    "tag": "h2",
+    "text": "Building blocks for every conversation",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 805
+   },
+   {
+    "tag": "h4",
+    "text": "Conversations New",
+    "size": "20px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1501
+   },
+   {
+    "tag": "h4",
+    "text": "Communications",
+    "size": "20px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1501
+   },
+   {
+    "tag": "h4",
+    "text": "Authentication",
+    "size": "20px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2191
+   },
+   {
+    "tag": "h4",
+    "text": "Customer data",
+    "size": "20px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2191
+   },
+   {
+    "tag": "h2",
+    "text": "Different teams, different stacks. Same trusted platform.",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2561
+   },
+   {
+    "tag": "h2",
+    "text": "We think our track record speaks for itself",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3413
+   },
+   {
+    "tag": "h2",
+    "text": "TL;DR: Don’t wait for the future. Build it.",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "ls": "-0.8px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4686
+   },
+   {
+    "tag": "h3",
+    "text": "Sources",
+    "size": "20px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.4px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5179
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The Twilio platform empowers humans and AI agents to work together, co",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 421
+   },
+   {
+    "tag": "p",
+    "text": "Our platform is evolving. Twilio now offers building blocks to orchest",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 917
+   },
+   {
+    "tag": "p",
+    "text": "Build continuous conversations with persistent memory, intelligence, a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1549
+   },
+   {
+    "tag": "p",
+    "text": "Deliver trusted communications across SMS, RCS, WhatsApp, chat, voice,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1549
+   },
+   {
+    "tag": "p",
+    "text": "Fight fraud and keep customer accounts secure with verification and id",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2239
+   },
+   {
+    "tag": "p",
+    "text": "Collect real-time data from every touch point into a unified data foun",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2239
+   },
+   {
+    "tag": "p",
+    "text": "From scaling startups to global enterprises, companies are building st",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2673
+   },
+   {
+    "tag": "p",
+    "text": "Twilio was named a Leader in the 2026 Gartner® Magic Quadrant™ for CPa",
+    "size": "28px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3724
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "6px 24px",
+    "h": 36,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 54
+   },
+   {
+    "text": "OK, got it",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 859
+   },
+   {
+    "text": "Adjust preferences",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 859
+   },
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 549
+   },
+   {
+    "text": "View all products",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 873
+   },
+   {
+    "text": "Start conversations",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1639
+   },
+   {
+    "text": "Send communications",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1639
+   },
+   {
+    "text": "Verify users",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2329
+   },
+   {
+    "text": "Connect data",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2329
+   },
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4982
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Conversational AI and APIs for SMS, Email, Voice | Twilio",
+  "lang": "en",
+  "pageHeight": 11730,
+  "bodyBg": "#000d25",
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--font-family-text",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-family-mono",
+    "Twilio Sans Mono,monospace"
+   ],
+   [
+    "--font-family-buffalo",
+    "Buffalo"
+   ],
+   [
+    "--font-family-default",
+    "Whitney SSm,helvetica,arial,sans-serif"
+   ],
+   [
+    "--font-weight-regular",
+    "400"
+   ],
+   [
+    "--font-weight-book",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semi-bold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extra-bold",
+    "700"
+   ],
+   [
+    "--font-weight-titles",
+    "400"
+   ],
+   [
+    "--font-size-00",
+    "1rem"
+   ],
+   [
+    "--font-size-10",
+    "1.2rem"
+   ],
+   [
+    "--font-size-20",
+    "1.4rem"
+   ],
+   [
+    "--font-size-25",
+    "1.5rem"
+   ],
+   [
+    "--font-size-30",
+    "1.6rem"
+   ],
+   [
+    "--font-size-40",
+    "1.8rem"
+   ],
+   [
+    "--font-size-50",
+    "2rem"
+   ],
+   [
+    "--font-size-55",
+    "2.2rem"
+   ],
+   [
+    "--font-size-60",
+    "2.4rem"
+   ],
+   [
+    "--font-size-65",
+    "2.6rem"
+   ],
+   [
+    "--font-size-68",
+    "2.8rem"
+   ],
+   [
+    "--font-size-70",
+    "3.2rem"
+   ],
+   [
+    "--font-size-75",
+    "4rem"
+   ],
+   [
+    "--font-size-78",
+    "3.6rem"
+   ],
+   [
+    "--font-size-80",
+    "4rem"
+   ],
+   [
+    "--font-size-85",
+    "4.4rem"
+   ],
+   [
+    "--font-size-90",
+    "4.8rem"
+   ],
+   [
+    "--font-size-100",
+    "5.6rem"
+   ],
+   [
+    "--font-copy-extra-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-small",
+    "1.2rem"
+   ],
+   [
+    "--font-copy-medium",
+    "1.4rem"
+   ],
+   [
+    "--font-copy-large",
+    "1.6rem"
+   ],
+   [
+    "--font-copy-extra-large",
+    "1.8rem"
+   ],
+   [
+    "--font-copy-xxl",
+    "2.4rem"
+   ],
+   [
+    "--font-copy-default",
+    "1.4rem"
+   ],
+   [
+    "--font-title-super-text",
+    "1.6rem"
+   ],
+   [
+    "--font-title-xxs",
+    "1.8rem"
+   ],
+   [
+    "--font-title-extra-small",
+    "1.8rem"
+   ],
+   [
+    "--font-title-small",
+    "2.4rem"
+   ],
+   [
+    "--font-title-medium",
+    "2.8rem"
+   ],
+   [
+    "--font-title-large",
+    "4rem"
+   ],
+   [
+    "--font-title-extra-large",
+    "3.4rem"
+   ],
+   [
+    "--color-accessible-red-dark-theme",
+    "239 34 58"
+   ],
+   [
+    "--spacing-size-1",
+    "0.8rem"
+   ],
+   [
+    "--spacing-size-2",
+    "1.2rem"
+   ],
+   [
+    "--spacing-size-3",
+    "1.6rem"
+   ],
+   [
+    "--spacing-size-4",
+    "2.4rem"
+   ],
+   [
+    "--spacing-size-5",
+    "3.2rem"
+   ],
+   [
+    "--spacing-size-6",
+    "4.8rem"
+   ],
+   [
+    "--spacing-size-7",
+    "6.4rem"
+   ],
+   [
+    "--spacing-size-8",
+    "9.6rem"
+   ],
+   [
+    "--spacing-size-9",
+    "12.8rem"
+   ],
+   [
+    "--radius-small",
+    "0.2rem"
+   ],
+   [
+    "--radius-checkbox",
+    "0.2rem"
+   ],
+   [
+    "--radius-base",
+    "0.4rem"
+   ],
+   [
+    "--radius-large",
+    "1rem"
+   ],
+   [
+    "--radius-extra-large",
+    "2rem"
+   ],
+   [
+    "--radius-2x-large",
+    "5rem"
+   ],
+   [
+    "--radius-circle",
+    "50%"
+   ],
+   [
+    "--border-thin",
+    "0.1rem"
+   ],
+   [
+    "--border-light",
+    "0.2rem"
+   ],
+   [
+    "--border-medium",
+    "0.4rem"
+   ],
+   [
+    "--shadow-image",
+    "0 4px 16px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--shadow-card",
+    "0 8px 24px 0 rgb(18 28 45/0.1)"
+   ],
+   [
+    "--shadow-navigation",
+    "0 14px 25px 0 rgb(18 28 45/0.12)"
+   ],
+   [
+    "--shadow-large",
+    "0 16px 60px 0 rgb(18 28 45/0.15)"
+   ],
+   [
+    "--filter-shadow",
+    "drop-shadow(0 0.6rem 1.2rem rgba(13,21,55,.1))"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    2748
+   ],
+   [
+    "#565b73",
+    526
+   ],
+   [
+    "#000d25",
+    467
+   ],
+   [
+    "#cacdd8",
+    97
+   ],
+   [
+    "#ef223a",
+    62
+   ],
+   [
+    "#7688c2",
+    51
+   ],
+   [
+    "#000000",
+    30
+   ],
+   [
+    "#0d122b",
+    22
+   ],
+   [
+    "#0263e0",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#000d25",
+    1018
+   ],
+   [
+    "#191f36",
+    103
+   ],
+   [
+    "#081f47",
+    33
+   ],
+   [
+    "#e8e8e8",
+    31
+   ],
+   [
+    "#000000",
+    13
+   ],
+   [
+    "#ffffff",
+    12
+   ],
+   [
+    "#1866ee",
+    12
+   ],
+   [
+    "#0d122b",
+    5
+   ],
+   [
+    "#f3f4f7",
+    4
+   ],
+   [
+    "#ef223a",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Whitney SSm\", helvetica, arial",
+    3292
+   ],
+   [
+    "Whitney-Book, Helvetica, sans-serif",
+    554
+   ],
+   [
+    "\"Twilio Sans Mono\", monospace",
+    81
+   ],
+   [
+    "Buffalo",
+    56
+   ],
+   [
+    "Whitney-Book",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    997
+   ],
+   [
+    "18px/400",
+    793
+   ],
+   [
+    "16px/400",
+    558
+   ],
+   [
+    "16px/600",
+    456
+   ],
+   [
+    "12px/400",
+    249
+   ],
+   [
+    "28px/400",
+    221
+   ],
+   [
+    "28px/700",
+    203
+   ],
+   [
+    "14px/500",
+    194
+   ],
+   [
+    "16px/300",
+    67
+   ],
+   [
+    "18px/700",
+    64
+   ],
+   [
+    "40px/400",
+    56
+   ],
+   [
+    "34px/700",
+    44
+   ],
+   [
+    "12px/500",
+    41
+   ],
+   [
+    "0px/400",
+    28
+   ],
+   [
+    "12px/600",
+    18
+   ],
+   [
+    "18px/600",
+    7
+   ],
+   [
+    "64px/700",
+    6
+   ],
+   [
+    "14px/600",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    16
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    29
+   ],
+   [
+    "1600px",
+    1
+   ],
+   [
+    "992px",
+    1
+   ],
+   [
+    "1400px",
+    1
+   ],
+   [
+    "1208px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "64px/32px",
+   "0px/0px",
+   "0px/0px",
+   "64px/32px",
+   "64px/64px",
+   "32px/0px",
+   "32px/32px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 124,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000d25"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The platform for conversations in the AI era",
+    "size": "34px",
+    "weight": "700",
+    "lh": "40px",
+    "ls": "-1.02px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 187
+   },
+   {
+    "tag": "h2",
+    "text": "Building blocks for every conversation",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1055
+   },
+   {
+    "tag": "h4",
+    "text": "Conversations New",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1871
+   },
+   {
+    "tag": "h4",
+    "text": "Messaging",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2548
+   },
+   {
+    "tag": "h4",
+    "text": "Email",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3225
+   },
+   {
+    "tag": "h4",
+    "text": "Voice",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3872
+   },
+   {
+    "tag": "h4",
+    "text": "User authentication",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4549
+   },
+   {
+    "tag": "h4",
+    "text": "Customer data",
+    "size": "18px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5226
+   },
+   {
+    "tag": "h2",
+    "text": "Build. Without limits.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5484
+   },
+   {
+    "tag": "h2",
+    "text": "Different teams, different stacks. Same trusted platform.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6448
+   },
+   {
+    "tag": "h2",
+    "text": "We think our track record speaks for itself",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7336
+   },
+   {
+    "tag": "h2",
+    "text": "TL;DR: Don’t wait for the future. Build it.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "-0.56px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9448
+   },
+   {
+    "tag": "h3",
+    "text": "Sources",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "-0.36px",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10244
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The Twilio platform empowers humans and AI agents to work together, co",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 323
+   },
+   {
+    "tag": "p",
+    "text": "Your toolkit is expanding. Discover a new generation of building block",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1135
+   },
+   {
+    "tag": "p",
+    "text": "Build continuous conversations with persistent memory, intelligence, a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1915
+   },
+   {
+    "tag": "p",
+    "text": "Send, receive, and manage SMS, RCS, WhatsApp, MMS, and more on our glo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2592
+   },
+   {
+    "tag": "p",
+    "text": "Deliver email at incredible scale with the trusted Twilio SendGrid Ema",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3269
+   },
+   {
+    "tag": "p",
+    "text": "Build voice experiences that strengthen customer connections while unl",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3916
+   },
+   {
+    "tag": "p",
+    "text": "Fight fraud and keep customer accounts secure with verification and id",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4593
+   },
+   {
+    "tag": "p",
+    "text": "Unify clean, consented customer data from any source for real-time ins",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24.5px",
+    "ls": "normal",
+    "family": "\"Whitney SSm\", helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5270
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "6px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 66
+   },
+   {
+    "text": "OK, got it",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 736
+   },
+   {
+    "text": "Adjust preferences",
+    "bg": "#0d122b",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "5px 10px",
+    "h": 31,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 772
+   },
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 523
+   },
+   {
+    "text": "View all products",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1299
+   },
+   {
+    "text": "Start conversations",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2021
+   },
+   {
+    "text": "Send messages",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2698
+   },
+   {
+    "text": "Send emails",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3350
+   },
+   {
+    "text": "Make calls",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4021
+   },
+   {
+    "text": "Verify users",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4698
+   },
+   {
+    "text": "Connect data",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5375
+   },
+   {
+    "text": "Python logo",
+    "bg": "#081f47",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 8px",
+    "h": 55,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5772
+   },
+   {
+    "text": "Start for free",
+    "bg": "#1866ee",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "50px",
+    "pad": "8px 24px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9752
+   },
+   {
+    "text": "Facebook logo",
+    "bg": null,
+    "color": "#000d25",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "0px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   },
+   {
+    "text": "LinkedIn logo",
+    "bg": null,
+    "color": "#000d25",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "0px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11108
+   }
+  ]
+ }
+}

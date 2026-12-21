@@ -1,0 +1,862 @@
+{
+ "url": "https://robinhood.com",
+ "slug": "robinhood",
+ "measuredAt": "2026-12-21T09:29:55.849Z",
+ "desktop": {
+  "title": "Robinhood: 24/5 Commission-Free Stock Trading & Investing",
+  "lang": "en",
+  "pageHeight": 7837,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#110e08",
+    4372
+   ],
+   [
+    "#ffffff",
+    911
+   ],
+   [
+    "#d9d9d9",
+    130
+   ],
+   [
+    "#35322d",
+    40
+   ],
+   [
+    "#ccff00",
+    29
+   ],
+   [
+    "#4d4a46",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#ccff00",
+    319
+   ],
+   [
+    "#000000",
+    212
+   ],
+   [
+    "#110e08",
+    206
+   ],
+   [
+    "#1c180d",
+    164
+   ],
+   [
+    "#ffffff",
+    102
+   ]
+  ],
+  "border": [
+   [
+    "1px #ccff00",
+    6
+   ],
+   [
+    "1px #110e08",
+    2
+   ],
+   [
+    "1px #35322d",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Phonic, Helvetica, system-ui",
+    5449
+   ],
+   [
+    "\"Martina Plantijn\", serif",
+    56
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4285
+   ],
+   [
+    "12px/400",
+    403
+   ],
+   [
+    "22px/400",
+    335
+   ],
+   [
+    "16px/700",
+    214
+   ],
+   [
+    "40px/400",
+    130
+   ],
+   [
+    "52px/400",
+    82
+   ],
+   [
+    "72px/400",
+    34
+   ],
+   [
+    "110px/400",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "36px",
+    8
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "825px",
+    1
+   ],
+   [
+    "700px",
+    1
+   ],
+   [
+    "648px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Trade all in one place",
+    "size": "110px",
+    "weight": "400",
+    "lh": "110px",
+    "ls": "-0.5px",
+    "family": "\"Martina Plantijn\", serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 205
+   },
+   {
+    "tag": "h3",
+    "text": "Intuitive trading tools",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#ccff00",
+    "transform": "none",
+    "y": 1230
+   },
+   {
+    "tag": "h1",
+    "text": "Build your strategy and track market trends, seamlessly",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1278
+   },
+   {
+    "tag": "h1",
+    "text": "Trade crypto 24/7",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 2103
+   },
+   {
+    "tag": "h1",
+    "text": "Your portfolio, handled by the pros",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2824
+   },
+   {
+    "tag": "h2",
+    "text": "Robinhood Protection Guarantee",
+    "size": "52px",
+    "weight": "400",
+    "lh": "62px",
+    "ls": "-1.5px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3483
+   },
+   {
+    "tag": "h1",
+    "text": "Become a better investor on the go, right in the app",
+    "size": "52px",
+    "weight": "400",
+    "lh": "62px",
+    "ls": "-2px",
+    "family": "Phonic, Helvetica",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 4770
+   },
+   {
+    "tag": "h1",
+    "text": "Join a new generation of investors",
+    "size": "72px",
+    "weight": "400",
+    "lh": "78px",
+    "ls": "-1px",
+    "family": "\"Martina Plantijn\", serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5663
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Robinhood Retirement: Get a 3% match every time with Robinhood Gold. G",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 64
+   },
+   {
+    "tag": "p",
+    "text": "Stocks & funds offered through Robinhood Financial. Crypto offered thr",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-1px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#d9d9d9",
+    "transform": "none",
+    "y": 1735
+   },
+   {
+    "tag": "p",
+    "text": "Get timely market insights with an expert-managed portfolio that proac",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-1px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2952
+   },
+   {
+    "tag": "p",
+    "text": "For illustrative purposes only. Portfolio management offered through R",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-1px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 3314
+   },
+   {
+    "tag": "p",
+    "text": "Investment Products • Not FDIC Insured • No Bank Guarantee • May Lose ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 6282
+   },
+   {
+    "tag": "p",
+    "text": "Robinhood Gold is a subscription-based membership program of premium s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 6323
+   },
+   {
+    "tag": "p",
+    "text": "Brokerage services are offered through Robinhood Financial LLC, (“RHF”",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 6414
+   },
+   {
+    "tag": "p",
+    "text": "Futures, options on futures and cleared swaps trading involves signifi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 6555
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 543
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1518
+   },
+   {
+    "text": "Learn more",
+    "bg": "#110e08",
+    "color": "#ffffff",
+    "border": "1px #110e08",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2282
+   },
+   {
+    "text": "Start investing",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3120
+   },
+   {
+    "text": "Get started",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5851
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#ccff00",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Robinhood: 24/5 Commission-Free Stock Trading & Investing",
+  "lang": "en",
+  "pageHeight": 10117,
+  "bodyBg": "#000000",
+  "tokenVars": [],
+  "text": [
+   [
+    "#110e08",
+    4356
+   ],
+   [
+    "#ffffff",
+    854
+   ],
+   [
+    "#d9d9d9",
+    130
+   ],
+   [
+    "#35322d",
+    40
+   ],
+   [
+    "#ccff00",
+    23
+   ],
+   [
+    "#4d4a46",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#ccff00",
+    500
+   ],
+   [
+    "#000000",
+    205
+   ],
+   [
+    "#110e08",
+    149
+   ],
+   [
+    "#1c180d",
+    82
+   ],
+   [
+    "#ffffff",
+    76
+   ]
+  ],
+  "border": [
+   [
+    "1px #ccff00",
+    5
+   ],
+   [
+    "1px #110e08",
+    2
+   ],
+   [
+    "1px #35322d",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Phonic, Helvetica, system-ui",
+    5370
+   ],
+   [
+    "\"Martina Plantijn\", serif",
+    56
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4102
+   ],
+   [
+    "12px/400",
+    403
+   ],
+   [
+    "18px/400",
+    202
+   ],
+   [
+    "16px/700",
+    146
+   ],
+   [
+    "22px/400",
+    133
+   ],
+   [
+    "25px/400",
+    107
+   ],
+   [
+    "14px/400",
+    104
+   ],
+   [
+    "40px/400",
+    82
+   ],
+   [
+    "14px/700",
+    68
+   ],
+   [
+    "44px/400",
+    34
+   ],
+   [
+    "28px/400",
+    23
+   ],
+   [
+    "60px/400",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "36px",
+    7
+   ]
+  ],
+  "shadows": [],
+  "widths": [],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "relative",
+   "bg": "#000000",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Trade all in one place",
+    "size": "60px",
+    "weight": "400",
+    "lh": "63px",
+    "ls": "-0.5px",
+    "family": "\"Martina Plantijn\", serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 204
+   },
+   {
+    "tag": "h3",
+    "text": "Intuitive trading tools",
+    "size": "28px",
+    "weight": "400",
+    "lh": "34px",
+    "ls": "-0.33px",
+    "family": "Phonic, Helvetica",
+    "color": "#ccff00",
+    "transform": "none",
+    "y": 905
+   },
+   {
+    "tag": "h1",
+    "text": "Build your strategy and track market trends, seamlessly",
+    "size": "25px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.34px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 939
+   },
+   {
+    "tag": "h1",
+    "text": "Trade crypto 24/7",
+    "size": "25px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.34px",
+    "family": "Phonic, Helvetica",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 1941
+   },
+   {
+    "tag": "h1",
+    "text": "Your portfolio, handled by the pros",
+    "size": "25px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.34px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2706
+   },
+   {
+    "tag": "h2",
+    "text": "Robinhood Protection Guarantee",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3702
+   },
+   {
+    "tag": "h1",
+    "text": "Become a better investor on the go, right in the app",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "Phonic, Helvetica",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 4534
+   },
+   {
+    "tag": "h1",
+    "text": "Join a new generation of investors",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-1px",
+    "family": "\"Martina Plantijn\", serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5425
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Robinhood Retirement: Get a 3% match every time with Robinhood Gold. G",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 64
+   },
+   {
+    "tag": "p",
+    "text": "Stocks & funds offered through Robinhood Financial. Crypto offered thr",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-0.34px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#d9d9d9",
+    "transform": "none",
+    "y": 1752
+   },
+   {
+    "tag": "p",
+    "text": "Get timely market insights with an expert-managed portfolio that proac",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-0.34px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2784
+   },
+   {
+    "tag": "p",
+    "text": "For illustrative purposes only. Portfolio management offered through R",
+    "size": "13px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "-0.34px",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 3520
+   },
+   {
+    "tag": "p",
+    "text": "Investment Products • Not FDIC Insured • No Bank Guarantee • May Lose ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 7954
+   },
+   {
+    "tag": "p",
+    "text": "Robinhood Gold is a subscription-based membership program of premium s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 8020
+   },
+   {
+    "tag": "p",
+    "text": "Brokerage services are offered through Robinhood Financial LLC, (“RHF”",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 8161
+   },
+   {
+    "tag": "p",
+    "text": "Futures, options on futures and cleared swaps trading involves signifi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Capsule Sans Text\", sans-serif",
+    "color": "#110e08",
+    "transform": "none",
+    "y": 8402
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 513
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1108
+   },
+   {
+    "text": "Learn more",
+    "bg": "#110e08",
+    "color": "#ffffff",
+    "border": "1px #110e08",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2115
+   },
+   {
+    "text": "Get started",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2976
+   },
+   {
+    "text": "Get started",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "13px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5593
+   },
+   {
+    "text": "Get app",
+    "bg": "#ccff00",
+    "color": "#110e08",
+    "border": "1px #ccff00",
+    "radius": "36px",
+    "pad": "0px 32px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   }
+  ]
+ }
+}

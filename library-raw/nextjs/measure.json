@@ -1,0 +1,2643 @@
+{
+ "url": "https://nextjs.org",
+ "slug": "nextjs",
+ "measuredAt": "2026-12-21T09:25:15.250Z",
+ "desktop": {
+  "title": "Next.js by Vercel - The React Framework",
+  "lang": "en",
+  "pageHeight": 6321,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--geist-page-margin",
+    "24px"
+   ],
+   [
+    "--geist-page-width",
+    "1200px"
+   ],
+   [
+    "--geist-page-width-with-margin",
+    "calc(1200px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-cyan",
+    "#50e3c2"
+   ],
+   [
+    "--geist-warning",
+    "#f5a623"
+   ],
+   [
+    "--geist-error",
+    "#e00"
+   ],
+   [
+    "--ds-blue-100",
+    "hsla(212, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-blue-200",
+    "hsla(210, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-blue-300",
+    "hsla(210, 100%, 94%, 1)"
+   ],
+   [
+    "--ds-blue-400",
+    "hsla(209, 100%, 90%, 1)"
+   ],
+   [
+    "--ds-blue-500",
+    "hsla(209, 100%, 80%, 1)"
+   ],
+   [
+    "--ds-blue-600",
+    "hsla(208, 100%, 66%, 1)"
+   ],
+   [
+    "--ds-blue-700",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-800",
+    "hsla(212, 100%, 41%, 1)"
+   ],
+   [
+    "--ds-blue-900",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--ds-blue-1000",
+    "hsla(211, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-red-100",
+    "hsla(0, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-red-200",
+    "hsla(0, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-red-300",
+    "hsla(0, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-red-400",
+    "hsla(0, 90%, 92%, 1)"
+   ],
+   [
+    "--ds-red-500",
+    "hsla(0, 82%, 85%, 1)"
+   ],
+   [
+    "--ds-red-600",
+    "hsla(359, 90%, 71%, 1)"
+   ],
+   [
+    "--ds-red-700",
+    "hsla(358, 75%, 59%, 1)"
+   ],
+   [
+    "--ds-red-800",
+    "hsla(358, 70%, 52%, 1)"
+   ],
+   [
+    "--ds-red-900",
+    "hsla(358, 66%, 48%, 1)"
+   ],
+   [
+    "--ds-red-1000",
+    "hsla(355, 49%, 15%, 1)"
+   ],
+   [
+    "--ds-amber-100",
+    "hsla(39, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-amber-200",
+    "hsla(44, 100%, 92%, 1)"
+   ],
+   [
+    "--ds-amber-300",
+    "hsla(43, 96%, 90%, 1)"
+   ],
+   [
+    "--ds-amber-400",
+    "hsla(42, 100%, 78%, 1)"
+   ],
+   [
+    "--ds-amber-500",
+    "hsla(38, 100%, 71%, 1)"
+   ],
+   [
+    "--ds-amber-600",
+    "hsla(36, 90%, 62%, 1)"
+   ],
+   [
+    "--ds-amber-700",
+    "hsla(39, 100%, 57%, 1)"
+   ],
+   [
+    "--ds-amber-800",
+    "hsla(35, 100%, 52%, 1)"
+   ],
+   [
+    "--ds-amber-900",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--ds-amber-1000",
+    "hsla(20, 79%, 17%, 1)"
+   ],
+   [
+    "--ds-green-100",
+    "hsla(120, 60%, 96%, 1)"
+   ],
+   [
+    "--ds-green-200",
+    "hsla(120, 60%, 95%, 1)"
+   ],
+   [
+    "--ds-green-300",
+    "hsla(120, 60%, 91%, 1)"
+   ],
+   [
+    "--ds-green-400",
+    "hsla(122, 60%, 86%, 1)"
+   ],
+   [
+    "--ds-green-500",
+    "hsla(124, 60%, 75%, 1)"
+   ],
+   [
+    "--ds-green-600",
+    "hsla(125, 60%, 64%, 1)"
+   ],
+   [
+    "--ds-green-700",
+    "hsla(131, 41%, 46%, 1)"
+   ],
+   [
+    "--ds-green-800",
+    "hsla(132, 43%, 39%, 1)"
+   ],
+   [
+    "--ds-green-900",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--ds-green-1000",
+    "hsla(128, 29%, 15%, 1)"
+   ],
+   [
+    "--ds-teal-100",
+    "hsla(169, 70%, 96%, 1)"
+   ],
+   [
+    "--ds-teal-200",
+    "hsla(167, 70%, 94%, 1)"
+   ],
+   [
+    "--ds-teal-300",
+    "hsla(168, 70%, 90%, 1)"
+   ],
+   [
+    "--ds-teal-400",
+    "hsla(170, 70%, 85%, 1)"
+   ],
+   [
+    "--ds-teal-500",
+    "hsla(170, 70%, 72%, 1)"
+   ],
+   [
+    "--ds-teal-600",
+    "hsla(170, 70%, 57%, 1)"
+   ],
+   [
+    "--ds-teal-700",
+    "hsla(173, 80%, 36%, 1)"
+   ],
+   [
+    "--ds-teal-800",
+    "hsla(173, 83%, 30%, 1)"
+   ],
+   [
+    "--ds-teal-900",
+    "hsla(174, 91%, 25%, 1)"
+   ],
+   [
+    "--ds-teal-1000",
+    "hsla(171, 80%, 13%, 1)"
+   ],
+   [
+    "--ds-purple-100",
+    "hsla(276, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-purple-200",
+    "hsla(277, 87%, 97%, 1)"
+   ],
+   [
+    "--ds-purple-300",
+    "hsla(274, 78%, 95%, 1)"
+   ],
+   [
+    "--ds-purple-400",
+    "hsla(276, 71%, 92%, 1)"
+   ],
+   [
+    "--ds-purple-500",
+    "hsla(274, 70%, 82%, 1)"
+   ],
+   [
+    "--ds-purple-600",
+    "hsla(273, 72%, 73%, 1)"
+   ],
+   [
+    "--ds-purple-700",
+    "hsla(272, 51%, 54%, 1)"
+   ],
+   [
+    "--ds-purple-800",
+    "hsla(272, 47%, 45%, 1)"
+   ],
+   [
+    "--ds-purple-900",
+    "hsla(274, 71%, 43%, 1)"
+   ],
+   [
+    "--ds-purple-1000",
+    "hsla(276, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-pink-100",
+    "hsla(330, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-pink-200",
+    "hsla(340, 90%, 96%, 1)"
+   ],
+   [
+    "--ds-pink-300",
+    "hsla(340, 82%, 94%, 1)"
+   ],
+   [
+    "--ds-pink-400",
+    "hsla(341, 76%, 91%, 1)"
+   ],
+   [
+    "--ds-pink-500",
+    "hsla(340, 75%, 84%, 1)"
+   ],
+   [
+    "--ds-pink-600",
+    "hsla(341, 75%, 73%, 1)"
+   ],
+   [
+    "--ds-pink-700",
+    "hsla(336, 80%, 58%, 1)"
+   ],
+   [
+    "--ds-pink-800",
+    "hsla(336, 74%, 51%, 1)"
+   ],
+   [
+    "--ds-pink-900",
+    "hsla(336, 65%, 45%, 1)"
+   ],
+   [
+    "--ds-pink-1000",
+    "hsla(333, 74%, 15%, 1)"
+   ],
+   [
+    "--shiki-color-text",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--shiki-color-background",
+    "hsla(0, 0%, 100%, 1)"
+   ],
+   [
+    "--shiki-token-constant",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--shiki-token-string",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-comment",
+    "hsla(0, 0%, 30%, 1)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "hsla(336, 65%, 45%, 1)"
+   ],
+   [
+    "--shiki-token-parameter",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-function",
+    "hsla(274, 71%, 43%, 1)"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--shiki-token-link",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--geist-space",
+    "4px"
+   ],
+   [
+    "--geist-space-2x",
+    "8px"
+   ],
+   [
+    "--geist-space-3x",
+    "12px"
+   ],
+   [
+    "--geist-space-4x",
+    "16px"
+   ],
+   [
+    "--geist-space-6x",
+    "24px"
+   ],
+   [
+    "--geist-space-8x",
+    "32px"
+   ],
+   [
+    "--geist-space-10x",
+    "40px"
+   ],
+   [
+    "--geist-space-16x",
+    "64px"
+   ],
+   [
+    "--geist-space-24x",
+    "96px"
+   ],
+   [
+    "--geist-space-32x",
+    "128px"
+   ],
+   [
+    "--geist-space-48x",
+    "192px"
+   ],
+   [
+    "--geist-space-64x",
+    "256px"
+   ],
+   [
+    "--geist-space-small",
+    "32px"
+   ],
+   [
+    "--geist-space-medium",
+    "36px"
+   ],
+   [
+    "--geist-space-large",
+    "40px"
+   ],
+   [
+    "--geist-space-gap",
+    "24px"
+   ],
+   [
+    "--geist-space-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-space-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap",
+    "24px"
+   ],
+   [
+    "--geist-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap-double",
+    "40px"
+   ],
+   [
+    "--geist-gap-section",
+    "32px"
+   ],
+   [
+    "--geist-space-negative",
+    "-4px"
+   ],
+   [
+    "--geist-space-2x-negative",
+    "-8px"
+   ],
+   [
+    "--geist-space-4x-negative",
+    "-16px"
+   ],
+   [
+    "--geist-space-8x-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-16x-negative",
+    "-64px"
+   ],
+   [
+    "--geist-space-24x-negative",
+    "-96px"
+   ],
+   [
+    "--geist-space-32x-negative",
+    "-128px"
+   ],
+   [
+    "--geist-space-48x-negative",
+    "-192px"
+   ],
+   [
+    "--geist-space-64x-negative",
+    "-256px"
+   ],
+   [
+    "--geist-space-small-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-medium-negative",
+    "-36px"
+   ],
+   [
+    "--geist-space-large-negative",
+    "-40px"
+   ],
+   [
+    "--geist-space-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-space-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-space-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-double-negative",
+    "-40px"
+   ],
+   [
+    "--ds-page-width",
+    "1400px"
+   ],
+   [
+    "--ds-page-width-with-margin",
+    "calc(1400px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-radius",
+    "6px"
+   ],
+   [
+    "--geist-marketing-radius",
+    "8px"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-sub-menu-height",
+    "46px"
+   ],
+   [
+    "--footer-height",
+    "79px"
+   ],
+   [
+    "--geist-form-large-font",
+    "1rem"
+   ],
+   [
+    "--geist-form-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--geist-form-large-height",
+    "40px"
+   ],
+   [
+    "--geist-form-small-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-line-height",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-height",
+    "32px"
+   ],
+   [
+    "--geist-form-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-line-height",
+    "1.25rem"
+   ],
+   [
+    "--geist-form-height",
+    "36px"
+   ],
+   [
+    "--ds-size-small",
+    "32px"
+   ],
+   [
+    "--ds-size-medium",
+    "36px"
+   ],
+   [
+    "--ds-size-large",
+    "40px"
+   ],
+   [
+    "--ds-control-decoration-size",
+    "14px"
+   ],
+   [
+    "--ds-popover-padding",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-height",
+    "36px"
+   ],
+   [
+    "--ds-popover-row-radius",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-padding",
+    "0 8px"
+   ],
+   [
+    "--geist-text-gradient",
+    "linear-gradient(180deg, #000c 0%, #000 100%)"
+   ],
+   [
+    "--header-border-bottom",
+    "0 1px 0 0 #0000001a"
+   ],
+   [
+    "--header-import-flow-background",
+    "#fafafacc"
+   ],
+   [
+    "--ds-shadow-background-border",
+    "0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-border-base",
+    "0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border-inset",
+    "inset 0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border",
+    "0 0 0 1px #00000014, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-2xs",
+    "0px 1px 1px #0000000a"
+   ],
+   [
+    "--ds-shadow-xs",
+    "0px 1px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-small",
+    "0px 2px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-border-small",
+    "0 0 0 1px #00000014, 0px 2px 2px #0000000a, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-medium",
+    "0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a"
+   ],
+   [
+    "--ds-shadow-large",
+    "0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a"
+   ],
+   [
+    "--ds-shadow-xl",
+    "0px 1px 1px #00000005, 0px 4px 8px -4px #0000000a, 0px 16px 24px -8px #0000000f"
+   ],
+   [
+    "--ds-focus-ring",
+    "0 0 0 2px hsla(0, 0%, 100%, 1), 0 0 0 4px hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-focus-ring-outline",
+    "2px solid hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-overlay-backdrop-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--geist-success-lighter",
+    "#d3e5ff"
+   ],
+   [
+    "--geist-success-light",
+    "#3291ff"
+   ],
+   [
+    "--geist-success",
+    "#0070f3"
+   ],
+   [
+    "--geist-success-dark",
+    "#0761d1"
+   ],
+   [
+    "--geist-error-lighter",
+    "#f7d4d6"
+   ],
+   [
+    "--geist-error-light",
+    "#ff1a1a"
+   ],
+   [
+    "--geist-error-dark",
+    "#c50000"
+   ],
+   [
+    "--geist-warning-lighter",
+    "#ffefcf"
+   ],
+   [
+    "--geist-warning-light",
+    "#f7b955"
+   ],
+   [
+    "--geist-warning-dark",
+    "#ab570a"
+   ],
+   [
+    "--geist-violet-lighter",
+    "#d8ccf1"
+   ],
+   [
+    "--geist-violet-light",
+    "#8a63d2"
+   ],
+   [
+    "--geist-violet",
+    "#7928ca"
+   ],
+   [
+    "--geist-violet-dark",
+    "#4c2889"
+   ],
+   [
+    "--geist-violet-background",
+    "#fff"
+   ],
+   [
+    "--geist-violet-background-secondary",
+    "#291c3a"
+   ],
+   [
+    "--geist-violet-background-tertiary",
+    "#eae5f4"
+   ],
+   [
+    "--geist-background-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--geist-foreground-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--geist-console-header",
+    "#efe7ed"
+   ],
+   [
+    "--geist-console-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-console-text-color-default",
+    "#000"
+   ],
+   [
+    "--geist-console-text-color-blue",
+    "#0070f3"
+   ],
+   [
+    "--geist-console-text-color-pink",
+    "#eb367f"
+   ],
+   [
+    "--geist-console-text-color-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-cyan-lighter",
+    "#aaffec"
+   ],
+   [
+    "--geist-cyan-light",
+    "#79ffe1"
+   ],
+   [
+    "--geist-cyan-dark",
+    "#29bc9b"
+   ],
+   [
+    "--geist-highlight-purple",
+    "#f81ce5"
+   ],
+   [
+    "--geist-highlight-magenta",
+    "#eb367f"
+   ],
+   [
+    "--geist-highlight-pink",
+    "#ff0080"
+   ],
+   [
+    "--geist-highlight-yellow",
+    "#fff500"
+   ],
+   [
+    "--geist-foreground",
+    "#000"
+   ],
+   [
+    "--geist-background",
+    "#fff"
+   ],
+   [
+    "--geist-selection",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--geist-selection-text-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--accents-1",
+    "#fafafa"
+   ],
+   [
+    "--accents-2",
+    "#eaeaea"
+   ],
+   [
+    "--accents-3",
+    "#999"
+   ],
+   [
+    "--accents-4",
+    "#888"
+   ],
+   [
+    "--accents-5",
+    "#666"
+   ],
+   [
+    "--accents-6",
+    "#444"
+   ],
+   [
+    "--accents-7",
+    "#333"
+   ],
+   [
+    "--accents-8",
+    "#111"
+   ],
+   [
+    "--geist-link-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--geist-marketing-gray",
+    "#fafbfc"
+   ],
+   [
+    "--geist-code",
+    "#000"
+   ],
+   [
+    "--geist-secondary-lighter",
+    "#eaeaea"
+   ],
+   [
+    "--geist-secondary-light",
+    "#999"
+   ],
+   [
+    "--geist-secondary",
+    "#666"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    2436
+   ],
+   [
+    "#171717",
+    1121
+   ],
+   [
+    "#ffffff",
+    95
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    174
+   ],
+   [
+    "#0057ff",
+    16
+   ],
+   [
+    "#ffffff",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #e6e6e6",
+    6
+   ],
+   [
+    "1px null",
+    5
+   ],
+   [
+    "2px #0057ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans, \"GeistSans Fallback\"",
+    3626
+   ],
+   [
+    "\"Geist Mono\", ui-monospace, SFMono-Regular",
+    26
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1830
+   ],
+   [
+    "14px/400",
+    441
+   ],
+   [
+    "32px/400",
+    306
+   ],
+   [
+    "14px/500",
+    196
+   ],
+   [
+    "18px/400",
+    196
+   ],
+   [
+    "56px/450",
+    186
+   ],
+   [
+    "16px/550",
+    184
+   ],
+   [
+    "16px/600",
+    71
+   ],
+   [
+    "24px/400",
+    66
+   ],
+   [
+    "24px/550",
+    48
+   ],
+   [
+    "16px/450",
+    33
+   ],
+   [
+    "64px/450",
+    31
+   ],
+   [
+    "18px/550",
+    29
+   ],
+   [
+    "16px/500",
+    23
+   ],
+   [
+    "40px/450",
+    10
+   ],
+   [
+    "12px/400",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "2px",
+    16
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ],
+   [
+    "6px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px ",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgb(250, 250, 250) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1448px",
+    3
+   ],
+   [
+    "672px",
+    2
+   ],
+   [
+    "648px",
+    1
+   ],
+   [
+    "1392px",
+    1
+   ],
+   [
+    "872px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "144px/144px",
+   "144px/144px",
+   "144px/144px",
+   "120px/168px",
+   "144px/144px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The React Framework for the Web",
+    "size": "64px",
+    "weight": "450",
+    "lh": "64px",
+    "ls": "-3.84px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 398
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build great products on the web",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 902
+   },
+   {
+    "tag": "h2",
+    "text": "Built on a foundation of fast, production-grade tooling",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 2452
+   },
+   {
+    "tag": "h2",
+    "text": "The framework of choice when it matters",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3164
+   },
+   {
+    "tag": "h2",
+    "text": "Get started in seconds",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4780
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to deploy?",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5609
+   },
+   {
+    "tag": "h2",
+    "text": "Get started",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5801
+   },
+   {
+    "tag": "h2",
+    "text": "More",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5801
+   },
+   {
+    "tag": "h2",
+    "text": "About Vercel",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5801
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 5801
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "For performance, efficiency and developer experience. Next.js is trust",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 3860
+   },
+   {
+    "tag": "p",
+    "text": "Jumpstart your Next.js development with pre-built solutions from Verce",
+    "size": "18px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 4908
+   },
+   {
+    "tag": "p",
+    "text": "Stay updated on new releases and features, guides, and case studies.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 5885
+   }
+  ],
+  "btns": [
+   {
+    "text": "Search…⌘K",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 16
+   },
+   {
+    "text": "Ask AI",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 16
+   },
+   {
+    "text": "Deploy Now",
+    "bg": "#0057ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4988
+   },
+   {
+    "text": "All templates",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4988
+   },
+   {
+    "text": "Get started",
+    "bg": "#0057ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5619
+   },
+   {
+    "text": "Learn Next.js",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5619
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 5837
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Next.js by Vercel - The React Framework",
+  "lang": "en",
+  "pageHeight": 10440,
+  "bodyBg": "#fafafa",
+  "tokenVars": [
+   [
+    "--geist-page-margin",
+    "24px"
+   ],
+   [
+    "--geist-page-width",
+    "1200px"
+   ],
+   [
+    "--geist-page-width-with-margin",
+    "calc(1200px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-cyan",
+    "#50e3c2"
+   ],
+   [
+    "--geist-warning",
+    "#f5a623"
+   ],
+   [
+    "--geist-error",
+    "#e00"
+   ],
+   [
+    "--ds-blue-100",
+    "hsla(212, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-blue-200",
+    "hsla(210, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-blue-300",
+    "hsla(210, 100%, 94%, 1)"
+   ],
+   [
+    "--ds-blue-400",
+    "hsla(209, 100%, 90%, 1)"
+   ],
+   [
+    "--ds-blue-500",
+    "hsla(209, 100%, 80%, 1)"
+   ],
+   [
+    "--ds-blue-600",
+    "hsla(208, 100%, 66%, 1)"
+   ],
+   [
+    "--ds-blue-700",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-blue-800",
+    "hsla(212, 100%, 41%, 1)"
+   ],
+   [
+    "--ds-blue-900",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--ds-blue-1000",
+    "hsla(211, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-red-100",
+    "hsla(0, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-red-200",
+    "hsla(0, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-red-300",
+    "hsla(0, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-red-400",
+    "hsla(0, 90%, 92%, 1)"
+   ],
+   [
+    "--ds-red-500",
+    "hsla(0, 82%, 85%, 1)"
+   ],
+   [
+    "--ds-red-600",
+    "hsla(359, 90%, 71%, 1)"
+   ],
+   [
+    "--ds-red-700",
+    "hsla(358, 75%, 59%, 1)"
+   ],
+   [
+    "--ds-red-800",
+    "hsla(358, 70%, 52%, 1)"
+   ],
+   [
+    "--ds-red-900",
+    "hsla(358, 66%, 48%, 1)"
+   ],
+   [
+    "--ds-red-1000",
+    "hsla(355, 49%, 15%, 1)"
+   ],
+   [
+    "--ds-amber-100",
+    "hsla(39, 100%, 95%, 1)"
+   ],
+   [
+    "--ds-amber-200",
+    "hsla(44, 100%, 92%, 1)"
+   ],
+   [
+    "--ds-amber-300",
+    "hsla(43, 96%, 90%, 1)"
+   ],
+   [
+    "--ds-amber-400",
+    "hsla(42, 100%, 78%, 1)"
+   ],
+   [
+    "--ds-amber-500",
+    "hsla(38, 100%, 71%, 1)"
+   ],
+   [
+    "--ds-amber-600",
+    "hsla(36, 90%, 62%, 1)"
+   ],
+   [
+    "--ds-amber-700",
+    "hsla(39, 100%, 57%, 1)"
+   ],
+   [
+    "--ds-amber-800",
+    "hsla(35, 100%, 52%, 1)"
+   ],
+   [
+    "--ds-amber-900",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--ds-amber-1000",
+    "hsla(20, 79%, 17%, 1)"
+   ],
+   [
+    "--ds-green-100",
+    "hsla(120, 60%, 96%, 1)"
+   ],
+   [
+    "--ds-green-200",
+    "hsla(120, 60%, 95%, 1)"
+   ],
+   [
+    "--ds-green-300",
+    "hsla(120, 60%, 91%, 1)"
+   ],
+   [
+    "--ds-green-400",
+    "hsla(122, 60%, 86%, 1)"
+   ],
+   [
+    "--ds-green-500",
+    "hsla(124, 60%, 75%, 1)"
+   ],
+   [
+    "--ds-green-600",
+    "hsla(125, 60%, 64%, 1)"
+   ],
+   [
+    "--ds-green-700",
+    "hsla(131, 41%, 46%, 1)"
+   ],
+   [
+    "--ds-green-800",
+    "hsla(132, 43%, 39%, 1)"
+   ],
+   [
+    "--ds-green-900",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--ds-green-1000",
+    "hsla(128, 29%, 15%, 1)"
+   ],
+   [
+    "--ds-teal-100",
+    "hsla(169, 70%, 96%, 1)"
+   ],
+   [
+    "--ds-teal-200",
+    "hsla(167, 70%, 94%, 1)"
+   ],
+   [
+    "--ds-teal-300",
+    "hsla(168, 70%, 90%, 1)"
+   ],
+   [
+    "--ds-teal-400",
+    "hsla(170, 70%, 85%, 1)"
+   ],
+   [
+    "--ds-teal-500",
+    "hsla(170, 70%, 72%, 1)"
+   ],
+   [
+    "--ds-teal-600",
+    "hsla(170, 70%, 57%, 1)"
+   ],
+   [
+    "--ds-teal-700",
+    "hsla(173, 80%, 36%, 1)"
+   ],
+   [
+    "--ds-teal-800",
+    "hsla(173, 83%, 30%, 1)"
+   ],
+   [
+    "--ds-teal-900",
+    "hsla(174, 91%, 25%, 1)"
+   ],
+   [
+    "--ds-teal-1000",
+    "hsla(171, 80%, 13%, 1)"
+   ],
+   [
+    "--ds-purple-100",
+    "hsla(276, 100%, 97%, 1)"
+   ],
+   [
+    "--ds-purple-200",
+    "hsla(277, 87%, 97%, 1)"
+   ],
+   [
+    "--ds-purple-300",
+    "hsla(274, 78%, 95%, 1)"
+   ],
+   [
+    "--ds-purple-400",
+    "hsla(276, 71%, 92%, 1)"
+   ],
+   [
+    "--ds-purple-500",
+    "hsla(274, 70%, 82%, 1)"
+   ],
+   [
+    "--ds-purple-600",
+    "hsla(273, 72%, 73%, 1)"
+   ],
+   [
+    "--ds-purple-700",
+    "hsla(272, 51%, 54%, 1)"
+   ],
+   [
+    "--ds-purple-800",
+    "hsla(272, 47%, 45%, 1)"
+   ],
+   [
+    "--ds-purple-900",
+    "hsla(274, 71%, 43%, 1)"
+   ],
+   [
+    "--ds-purple-1000",
+    "hsla(276, 100%, 15%, 1)"
+   ],
+   [
+    "--ds-pink-100",
+    "hsla(330, 100%, 96%, 1)"
+   ],
+   [
+    "--ds-pink-200",
+    "hsla(340, 90%, 96%, 1)"
+   ],
+   [
+    "--ds-pink-300",
+    "hsla(340, 82%, 94%, 1)"
+   ],
+   [
+    "--ds-pink-400",
+    "hsla(341, 76%, 91%, 1)"
+   ],
+   [
+    "--ds-pink-500",
+    "hsla(340, 75%, 84%, 1)"
+   ],
+   [
+    "--ds-pink-600",
+    "hsla(341, 75%, 73%, 1)"
+   ],
+   [
+    "--ds-pink-700",
+    "hsla(336, 80%, 58%, 1)"
+   ],
+   [
+    "--ds-pink-800",
+    "hsla(336, 74%, 51%, 1)"
+   ],
+   [
+    "--ds-pink-900",
+    "hsla(336, 65%, 45%, 1)"
+   ],
+   [
+    "--ds-pink-1000",
+    "hsla(333, 74%, 15%, 1)"
+   ],
+   [
+    "--shiki-color-text",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--shiki-color-background",
+    "hsla(0, 0%, 100%, 1)"
+   ],
+   [
+    "--shiki-token-constant",
+    "hsla(211, 100%, 42%, 1)"
+   ],
+   [
+    "--shiki-token-string",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-comment",
+    "hsla(0, 0%, 30%, 1)"
+   ],
+   [
+    "--shiki-token-keyword",
+    "hsla(336, 65%, 45%, 1)"
+   ],
+   [
+    "--shiki-token-parameter",
+    "hsla(30, 100%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-function",
+    "hsla(274, 71%, 43%, 1)"
+   ],
+   [
+    "--shiki-token-string-expression",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--shiki-token-punctuation",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--shiki-token-link",
+    "hsla(133, 50%, 32%, 1)"
+   ],
+   [
+    "--geist-space",
+    "4px"
+   ],
+   [
+    "--geist-space-2x",
+    "8px"
+   ],
+   [
+    "--geist-space-3x",
+    "12px"
+   ],
+   [
+    "--geist-space-4x",
+    "16px"
+   ],
+   [
+    "--geist-space-6x",
+    "24px"
+   ],
+   [
+    "--geist-space-8x",
+    "32px"
+   ],
+   [
+    "--geist-space-10x",
+    "40px"
+   ],
+   [
+    "--geist-space-16x",
+    "64px"
+   ],
+   [
+    "--geist-space-24x",
+    "96px"
+   ],
+   [
+    "--geist-space-32x",
+    "128px"
+   ],
+   [
+    "--geist-space-48x",
+    "192px"
+   ],
+   [
+    "--geist-space-64x",
+    "256px"
+   ],
+   [
+    "--geist-space-small",
+    "32px"
+   ],
+   [
+    "--geist-space-medium",
+    "36px"
+   ],
+   [
+    "--geist-space-large",
+    "40px"
+   ],
+   [
+    "--geist-space-gap",
+    "24px"
+   ],
+   [
+    "--geist-space-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-space-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap",
+    "24px"
+   ],
+   [
+    "--geist-gap-half",
+    "12px"
+   ],
+   [
+    "--geist-gap-quarter",
+    "8px"
+   ],
+   [
+    "--geist-gap-double",
+    "40px"
+   ],
+   [
+    "--geist-gap-section",
+    "32px"
+   ],
+   [
+    "--geist-space-negative",
+    "-4px"
+   ],
+   [
+    "--geist-space-2x-negative",
+    "-8px"
+   ],
+   [
+    "--geist-space-4x-negative",
+    "-16px"
+   ],
+   [
+    "--geist-space-8x-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-16x-negative",
+    "-64px"
+   ],
+   [
+    "--geist-space-24x-negative",
+    "-96px"
+   ],
+   [
+    "--geist-space-32x-negative",
+    "-128px"
+   ],
+   [
+    "--geist-space-48x-negative",
+    "-192px"
+   ],
+   [
+    "--geist-space-64x-negative",
+    "-256px"
+   ],
+   [
+    "--geist-space-small-negative",
+    "-32px"
+   ],
+   [
+    "--geist-space-medium-negative",
+    "-36px"
+   ],
+   [
+    "--geist-space-large-negative",
+    "-40px"
+   ],
+   [
+    "--geist-space-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-space-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-space-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-negative",
+    "-24px"
+   ],
+   [
+    "--geist-gap-half-negative",
+    "-12px"
+   ],
+   [
+    "--geist-gap-quarter-negative",
+    "-8px"
+   ],
+   [
+    "--geist-gap-double-negative",
+    "-40px"
+   ],
+   [
+    "--ds-page-width",
+    "1400px"
+   ],
+   [
+    "--ds-page-width-with-margin",
+    "calc(1400px + calc(2 * 24px))"
+   ],
+   [
+    "--geist-radius",
+    "6px"
+   ],
+   [
+    "--geist-marketing-radius",
+    "8px"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-sub-menu-height",
+    "46px"
+   ],
+   [
+    "--footer-height",
+    "79px"
+   ],
+   [
+    "--geist-form-large-font",
+    "1rem"
+   ],
+   [
+    "--geist-form-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--geist-form-large-height",
+    "40px"
+   ],
+   [
+    "--geist-form-small-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-line-height",
+    ".875rem"
+   ],
+   [
+    "--geist-form-small-height",
+    "32px"
+   ],
+   [
+    "--geist-form-font",
+    ".875rem"
+   ],
+   [
+    "--geist-form-line-height",
+    "1.25rem"
+   ],
+   [
+    "--geist-form-height",
+    "36px"
+   ],
+   [
+    "--ds-size-small",
+    "32px"
+   ],
+   [
+    "--ds-size-medium",
+    "36px"
+   ],
+   [
+    "--ds-size-large",
+    "40px"
+   ],
+   [
+    "--ds-control-decoration-size",
+    "14px"
+   ],
+   [
+    "--ds-popover-padding",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-height",
+    "36px"
+   ],
+   [
+    "--ds-popover-row-radius",
+    "6px"
+   ],
+   [
+    "--ds-popover-row-padding",
+    "0 8px"
+   ],
+   [
+    "--geist-text-gradient",
+    "linear-gradient(180deg, #000c 0%, #000 100%)"
+   ],
+   [
+    "--header-border-bottom",
+    "0 1px 0 0 #0000001a"
+   ],
+   [
+    "--header-import-flow-background",
+    "#fafafacc"
+   ],
+   [
+    "--ds-shadow-background-border",
+    "0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-border-base",
+    "0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border-inset",
+    "inset 0 0 0 1px #00000014"
+   ],
+   [
+    "--ds-shadow-border",
+    "0 0 0 1px #00000014, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-2xs",
+    "0px 1px 1px #0000000a"
+   ],
+   [
+    "--ds-shadow-xs",
+    "0px 1px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-small",
+    "0px 2px 2px #0000000a"
+   ],
+   [
+    "--ds-shadow-border-small",
+    "0 0 0 1px #00000014, 0px 2px 2px #0000000a, 0 0 0 1px hsla(0, 0%, 98%, 1)"
+   ],
+   [
+    "--ds-shadow-medium",
+    "0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a"
+   ],
+   [
+    "--ds-shadow-large",
+    "0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a"
+   ],
+   [
+    "--ds-shadow-xl",
+    "0px 1px 1px #00000005, 0px 4px 8px -4px #0000000a, 0px 16px 24px -8px #0000000f"
+   ],
+   [
+    "--ds-focus-ring",
+    "0 0 0 2px hsla(0, 0%, 100%, 1), 0 0 0 4px hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-focus-ring-outline",
+    "2px solid hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--ds-overlay-backdrop-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--geist-success-lighter",
+    "#d3e5ff"
+   ],
+   [
+    "--geist-success-light",
+    "#3291ff"
+   ],
+   [
+    "--geist-success",
+    "#0070f3"
+   ],
+   [
+    "--geist-success-dark",
+    "#0761d1"
+   ],
+   [
+    "--geist-error-lighter",
+    "#f7d4d6"
+   ],
+   [
+    "--geist-error-light",
+    "#ff1a1a"
+   ],
+   [
+    "--geist-error-dark",
+    "#c50000"
+   ],
+   [
+    "--geist-warning-lighter",
+    "#ffefcf"
+   ],
+   [
+    "--geist-warning-light",
+    "#f7b955"
+   ],
+   [
+    "--geist-warning-dark",
+    "#ab570a"
+   ],
+   [
+    "--geist-violet-lighter",
+    "#d8ccf1"
+   ],
+   [
+    "--geist-violet-light",
+    "#8a63d2"
+   ],
+   [
+    "--geist-violet",
+    "#7928ca"
+   ],
+   [
+    "--geist-violet-dark",
+    "#4c2889"
+   ],
+   [
+    "--geist-violet-background",
+    "#fff"
+   ],
+   [
+    "--geist-violet-background-secondary",
+    "#291c3a"
+   ],
+   [
+    "--geist-violet-background-tertiary",
+    "#eae5f4"
+   ],
+   [
+    "--geist-background-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--geist-foreground-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--geist-console-header",
+    "#efe7ed"
+   ],
+   [
+    "--geist-console-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-console-text-color-default",
+    "#000"
+   ],
+   [
+    "--geist-console-text-color-blue",
+    "#0070f3"
+   ],
+   [
+    "--geist-console-text-color-pink",
+    "#eb367f"
+   ],
+   [
+    "--geist-console-text-color-purple",
+    "#7928ca"
+   ],
+   [
+    "--geist-cyan-lighter",
+    "#aaffec"
+   ],
+   [
+    "--geist-cyan-light",
+    "#79ffe1"
+   ],
+   [
+    "--geist-cyan-dark",
+    "#29bc9b"
+   ],
+   [
+    "--geist-highlight-purple",
+    "#f81ce5"
+   ],
+   [
+    "--geist-highlight-magenta",
+    "#eb367f"
+   ],
+   [
+    "--geist-highlight-pink",
+    "#ff0080"
+   ],
+   [
+    "--geist-highlight-yellow",
+    "#fff500"
+   ],
+   [
+    "--geist-foreground",
+    "#000"
+   ],
+   [
+    "--geist-background",
+    "#fff"
+   ],
+   [
+    "--geist-selection",
+    "hsla(0, 0%, 9%, 1)"
+   ],
+   [
+    "--geist-selection-text-color",
+    "hsla(0, 0%, 95%, 1)"
+   ],
+   [
+    "--accents-1",
+    "#fafafa"
+   ],
+   [
+    "--accents-2",
+    "#eaeaea"
+   ],
+   [
+    "--accents-3",
+    "#999"
+   ],
+   [
+    "--accents-4",
+    "#888"
+   ],
+   [
+    "--accents-5",
+    "#666"
+   ],
+   [
+    "--accents-6",
+    "#444"
+   ],
+   [
+    "--accents-7",
+    "#333"
+   ],
+   [
+    "--accents-8",
+    "#111"
+   ],
+   [
+    "--geist-link-color",
+    "hsla(212, 100%, 48%, 1)"
+   ],
+   [
+    "--geist-marketing-gray",
+    "#fafbfc"
+   ],
+   [
+    "--geist-code",
+    "#000"
+   ],
+   [
+    "--geist-secondary-lighter",
+    "#eaeaea"
+   ],
+   [
+    "--geist-secondary-light",
+    "#999"
+   ],
+   [
+    "--geist-secondary",
+    "#666"
+   ]
+  ],
+  "text": [
+   [
+    "#4d4d4d",
+    2400
+   ],
+   [
+    "#171717",
+    1112
+   ],
+   [
+    "#ffffff",
+    95
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    271
+   ],
+   [
+    "#0057ff",
+    22
+   ],
+   [
+    "#ffffff",
+    8
+   ]
+  ],
+  "border": [
+   [
+    "1px #e6e6e6",
+    6
+   ],
+   [
+    "1px null",
+    5
+   ],
+   [
+    "1px #ebebeb",
+    1
+   ],
+   [
+    "2px #0057ff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans, \"GeistSans Fallback\"",
+    3581
+   ],
+   [
+    "\"Geist Mono\", ui-monospace, SFMono-Regular",
+    26
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1986
+   ],
+   [
+    "14px/400",
+    398
+   ],
+   [
+    "24px/400",
+    306
+   ],
+   [
+    "16px/550",
+    232
+   ],
+   [
+    "14px/500",
+    196
+   ],
+   [
+    "32px/450",
+    186
+   ],
+   [
+    "18px/400",
+    106
+   ],
+   [
+    "16px/600",
+    71
+   ],
+   [
+    "40px/450",
+    41
+   ],
+   [
+    "16px/450",
+    33
+   ],
+   [
+    "18px/550",
+    29
+   ],
+   [
+    "16px/500",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    26
+   ],
+   [
+    "2px",
+    16
+   ],
+   [
+    "3.35544e+07px",
+    11
+   ],
+   [
+    "6px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px ",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgb(250, 250, 250) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1448px",
+    3
+   ],
+   [
+    "648px",
+    1
+   ],
+   [
+    "872px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "64px/64px",
+   "64px/64px",
+   "72px/80px",
+   "64px/64px",
+   "64px/64px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #ebebeb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The React Framework for the Web",
+    "size": "40px",
+    "weight": "450",
+    "lh": "48px",
+    "ls": "-2px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 200
+   },
+   {
+    "tag": "h2",
+    "text": "Everything you need to build great products on the web",
+    "size": "32px",
+    "weight": "450",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 688
+   },
+   {
+    "tag": "h2",
+    "text": "Built on a foundation of fast, production-grade tooling",
+    "size": "32px",
+    "weight": "450",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 3677
+   },
+   {
+    "tag": "h2",
+    "text": "The framework of choice when it matters",
+    "size": "32px",
+    "weight": "450",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 4741
+   },
+   {
+    "tag": "h2",
+    "text": "Get started in seconds",
+    "size": "32px",
+    "weight": "450",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 7611
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to deploy?",
+    "size": "32px",
+    "weight": "450",
+    "lh": "40px",
+    "ls": "-1.28px",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 8928
+   },
+   {
+    "tag": "h2",
+    "text": "Get started",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 9140
+   },
+   {
+    "tag": "h2",
+    "text": "More",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 9516
+   },
+   {
+    "tag": "h2",
+    "text": "About Vercel",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 9828
+   },
+   {
+    "tag": "h2",
+    "text": "Legal",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#171717",
+    "transform": "none",
+    "y": 10076
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "For performance, efficiency and developer experience. Next.js is trust",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 6615
+   },
+   {
+    "tag": "p",
+    "text": "Jumpstart your Next.js development with pre-built solutions from Verce",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 7667
+   },
+   {
+    "tag": "p",
+    "text": "Stay updated on new releases and features, guides, and case studies.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "GeistSans, \"GeistSans Fallback\"",
+    "color": "#4d4d4d",
+    "transform": "none",
+    "y": 10280
+   }
+  ],
+  "btns": [
+   {
+    "text": "Ask AI",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 16
+   },
+   {
+    "text": "Deploy Now",
+    "bg": "#0057ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7739
+   },
+   {
+    "text": "All templates",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7739
+   },
+   {
+    "text": "Get started",
+    "bg": "#0057ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9000
+   },
+   {
+    "text": "Learn Next.js",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 9000
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": null,
+    "radius": "6px",
+    "pad": "0px 6px",
+    "h": 32,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 10232
+   }
+  ]
+ }
+}

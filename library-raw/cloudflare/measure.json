@@ -1,0 +1,3710 @@
+{
+ "url": "https://www.cloudflare.com",
+ "slug": "cloudflare",
+ "measuredAt": "2026-12-21T09:22:39.567Z",
+ "desktop": {
+  "title": "Cloudflare: Build for the agent era",
+  "lang": "en",
+  "pageHeight": 7012,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--text-color-kumo-default",
+    "light-dark(oklch(20.5% 0 0),oklch(97% 0 0))"
+   ],
+   [
+    "--text-color-kumo-inverse",
+    "light-dark(oklch(97% 0 0),oklch(20.5% 0 0))"
+   ],
+   [
+    "--text-color-kumo-strong",
+    "light-dark(oklch(14.5% 0 0),oklch(98.5% 0 0))"
+   ],
+   [
+    "--text-color-kumo-subtle",
+    "light-dark(oklch(55.6% 0 0),oklch(70.8% 0 0))"
+   ],
+   [
+    "--text-color-kumo-inactive",
+    "light-dark(oklch(87% 0 0),oklch(43.9% 0 0))"
+   ],
+   [
+    "--text-color-kumo-placeholder",
+    "light-dark(oklch(70.8% 0 0),oklch(55.6% 0 0))"
+   ],
+   [
+    "--text-color-kumo-brand",
+    "#ff5e1f"
+   ],
+   [
+    "--text-color-kumo-link",
+    "light-dark(oklch(42.4% .199 265.638),oklch(70.7% .165 254.624))"
+   ],
+   [
+    "--text-color-kumo-info",
+    "light-dark(oklch(42.4% .199 265.638),oklch(70.7% .165 254.624))"
+   ],
+   [
+    "--text-color-kumo-success",
+    "light-dark(oklch(43.2% .095 166.913),oklch(90.5% .093 164.15))"
+   ],
+   [
+    "--text-color-kumo-danger",
+    "light-dark(oklch(50.5% .213 27.518),oklch(70.4% .191 22.216))"
+   ],
+   [
+    "--text-color-kumo-warning",
+    "light-dark(oklch(59.7% .144 57.5),oklch(75% .183 55.934))"
+   ],
+   [
+    "--text-color-kumo-badge-teal-subtle",
+    "light-dark(oklch(43.7% .078 188.216),oklch(91% .096 180.426))"
+   ],
+   [
+    "--text-color-kumo-badge-neutral-subtle",
+    "light-dark(oklch(26.9% 0 0),oklch(92.2% 0 0))"
+   ],
+   [
+    "--text-color-kumo-badge-inverted",
+    "light-dark(#fff,#000)"
+   ],
+   [
+    "--color-kumo-canvas",
+    "light-dark(oklch(98.75% 0 0),oklch(10% 0 0))"
+   ],
+   [
+    "--color-kumo-elevated",
+    "light-dark(oklch(98% 0 0),oklch(12% 0 0))"
+   ],
+   [
+    "--color-kumo-recessed",
+    "light-dark(oklch(96.5% 0 0),oklch(15% 0 0))"
+   ],
+   [
+    "--color-kumo-base",
+    "light-dark(#fff,oklch(17% 0 0))"
+   ],
+   [
+    "--color-kumo-tint",
+    "light-dark(oklch(97% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-contrast",
+    "light-dark(oklch(12% 0 0),oklch(98.5% 0 0))"
+   ],
+   [
+    "--color-kumo-overlay",
+    "light-dark(oklch(98.75% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-control",
+    "light-dark(#fff,oklch(20.5% 0 0))"
+   ],
+   [
+    "--color-kumo-interact",
+    "light-dark(oklch(87% 0 0),oklch(37.1% 0 0))"
+   ],
+   [
+    "--color-kumo-fill",
+    "light-dark(oklch(92.2% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-fill-hover",
+    "light-dark(oklch(96.5% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-brand",
+    "#ff5e1f"
+   ],
+   [
+    "--color-kumo-brand-hover",
+    "#ff7038"
+   ],
+   [
+    "--color-kumo-line",
+    "light-dark(oklch(14.5% 0 0/.1),oklch(32% 0 0))"
+   ],
+   [
+    "--color-kumo-hairline",
+    "light-dark(oklch(93.5% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-focus",
+    "light-dark(oklch(15% 0 0),oklch(93.5% 0 0))"
+   ],
+   [
+    "--color-kumo-shadow-edge",
+    "light-dark(oklch(0% 0 0/.12),oklch(100% 0 0/.1))"
+   ],
+   [
+    "--color-kumo-shadow-drop",
+    "light-dark(oklch(0% 0 0/.08),oklch(0% 0 0/.3))"
+   ],
+   [
+    "--color-kumo-arrow-edge",
+    "light-dark(oklch(14.5% 0 0/.1),#0000)"
+   ],
+   [
+    "--color-kumo-arrow-stroke",
+    "light-dark(transparent,oklch(32% 0 0))"
+   ],
+   [
+    "--color-kumo-info-tint",
+    "light-dark(oklch(93.2% .032 255.6/.45),oklch(38% .145 265.5/.22))"
+   ],
+   [
+    "--color-kumo-info",
+    "light-dark(oklch(62.3% .214 259.815),oklch(62.3% .214 259.815))"
+   ],
+   [
+    "--color-kumo-warning-tint",
+    "light-dark(oklch(93.1% .107 94.6/.2),oklch(35.3% .079 65/.37))"
+   ],
+   [
+    "--color-kumo-warning",
+    "light-dark(oklch(73.9% .177 58.2),oklch(64.5% .168 50))"
+   ],
+   [
+    "--color-kumo-danger-tint",
+    "light-dark(oklch(93.6% .032 17.7/.42),oklch(42.9% .176 28.7/.17))"
+   ],
+   [
+    "--color-kumo-danger",
+    "light-dark(oklch(63.7% .237 25.331),oklch(57.7% .245 27.325))"
+   ],
+   [
+    "--color-kumo-success-tint",
+    "light-dark(oklch(96.2% .043 156.7/.57),oklch(39.3% .096 152.3/.2))"
+   ],
+   [
+    "--color-kumo-success",
+    "light-dark(oklch(59.6% .145 163.225),oklch(76.5% .177 163.223))"
+   ],
+   [
+    "--color-kumo-badge-red",
+    "light-dark(oklch(57.7% .245 27.325),oklch(50.5% .213 27.518))"
+   ],
+   [
+    "--color-kumo-badge-green",
+    "light-dark(oklch(59.6% .145 163.225),oklch(50.8% .118 165.612))"
+   ],
+   [
+    "--color-kumo-badge-orange",
+    "light-dark(oklch(81.5% .197 76),oklch(81.5% .197 76))"
+   ],
+   [
+    "--color-kumo-badge-purple",
+    "light-dark(oklch(55.8% .288 302.321),oklch(49.6% .265 301.924))"
+   ],
+   [
+    "--color-kumo-badge-teal",
+    "light-dark(oklch(54.9% .096 184.565),oklch(51.1% .096 186.391))"
+   ],
+   [
+    "--color-kumo-badge-blue",
+    "light-dark(oklch(54.6% .245 262.881),oklch(48.8% .243 264.376))"
+   ],
+   [
+    "--color-kumo-badge-neutral",
+    "light-dark(oklch(55.6% 0 0),oklch(43.9% 0 0))"
+   ],
+   [
+    "--color-kumo-badge-inverted",
+    "light-dark(oklch(14.5% 0 0),#fff)"
+   ],
+   [
+    "--text-xs",
+    "12px"
+   ],
+   [
+    "--text-sm",
+    "13px"
+   ],
+   [
+    "--text-base",
+    "14px"
+   ],
+   [
+    "--text-lg",
+    "16px"
+   ],
+   [
+    "--color-blue-400",
+    "oklch(70.7% .165 254.624)"
+   ],
+   [
+    "--color-blue-800",
+    "oklch(42.4% .199 265.638)"
+   ],
+   [
+    "--color-orange-650",
+    "oklch(81.5% .197 76)"
+   ],
+   [
+    "--color-teal-650",
+    "oklch(54.9% .096 184.565)"
+   ],
+   [
+    "--color-kumo-neutral-50",
+    "oklch(98.75% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-75",
+    "oklch(98% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-125",
+    "oklch(96.5% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-750",
+    "oklch(32% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-925",
+    "oklch(17% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-950",
+    "oklch(15% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-975",
+    "oklch(12% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-1000",
+    "oklch(10% 0 0)"
+   ],
+   [
+    "--font-sans",
+    "\"STK Bureau Sans\", sans-serif"
+   ],
+   [
+    "--font-mono",
+    "\"Apercu Mono Pro\", monospace"
+   ],
+   [
+    "--color-red-50",
+    "oklch(97.1% .013 17.38)"
+   ],
+   [
+    "--color-red-100",
+    "oklch(93.6% .032 17.717)"
+   ],
+   [
+    "--color-red-200",
+    "oklch(88.5% .062 18.334)"
+   ],
+   [
+    "--color-red-300",
+    "oklch(80.8% .114 19.571)"
+   ],
+   [
+    "--color-red-400",
+    "oklch(70.4% .191 22.216)"
+   ],
+   [
+    "--color-red-500",
+    "oklch(63.7% .237 25.331)"
+   ],
+   [
+    "--color-red-600",
+    "oklch(57.7% .245 27.325)"
+   ],
+   [
+    "--color-red-700",
+    "oklch(50.5% .213 27.518)"
+   ],
+   [
+    "--color-red-800",
+    "oklch(44.4% .177 26.899)"
+   ],
+   [
+    "--color-red-900",
+    "oklch(39.6% .141 25.723)"
+   ],
+   [
+    "--color-red-950",
+    "oklch(25.8% .092 26.042)"
+   ],
+   [
+    "--color-orange-200",
+    "oklch(90.1% .076 70.697)"
+   ],
+   [
+    "--color-orange-400",
+    "oklch(75% .183 55.934)"
+   ],
+   [
+    "--color-orange-500",
+    "oklch(70.5% .213 47.604)"
+   ],
+   [
+    "--color-orange-600",
+    "oklch(64.6% .222 41.116)"
+   ],
+   [
+    "--color-orange-800",
+    "oklch(47% .157 37.304)"
+   ],
+   [
+    "--color-amber-100",
+    "oklch(96.2% .059 95.617)"
+   ],
+   [
+    "--color-amber-200",
+    "oklch(92.4% .12 95.746)"
+   ],
+   [
+    "--color-amber-300",
+    "oklch(87.9% .169 91.605)"
+   ],
+   [
+    "--color-amber-400",
+    "oklch(82.8% .189 84.429)"
+   ],
+   [
+    "--color-amber-500",
+    "oklch(76.9% .188 70.08)"
+   ],
+   [
+    "--color-amber-600",
+    "oklch(66.6% .179 58.318)"
+   ],
+   [
+    "--color-amber-700",
+    "oklch(55.5% .163 48.998)"
+   ],
+   [
+    "--color-amber-800",
+    "oklch(47.3% .137 46.201)"
+   ],
+   [
+    "--color-amber-950",
+    "oklch(27.9% .077 45.635)"
+   ],
+   [
+    "--color-yellow-50",
+    "oklch(98.7% .026 102.212)"
+   ],
+   [
+    "--color-yellow-100",
+    "oklch(97.3% .071 103.193)"
+   ],
+   [
+    "--color-yellow-400",
+    "oklch(85.2% .199 91.936)"
+   ],
+   [
+    "--color-yellow-500",
+    "oklch(79.5% .184 86.047)"
+   ],
+   [
+    "--color-yellow-600",
+    "oklch(68.1% .162 75.834)"
+   ],
+   [
+    "--color-yellow-700",
+    "oklch(55.4% .135 66.442)"
+   ],
+   [
+    "--color-yellow-800",
+    "oklch(47.6% .114 61.907)"
+   ],
+   [
+    "--color-yellow-900",
+    "oklch(42.1% .095 57.708)"
+   ],
+   [
+    "--color-green-100",
+    "oklch(96.2% .044 156.743)"
+   ],
+   [
+    "--color-green-400",
+    "oklch(79.2% .209 151.711)"
+   ],
+   [
+    "--color-green-500",
+    "oklch(72.3% .219 149.579)"
+   ],
+   [
+    "--color-green-600",
+    "oklch(62.7% .194 149.214)"
+   ],
+   [
+    "--color-green-800",
+    "oklch(44.8% .119 151.328)"
+   ],
+   [
+    "--color-emerald-100",
+    "oklch(95% .052 163.051)"
+   ],
+   [
+    "--color-emerald-200",
+    "oklch(90.5% .093 164.15)"
+   ],
+   [
+    "--color-emerald-300",
+    "oklch(84.5% .143 164.978)"
+   ],
+   [
+    "--color-emerald-400",
+    "oklch(76.5% .177 163.223)"
+   ],
+   [
+    "--color-emerald-500",
+    "oklch(69.6% .17 162.48)"
+   ],
+   [
+    "--color-emerald-600",
+    "oklch(59.6% .145 163.225)"
+   ],
+   [
+    "--color-emerald-700",
+    "oklch(50.8% .118 165.612)"
+   ],
+   [
+    "--color-emerald-800",
+    "oklch(43.2% .095 166.913)"
+   ],
+   [
+    "--color-teal-200",
+    "oklch(91% .096 180.426)"
+   ],
+   [
+    "--color-teal-700",
+    "oklch(51.1% .096 186.391)"
+   ],
+   [
+    "--color-teal-800",
+    "oklch(43.7% .078 188.216)"
+   ],
+   [
+    "--color-cyan-500",
+    "oklch(71.5% .143 215.221)"
+   ],
+   [
+    "--color-sky-100",
+    "oklch(95.1% .026 236.824)"
+   ],
+   [
+    "--color-sky-400",
+    "oklch(74.6% .16 232.661)"
+   ],
+   [
+    "--color-sky-500",
+    "oklch(68.5% .169 237.323)"
+   ],
+   [
+    "--color-sky-600",
+    "oklch(58.8% .158 241.966)"
+   ],
+   [
+    "--color-blue-300",
+    "oklch(80.9% .105 251.813)"
+   ],
+   [
+    "--color-blue-500",
+    "oklch(62.3% .214 259.815)"
+   ],
+   [
+    "--color-blue-600",
+    "oklch(54.6% .245 262.881)"
+   ],
+   [
+    "--color-blue-700",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--color-violet-100",
+    "oklch(94.3% .029 294.588)"
+   ],
+   [
+    "--color-violet-300",
+    "oklch(81.1% .111 293.571)"
+   ],
+   [
+    "--color-violet-400",
+    "oklch(70.2% .183 293.541)"
+   ],
+   [
+    "--color-violet-500",
+    "oklch(60.6% .25 292.717)"
+   ],
+   [
+    "--color-violet-600",
+    "oklch(54.1% .281 293.009)"
+   ],
+   [
+    "--color-purple-400",
+    "oklch(71.4% .203 305.504)"
+   ],
+   [
+    "--color-purple-500",
+    "oklch(62.7% .265 303.9)"
+   ],
+   [
+    "--color-purple-600",
+    "oklch(55.8% .288 302.321)"
+   ],
+   [
+    "--color-purple-700",
+    "oklch(49.6% .265 301.924)"
+   ],
+   [
+    "--color-pink-100",
+    "oklch(94.8% .028 342.258)"
+   ],
+   [
+    "--color-pink-500",
+    "oklch(65.6% .241 354.308)"
+   ],
+   [
+    "--color-pink-600",
+    "oklch(59.2% .249 .584)"
+   ],
+   [
+    "--color-rose-500",
+    "oklch(64.5% .246 16.439)"
+   ],
+   [
+    "--color-slate-100",
+    "oklch(96.8% .007 247.896)"
+   ],
+   [
+    "--color-gray-50",
+    "oklch(98.5% .002 247.839)"
+   ],
+   [
+    "--color-gray-100",
+    "oklch(96.7% .003 264.542)"
+   ],
+   [
+    "--color-gray-200",
+    "oklch(92.8% .006 264.531)"
+   ],
+   [
+    "--color-gray-300",
+    "oklch(87.2% .01 258.338)"
+   ],
+   [
+    "--color-gray-500",
+    "oklch(55.1% .027 264.364)"
+   ],
+   [
+    "--color-gray-600",
+    "oklch(44.6% .03 256.802)"
+   ],
+   [
+    "--color-gray-700",
+    "oklch(37.3% .034 259.733)"
+   ],
+   [
+    "--color-gray-900",
+    "oklch(21% .034 264.665)"
+   ],
+   [
+    "--color-zinc-800",
+    "oklch(27.4% .006 286.033)"
+   ],
+   [
+    "--color-neutral-50",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--color-neutral-100",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--color-neutral-200",
+    "oklch(92.2% 0 0)"
+   ],
+   [
+    "--color-neutral-300",
+    "oklch(87% 0 0)"
+   ],
+   [
+    "--color-neutral-400",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--color-neutral-500",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--color-neutral-600",
+    "oklch(43.9% 0 0)"
+   ],
+   [
+    "--color-neutral-700",
+    "oklch(37.1% 0 0)"
+   ],
+   [
+    "--color-neutral-800",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--color-neutral-900",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--color-neutral-950",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--spacing",
+    ".25rem"
+   ],
+   [
+    "--container-xs",
+    "20rem"
+   ],
+   [
+    "--container-sm",
+    "24rem"
+   ],
+   [
+    "--container-md",
+    "28rem"
+   ],
+   [
+    "--container-lg",
+    "32rem"
+   ],
+   [
+    "--container-xl",
+    "36rem"
+   ],
+   [
+    "--container-2xl",
+    "42rem"
+   ],
+   [
+    "--container-3xl",
+    "48rem"
+   ],
+   [
+    "--container-4xl",
+    "56rem"
+   ],
+   [
+    "--text-xl",
+    "1.25rem"
+   ],
+   [
+    "--text-2xl",
+    "1.5rem"
+   ],
+   [
+    "--text-3xl",
+    "1.875rem"
+   ],
+   [
+    "--text-4xl",
+    "2.25rem"
+   ],
+   [
+    "--text-5xl",
+    "3rem"
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-normal",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semibold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extrabold",
+    "800"
+   ],
+   [
+    "--tracking-tight",
+    "-.025em"
+   ],
+   [
+    "--tracking-normal",
+    "0em"
+   ],
+   [
+    "--tracking-wide",
+    ".025em"
+   ],
+   [
+    "--tracking-wider",
+    ".05em"
+   ],
+   [
+    "--tracking-widest",
+    ".1em"
+   ],
+   [
+    "--radius-xs",
+    ".125rem"
+   ],
+   [
+    "--radius-sm",
+    ".25rem"
+   ],
+   [
+    "--radius-md",
+    ".375rem"
+   ],
+   [
+    "--radius-lg",
+    ".5rem"
+   ],
+   [
+    "--radius-xl",
+    ".75rem"
+   ],
+   [
+    "--radius-2xl",
+    "1rem"
+   ],
+   [
+    "--radius-3xl",
+    "1.5rem"
+   ],
+   [
+    "--blur-sm",
+    "8px"
+   ],
+   [
+    "--blur-md",
+    "12px"
+   ],
+   [
+    "--blur-lg",
+    "16px"
+   ],
+   [
+    "--blur-xl",
+    "24px"
+   ],
+   [
+    "--blur-2xl",
+    "40px"
+   ],
+   [
+    "--blur-3xl",
+    "64px"
+   ],
+   [
+    "--default-font-family",
+    "\"STK Bureau Sans\", sans-serif"
+   ],
+   [
+    "--default-mono-font-family",
+    "\"Apercu Mono Pro\", monospace"
+   ],
+   [
+    "--color-accent-100",
+    "#ff5e1f"
+   ],
+   [
+    "--color-accent-200",
+    "#ff7038"
+   ],
+   [
+    "--color-accent-muted",
+    "#bf4c14"
+   ],
+   [
+    "--color-background-100",
+    "#fff"
+   ],
+   [
+    "--color-background-200",
+    "#fdfdfc"
+   ],
+   [
+    "--color-background-300",
+    "#f9f7f6"
+   ],
+   [
+    "--color-background-content",
+    "#fff"
+   ],
+   [
+    "--color-foreground-100",
+    "#262626"
+   ],
+   [
+    "--color-foreground-200",
+    "#262626"
+   ],
+   [
+    "--color-foreground-300",
+    "#737373"
+   ],
+   [
+    "--color-text-secondary",
+    "#707070"
+   ],
+   [
+    "--color-text-tertiary",
+    "#727272"
+   ],
+   [
+    "--color-border-100",
+    "#f0f0f0"
+   ],
+   [
+    "--color-border-200",
+    "#ccc"
+   ],
+   [
+    "--color-decor-dots-100",
+    "#ebebeb"
+   ],
+   [
+    "--color-light-foreground",
+    "#fff"
+   ],
+   [
+    "--color-dark-accent",
+    "#d63c01"
+   ]
+  ],
+  "text": [
+   [
+    "#262626",
+    2766
+   ],
+   [
+    "#ffffff",
+    2123
+   ],
+   [
+    "#252525@0.70",
+    1581
+   ],
+   [
+    "#727272",
+    1213
+   ],
+   [
+    "#ff5d1e@0.30",
+    577
+   ],
+   [
+    "#ff5e1f",
+    475
+   ],
+   [
+    "#252525@0.80",
+    306
+   ],
+   [
+    "#707070",
+    274
+   ],
+   [
+    "#bf4c14",
+    60
+   ],
+   [
+    "#ff5e1e@0.70",
+    54
+   ],
+   [
+    "#1f1f1f",
+    46
+   ],
+   [
+    "#232323@0.20",
+    25
+   ],
+   [
+    "#b52831",
+    15
+   ],
+   [
+    "#ed1641",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1560
+   ],
+   [
+    "#ff5e1f",
+    229
+   ],
+   [
+    "#ff5d1e@0.30",
+    132
+   ],
+   [
+    "#fdfdfc",
+    131
+   ],
+   [
+    "#ff6214@0.05",
+    28
+   ],
+   [
+    "#f2f2f2@0.15",
+    3
+   ],
+   [
+    "#ff7038@0.50",
+    2
+   ],
+   [
+    "#ff7038",
+    1
+   ],
+   [
+    "#ff581d@0.10",
+    1
+   ],
+   [
+    "#ed1641@0.10",
+    0
+   ],
+   [
+    "#ff5c1e@0.40",
+    0
+   ],
+   [
+    "#ffffff@0.90",
+    0
+   ],
+   [
+    "#262626",
+    0
+   ],
+   [
+    "#f9f7f6",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #f0f0f0",
+    150
+   ],
+   [
+    "1px null",
+    18
+   ],
+   [
+    "1px #ffffff",
+    10
+   ],
+   [
+    "1px #ff5d1e@0.30",
+    9
+   ],
+   [
+    "1px #ff5e1e@0.50",
+    5
+   ],
+   [
+    "1px #ff5e1f",
+    4
+   ],
+   [
+    "1px #ff500a@0.50",
+    4
+   ],
+   [
+    "1px #272727@0.10",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"STK Bureau Sans\", sans-serif",
+    8840
+   ],
+   [
+    "\"Apercu Mono Pro\", monospace",
+    713
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4639
+   ],
+   [
+    "14px/400",
+    1986
+   ],
+   [
+    "12px/400",
+    660
+   ],
+   [
+    "19.2px/400",
+    544
+   ],
+   [
+    "16px/500",
+    390
+   ],
+   [
+    "18px/500",
+    355
+   ],
+   [
+    "32px/500",
+    256
+   ],
+   [
+    "13px/400",
+    163
+   ],
+   [
+    "56px/500",
+    141
+   ],
+   [
+    "13px/500",
+    139
+   ],
+   [
+    "48px/500",
+    128
+   ],
+   [
+    "14px/500",
+    127
+   ],
+   [
+    "12px/500",
+    17
+   ],
+   [
+    "13.6px/500",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    51
+   ],
+   [
+    "1px",
+    50
+   ],
+   [
+    "6px",
+    43
+   ],
+   [
+    "3.35544e+07px",
+    36
+   ],
+   [
+    "8px",
+    21
+   ],
+   [
+    "3px",
+    11
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.2)",
+    7
+   ],
+   [
+    "rgba(255, 72, 1, 0) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 80, 10, 0.06) ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 80, 10, 0.1) 0",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    9
+   ],
+   [
+    "1080px",
+    5
+   ],
+   [
+    "1480px",
+    4
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "72px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "8px/8px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px null"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Everything we learned from powering 20% of the Internet—yours by defau",
+    "size": "56px",
+    "weight": "500",
+    "lh": "55.44px",
+    "ls": "-1.4px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 289
+   },
+   {
+    "tag": "h2",
+    "text": "Region: Earth",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 892
+   },
+   {
+    "tag": "h3",
+    "text": "Run everywhere",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1572
+   },
+   {
+    "tag": "h3",
+    "text": "Run anywhere",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1572
+   },
+   {
+    "tag": "h3",
+    "text": "Run at massive scale",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1572
+   },
+   {
+    "tag": "h2",
+    "text": "Cloudflare powers 45% of the Fortune 500",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "“For Shopify, the real challenge is not about how many different piece",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2163
+   },
+   {
+    "tag": "h2",
+    "text": "Why choose Cloudflare",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-1.4px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2736
+   },
+   {
+    "tag": "h3",
+    "text": "Fighting infra with “cloud”",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2984
+   },
+   {
+    "tag": "h3",
+    "text": "Shipping withCloudflare",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2984
+   },
+   {
+    "tag": "h2",
+    "text": "Pay onlywhen your code runs",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-1.4px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 3547
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for clean traffic",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 3884
+   },
+   {
+    "tag": "h4",
+    "text": "$0",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4147
+   },
+   {
+    "tag": "h4",
+    "text": "$20",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4147
+   },
+   {
+    "tag": "h4",
+    "text": "$200",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4147
+   },
+   {
+    "tag": "h4",
+    "text": "Custom",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4147
+   },
+   {
+    "tag": "h4",
+    "text": "$0",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4203
+   },
+   {
+    "tag": "h4",
+    "text": "$7",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4203
+   },
+   {
+    "tag": "h4",
+    "text": "Custom",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4203
+   },
+   {
+    "tag": "h4",
+    "text": "Free",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4085
+   },
+   {
+    "tag": "h4",
+    "text": "Paid",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ff5e1f",
+    "transform": "none",
+    "y": 4085
+   },
+   {
+    "tag": "h3",
+    "text": "Tailored to your team",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.2px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4544
+   },
+   {
+    "tag": "h3",
+    "text": "Fits into your existing workflows",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5007
+   },
+   {
+    "tag": "h3",
+    "text": "One network for users, apps, and data",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4799
+   },
+   {
+    "tag": "h3",
+    "text": "Secure by default",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5368
+   },
+   {
+    "tag": "h3",
+    "text": "Fast path to AI adoption",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5149
+   },
+   {
+    "tag": "h1",
+    "text": "Build without boundaries",
+    "size": "56px",
+    "weight": "500",
+    "lh": "55.44px",
+    "ls": "-1.4px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5705
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "One platform for your apps, agents, and workforce. Build, secure, and ",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "-0.48px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 439
+   },
+   {
+    "tag": "p",
+    "text": "One smart network for workloads + security — close to users, close to ",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "-0.48px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 980
+   },
+   {
+    "tag": "p",
+    "text": "Security, connectivity, and code run in 335+ cities around the world, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 1606
+   },
+   {
+    "tag": "p",
+    "text": "Our network is close to your users, applications, and sites. It optimi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 1606
+   },
+   {
+    "tag": "p",
+    "text": "One stack of security and performance for every site — same DDoS mitig",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 3914
+   },
+   {
+    "tag": "p",
+    "text": "Connect and secure users, devices, and data on one Zero Trust platform",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 3937
+   },
+   {
+    "tag": "p",
+    "text": "Never pay for idle time waiting for slow APIs, LLMs, or humans. Cloudf",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 3910
+   },
+   {
+    "tag": "p",
+    "text": "Easy to use for both startups and the world’s largest enterprises.",
+    "size": "19.2px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "-0.48px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 4632
+   }
+  ],
+  "btns": [
+   {
+    "text": "Login",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 17
+   },
+   {
+    "text": "Start building for free",
+    "bg": "#ffffff",
+    "color": "#1f1f1f",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 541
+   },
+   {
+    "text": "Pause",
+    "bg": "#ffffff@0.90",
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 10px",
+    "h": 30,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2063
+   },
+   {
+    "text": "See Free plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4305
+   },
+   {
+    "text": "See Pro plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4305
+   },
+   {
+    "text": "See Business plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4305
+   },
+   {
+    "text": "See Contract plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4305
+   },
+   {
+    "text": "See Free plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4341
+   },
+   {
+    "text": "See Pay-as-you-go plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4341
+   },
+   {
+    "text": "See Contract plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4341
+   },
+   {
+    "text": "See more",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4093
+   },
+   {
+    "text": "See more",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4093
+   },
+   {
+    "text": "Enter",
+    "bg": "#ff5e1f",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "8px",
+    "pad": "6px 6px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5445
+   },
+   {
+    "text": "Start building for free",
+    "bg": "#ffffff",
+    "color": "#1f1f1f",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5886
+   },
+   {
+    "text": "View docs",
+    "bg": "#ff7038",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5886
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(21, 20, 20)",
+ "mobile": {
+  "title": "Cloudflare: Build for the agent era",
+  "lang": "en",
+  "pageHeight": 9925,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--text-color-kumo-default",
+    "light-dark(oklch(20.5% 0 0),oklch(97% 0 0))"
+   ],
+   [
+    "--text-color-kumo-inverse",
+    "light-dark(oklch(97% 0 0),oklch(20.5% 0 0))"
+   ],
+   [
+    "--text-color-kumo-strong",
+    "light-dark(oklch(14.5% 0 0),oklch(98.5% 0 0))"
+   ],
+   [
+    "--text-color-kumo-subtle",
+    "light-dark(oklch(55.6% 0 0),oklch(70.8% 0 0))"
+   ],
+   [
+    "--text-color-kumo-inactive",
+    "light-dark(oklch(87% 0 0),oklch(43.9% 0 0))"
+   ],
+   [
+    "--text-color-kumo-placeholder",
+    "light-dark(oklch(70.8% 0 0),oklch(55.6% 0 0))"
+   ],
+   [
+    "--text-color-kumo-brand",
+    "#ff5e1f"
+   ],
+   [
+    "--text-color-kumo-link",
+    "light-dark(oklch(42.4% .199 265.638),oklch(70.7% .165 254.624))"
+   ],
+   [
+    "--text-color-kumo-info",
+    "light-dark(oklch(42.4% .199 265.638),oklch(70.7% .165 254.624))"
+   ],
+   [
+    "--text-color-kumo-success",
+    "light-dark(oklch(43.2% .095 166.913),oklch(90.5% .093 164.15))"
+   ],
+   [
+    "--text-color-kumo-danger",
+    "light-dark(oklch(50.5% .213 27.518),oklch(70.4% .191 22.216))"
+   ],
+   [
+    "--text-color-kumo-warning",
+    "light-dark(oklch(59.7% .144 57.5),oklch(75% .183 55.934))"
+   ],
+   [
+    "--text-color-kumo-badge-teal-subtle",
+    "light-dark(oklch(43.7% .078 188.216),oklch(91% .096 180.426))"
+   ],
+   [
+    "--text-color-kumo-badge-neutral-subtle",
+    "light-dark(oklch(26.9% 0 0),oklch(92.2% 0 0))"
+   ],
+   [
+    "--text-color-kumo-badge-inverted",
+    "light-dark(#fff,#000)"
+   ],
+   [
+    "--color-kumo-canvas",
+    "light-dark(oklch(98.75% 0 0),oklch(10% 0 0))"
+   ],
+   [
+    "--color-kumo-elevated",
+    "light-dark(oklch(98% 0 0),oklch(12% 0 0))"
+   ],
+   [
+    "--color-kumo-recessed",
+    "light-dark(oklch(96.5% 0 0),oklch(15% 0 0))"
+   ],
+   [
+    "--color-kumo-base",
+    "light-dark(#fff,oklch(17% 0 0))"
+   ],
+   [
+    "--color-kumo-tint",
+    "light-dark(oklch(97% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-contrast",
+    "light-dark(oklch(12% 0 0),oklch(98.5% 0 0))"
+   ],
+   [
+    "--color-kumo-overlay",
+    "light-dark(oklch(98.75% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-control",
+    "light-dark(#fff,oklch(20.5% 0 0))"
+   ],
+   [
+    "--color-kumo-interact",
+    "light-dark(oklch(87% 0 0),oklch(37.1% 0 0))"
+   ],
+   [
+    "--color-kumo-fill",
+    "light-dark(oklch(92.2% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-fill-hover",
+    "light-dark(oklch(96.5% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-brand",
+    "#ff5e1f"
+   ],
+   [
+    "--color-kumo-brand-hover",
+    "#ff7038"
+   ],
+   [
+    "--color-kumo-line",
+    "light-dark(oklch(14.5% 0 0/.1),oklch(32% 0 0))"
+   ],
+   [
+    "--color-kumo-hairline",
+    "light-dark(oklch(93.5% 0 0),oklch(26.9% 0 0))"
+   ],
+   [
+    "--color-kumo-focus",
+    "light-dark(oklch(15% 0 0),oklch(93.5% 0 0))"
+   ],
+   [
+    "--color-kumo-shadow-edge",
+    "light-dark(oklch(0% 0 0/.12),oklch(100% 0 0/.1))"
+   ],
+   [
+    "--color-kumo-shadow-drop",
+    "light-dark(oklch(0% 0 0/.08),oklch(0% 0 0/.3))"
+   ],
+   [
+    "--color-kumo-arrow-edge",
+    "light-dark(oklch(14.5% 0 0/.1),#0000)"
+   ],
+   [
+    "--color-kumo-arrow-stroke",
+    "light-dark(transparent,oklch(32% 0 0))"
+   ],
+   [
+    "--color-kumo-info-tint",
+    "light-dark(oklch(93.2% .032 255.6/.45),oklch(38% .145 265.5/.22))"
+   ],
+   [
+    "--color-kumo-info",
+    "light-dark(oklch(62.3% .214 259.815),oklch(62.3% .214 259.815))"
+   ],
+   [
+    "--color-kumo-warning-tint",
+    "light-dark(oklch(93.1% .107 94.6/.2),oklch(35.3% .079 65/.37))"
+   ],
+   [
+    "--color-kumo-warning",
+    "light-dark(oklch(73.9% .177 58.2),oklch(64.5% .168 50))"
+   ],
+   [
+    "--color-kumo-danger-tint",
+    "light-dark(oklch(93.6% .032 17.7/.42),oklch(42.9% .176 28.7/.17))"
+   ],
+   [
+    "--color-kumo-danger",
+    "light-dark(oklch(63.7% .237 25.331),oklch(57.7% .245 27.325))"
+   ],
+   [
+    "--color-kumo-success-tint",
+    "light-dark(oklch(96.2% .043 156.7/.57),oklch(39.3% .096 152.3/.2))"
+   ],
+   [
+    "--color-kumo-success",
+    "light-dark(oklch(59.6% .145 163.225),oklch(76.5% .177 163.223))"
+   ],
+   [
+    "--color-kumo-badge-red",
+    "light-dark(oklch(57.7% .245 27.325),oklch(50.5% .213 27.518))"
+   ],
+   [
+    "--color-kumo-badge-green",
+    "light-dark(oklch(59.6% .145 163.225),oklch(50.8% .118 165.612))"
+   ],
+   [
+    "--color-kumo-badge-orange",
+    "light-dark(oklch(81.5% .197 76),oklch(81.5% .197 76))"
+   ],
+   [
+    "--color-kumo-badge-purple",
+    "light-dark(oklch(55.8% .288 302.321),oklch(49.6% .265 301.924))"
+   ],
+   [
+    "--color-kumo-badge-teal",
+    "light-dark(oklch(54.9% .096 184.565),oklch(51.1% .096 186.391))"
+   ],
+   [
+    "--color-kumo-badge-blue",
+    "light-dark(oklch(54.6% .245 262.881),oklch(48.8% .243 264.376))"
+   ],
+   [
+    "--color-kumo-badge-neutral",
+    "light-dark(oklch(55.6% 0 0),oklch(43.9% 0 0))"
+   ],
+   [
+    "--color-kumo-badge-inverted",
+    "light-dark(oklch(14.5% 0 0),#fff)"
+   ],
+   [
+    "--text-xs",
+    "12px"
+   ],
+   [
+    "--text-sm",
+    "13px"
+   ],
+   [
+    "--text-base",
+    "14px"
+   ],
+   [
+    "--text-lg",
+    "16px"
+   ],
+   [
+    "--color-blue-400",
+    "oklch(70.7% .165 254.624)"
+   ],
+   [
+    "--color-blue-800",
+    "oklch(42.4% .199 265.638)"
+   ],
+   [
+    "--color-orange-650",
+    "oklch(81.5% .197 76)"
+   ],
+   [
+    "--color-teal-650",
+    "oklch(54.9% .096 184.565)"
+   ],
+   [
+    "--color-kumo-neutral-50",
+    "oklch(98.75% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-75",
+    "oklch(98% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-125",
+    "oklch(96.5% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-750",
+    "oklch(32% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-925",
+    "oklch(17% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-950",
+    "oklch(15% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-975",
+    "oklch(12% 0 0)"
+   ],
+   [
+    "--color-kumo-neutral-1000",
+    "oklch(10% 0 0)"
+   ],
+   [
+    "--font-sans",
+    "\"STK Bureau Sans\", sans-serif"
+   ],
+   [
+    "--font-mono",
+    "\"Apercu Mono Pro\", monospace"
+   ],
+   [
+    "--color-red-50",
+    "oklch(97.1% .013 17.38)"
+   ],
+   [
+    "--color-red-100",
+    "oklch(93.6% .032 17.717)"
+   ],
+   [
+    "--color-red-200",
+    "oklch(88.5% .062 18.334)"
+   ],
+   [
+    "--color-red-300",
+    "oklch(80.8% .114 19.571)"
+   ],
+   [
+    "--color-red-400",
+    "oklch(70.4% .191 22.216)"
+   ],
+   [
+    "--color-red-500",
+    "oklch(63.7% .237 25.331)"
+   ],
+   [
+    "--color-red-600",
+    "oklch(57.7% .245 27.325)"
+   ],
+   [
+    "--color-red-700",
+    "oklch(50.5% .213 27.518)"
+   ],
+   [
+    "--color-red-800",
+    "oklch(44.4% .177 26.899)"
+   ],
+   [
+    "--color-red-900",
+    "oklch(39.6% .141 25.723)"
+   ],
+   [
+    "--color-red-950",
+    "oklch(25.8% .092 26.042)"
+   ],
+   [
+    "--color-orange-200",
+    "oklch(90.1% .076 70.697)"
+   ],
+   [
+    "--color-orange-400",
+    "oklch(75% .183 55.934)"
+   ],
+   [
+    "--color-orange-500",
+    "oklch(70.5% .213 47.604)"
+   ],
+   [
+    "--color-orange-600",
+    "oklch(64.6% .222 41.116)"
+   ],
+   [
+    "--color-orange-800",
+    "oklch(47% .157 37.304)"
+   ],
+   [
+    "--color-amber-100",
+    "oklch(96.2% .059 95.617)"
+   ],
+   [
+    "--color-amber-200",
+    "oklch(92.4% .12 95.746)"
+   ],
+   [
+    "--color-amber-300",
+    "oklch(87.9% .169 91.605)"
+   ],
+   [
+    "--color-amber-400",
+    "oklch(82.8% .189 84.429)"
+   ],
+   [
+    "--color-amber-500",
+    "oklch(76.9% .188 70.08)"
+   ],
+   [
+    "--color-amber-600",
+    "oklch(66.6% .179 58.318)"
+   ],
+   [
+    "--color-amber-700",
+    "oklch(55.5% .163 48.998)"
+   ],
+   [
+    "--color-amber-800",
+    "oklch(47.3% .137 46.201)"
+   ],
+   [
+    "--color-amber-950",
+    "oklch(27.9% .077 45.635)"
+   ],
+   [
+    "--color-yellow-50",
+    "oklch(98.7% .026 102.212)"
+   ],
+   [
+    "--color-yellow-100",
+    "oklch(97.3% .071 103.193)"
+   ],
+   [
+    "--color-yellow-400",
+    "oklch(85.2% .199 91.936)"
+   ],
+   [
+    "--color-yellow-500",
+    "oklch(79.5% .184 86.047)"
+   ],
+   [
+    "--color-yellow-600",
+    "oklch(68.1% .162 75.834)"
+   ],
+   [
+    "--color-yellow-700",
+    "oklch(55.4% .135 66.442)"
+   ],
+   [
+    "--color-yellow-800",
+    "oklch(47.6% .114 61.907)"
+   ],
+   [
+    "--color-yellow-900",
+    "oklch(42.1% .095 57.708)"
+   ],
+   [
+    "--color-green-100",
+    "oklch(96.2% .044 156.743)"
+   ],
+   [
+    "--color-green-400",
+    "oklch(79.2% .209 151.711)"
+   ],
+   [
+    "--color-green-500",
+    "oklch(72.3% .219 149.579)"
+   ],
+   [
+    "--color-green-600",
+    "oklch(62.7% .194 149.214)"
+   ],
+   [
+    "--color-green-800",
+    "oklch(44.8% .119 151.328)"
+   ],
+   [
+    "--color-emerald-100",
+    "oklch(95% .052 163.051)"
+   ],
+   [
+    "--color-emerald-200",
+    "oklch(90.5% .093 164.15)"
+   ],
+   [
+    "--color-emerald-300",
+    "oklch(84.5% .143 164.978)"
+   ],
+   [
+    "--color-emerald-400",
+    "oklch(76.5% .177 163.223)"
+   ],
+   [
+    "--color-emerald-500",
+    "oklch(69.6% .17 162.48)"
+   ],
+   [
+    "--color-emerald-600",
+    "oklch(59.6% .145 163.225)"
+   ],
+   [
+    "--color-emerald-700",
+    "oklch(50.8% .118 165.612)"
+   ],
+   [
+    "--color-emerald-800",
+    "oklch(43.2% .095 166.913)"
+   ],
+   [
+    "--color-teal-200",
+    "oklch(91% .096 180.426)"
+   ],
+   [
+    "--color-teal-700",
+    "oklch(51.1% .096 186.391)"
+   ],
+   [
+    "--color-teal-800",
+    "oklch(43.7% .078 188.216)"
+   ],
+   [
+    "--color-cyan-500",
+    "oklch(71.5% .143 215.221)"
+   ],
+   [
+    "--color-sky-100",
+    "oklch(95.1% .026 236.824)"
+   ],
+   [
+    "--color-sky-400",
+    "oklch(74.6% .16 232.661)"
+   ],
+   [
+    "--color-sky-500",
+    "oklch(68.5% .169 237.323)"
+   ],
+   [
+    "--color-sky-600",
+    "oklch(58.8% .158 241.966)"
+   ],
+   [
+    "--color-blue-300",
+    "oklch(80.9% .105 251.813)"
+   ],
+   [
+    "--color-blue-500",
+    "oklch(62.3% .214 259.815)"
+   ],
+   [
+    "--color-blue-600",
+    "oklch(54.6% .245 262.881)"
+   ],
+   [
+    "--color-blue-700",
+    "oklch(48.8% .243 264.376)"
+   ],
+   [
+    "--color-violet-100",
+    "oklch(94.3% .029 294.588)"
+   ],
+   [
+    "--color-violet-300",
+    "oklch(81.1% .111 293.571)"
+   ],
+   [
+    "--color-violet-400",
+    "oklch(70.2% .183 293.541)"
+   ],
+   [
+    "--color-violet-500",
+    "oklch(60.6% .25 292.717)"
+   ],
+   [
+    "--color-violet-600",
+    "oklch(54.1% .281 293.009)"
+   ],
+   [
+    "--color-purple-400",
+    "oklch(71.4% .203 305.504)"
+   ],
+   [
+    "--color-purple-500",
+    "oklch(62.7% .265 303.9)"
+   ],
+   [
+    "--color-purple-600",
+    "oklch(55.8% .288 302.321)"
+   ],
+   [
+    "--color-purple-700",
+    "oklch(49.6% .265 301.924)"
+   ],
+   [
+    "--color-pink-100",
+    "oklch(94.8% .028 342.258)"
+   ],
+   [
+    "--color-pink-500",
+    "oklch(65.6% .241 354.308)"
+   ],
+   [
+    "--color-pink-600",
+    "oklch(59.2% .249 .584)"
+   ],
+   [
+    "--color-rose-500",
+    "oklch(64.5% .246 16.439)"
+   ],
+   [
+    "--color-slate-100",
+    "oklch(96.8% .007 247.896)"
+   ],
+   [
+    "--color-gray-50",
+    "oklch(98.5% .002 247.839)"
+   ],
+   [
+    "--color-gray-100",
+    "oklch(96.7% .003 264.542)"
+   ],
+   [
+    "--color-gray-200",
+    "oklch(92.8% .006 264.531)"
+   ],
+   [
+    "--color-gray-300",
+    "oklch(87.2% .01 258.338)"
+   ],
+   [
+    "--color-gray-500",
+    "oklch(55.1% .027 264.364)"
+   ],
+   [
+    "--color-gray-600",
+    "oklch(44.6% .03 256.802)"
+   ],
+   [
+    "--color-gray-700",
+    "oklch(37.3% .034 259.733)"
+   ],
+   [
+    "--color-gray-900",
+    "oklch(21% .034 264.665)"
+   ],
+   [
+    "--color-zinc-800",
+    "oklch(27.4% .006 286.033)"
+   ],
+   [
+    "--color-neutral-50",
+    "oklch(98.5% 0 0)"
+   ],
+   [
+    "--color-neutral-100",
+    "oklch(97% 0 0)"
+   ],
+   [
+    "--color-neutral-200",
+    "oklch(92.2% 0 0)"
+   ],
+   [
+    "--color-neutral-300",
+    "oklch(87% 0 0)"
+   ],
+   [
+    "--color-neutral-400",
+    "oklch(70.8% 0 0)"
+   ],
+   [
+    "--color-neutral-500",
+    "oklch(55.6% 0 0)"
+   ],
+   [
+    "--color-neutral-600",
+    "oklch(43.9% 0 0)"
+   ],
+   [
+    "--color-neutral-700",
+    "oklch(37.1% 0 0)"
+   ],
+   [
+    "--color-neutral-800",
+    "oklch(26.9% 0 0)"
+   ],
+   [
+    "--color-neutral-900",
+    "oklch(20.5% 0 0)"
+   ],
+   [
+    "--color-neutral-950",
+    "oklch(14.5% 0 0)"
+   ],
+   [
+    "--color-black",
+    "#000"
+   ],
+   [
+    "--color-white",
+    "#fff"
+   ],
+   [
+    "--spacing",
+    ".25rem"
+   ],
+   [
+    "--container-xs",
+    "20rem"
+   ],
+   [
+    "--container-sm",
+    "24rem"
+   ],
+   [
+    "--container-md",
+    "28rem"
+   ],
+   [
+    "--container-lg",
+    "32rem"
+   ],
+   [
+    "--container-xl",
+    "36rem"
+   ],
+   [
+    "--container-2xl",
+    "42rem"
+   ],
+   [
+    "--container-3xl",
+    "48rem"
+   ],
+   [
+    "--container-4xl",
+    "56rem"
+   ],
+   [
+    "--text-xl",
+    "1.25rem"
+   ],
+   [
+    "--text-2xl",
+    "1.5rem"
+   ],
+   [
+    "--text-3xl",
+    "1.875rem"
+   ],
+   [
+    "--text-4xl",
+    "2.25rem"
+   ],
+   [
+    "--text-5xl",
+    "3rem"
+   ],
+   [
+    "--font-weight-light",
+    "300"
+   ],
+   [
+    "--font-weight-normal",
+    "400"
+   ],
+   [
+    "--font-weight-medium",
+    "500"
+   ],
+   [
+    "--font-weight-semibold",
+    "600"
+   ],
+   [
+    "--font-weight-bold",
+    "700"
+   ],
+   [
+    "--font-weight-extrabold",
+    "800"
+   ],
+   [
+    "--tracking-tight",
+    "-.025em"
+   ],
+   [
+    "--tracking-normal",
+    "0em"
+   ],
+   [
+    "--tracking-wide",
+    ".025em"
+   ],
+   [
+    "--tracking-wider",
+    ".05em"
+   ],
+   [
+    "--tracking-widest",
+    ".1em"
+   ],
+   [
+    "--radius-xs",
+    ".125rem"
+   ],
+   [
+    "--radius-sm",
+    ".25rem"
+   ],
+   [
+    "--radius-md",
+    ".375rem"
+   ],
+   [
+    "--radius-lg",
+    ".5rem"
+   ],
+   [
+    "--radius-xl",
+    ".75rem"
+   ],
+   [
+    "--radius-2xl",
+    "1rem"
+   ],
+   [
+    "--radius-3xl",
+    "1.5rem"
+   ],
+   [
+    "--blur-sm",
+    "8px"
+   ],
+   [
+    "--blur-md",
+    "12px"
+   ],
+   [
+    "--blur-lg",
+    "16px"
+   ],
+   [
+    "--blur-xl",
+    "24px"
+   ],
+   [
+    "--blur-2xl",
+    "40px"
+   ],
+   [
+    "--blur-3xl",
+    "64px"
+   ],
+   [
+    "--default-font-family",
+    "\"STK Bureau Sans\", sans-serif"
+   ],
+   [
+    "--default-mono-font-family",
+    "\"Apercu Mono Pro\", monospace"
+   ],
+   [
+    "--color-accent-100",
+    "#ff5e1f"
+   ],
+   [
+    "--color-accent-200",
+    "#ff7038"
+   ],
+   [
+    "--color-accent-muted",
+    "#bf4c14"
+   ],
+   [
+    "--color-background-100",
+    "#fff"
+   ],
+   [
+    "--color-background-200",
+    "#fdfdfc"
+   ],
+   [
+    "--color-background-300",
+    "#f9f7f6"
+   ],
+   [
+    "--color-background-content",
+    "#fff"
+   ],
+   [
+    "--color-foreground-100",
+    "#262626"
+   ],
+   [
+    "--color-foreground-200",
+    "#262626"
+   ],
+   [
+    "--color-foreground-300",
+    "#737373"
+   ],
+   [
+    "--color-text-secondary",
+    "#707070"
+   ],
+   [
+    "--color-text-tertiary",
+    "#727272"
+   ],
+   [
+    "--color-border-100",
+    "#f0f0f0"
+   ],
+   [
+    "--color-border-200",
+    "#ccc"
+   ],
+   [
+    "--color-decor-dots-100",
+    "#ebebeb"
+   ],
+   [
+    "--color-light-foreground",
+    "#fff"
+   ],
+   [
+    "--color-dark-accent",
+    "#d63c01"
+   ]
+  ],
+  "text": [
+   [
+    "#262626",
+    2720
+   ],
+   [
+    "#ffffff",
+    2071
+   ],
+   [
+    "#252525@0.70",
+    1581
+   ],
+   [
+    "#727272",
+    1213
+   ],
+   [
+    "#ff5d1e@0.30",
+    577
+   ],
+   [
+    "#ff5e1f",
+    437
+   ],
+   [
+    "#252525@0.80",
+    306
+   ],
+   [
+    "#707070",
+    274
+   ],
+   [
+    "#bf4c14",
+    60
+   ],
+   [
+    "#ff5e1e@0.70",
+    54
+   ],
+   [
+    "#1f1f1f",
+    46
+   ],
+   [
+    "#232323@0.20",
+    25
+   ],
+   [
+    "#ed1641",
+    10
+   ],
+   [
+    "#e15521",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    930
+   ],
+   [
+    "#fdfdfc",
+    222
+   ],
+   [
+    "#ff5e1f",
+    196
+   ],
+   [
+    "#ff5d1e@0.30",
+    145
+   ],
+   [
+    "#ff6214@0.05",
+    50
+   ],
+   [
+    "#ff7038",
+    6
+   ],
+   [
+    "#ff7038@0.50",
+    4
+   ],
+   [
+    "#f2f2f2@0.15",
+    4
+   ],
+   [
+    "#ff581d@0.10",
+    1
+   ],
+   [
+    "#ed1641@0.10",
+    1
+   ],
+   [
+    "#ffffff@0.90",
+    0
+   ],
+   [
+    "#262626",
+    0
+   ],
+   [
+    "#f9f7f6",
+    0
+   ],
+   [
+    "#ff5c1e@0.40",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #f0f0f0",
+    143
+   ],
+   [
+    "1px null",
+    18
+   ],
+   [
+    "1px #ffffff",
+    10
+   ],
+   [
+    "1px #ff5d1e@0.30",
+    9
+   ],
+   [
+    "1px #ff5e1e@0.50",
+    5
+   ],
+   [
+    "1px #ff5e1f",
+    4
+   ],
+   [
+    "1px #ff500a@0.50",
+    4
+   ],
+   [
+    "2px #f0f0f0",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"STK Bureau Sans\", sans-serif",
+    8705
+   ],
+   [
+    "\"Apercu Mono Pro\", monospace",
+    713
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4636
+   ],
+   [
+    "14px/400",
+    1888
+   ],
+   [
+    "12px/400",
+    660
+   ],
+   [
+    "20.8px/400",
+    544
+   ],
+   [
+    "18px/500",
+    355
+   ],
+   [
+    "13px/400",
+    256
+   ],
+   [
+    "16px/500",
+    245
+   ],
+   [
+    "20.8px/500",
+    223
+   ],
+   [
+    "32px/500",
+    206
+   ],
+   [
+    "14px/500",
+    126
+   ],
+   [
+    "12px/500",
+    92
+   ],
+   [
+    "13px/500",
+    78
+   ],
+   [
+    "40px/600",
+    72
+   ],
+   [
+    "40px/500",
+    24
+   ],
+   [
+    "13.6px/500",
+    8
+   ],
+   [
+    "14px/600",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    51
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "3.35544e+07px",
+    25
+   ],
+   [
+    "8px",
+    19
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "3px",
+    11
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "5px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.2)",
+    6
+   ],
+   [
+    "rgba(255, 72, 1, 0) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 80, 10, 0.06) ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1200px",
+    8
+   ],
+   [
+    "1080px",
+    5
+   ],
+   [
+    "1480px",
+    3
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 54,
+   "pos": "absolute",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #f0f0f0"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Everything we learned from powering 20% of the Internet—yours by defau",
+    "size": "40px",
+    "weight": "600",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 150
+   },
+   {
+    "tag": "h2",
+    "text": "Region: Earth",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 792
+   },
+   {
+    "tag": "h3",
+    "text": "Run everywhere",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1371
+   },
+   {
+    "tag": "h3",
+    "text": "Run anywhere",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1547
+   },
+   {
+    "tag": "h3",
+    "text": "Run at massive scale",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 1742
+   },
+   {
+    "tag": "h2",
+    "text": "Cloudflare powers 45% of the Fortune 500",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2050
+   },
+   {
+    "tag": "h3",
+    "text": "“For Shopify, the real challenge is not about how many different piece",
+    "size": "20.8px",
+    "weight": "500",
+    "lh": "24.96px",
+    "ls": "-0.52px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 2308
+   },
+   {
+    "tag": "h2",
+    "text": "Why choose Cloudflare",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 3109
+   },
+   {
+    "tag": "h3",
+    "text": "Fighting infra with “cloud”",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 3304
+   },
+   {
+    "tag": "h3",
+    "text": "Shipping withCloudflare",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3703
+   },
+   {
+    "tag": "h2",
+    "text": "Pay onlywhen your code runs",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4285
+   },
+   {
+    "tag": "h3",
+    "text": "Pay for clean traffic",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4547
+   },
+   {
+    "tag": "h4",
+    "text": "$0",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4965
+   },
+   {
+    "tag": "h4",
+    "text": "$20",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5253
+   },
+   {
+    "tag": "h4",
+    "text": "$200",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5560
+   },
+   {
+    "tag": "h4",
+    "text": "Custom",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5868
+   },
+   {
+    "tag": "h4",
+    "text": "$0",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4981
+   },
+   {
+    "tag": "h4",
+    "text": "$7",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5269
+   },
+   {
+    "tag": "h4",
+    "text": "Custom",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 5556
+   },
+   {
+    "tag": "h4",
+    "text": "Free",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 4913
+   },
+   {
+    "tag": "h4",
+    "text": "Paid",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ff5e1f",
+    "transform": "none",
+    "y": 5288
+   },
+   {
+    "tag": "h3",
+    "text": "Tailored to your team",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "-0.8px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 6320
+   },
+   {
+    "tag": "h3",
+    "text": "Fits into your existing workflows",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 6565
+   },
+   {
+    "tag": "h3",
+    "text": "One network for users, apps, and data",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6758
+   },
+   {
+    "tag": "h3",
+    "text": "Secure by default",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 7014
+   },
+   {
+    "tag": "h3",
+    "text": "Fast path to AI adoption",
+    "size": "18px",
+    "weight": "500",
+    "lh": "21.6px",
+    "ls": "-0.45px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#262626",
+    "transform": "none",
+    "y": 7195
+   },
+   {
+    "tag": "h1",
+    "text": "Build without boundaries",
+    "size": "40px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7711
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "One platform for your apps, agents, and workforce. Build, secure, and ",
+    "size": "20.8px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.52px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 388
+   },
+   {
+    "tag": "p",
+    "text": "One smart network for workloads + security — close to users, close to ",
+    "size": "20.8px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.52px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 840
+   },
+   {
+    "tag": "p",
+    "text": "Security, connectivity, and code run in 335+ cities around the world, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 1405
+   },
+   {
+    "tag": "p",
+    "text": "Our network is close to your users, applications, and sites. It optimi",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 1581
+   },
+   {
+    "tag": "p",
+    "text": "One stack of security and performance for every site — same DDoS mitig",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 4577
+   },
+   {
+    "tag": "p",
+    "text": "Connect and secure users, devices, and data on one Zero Trust platform",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 4577
+   },
+   {
+    "tag": "p",
+    "text": "Never pay for idle time waiting for slow APIs, LLMs, or humans. Cloudf",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "-0.04px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 4577
+   },
+   {
+    "tag": "p",
+    "text": "Easy to use for both startups and the world’s largest enterprises.",
+    "size": "20.8px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.52px",
+    "family": "\"STK Bureau Sans\", sans-serif",
+    "color": "#252525@0.70",
+    "transform": "none",
+    "y": 6368
+   }
+  ],
+  "btns": [
+   {
+    "text": "Login",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "8px 12px",
+    "h": 39,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8
+   },
+   {
+    "text": "Start building for free",
+    "bg": "#ffffff",
+    "color": "#1f1f1f",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "20px 24px",
+    "h": 66,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 543
+   },
+   {
+    "text": "Pause",
+    "bg": "#ffffff@0.90",
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 10px",
+    "h": 30,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2284
+   },
+   {
+    "text": "Network & CDN",
+    "bg": "#ffffff",
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 20px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 4438
+   },
+   {
+    "text": "See Free plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5103
+   },
+   {
+    "text": "See Pro plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5411
+   },
+   {
+    "text": "See Business plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5719
+   },
+   {
+    "text": "See Contract plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6026
+   },
+   {
+    "text": "See Free plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5120
+   },
+   {
+    "text": "See Pay-as-you-go plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5407
+   },
+   {
+    "text": "See Contract plan",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5695
+   },
+   {
+    "text": "See more",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4922
+   },
+   {
+    "text": "See more",
+    "bg": null,
+    "color": "#262626",
+    "border": "1px #f0f0f0",
+    "radius": "3.35544e+07px",
+    "pad": "6px 12px",
+    "h": 38,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 5296
+   },
+   {
+    "text": "Start building for free",
+    "bg": "#ffffff",
+    "color": "#1f1f1f",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "20px 24px",
+    "h": 66,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7994
+   },
+   {
+    "text": "View docs",
+    "bg": "#ff7038",
+    "color": "#ffffff",
+    "border": "1px #ffffff@0.10",
+    "radius": "12px",
+    "pad": "20px 24px",
+    "h": 66,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8068
+   }
+  ]
+ }
+}

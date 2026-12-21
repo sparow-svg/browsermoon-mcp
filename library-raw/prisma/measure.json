@@ -1,0 +1,2213 @@
+{
+ "url": "https://www.prisma.io",
+ "slug": "prisma",
+ "measuredAt": "2026-12-21T09:24:23.588Z",
+ "desktop": {
+  "title": "Prisma | Agent Infrastructure for TypeScript",
+  "lang": "en",
+  "pageHeight": 10845,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--color-fd-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-muted-foreground",
+    "#646567"
+   ],
+   [
+    "--color-fd-popover-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-card-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-primary",
+    "#151515"
+   ],
+   [
+    "--color-fd-primary-foreground",
+    "#f9faf5"
+   ],
+   [
+    "--color-fd-secondary-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--paper",
+    "#f9faf5"
+   ],
+   [
+    "--surface",
+    "#f4f5f7"
+   ],
+   [
+    "--card-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--popover-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--primary",
+    "#151515"
+   ],
+   [
+    "--primary-foreground",
+    "#f9faf5"
+   ],
+   [
+    "--secondary-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--muted-foreground",
+    "#646567"
+   ],
+   [
+    "--accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--destructive",
+    "#d02344"
+   ],
+   [
+    "--sidebar-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--sidebar-accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--fa-family-duotone",
+    "\"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-font-duotone",
+    "normal 900 1em/1 \"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-style-family-duotone",
+    "\"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-font-duotone-regular",
+    "normal 400 1em/1 \"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-family-classic",
+    "\"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-font-regular",
+    "normal 400 1em/1 \"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-style-family-classic",
+    "\"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-font-light",
+    "normal 300 1em/1 \"Font Awesome 7 Pro\""
+   ]
+  ],
+  "text": [
+   [
+    "#3a3b3c",
+    10910
+   ],
+   [
+    "#646567",
+    6508
+   ],
+   [
+    "#393b3c@0.75",
+    909
+   ],
+   [
+    "#151515",
+    849
+   ],
+   [
+    "#000000",
+    108
+   ],
+   [
+    "#ffffff",
+    58
+   ],
+   [
+    "#009aaa",
+    46
+   ],
+   [
+    "#f9faf5",
+    35
+   ],
+   [
+    "#006772",
+    35
+   ],
+   [
+    "#646567@0.70",
+    25
+   ],
+   [
+    "#646466@0.80",
+    25
+   ],
+   [
+    "#f8f9f5@0.90",
+    17
+   ],
+   [
+    "#39393c@0.40",
+    14
+   ],
+   [
+    "#f34a60",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1770
+   ],
+   [
+    "#ff9fa3@0.50",
+    93
+   ],
+   [
+    "#7ae7ef@0.50",
+    93
+   ],
+   [
+    "#ffffff@0.70",
+    40
+   ],
+   [
+    "#00d7e4@0.70",
+    34
+   ],
+   [
+    "#f3495f@0.60",
+    34
+   ],
+   [
+    "#f9faf5",
+    32
+   ],
+   [
+    "#f8da85@0.60",
+    30
+   ],
+   [
+    "#f5f5f5@0.40",
+    21
+   ],
+   [
+    "#f3c305@0.65",
+    17
+   ],
+   [
+    "#f7d985@0.50",
+    16
+   ],
+   [
+    "#f5f5f5@0.50",
+    6
+   ],
+   [
+    "#ffffff@0.80",
+    2
+   ],
+   [
+    "#151515",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.06",
+    61
+   ],
+   [
+    "1px #e5e5e5",
+    15
+   ],
+   [
+    "1px #e5e5e5@0.70",
+    10
+   ],
+   [
+    "1px #e5e5e5@0.80",
+    4
+   ],
+   [
+    "1px #646567",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e4e4e4@0.60",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\"",
+    18177
+   ],
+   [
+    "Sora, \"Sora Fallback\"",
+    899
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\"",
+    488
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/500",
+    7271
+   ],
+   [
+    "16px/380",
+    3660
+   ],
+   [
+    "15px/380",
+    1880
+   ],
+   [
+    "12px/380",
+    1229
+   ],
+   [
+    "14px/380",
+    1227
+   ],
+   [
+    "14px/500",
+    968
+   ],
+   [
+    "14px/600",
+    921
+   ],
+   [
+    "18px/380",
+    507
+   ],
+   [
+    "15px/600",
+    480
+   ],
+   [
+    "16px/500",
+    241
+   ],
+   [
+    "48px/500",
+    213
+   ],
+   [
+    "20px/500",
+    167
+   ],
+   [
+    "10px/380",
+    160
+   ],
+   [
+    "11px/380",
+    117
+   ],
+   [
+    "16px/600",
+    81
+   ],
+   [
+    "24px/500",
+    63
+   ],
+   [
+    "13px/380",
+    59
+   ],
+   [
+    "62px/500",
+    45
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    59
+   ],
+   [
+    "18px",
+    54
+   ],
+   [
+    "10px",
+    52
+   ],
+   [
+    "8px",
+    25
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px ",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.04) 0",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.16",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.18) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.25) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.16) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1400px",
+    8
+   ],
+   [
+    "1536px",
+    5
+   ],
+   [
+    "896px",
+    3
+   ],
+   [
+    "704px",
+    2
+   ],
+   [
+    "660px",
+    2
+   ],
+   [
+    "864px",
+    2
+   ]
+  ],
+  "sections": [
+   "16px/0px",
+   "80px/80px",
+   "128px/128px",
+   "128px/128px",
+   "12px/12px",
+   "128px/128px",
+   "128px/128px",
+   "128px/128px",
+   "96px/96px",
+   "128px/128px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your TypeScript app, from prompt to production",
+    "size": "62px",
+    "weight": "500",
+    "lh": "65.72px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 161
+   },
+   {
+    "tag": "h2",
+    "text": "Two vendors to wire, or one command to run",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 1566
+   },
+   {
+    "tag": "h3",
+    "text": "Neon + Vercel",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 1847
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 1847
+   },
+   {
+    "tag": "h2",
+    "text": "Ship a production TypeScript app in three steps",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 2519
+   },
+   {
+    "tag": "h3",
+    "text": "Define",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 2915
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 2915
+   },
+   {
+    "tag": "h3",
+    "text": "Iterate",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 2915
+   },
+   {
+    "tag": "h2",
+    "text": "The TypeScript stack, integrated by design",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 3264
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma ORM",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 3581
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma Postgres",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 4172
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma Compute",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 4807
+   },
+   {
+    "tag": "h3",
+    "text": "Working across the stack",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 5326
+   },
+   {
+    "tag": "h4",
+    "text": "Prisma Studio",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 5462
+   },
+   {
+    "tag": "h4",
+    "text": "CLI + Management API",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 5462
+   },
+   {
+    "tag": "h2",
+    "text": "What changes when your stack is built to work together",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 5927
+   },
+   {
+    "tag": "h3",
+    "text": "Your agent handles the full loop",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 6134
+   },
+   {
+    "tag": "h3",
+    "text": "One platform, not five glued together",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 6228
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy your app, the database is already there",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 6347
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing that scales with you",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 6831
+   },
+   {
+    "tag": "h2",
+    "text": "Real teams, real builds",
+    "size": "38px",
+    "weight": "500",
+    "lh": "41.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h2",
+    "text": "FAQ",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 8652
+   },
+   {
+    "tag": "h3",
+    "text": "Do I have to use all three products?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 8756
+   },
+   {
+    "tag": "h3",
+    "text": "What if I'm not using an AI coding agent?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 8907
+   },
+   {
+    "tag": "h3",
+    "text": "Is my schema locked in?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 8964
+   },
+   {
+    "tag": "h3",
+    "text": "How do I know what an operation will cost me?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9021
+   },
+   {
+    "tag": "h3",
+    "text": "Should I run production on Prisma Compute?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9078
+   },
+   {
+    "tag": "h3",
+    "text": "What about Prisma 7 / Prisma ORM users today?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9135
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to let your agent run the full loop?",
+    "size": "44px",
+    "weight": "500",
+    "lh": "47.52px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9529
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 10121
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 10121
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 10121
+   },
+   {
+    "tag": "h3",
+    "text": "Legal & Trust",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 10121
+   },
+   {
+    "tag": "h3",
+    "text": "Social Media",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 10121
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Give your coding agent a type-safe ORM, managed Postgres, and app host",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 316
+   },
+   {
+    "tag": "p",
+    "text": "Your agent can ship a preview of a feature branch either way. Only one",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 1691
+   },
+   {
+    "tag": "p",
+    "text": "Two accounts, two consoles, and a connection string your agent copies ",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2085
+   },
+   {
+    "tag": "p",
+    "text": "One project. The database and the app deploy together, already connect",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 2085
+   },
+   {
+    "tag": "p",
+    "text": "Write your data model once in contract.prisma, or have your agent writ",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2953
+   },
+   {
+    "tag": "p",
+    "text": "Add Prisma Postgres and Compute when you're ready to ship. Your app an",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2953
+   },
+   {
+    "tag": "p",
+    "text": "Your agent reads logs, fixes what broke, and redeploys through one CLI",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2953
+   },
+   {
+    "tag": "p",
+    "text": "ORM, database, and hosting designed to work together, so your agent ca",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 3389
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#3a3b3c",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 37,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": -62
+   },
+   {
+    "text": "Get Started",
+    "bg": "#151515",
+    "color": "#f9faf5",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 36,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 46
+   },
+   {
+    "text": "Get started free",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 499
+   },
+   {
+    "text": "See pricing",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 499
+   },
+   {
+    "text": "Get started free",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 2577
+   },
+   {
+    "text": "See pricing",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 7093
+   },
+   {
+    "text": "Side project~5K MAU",
+    "bg": "#f5f5f5",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 24px",
+    "h": 69,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 7198
+   },
+   {
+    "text": "Get started free",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 9783
+   },
+   {
+    "text": "See pricing",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 9783
+   }
+  ]
+ },
+ "darkBodyBg": "lab(100 0 0)",
+ "mobile": {
+  "title": "Prisma | Agent Infrastructure for TypeScript",
+  "lang": "en",
+  "pageHeight": 16081,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--color-fd-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-muted-foreground",
+    "#646567"
+   ],
+   [
+    "--color-fd-popover-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-card-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-primary",
+    "#151515"
+   ],
+   [
+    "--color-fd-primary-foreground",
+    "#f9faf5"
+   ],
+   [
+    "--color-fd-secondary-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--color-fd-accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--radius",
+    ".625rem"
+   ],
+   [
+    "--foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--paper",
+    "#f9faf5"
+   ],
+   [
+    "--surface",
+    "#f4f5f7"
+   ],
+   [
+    "--card-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--popover-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--primary",
+    "#151515"
+   ],
+   [
+    "--primary-foreground",
+    "#f9faf5"
+   ],
+   [
+    "--secondary-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--muted-foreground",
+    "#646567"
+   ],
+   [
+    "--accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--destructive",
+    "#d02344"
+   ],
+   [
+    "--sidebar-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--sidebar-accent-foreground",
+    "#3a3b3c"
+   ],
+   [
+    "--fa-family-duotone",
+    "\"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-font-duotone",
+    "normal 900 1em/1 \"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-style-family-duotone",
+    "\"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-font-duotone-regular",
+    "normal 400 1em/1 \"Font Awesome 7 Duotone\""
+   ],
+   [
+    "--fa-family-classic",
+    "\"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-font-regular",
+    "normal 400 1em/1 \"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-style-family-classic",
+    "\"Font Awesome 7 Pro\""
+   ],
+   [
+    "--fa-font-light",
+    "normal 300 1em/1 \"Font Awesome 7 Pro\""
+   ]
+  ],
+  "text": [
+   [
+    "#3a3b3c",
+    10904
+   ],
+   [
+    "#646567",
+    6424
+   ],
+   [
+    "#393b3c@0.75",
+    909
+   ],
+   [
+    "#151515",
+    849
+   ],
+   [
+    "#000000",
+    108
+   ],
+   [
+    "#ffffff",
+    58
+   ],
+   [
+    "#009aaa",
+    46
+   ],
+   [
+    "#006772",
+    35
+   ],
+   [
+    "#646466@0.80",
+    25
+   ],
+   [
+    "#f9faf5",
+    24
+   ],
+   [
+    "#f8f9f5@0.90",
+    17
+   ],
+   [
+    "#39393c@0.40",
+    14
+   ],
+   [
+    "#f34a60",
+    9
+   ],
+   [
+    "#393a3c@0.70",
+    8
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2123
+   ],
+   [
+    "#7ae7ef@0.50",
+    232
+   ],
+   [
+    "#ff9fa3@0.50",
+    232
+   ],
+   [
+    "#00d7e4@0.70",
+    84
+   ],
+   [
+    "#f3495f@0.60",
+    84
+   ],
+   [
+    "#f8da85@0.60",
+    76
+   ],
+   [
+    "#f9faf5",
+    43
+   ],
+   [
+    "#f3c305@0.65",
+    42
+   ],
+   [
+    "#f7d985@0.50",
+    39
+   ],
+   [
+    "#ffffff@0.70",
+    33
+   ],
+   [
+    "#f5f5f5@0.40",
+    30
+   ],
+   [
+    "#000000",
+    4
+   ],
+   [
+    "#151515",
+    3
+   ],
+   [
+    "#f5f5f5",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.06",
+    60
+   ],
+   [
+    "1px #e5e5e5",
+    15
+   ],
+   [
+    "1px #e5e5e5@0.70",
+    9
+   ],
+   [
+    "1px #646567",
+    3
+   ],
+   [
+    "1px #e5e5e5@0.80",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e4e4e4@0.60",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\"",
+    18057
+   ],
+   [
+    "Sora, \"Sora Fallback\"",
+    899
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\"",
+    488
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/500",
+    7271
+   ],
+   [
+    "16px/380",
+    3670
+   ],
+   [
+    "15px/380",
+    1880
+   ],
+   [
+    "12px/380",
+    1610
+   ],
+   [
+    "14px/500",
+    925
+   ],
+   [
+    "14px/600",
+    880
+   ],
+   [
+    "14px/380",
+    804
+   ],
+   [
+    "18px/380",
+    497
+   ],
+   [
+    "15px/600",
+    480
+   ],
+   [
+    "16px/500",
+    241
+   ],
+   [
+    "34px/500",
+    213
+   ],
+   [
+    "20px/500",
+    167
+   ],
+   [
+    "10px/380",
+    160
+   ],
+   [
+    "11px/380",
+    118
+   ],
+   [
+    "16px/600",
+    81
+   ],
+   [
+    "24px/500",
+    63
+   ],
+   [
+    "13px/380",
+    59
+   ],
+   [
+    "40px/500",
+    45
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    53
+   ],
+   [
+    "10px",
+    52
+   ],
+   [
+    "3.35544e+07px",
+    49
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px ",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.04) 0",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.16",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.18) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.25) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0.16) 0",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(21, 21, 21, 0) 0px ",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1400px",
+    8
+   ],
+   [
+    "1536px",
+    4
+   ],
+   [
+    "896px",
+    3
+   ],
+   [
+    "600px",
+    3
+   ],
+   [
+    "704px",
+    2
+   ],
+   [
+    "660px",
+    1
+   ]
+  ],
+  "sections": [
+   "12px/0px",
+   "64px/64px",
+   "96px/96px",
+   "96px/96px",
+   "12px/12px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px",
+   "96px/96px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your TypeScript app, from prompt to production",
+    "size": "40px",
+    "weight": "500",
+    "lh": "42.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 125
+   },
+   {
+    "tag": "h2",
+    "text": "Two vendors to wire, or one command to run",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 1859
+   },
+   {
+    "tag": "h3",
+    "text": "Neon + Vercel",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2193
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma",
+    "size": "15px",
+    "weight": "500",
+    "lh": "22.5px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 2599
+   },
+   {
+    "tag": "h2",
+    "text": "Ship a production TypeScript app in three steps",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 3334
+   },
+   {
+    "tag": "h3",
+    "text": "Define",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 3778
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 4156
+   },
+   {
+    "tag": "h3",
+    "text": "Iterate",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 4535
+   },
+   {
+    "tag": "h2",
+    "text": "The TypeScript stack, integrated by design",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 4835
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma ORM",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 5638
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma Postgres",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 6714
+   },
+   {
+    "tag": "h3",
+    "text": "Prisma Compute",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 7855
+   },
+   {
+    "tag": "h3",
+    "text": "Working across the stack",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 8520
+   },
+   {
+    "tag": "h4",
+    "text": "Prisma Studio",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 8688
+   },
+   {
+    "tag": "h4",
+    "text": "CLI + Management API",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9044
+   },
+   {
+    "tag": "h2",
+    "text": "What changes when your stack is built to work together",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9527
+   },
+   {
+    "tag": "h3",
+    "text": "Your agent handles the full loop",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9687
+   },
+   {
+    "tag": "h3",
+    "text": "One platform, not five glued together",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 9833
+   },
+   {
+    "tag": "h3",
+    "text": "Deploy your app, the database is already there",
+    "size": "20px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 10005
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing that scales with you",
+    "size": "34px",
+    "weight": "500",
+    "lh": "37.4px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 10721
+   },
+   {
+    "tag": "h2",
+    "text": "Real teams, real builds",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 12313
+   },
+   {
+    "tag": "h2",
+    "text": "FAQ",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 13129
+   },
+   {
+    "tag": "h3",
+    "text": "Do I have to use all three products?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13229
+   },
+   {
+    "tag": "h3",
+    "text": "What if I'm not using an AI coding agent?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13484
+   },
+   {
+    "tag": "h3",
+    "text": "Is my schema locked in?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13565
+   },
+   {
+    "tag": "h3",
+    "text": "How do I know what an operation will cost me?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13622
+   },
+   {
+    "tag": "h3",
+    "text": "Should I run production on Prisma Compute?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13703
+   },
+   {
+    "tag": "h3",
+    "text": "What about Prisma 7 / Prisma ORM users today?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 13784
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to let your agent run the full loop?",
+    "size": "32px",
+    "weight": "500",
+    "lh": "34.56px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#151515",
+    "transform": "none",
+    "y": 14154
+   },
+   {
+    "tag": "h3",
+    "text": "Product",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 15126
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 15126
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 15402
+   },
+   {
+    "tag": "h3",
+    "text": "Legal & Trust",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 15402
+   },
+   {
+    "tag": "h3",
+    "text": "Social Media",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Sora, \"Sora Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 15742
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Give your coding agent a type-safe ORM, managed Postgres, and app host",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 319
+   },
+   {
+    "tag": "p",
+    "text": "Your agent can ship a preview of a feature branch either way. Only one",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 1991
+   },
+   {
+    "tag": "p",
+    "text": "Two accounts, two consoles, and a connection string your agent copies ",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 2469
+   },
+   {
+    "tag": "p",
+    "text": "One project. The database and the app deploy together, already connect",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#3a3b3c",
+    "transform": "none",
+    "y": 2814
+   },
+   {
+    "tag": "p",
+    "text": "Write your data model once in contract.prisma, or have your agent writ",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 3816
+   },
+   {
+    "tag": "p",
+    "text": "Add Prisma Postgres and Compute when you're ready to ship. Your app an",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 4194
+   },
+   {
+    "tag": "p",
+    "text": "Your agent reads logs, fixes what broke, and redeploys through one CLI",
+    "size": "15px",
+    "weight": "380",
+    "lh": "24.375px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 4573
+   },
+   {
+    "tag": "p",
+    "text": "ORM, database, and hosting designed to work together, so your agent ca",
+    "size": "18px",
+    "weight": "380",
+    "lh": "29.25px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#646567",
+    "transform": "none",
+    "y": 4967
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#3a3b3c",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "6px",
+    "pad": "8px 12px",
+    "h": 37,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": -62
+   },
+   {
+    "text": "Get started free",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 687
+   },
+   {
+    "text": "See pricing",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 687
+   },
+   {
+    "text": "Get started free",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 3479
+   },
+   {
+    "text": "See pricing",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 11004
+   },
+   {
+    "text": "Side project~5K MAU",
+    "bg": "#f5f5f5",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "0px",
+    "pad": "14px 10px",
+    "h": 47,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 11477
+   },
+   {
+    "text": "Get started free",
+    "bg": "#000000",
+    "color": "#3a3b3c",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "y": 14604
+   },
+   {
+    "text": "See pricing",
+    "bg": null,
+    "color": "#3a3b3c",
+    "border": "1px #646567",
+    "radius": "3.35544e+07px",
+    "pad": "11px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "380",
+    "shadow": null,
+    "y": 14664
+   }
+  ]
+ }
+}

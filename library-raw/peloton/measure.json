@@ -1,0 +1,2932 @@
+{
+ "url": "https://www.onepeloton.com",
+ "slug": "peloton",
+ "measuredAt": "2026-12-21T09:28:00.300Z",
+ "desktop": {
+  "title": "Peloton: Innovative exercise equipment and personalized workout plans",
+  "lang": "en-US",
+  "pageHeight": 10900,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--toastify-color-light",
+    "#fff"
+   ],
+   [
+    "--toastify-color-dark",
+    "#121212"
+   ],
+   [
+    "--toastify-color-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-color-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-color-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-color-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--toastify-color-transparent",
+    "rgba(255, 255, 255, 0.7)"
+   ],
+   [
+    "--toastify-icon-color-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-icon-color-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-icon-color-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-icon-color-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--toastify-toast-width",
+    "320px"
+   ],
+   [
+    "--toastify-toast-offset",
+    "16px"
+   ],
+   [
+    "--toastify-toast-top",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-right",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-left",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-bottom",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-background",
+    "#fff"
+   ],
+   [
+    "--toastify-toast-padding",
+    "14px"
+   ],
+   [
+    "--toastify-toast-min-height",
+    "64px"
+   ],
+   [
+    "--toastify-toast-max-height",
+    "800px"
+   ],
+   [
+    "--toastify-toast-bd-radius",
+    "6px"
+   ],
+   [
+    "--toastify-toast-shadow",
+    "0px 4px 12px rgba(0, 0, 0, 0.1)"
+   ],
+   [
+    "--toastify-font-family",
+    "sans-serif"
+   ],
+   [
+    "--toastify-text-color-light",
+    "#757575"
+   ],
+   [
+    "--toastify-text-color-dark",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-info",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-success",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-warning",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-error",
+    "#fff"
+   ],
+   [
+    "--toastify-spinner-color",
+    "#616161"
+   ],
+   [
+    "--toastify-spinner-color-empty-area",
+    "#e0e0e0"
+   ],
+   [
+    "--toastify-color-progress-light",
+    "linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55)"
+   ],
+   [
+    "--toastify-color-progress-dark",
+    "#bb86fc"
+   ],
+   [
+    "--toastify-color-progress-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-color-progress-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-color-progress-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-color-progress-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--fides-overlay-primary-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-embed-background-color",
+    "transparent"
+   ],
+   [
+    "--fides-overlay-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-font-color-dark",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-gpc-applied-background-color",
+    "#38a169"
+   ],
+   [
+    "--fides-overlay-gpc-overridden-background-color",
+    "#e53e3e"
+   ],
+   [
+    "--fides-overlay-brand-link-logo-color",
+    "#2b2e35"
+   ],
+   [
+    "--fides-overlay-background-dark-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-background-error-color",
+    "#f7c2c2"
+   ],
+   [
+    "--fides-overlay-error-color",
+    "#e53e3e"
+   ],
+   [
+    "--fides-overlay-success-color",
+    "#38a169"
+   ],
+   [
+    "--fides-overlay-skeleton-gradient-from-color",
+    "rgba(0, 0, 0, 0.06)"
+   ],
+   [
+    "--fides-overlay-skeleton-gradient-to-color",
+    "rgba(0, 0, 0, 0.15)"
+   ],
+   [
+    "--fides-overlay-inactive-font-color",
+    "#a0aec0"
+   ],
+   [
+    "--fides-overlay-primary-button-background-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-primary-button-background-hover-color",
+    "#4f525b"
+   ],
+   [
+    "--fides-overlay-primary-button-text-color",
+    "#ffffff"
+   ],
+   [
+    "--fides-overlay-secondary-button-background-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-neutral-background-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-secondary-button-text-color",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-secondary-button-border-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-secondary-button-border-color-disabled",
+    "#a0aec0"
+   ],
+   [
+    "--fides-overlay-title-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-body-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-link-font-color",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-line-height",
+    "1.4em"
+   ],
+   [
+    "--fides-overlay-primary-active-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-inactive-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-disabled-color",
+    "#e1e7ee"
+   ],
+   [
+    "--fides-overlay-row-divider-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-row-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-badge-background-color",
+    "#718096"
+   ],
+   [
+    "--fides-overlay-badge-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-select-border-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-language-button-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-form-label-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-form-input-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-form-input-border-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-form-input-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-width",
+    "680px"
+   ],
+   [
+    "--fides-overlay-font-family",
+    "Inter, sans-serif"
+   ],
+   [
+    "--fides-base-font-size",
+    "16px"
+   ],
+   [
+    "--8px",
+    "calc(16px * 0.5)"
+   ],
+   [
+    "--11px",
+    "calc(16px*0.6875)"
+   ],
+   [
+    "--12px",
+    "calc(16px * 0.75)"
+   ],
+   [
+    "--14px",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--16px",
+    "calc(16px * 1)"
+   ],
+   [
+    "--fides-overlay-font-size-body-xs",
+    "calc(16px * 0.5)"
+   ],
+   [
+    "--fides-overlay-font-size-body-small",
+    "calc(16px * 0.75)"
+   ],
+   [
+    "--fides-overlay-font-size-body",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--fides-overlay-font-size-title",
+    "calc(16px * 1.125)"
+   ],
+   [
+    "--fides-overlay-font-size-buttons",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--fides-overlay-padding",
+    "24px"
+   ],
+   [
+    "--fides-overlay-button-border-radius",
+    "6px"
+   ],
+   [
+    "--fides-overlay-button-padding",
+    "8px 16px"
+   ],
+   [
+    "--fides-overlay-link-v-padding",
+    "4px"
+   ],
+   [
+    "--fides-overlay-link-h-padding",
+    "4px"
+   ],
+   [
+    "--fides-overlay-link-padding",
+    "4px\n    4px"
+   ],
+   [
+    "--fides-overlay-container-border-radius",
+    "12px"
+   ],
+   [
+    "--fides-overlay-container-border-width",
+    "1px"
+   ],
+   [
+    "--fides-overlay-component-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-banner-offset",
+    "48px"
+   ],
+   [
+    "--fides-banner-font-size-title",
+    "calc(16px * 1.125)"
+   ],
+   [
+    "--fides-overlay-modal-secondary-button-group-height",
+    "calc(\n    calc(16px * 0.875) +\n      (4px * 2)\n  )"
+   ],
+   [
+    "--fides-overlay-toggle-width",
+    "50px"
+   ],
+   [
+    "--18px",
+    "calc(16px * 1.125)"
+   ]
+  ],
+  "text": [
+   [
+    "#181a1d",
+    10024
+   ],
+   [
+    "#65666a",
+    3130
+   ],
+   [
+    "#ffffff",
+    622
+   ],
+   [
+    "#a50e1d",
+    120
+   ],
+   [
+    "#000000",
+    68
+   ],
+   [
+    "#222529",
+    34
+   ],
+   [
+    "#ff5a5a",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    564
+   ],
+   [
+    "#f5f7f9",
+    488
+   ],
+   [
+    "#f7f7f7",
+    132
+   ],
+   [
+    "#000000",
+    84
+   ],
+   [
+    "#000000@0.50",
+    78
+   ],
+   [
+    "#000000@0.33",
+    47
+   ],
+   [
+    "#df1c2f",
+    8
+   ],
+   [
+    "#181a1d",
+    7
+   ],
+   [
+    "#e4e6e7",
+    3
+   ],
+   [
+    "#ffffff@0.85",
+    2
+   ],
+   [
+    "#eee6ff",
+    2
+   ],
+   [
+    "#65666a@0.60",
+    0
+   ],
+   [
+    "#222529",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "2px #ffffff",
+    2
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "2px #181a1d",
+    2
+   ],
+   [
+    "1px #888b93",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, sans-serif",
+    14003
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/300",
+    6399
+   ],
+   [
+    "12px/400",
+    1904
+   ],
+   [
+    "12px/300",
+    1245
+   ],
+   [
+    "16px/400",
+    1092
+   ],
+   [
+    "14px/400",
+    1074
+   ],
+   [
+    "26px/600",
+    383
+   ],
+   [
+    "16px/500",
+    333
+   ],
+   [
+    "18px/500",
+    285
+   ],
+   [
+    "16px/600",
+    260
+   ],
+   [
+    "12px/600",
+    204
+   ],
+   [
+    "18px/400",
+    164
+   ],
+   [
+    "13px/600",
+    141
+   ],
+   [
+    "32px/600",
+    140
+   ],
+   [
+    "14px/300",
+    102
+   ],
+   [
+    "48px/600",
+    95
+   ],
+   [
+    "36px/600",
+    82
+   ],
+   [
+    "16px/300",
+    31
+   ],
+   [
+    "14px/500",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    66
+   ],
+   [
+    "4px",
+    62
+   ],
+   [
+    "50%",
+    48
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "128px",
+    8
+   ],
+   [
+    "19px",
+    8
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "28px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ]
+  ],
+  "widths": [
+   [
+    "1224px",
+    10
+   ],
+   [
+    "680px",
+    7
+   ],
+   [
+    "867px",
+    2
+   ],
+   [
+    "1336px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "0px/0px",
+   "0px/0px",
+   "63.3669px/64px",
+   "1.8993px/64px",
+   "1.8993px/64px",
+   "1.8993px/64px",
+   "0.94965px/40px",
+   "78.1007px/80px",
+   "0px/80px",
+   "78.7338px/0px",
+   "38px/48px"
+  ],
+  "nav": {
+   "h": 42,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #181a1d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Deals",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ff5a5a",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Bikes",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Treads",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Row",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Membership",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Accessories",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Apparel",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 90
+   },
+   {
+    "tag": "h2",
+    "text": "Get the gift at the top of your wishlist",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 429
+   },
+   {
+    "tag": "h1",
+    "text": "Up to $1,200 off Peloton packages*",
+    "size": "48px",
+    "weight": "600",
+    "lh": "62.4px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 466
+   },
+   {
+    "tag": "h1",
+    "text": "The Peloton lineup",
+    "size": "26px",
+    "weight": "600",
+    "lh": "33.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 810
+   },
+   {
+    "tag": "h2",
+    "text": "Tread Flex",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "Tread Vision",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "Tread+ Vision",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "Bike+",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "Bike",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h2",
+    "text": "Row+",
+    "size": "18px",
+    "weight": "500",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1075
+   },
+   {
+    "tag": "h1",
+    "text": "Save big on Bikes",
+    "size": "32px",
+    "weight": "600",
+    "lh": "41.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 1234
+   },
+   {
+    "tag": "h1",
+    "text": "Walk, run, and save on Treads",
+    "size": "32px",
+    "weight": "600",
+    "lh": "41.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 1952
+   },
+   {
+    "tag": "h1",
+    "text": "Get savings and a full-body workout with Row+",
+    "size": "32px",
+    "weight": "600",
+    "lh": "41.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 3215
+   },
+   {
+    "tag": "h1",
+    "text": "Peloton App",
+    "size": "32px",
+    "weight": "600",
+    "lh": "41.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 3833
+   },
+   {
+    "tag": "h1",
+    "text": "Instructors for every you",
+    "size": "36px",
+    "weight": "600",
+    "lh": "46.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 4511
+   },
+   {
+    "tag": "h1",
+    "text": "Class is always in session",
+    "size": "36px",
+    "weight": "600",
+    "lh": "46.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 5531
+   },
+   {
+    "tag": "h2",
+    "text": "Walking",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Strength",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Running",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Stretching",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Yoga",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Cycling",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Pilates",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Rowing",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Boxing",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Meditation",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Barre",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Walking",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Strength",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Running",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Stretching",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Yoga",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Cycling",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   },
+   {
+    "tag": "h2",
+    "text": "Pilates",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6028
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Save on Peloton equipment with HSA/FSA funds.† Hurry, FSA funds may ex",
+    "size": "14px",
+    "weight": "400",
+    "lh": "23.996px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 21
+   },
+   {
+    "tag": "p",
+    "text": "Limited time: Financing plans from 0% APR on up to 36 months.**",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 544
+   },
+   {
+    "tag": "p",
+    "text": "Whatever you’re feeling, there’s an expert instructor who lives for it",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 4628
+   },
+   {
+    "tag": "p",
+    "text": "Some days you know exactly what you need. Other days you discover it. ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 5594
+   },
+   {
+    "tag": "p",
+    "text": "Running, cycling, strength, yoga, Pilates, and more—all under one memb",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 7263
+   },
+   {
+    "tag": "p",
+    "text": "Includes a 12-month Limited Warranty, a 3-year Belt & Motor Guarantee,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 7475
+   },
+   {
+    "tag": "p",
+    "text": "Finance with Affirm, so you can work out daily and pay monthly.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 7498
+   },
+   {
+    "tag": "p",
+    "text": "If it’s not for you, we’ll pick it up and refund your order, excluding",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 7475
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Shop deals",
+    "bg": "#ffffff",
+    "color": "#181a1d",
+    "border": "2px #ffffff",
+    "radius": "28px",
+    "pad": "0px 22px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 595
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 1718
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 1718
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 2337
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 2337
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 2981
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 2981
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 3601
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 3601
+   },
+   {
+    "text": "Discover all classes",
+    "bg": null,
+    "color": "#181a1d",
+    "border": "2px #181a1d",
+    "radius": "204px",
+    "pad": "24px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 5666
+   },
+   {
+    "text": "Arrow",
+    "bg": "#65666a@0.60",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5894
+   },
+   {
+    "text": "Arrow",
+    "bg": "#65666a@0.60",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "50%",
+    "pad": "0px 0px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5894
+   },
+   {
+    "text": "Shop apparel",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "28px",
+    "pad": "0px 22px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 8096
+   },
+   {
+    "text": "Submit",
+    "bg": "#181a1d",
+    "color": "#ffffff",
+    "border": "2px #181a1d",
+    "radius": "3px",
+    "pad": "0px 22px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 10229
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Peloton: Innovative exercise equipment and personalized workout plans",
+  "lang": "en-US",
+  "pageHeight": 16709,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--toastify-color-light",
+    "#fff"
+   ],
+   [
+    "--toastify-color-dark",
+    "#121212"
+   ],
+   [
+    "--toastify-color-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-color-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-color-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-color-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--toastify-color-transparent",
+    "rgba(255, 255, 255, 0.7)"
+   ],
+   [
+    "--toastify-icon-color-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-icon-color-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-icon-color-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-icon-color-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--toastify-toast-width",
+    "320px"
+   ],
+   [
+    "--toastify-toast-offset",
+    "16px"
+   ],
+   [
+    "--toastify-toast-top",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-right",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-left",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-bottom",
+    "max(16px, 0px)"
+   ],
+   [
+    "--toastify-toast-background",
+    "#fff"
+   ],
+   [
+    "--toastify-toast-padding",
+    "14px"
+   ],
+   [
+    "--toastify-toast-min-height",
+    "64px"
+   ],
+   [
+    "--toastify-toast-max-height",
+    "800px"
+   ],
+   [
+    "--toastify-toast-bd-radius",
+    "6px"
+   ],
+   [
+    "--toastify-toast-shadow",
+    "0px 4px 12px rgba(0, 0, 0, 0.1)"
+   ],
+   [
+    "--toastify-font-family",
+    "sans-serif"
+   ],
+   [
+    "--toastify-text-color-light",
+    "#757575"
+   ],
+   [
+    "--toastify-text-color-dark",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-info",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-success",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-warning",
+    "#fff"
+   ],
+   [
+    "--toastify-text-color-error",
+    "#fff"
+   ],
+   [
+    "--toastify-spinner-color",
+    "#616161"
+   ],
+   [
+    "--toastify-spinner-color-empty-area",
+    "#e0e0e0"
+   ],
+   [
+    "--toastify-color-progress-light",
+    "linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55)"
+   ],
+   [
+    "--toastify-color-progress-dark",
+    "#bb86fc"
+   ],
+   [
+    "--toastify-color-progress-info",
+    "#3498db"
+   ],
+   [
+    "--toastify-color-progress-success",
+    "#07bc0c"
+   ],
+   [
+    "--toastify-color-progress-warning",
+    "#f1c40f"
+   ],
+   [
+    "--toastify-color-progress-error",
+    "hsl(6, 78%, 57%)"
+   ],
+   [
+    "--fides-overlay-primary-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-embed-background-color",
+    "transparent"
+   ],
+   [
+    "--fides-overlay-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-font-color-dark",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-gpc-applied-background-color",
+    "#38a169"
+   ],
+   [
+    "--fides-overlay-gpc-overridden-background-color",
+    "#e53e3e"
+   ],
+   [
+    "--fides-overlay-brand-link-logo-color",
+    "#2b2e35"
+   ],
+   [
+    "--fides-overlay-background-dark-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-background-error-color",
+    "#f7c2c2"
+   ],
+   [
+    "--fides-overlay-error-color",
+    "#e53e3e"
+   ],
+   [
+    "--fides-overlay-success-color",
+    "#38a169"
+   ],
+   [
+    "--fides-overlay-skeleton-gradient-from-color",
+    "rgba(0, 0, 0, 0.06)"
+   ],
+   [
+    "--fides-overlay-skeleton-gradient-to-color",
+    "rgba(0, 0, 0, 0.15)"
+   ],
+   [
+    "--fides-overlay-inactive-font-color",
+    "#a0aec0"
+   ],
+   [
+    "--fides-overlay-primary-button-background-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-primary-button-background-hover-color",
+    "#4f525b"
+   ],
+   [
+    "--fides-overlay-primary-button-text-color",
+    "#ffffff"
+   ],
+   [
+    "--fides-overlay-secondary-button-background-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-neutral-background-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-secondary-button-text-color",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-secondary-button-border-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-secondary-button-border-color-disabled",
+    "#a0aec0"
+   ],
+   [
+    "--fides-overlay-title-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-body-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-link-font-color",
+    "#2d3748"
+   ],
+   [
+    "--fides-overlay-line-height",
+    "1.4em"
+   ],
+   [
+    "--fides-overlay-primary-active-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-inactive-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-disabled-color",
+    "#e1e7ee"
+   ],
+   [
+    "--fides-overlay-row-divider-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-row-hover-color",
+    "#edf2f7"
+   ],
+   [
+    "--fides-overlay-badge-background-color",
+    "#718096"
+   ],
+   [
+    "--fides-overlay-badge-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-select-border-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-language-button-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-form-label-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-form-input-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-form-input-border-color",
+    "#e2e8f0"
+   ],
+   [
+    "--fides-overlay-form-input-font-color",
+    "#181a1d"
+   ],
+   [
+    "--fides-overlay-width",
+    "680px"
+   ],
+   [
+    "--fides-overlay-font-family",
+    "Inter, sans-serif"
+   ],
+   [
+    "--fides-base-font-size",
+    "16px"
+   ],
+   [
+    "--8px",
+    "calc(16px * 0.5)"
+   ],
+   [
+    "--11px",
+    "calc(16px*0.6875)"
+   ],
+   [
+    "--12px",
+    "calc(16px * 0.75)"
+   ],
+   [
+    "--14px",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--16px",
+    "calc(16px * 1)"
+   ],
+   [
+    "--fides-overlay-font-size-body-xs",
+    "calc(16px * 0.5)"
+   ],
+   [
+    "--fides-overlay-font-size-body-small",
+    "calc(16px * 0.75)"
+   ],
+   [
+    "--fides-overlay-font-size-body",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--fides-overlay-font-size-title",
+    "calc(16px * 1.125)"
+   ],
+   [
+    "--fides-overlay-font-size-buttons",
+    "calc(16px * 0.875)"
+   ],
+   [
+    "--fides-overlay-padding",
+    "24px"
+   ],
+   [
+    "--fides-overlay-button-border-radius",
+    "6px"
+   ],
+   [
+    "--fides-overlay-button-padding",
+    "8px 16px"
+   ],
+   [
+    "--fides-overlay-link-v-padding",
+    "4px"
+   ],
+   [
+    "--fides-overlay-link-h-padding",
+    "4px"
+   ],
+   [
+    "--fides-overlay-link-padding",
+    "4px\n    4px"
+   ],
+   [
+    "--fides-overlay-container-border-radius",
+    "12px"
+   ],
+   [
+    "--fides-overlay-container-border-width",
+    "1px"
+   ],
+   [
+    "--fides-overlay-component-border-radius",
+    "4px"
+   ],
+   [
+    "--fides-overlay-banner-offset",
+    "48px"
+   ],
+   [
+    "--fides-banner-font-size-title",
+    "calc(16px * 1.125)"
+   ],
+   [
+    "--fides-overlay-modal-secondary-button-group-height",
+    "calc(\n    calc(16px * 0.875) +\n      (4px * 2)\n  )"
+   ],
+   [
+    "--fides-overlay-toggle-width",
+    "50px"
+   ],
+   [
+    "--18px",
+    "calc(16px * 1.125)"
+   ]
+  ],
+  "text": [
+   [
+    "#181a1d",
+    9904
+   ],
+   [
+    "#65666a",
+    3130
+   ],
+   [
+    "#ffffff",
+    595
+   ],
+   [
+    "#a50e1d",
+    120
+   ],
+   [
+    "#000000",
+    68
+   ],
+   [
+    "#222529",
+    34
+   ],
+   [
+    "#ff5a5a",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    814
+   ],
+   [
+    "#f5f7f9",
+    349
+   ],
+   [
+    "#f7f7f7",
+    118
+   ],
+   [
+    "#000000@0.50",
+    48
+   ],
+   [
+    "#000000",
+    39
+   ],
+   [
+    "#000000@0.33",
+    34
+   ],
+   [
+    "#e4e6e7",
+    8
+   ],
+   [
+    "#df1c2f",
+    8
+   ],
+   [
+    "#eee6ff",
+    4
+   ],
+   [
+    "#181a1d",
+    4
+   ],
+   [
+    "#222529",
+    3
+   ],
+   [
+    "#ffffff@0.85",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "2px #ffffff",
+    2
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "2px #181a1d",
+    2
+   ],
+   [
+    "1px #888b93",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, sans-serif",
+    13856
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/300",
+    6399
+   ],
+   [
+    "12px/400",
+    1784
+   ],
+   [
+    "14px/400",
+    1699
+   ],
+   [
+    "12px/300",
+    1245
+   ],
+   [
+    "16px/400",
+    550
+   ],
+   [
+    "22px/600",
+    383
+   ],
+   [
+    "14px/500",
+    326
+   ],
+   [
+    "16px/500",
+    266
+   ],
+   [
+    "12px/600",
+    204
+   ],
+   [
+    "14px/600",
+    194
+   ],
+   [
+    "13px/600",
+    149
+   ],
+   [
+    "26px/600",
+    140
+   ],
+   [
+    "14px/300",
+    102
+   ],
+   [
+    "32px/600",
+    95
+   ],
+   [
+    "16px/600",
+    86
+   ],
+   [
+    "28px/600",
+    82
+   ],
+   [
+    "13px/400",
+    81
+   ],
+   [
+    "16px/300",
+    31
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    66
+   ],
+   [
+    "4px",
+    62
+   ],
+   [
+    "50%",
+    46
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "128px",
+    8
+   ],
+   [
+    "19px",
+    8
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "50px",
+    2
+   ],
+   [
+    "204px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgb(24, 26, 29) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1224px",
+    10
+   ],
+   [
+    "867px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "24px/24px",
+   "32px/32px",
+   "0px/0px",
+   "48px/0px",
+   "38px/48px"
+  ],
+  "nav": {
+   "h": 42,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #181a1d"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Get the gift at the top of your wishlist",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 406
+   },
+   {
+    "tag": "h1",
+    "text": "Up to $1,200 off Peloton packages*",
+    "size": "32px",
+    "weight": "600",
+    "lh": "41.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 441
+   },
+   {
+    "tag": "h1",
+    "text": "The Peloton lineup",
+    "size": "22px",
+    "weight": "600",
+    "lh": "28.6px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 775
+   },
+   {
+    "tag": "h2",
+    "text": "Tread Flex",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h2",
+    "text": "Tread Vision",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h2",
+    "text": "Tread+ Vision",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h2",
+    "text": "Bike+",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h2",
+    "text": "Bike",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h2",
+    "text": "Row+",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1036
+   },
+   {
+    "tag": "h1",
+    "text": "Save big on Bikes",
+    "size": "26px",
+    "weight": "600",
+    "lh": "33.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 1163
+   },
+   {
+    "tag": "h1",
+    "text": "Walk, run, and save on Treads",
+    "size": "26px",
+    "weight": "600",
+    "lh": "33.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 2290
+   },
+   {
+    "tag": "h1",
+    "text": "Get savings and a full-body workout with Row+",
+    "size": "26px",
+    "weight": "600",
+    "lh": "33.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 4430
+   },
+   {
+    "tag": "h1",
+    "text": "Peloton App",
+    "size": "26px",
+    "weight": "600",
+    "lh": "33.8px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 5477
+   },
+   {
+    "tag": "h1",
+    "text": "Instructors for every you",
+    "size": "28px",
+    "weight": "600",
+    "lh": "36.4px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6085
+   },
+   {
+    "tag": "h1",
+    "text": "Class is always in session",
+    "size": "28px",
+    "weight": "600",
+    "lh": "36.4px",
+    "ls": "-0.2px",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 6914
+   },
+   {
+    "tag": "h2",
+    "text": "Walking",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Strength",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Running",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Stretching",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Yoga",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Cycling",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Pilates",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Rowing",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Boxing",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Meditation",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Barre",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Walking",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Strength",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Running",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Stretching",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Yoga",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Cycling",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Pilates",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Rowing",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Boxing",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Meditation",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Barre",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Walking",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Strength",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   },
+   {
+    "tag": "h2",
+    "text": "Running",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#181a1d",
+    "transform": "none",
+    "y": 7470
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Save on Peloton equipment with HSA/FSA funds.† Hurry, FSA funds may ex",
+    "size": "13px",
+    "weight": "400",
+    "lh": "16.003px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 16
+   },
+   {
+    "tag": "p",
+    "text": "Limited time: Financing plans from 0% APR on up to 36 months.**",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 540
+   },
+   {
+    "tag": "p",
+    "text": "Whatever you’re feeling, there’s an expert instructor who lives for it",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 6174
+   },
+   {
+    "tag": "p",
+    "text": "Some days you know exactly what you need. Other days you discover it. ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 7003
+   },
+   {
+    "tag": "p",
+    "text": "Running, cycling, strength, yoga, Pilates, and more—all under one memb",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 8415
+   },
+   {
+    "tag": "p",
+    "text": "Includes a 12-month Limited Warranty, a 3-year Belt & Motor Guarantee,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 8617
+   },
+   {
+    "tag": "p",
+    "text": "Finance with Affirm, so you can work out daily and pay monthly.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 8862
+   },
+   {
+    "tag": "p",
+    "text": "If it’s not for you, we’ll pick it up and refund your order, excluding",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.4px",
+    "family": "Inter, sans-serif",
+    "color": "#65666a",
+    "transform": "none",
+    "y": 9304
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 0
+   },
+   {
+    "text": "Shop deals",
+    "bg": "#ffffff",
+    "color": "#181a1d",
+    "border": "2px #ffffff",
+    "radius": "24px",
+    "pad": "0px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 612
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 1472
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 1938
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 2543
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 3009
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 3613
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 4078
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 4684
+   },
+   {
+    "text": "What's included",
+    "bg": "#ffffff@0.85",
+    "color": "#181a1d",
+    "border": null,
+    "radius": "128px",
+    "pad": "11px 11px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    "y": 5149
+   },
+   {
+    "text": "Discover all classes",
+    "bg": null,
+    "color": "#181a1d",
+    "border": "2px #181a1d",
+    "radius": "204px",
+    "pad": "24px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 7111
+   },
+   {
+    "text": "Shop apparel",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "24px",
+    "pad": "0px 22px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 9758
+   },
+   {
+    "text": "Submit",
+    "bg": "#181a1d",
+    "color": "#ffffff",
+    "border": "2px #181a1d",
+    "radius": "3px",
+    "pad": "0px 22px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "y": 15774
+   }
+  ]
+ }
+}

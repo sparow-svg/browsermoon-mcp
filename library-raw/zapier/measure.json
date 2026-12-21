@@ -1,0 +1,2254 @@
+{
+ "url": "https://zapier.com",
+ "slug": "zapier",
+ "measuredAt": "2026-12-21T09:20:04.156Z",
+ "desktop": {
+  "title": "Zapier: Automate AI Workflows, Agents, and Apps",
+  "lang": "en",
+  "pageHeight": 9335,
+  "bodyBg": "#fffefb",
+  "tokenVars": [],
+  "text": [
+   [
+    "#36342e",
+    2615
+   ],
+   [
+    "#201515",
+    2075
+   ],
+   [
+    "#605d52",
+    539
+   ],
+   [
+    "#fffefb",
+    497
+   ],
+   [
+    "#ff4f00",
+    92
+   ],
+   [
+    "#939084",
+    65
+   ]
+  ],
+  "bg": [
+   [
+    "#f8f4f0",
+    321
+   ],
+   [
+    "#eceae3",
+    265
+   ],
+   [
+    "#201515",
+    136
+   ],
+   [
+    "#fffefb",
+    64
+   ],
+   [
+    "#ff4f00",
+    2
+   ],
+   [
+    "#605d52@0.75",
+    0
+   ],
+   [
+    "#c5c0b1",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #201515",
+    13
+   ],
+   [
+    "1px #dfdcd2",
+    8
+   ],
+   [
+    "1px #36342e",
+    6
+   ],
+   [
+    "1px #ff4f00",
+    4
+   ],
+   [
+    "2px #fffefb",
+    3
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #c5c0b1",
+    3
+   ],
+   [
+    "1px #fffefb",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, Inter, \"Inter Fallback\"",
+    4923
+   ],
+   [
+    "Serrif, Serrif, \"Serrif Fallback\"",
+    758
+   ],
+   [
+    "\"Degular Display\", DegularDisplay, \"DegularDisplay Fallback\"",
+    202
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2901
+   ],
+   [
+    "16px/400",
+    816
+   ],
+   [
+    "40px/300",
+    468
+   ],
+   [
+    "12px/400",
+    278
+   ],
+   [
+    "14px/600",
+    251
+   ],
+   [
+    "14px/500",
+    213
+   ],
+   [
+    "40px/200",
+    189
+   ],
+   [
+    "48px/500",
+    162
+   ],
+   [
+    "18px/600",
+    159
+   ],
+   [
+    "16px/600",
+    138
+   ],
+   [
+    "28px/300",
+    74
+   ],
+   [
+    "16px/700",
+    65
+   ],
+   [
+    "20px/400",
+    45
+   ],
+   [
+    "56px/500",
+    40
+   ],
+   [
+    "64px/400",
+    33
+   ],
+   [
+    "32px/300",
+    27
+   ],
+   [
+    "10px/400",
+    24
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    20
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(32, 21, 21) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    13
+   ],
+   [
+    "640px",
+    5
+   ],
+   [
+    "1024px",
+    5
+   ],
+   [
+    "768px",
+    2
+   ],
+   [
+    "720px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "96px/64px",
+   "56px/56px",
+   "120px/120px",
+   "96px/96px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "96px/96px",
+   "96px/96px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "sticky",
+   "bg": "#fffefb",
+   "blur": "none",
+   "border": "1px #eceae3"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Welcome to automation in the agentic era",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 190
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by the world’s best companies",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.48px",
+    "family": "Inter, Inter",
+    "color": "#605d52",
+    "transform": "uppercase",
+    "y": 969
+   },
+   {
+    "tag": "h2",
+    "text": "Build anywhere. Run on Zapier. Govern in one place.",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1303
+   },
+   {
+    "tag": "h2",
+    "text": "Start building anywhere",
+    "size": "28px",
+    "weight": "300",
+    "lh": "35px",
+    "ls": "-0.42px",
+    "family": "Serrif, Serrif",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1614
+   },
+   {
+    "tag": "h2",
+    "text": "Run workflows reliably on Zapier",
+    "size": "28px",
+    "weight": "300",
+    "lh": "35px",
+    "ls": "-0.42px",
+    "family": "Serrif, Serrif",
+    "color": "#201515",
+    "transform": "none",
+    "y": 2266
+   },
+   {
+    "tag": "h2",
+    "text": "The Fluid Determinism difference",
+    "size": "40px",
+    "weight": "300",
+    "lh": "44px",
+    "ls": "-1.2px",
+    "family": "Serrif, Serrif",
+    "color": "#201515",
+    "transform": "none",
+    "y": 3958
+   },
+   {
+    "tag": "h3",
+    "text": "Deterministic",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4227
+   },
+   {
+    "tag": "h3",
+    "text": "Deterministic + AI",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4227
+   },
+   {
+    "tag": "h3",
+    "text": "Deterministic + agent",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4227
+   },
+   {
+    "tag": "h3",
+    "text": "Fully agentic",
+    "size": "16px",
+    "weight": "700",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4227
+   },
+   {
+    "tag": "h3",
+    "text": "Ticket intake",
+    "size": "32px",
+    "weight": "300",
+    "lh": "38.4px",
+    "ls": "-0.64px",
+    "family": "Serrif, Serrif",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4706
+   },
+   {
+    "tag": "h2",
+    "text": "Govern in one place",
+    "size": "28px",
+    "weight": "300",
+    "lh": "35px",
+    "ls": "-0.42px",
+    "family": "Serrif, Serrif",
+    "color": "#201515",
+    "transform": "none",
+    "y": 5406
+   },
+   {
+    "tag": "h2",
+    "text": "Built for everyone, from the Fortune 500 to first-time founders",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 6083
+   },
+   {
+    "tag": "h2",
+    "text": "Security built into every workflow",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7616
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Type II & SOC 3",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h3",
+    "text": "GDPR & CCPA",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h3",
+    "text": "SSO + user provisioning",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h3",
+    "text": "AI model opt-out",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7839
+   },
+   {
+    "tag": "h3",
+    "text": "Platform controls",
+    "size": "14px",
+    "weight": "500",
+    "lh": "14px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#ff4f00",
+    "transform": "none",
+    "y": 8106
+   },
+   {
+    "tag": "h2",
+    "text": "Go from AI to ROI",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#fffefb",
+    "transform": "none",
+    "y": 8518
+   },
+   {
+    "tag": "h2",
+    "text": "Apps by title",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8831
+   },
+   {
+    "tag": "h2",
+    "text": "Top searches",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   },
+   {
+    "tag": "h2",
+    "text": "Popular apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   },
+   {
+    "tag": "h2",
+    "text": "Trending apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   },
+   {
+    "tag": "h2",
+    "text": "Top apps by category",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   },
+   {
+    "tag": "h2",
+    "text": "Our best content",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   },
+   {
+    "tag": "h2",
+    "text": "For agents",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8939
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Start building in your favorite AI tool, then run and govern trusted w",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 326
+   },
+   {
+    "tag": "p",
+    "text": "Fluid Determinism is Zapier’s unique approach to cost-effective, relia",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4026
+   },
+   {
+    "tag": "p",
+    "text": "You choose the tools and steps. Every step follows fixed rules and run",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4259
+   },
+   {
+    "tag": "p",
+    "text": "AI handles a single task in a workflow, like writing or summarizing. D",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4259
+   },
+   {
+    "tag": "p",
+    "text": "An embedded agent uses approved tools and instructions to complete mul",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4259
+   },
+   {
+    "tag": "p",
+    "text": "An agent plans, adapts, and works across tools to achieve your goal, b",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4259
+   },
+   {
+    "tag": "p",
+    "text": "You set the steps. Every ticket gets an auto-reply and goes to a rep, ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 4771
+   },
+   {
+    "tag": "p",
+    "text": "Teams use Zapier in boardrooms, spare rooms, and anywhere that AI has ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 6195
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "18px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Start free with email",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 379
+   },
+   {
+    "text": "Start free with Google",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 379
+   },
+   {
+    "text": "Explore Zapier for Enterprise",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1399
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1399
+   },
+   {
+    "text": "Discover Zapier MCP",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2007
+   },
+   {
+    "text": "Start with a template",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2059
+   },
+   {
+    "text": "Explore Zap workflows",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2715
+   },
+   {
+    "text": "Get early access",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2767
+   },
+   {
+    "text": "Explore governance",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5778
+   },
+   {
+    "text": "See more customer stories",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7318
+   },
+   {
+    "text": "Explore Zapier Security",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8278
+   },
+   {
+    "text": "Start free",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8646
+   },
+   {
+    "text": "Talk to sales",
+    "bg": null,
+    "color": "#fffefb",
+    "border": "1px #fffefb",
+    "radius": "4px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8646
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 254, 251)",
+ "mobile": {
+  "title": "Zapier: Automate AI Workflows, Agents, and Apps",
+  "lang": "en",
+  "pageHeight": 17415,
+  "bodyBg": "#fffefb",
+  "tokenVars": [],
+  "text": [
+   [
+    "#201515",
+    7704
+   ],
+   [
+    "#605d52",
+    3327
+   ],
+   [
+    "#372c2b",
+    1994
+   ],
+   [
+    "#36342e",
+    1962
+   ],
+   [
+    "#000000@0.90",
+    1325
+   ],
+   [
+    "#fffefb",
+    848
+   ],
+   [
+    "#695f5c",
+    848
+   ],
+   [
+    "#504543",
+    536
+   ],
+   [
+    "#ff4f00",
+    210
+   ],
+   [
+    "#000000@0.47",
+    98
+   ],
+   [
+    "#413735",
+    76
+   ],
+   [
+    "#000000@0.60",
+    70
+   ],
+   [
+    "#c5c0b1",
+    24
+   ],
+   [
+    "#504442@0.50",
+    22
+   ]
+  ],
+  "bg": [
+   [
+    "#fffefb",
+    915
+   ],
+   [
+    "#f8f4f0",
+    219
+   ],
+   [
+    "#eceae3",
+    137
+   ],
+   [
+    "#ffffff",
+    65
+   ],
+   [
+    "#fdfaf7",
+    64
+   ],
+   [
+    "#201515",
+    48
+   ],
+   [
+    "#fda262",
+    36
+   ],
+   [
+    "#decbd9",
+    25
+   ],
+   [
+    "#fa975e",
+    18
+   ],
+   [
+    "#f97f46",
+    16
+   ],
+   [
+    "#3960c1",
+    13
+   ],
+   [
+    "#ff4f00",
+    5
+   ],
+   [
+    "#fffdf9",
+    5
+   ],
+   [
+    "#fffefc@0.30",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "1px #dfdcd2",
+    63
+   ],
+   [
+    "1px #f0ece8",
+    41
+   ],
+   [
+    "1px #e1dcd8",
+    31
+   ],
+   [
+    "1px #201515",
+    20
+   ],
+   [
+    "1px #fffefb",
+    12
+   ],
+   [
+    "1px #c4bdb9",
+    8
+   ],
+   [
+    "1px #c5c0b1",
+    6
+   ],
+   [
+    "1px #36342e",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, Inter, \"Inter Fallback\"",
+    12300
+   ],
+   [
+    "Inter, \"Inter Fallback\", system-ui",
+    5082
+   ],
+   [
+    "\"JetBrains Mono\", \"JetBrains Mono Fallback\", ui-monospace",
+    750
+   ],
+   [
+    "Serrif, Serrif, \"Serrif Fallback\"",
+    501
+   ],
+   [
+    "\"Degular Display\", DegularDisplay, \"DegularDisplay Fallback\"",
+    431
+   ],
+   [
+    "Literata, \"Literata Fallback\", Georgia",
+    42
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    8202
+   ],
+   [
+    "12px/400",
+    3282
+   ],
+   [
+    "12px/500",
+    799
+   ],
+   [
+    "13px/600",
+    746
+   ],
+   [
+    "16px/400",
+    653
+   ],
+   [
+    "14px/500",
+    517
+   ],
+   [
+    "14px/600",
+    507
+   ],
+   [
+    "13px/400",
+    494
+   ],
+   [
+    "24px/300",
+    436
+   ],
+   [
+    "32px/500",
+    376
+   ],
+   [
+    "16px/600",
+    313
+   ],
+   [
+    "7.65625px/400",
+    274
+   ],
+   [
+    "13.435px/500",
+    242
+   ],
+   [
+    "12px/600",
+    238
+   ],
+   [
+    "11.516px/400",
+    222
+   ],
+   [
+    "9.5px/400",
+    210
+   ],
+   [
+    "14px/435",
+    204
+   ],
+   [
+    "11px/400",
+    190
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    174
+   ],
+   [
+    "8px",
+    89
+   ],
+   [
+    "6px",
+    34
+   ],
+   [
+    "5.76px",
+    16
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "50%",
+    10
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "5px",
+    5
+   ],
+   [
+    "17.02px",
+    3
+   ],
+   [
+    "8.51px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(32, 21, 21, 0.08) 0px 1px 0px 0px",
+    17
+   ],
+   [
+    "rgb(255, 254, 251) 0px 0px 0px 1.5px",
+    15
+   ],
+   [
+    "rgba(255, 254, 252, 0.55) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 4px 16px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.075) 0px 4px 20px 0px, rgba(0, 0, 0, 0.12) 0px 0px 0px 1px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8.244px 8.244px 0px",
+    3
+   ],
+   [
+    "rgba(11, 11, 11, 0.05) 0px 0px 0px 1px",
+    2
+   ],
+   [
+    "rgba(32, 21, 21, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.18) 0px -1px 26px 0px",
+    2
+   ],
+   [
+    "rgba(32, 21, 21, 0.06) 0px 0px 0px 1px, rgba(32, 21, 21, 0.35) 0px 30px 60px -20px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    11
+   ],
+   [
+    "768px",
+    6
+   ],
+   [
+    "1024px",
+    5
+   ],
+   [
+    "896px",
+    5
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "640px",
+    2
+   ]
+  ],
+  "sections": [
+   "48px/32px",
+   "40px/40px",
+   "64px/80px",
+   "8px/8px",
+   "225px/0px",
+   "0px/0px",
+   "53px/0px",
+   "24px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "sticky",
+   "bg": "#fffefb",
+   "blur": "none",
+   "border": "1px #eceae3"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Build automations with your AI agent. Run them on Zapier.",
+    "size": "48.125px",
+    "weight": "500",
+    "lh": "40.9062px",
+    "ls": "-1.20312px",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 146
+   },
+   {
+    "tag": "h2",
+    "text": "Make this Zap yourself",
+    "size": "14px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1504
+   },
+   {
+    "tag": "h3",
+    "text": "Install Zapier in Claude",
+    "size": "14px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1656
+   },
+   {
+    "tag": "h3",
+    "text": "Ask it to make the Zap",
+    "size": "14px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 2138
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by the world’s best companies",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.48px",
+    "family": "Inter, Inter",
+    "color": "#605d52",
+    "transform": "uppercase",
+    "y": 1613
+   },
+   {
+    "tag": "h2",
+    "text": "From prompt to workflow in three steps",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1857
+   },
+   {
+    "tag": "h3",
+    "text": "Build with your agent",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.45px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 2057
+   },
+   {
+    "tag": "h3",
+    "text": "Oct 8, 02:14 PM",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#201515",
+    "transform": "none",
+    "y": 2369
+   },
+   {
+    "tag": "h3",
+    "text": "Run on Zapier",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.45px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 2687
+   },
+   {
+    "tag": "h3",
+    "text": "Oct 7, 03:02 AM",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#201515",
+    "transform": "none",
+    "y": 3264
+   },
+   {
+    "tag": "h3",
+    "text": "Maintain your workflows",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.45px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 3299
+   },
+   {
+    "tag": "h3",
+    "text": "Oct 14, 11:20 AM",
+    "size": "24px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#201515",
+    "transform": "none",
+    "y": 3641
+   },
+   {
+    "tag": "h4",
+    "text": "What went wrong:",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#372c2b",
+    "transform": "none",
+    "y": 3757
+   },
+   {
+    "tag": "h4",
+    "text": "What changed",
+    "size": "18px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#372c2b",
+    "transform": "none",
+    "y": 3796
+   },
+   {
+    "tag": "h2",
+    "text": "A Zap starts when there’s work to do",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4091
+   },
+   {
+    "tag": "h3",
+    "text": "Starred email → draft reply",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.45px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4415
+   },
+   {
+    "tag": "h3",
+    "text": "Daily request brief",
+    "size": "18px",
+    "weight": "600",
+    "lh": "22.5px",
+    "ls": "-0.45px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4777
+   },
+   {
+    "tag": "h2",
+    "text": "Add AI when workflows need judgment. Skip it when they don’t.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 5354
+   },
+   {
+    "tag": "h2",
+    "text": "Built for companies where every team builds",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 6468
+   },
+   {
+    "tag": "h2",
+    "text": "Built for everyone, from the Fortune 500 to first-time founders",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 7526
+   },
+   {
+    "tag": "h2",
+    "text": "Pick a job. Your agent builds the Zap.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 8622
+   },
+   {
+    "tag": "h3",
+    "text": "Sales & leads",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 9090
+   },
+   {
+    "tag": "h3",
+    "text": "Marketing & content",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 9578
+   },
+   {
+    "tag": "h3",
+    "text": "Customer support",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 10066
+   },
+   {
+    "tag": "h3",
+    "text": "HR & people",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 10505
+   },
+   {
+    "tag": "h3",
+    "text": "IT & internal ops",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 11042
+   },
+   {
+    "tag": "h3",
+    "text": "Finance & eCommerce",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 11333
+   },
+   {
+    "tag": "h3",
+    "text": "Productivity & meetings",
+    "size": "14px",
+    "weight": "600",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 11723
+   },
+   {
+    "tag": "h2",
+    "text": "Security built into every workflow",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 12789
+   },
+   {
+    "tag": "h3",
+    "text": "SOC 2 Type II & SOC 3",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 12954
+   },
+   {
+    "tag": "h3",
+    "text": "GDPR & CCPA",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 13090
+   },
+   {
+    "tag": "h3",
+    "text": "SSO + user provisioning",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 13225
+   },
+   {
+    "tag": "h3",
+    "text": "AI model opt-out",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 13360
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 13495
+   },
+   {
+    "tag": "h3",
+    "text": "Platform controls",
+    "size": "14px",
+    "weight": "500",
+    "lh": "14px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#ff4f00",
+    "transform": "none",
+    "y": 13739
+   },
+   {
+    "tag": "h2",
+    "text": "Why use Zapier with your AI agent?",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#201515",
+    "transform": "none",
+    "y": 14245
+   },
+   {
+    "tag": "h2",
+    "text": "Build anywhere. Run it on Zapier.",
+    "size": "32px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Degular Display\", DegularDisplay",
+    "color": "#fffefb",
+    "transform": "none",
+    "y": 14941
+   },
+   {
+    "tag": "h2",
+    "text": "Apps by title",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 15411
+   },
+   {
+    "tag": "h2",
+    "text": "Top searches",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 15551
+   },
+   {
+    "tag": "h2",
+    "text": "Popular apps",
+    "size": "14px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 15803
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Add Zapier to Claude, ChatGPT, or any agent interface you use, and you",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#36342e",
+    "transform": "none",
+    "y": 359
+   },
+   {
+    "tag": "p",
+    "text": "Using a different AI agent? Tell your AI tool: Install Zapier by follo",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#605d52",
+    "transform": "none",
+    "y": 2515
+   },
+   {
+    "tag": "p",
+    "text": "Here’s how to turn a conversation with your agent into an automation t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 1937
+   },
+   {
+    "tag": "p",
+    "text": "Someone renamed #sales to #sales-pipeline, so Send Channel Message cou",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#372c2b",
+    "transform": "none",
+    "y": 3764
+   },
+   {
+    "tag": "p",
+    "text": "Review the changes that have been made and publish the workflow when y",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#372c2b",
+    "transform": "none",
+    "y": 3867
+   },
+   {
+    "tag": "p",
+    "text": "Give a Zap a schedule when the job is genuinely time-based. Or start i",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#201515",
+    "transform": "none",
+    "y": 4171
+   },
+   {
+    "tag": "p",
+    "text": "Runs the moment you star an email. When nothing is starred, nothing ru",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#605d52",
+    "transform": "none",
+    "y": 4569
+   },
+   {
+    "tag": "p",
+    "text": "Starts at the same time, every time, whether or not there’s anything n",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Inter, Inter",
+    "color": "#605d52",
+    "transform": "none",
+    "y": 5041
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started for free",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "18px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Start free with email",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 525
+   },
+   {
+    "text": "Start free with Google",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 581
+   },
+   {
+    "text": "Claude",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": null,
+    "radius": "4px",
+    "pad": "6px 12px",
+    "h": 33,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1541
+   },
+   {
+    "text": "Open Claude",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "6px",
+    "pad": "11px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1992
+   },
+   {
+    "text": "Open Claude",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "6px",
+    "pad": "11px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2389
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2284
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2896
+   },
+   {
+    "text": "Learn more",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3598
+   },
+   {
+    "text": "Explore Zapier for Enterprise",
+    "bg": "#201515",
+    "color": "#fffefb",
+    "border": "1px #201515",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6983
+   },
+   {
+    "text": "Read full story",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #c5c0b1",
+    "radius": "0px",
+    "pad": "12px 20px",
+    "h": 63,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8278
+   },
+   {
+    "text": "Read full story",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #c5c0b1",
+    "radius": "0px",
+    "pad": "12px 20px",
+    "h": 63,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8278
+   },
+   {
+    "text": "Read full story",
+    "bg": null,
+    "color": "#201515",
+    "border": "1px #c5c0b1",
+    "radius": "0px",
+    "pad": "12px 20px",
+    "h": 63,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8278
+   },
+   {
+    "text": "See more customer stories",
+    "bg": "#ff4f00",
+    "color": "#fffefb",
+    "border": "1px #ff4f00",
+    "radius": "4px",
+    "pad": "8px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8418
+   },
+   {
+    "text": "Analyze + log Facebook leads",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9145
+   },
+   {
+    "text": "Log all leads in HubSpot",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9194
+   },
+   {
+    "text": "Email new Facebook leads",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9243
+   },
+   {
+    "text": "Post AI call prep in Slack",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9292
+   },
+   {
+    "text": "Share HubSpot quote approvals",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9341
+   },
+   {
+    "text": "Get AI coaching on Gong calls",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9390
+   },
+   {
+    "text": "Score new leads",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9439
+   },
+   {
+    "text": "Capture form leads",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9439
+   },
+   {
+    "text": "Draft Gong call follow-ups",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9488
+   },
+   {
+    "text": "Get a weekly ad report",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9633
+   },
+   {
+    "text": "Generate content ideas with AI",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9682
+   },
+   {
+    "text": "Send offline conversions",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9731
+   },
+   {
+    "text": "Track brand mentions",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9780
+   },
+   {
+    "text": "Create daily viral content",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9829
+   },
+   {
+    "text": "Create a daily AI news log",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9976
+   },
+   {
+    "text": "Send AI replies to emails",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10121
+   },
+   {
+    "text": "Answer FAQ in Slack",
+    "bg": "#fffefb",
+    "color": "#201515",
+    "border": "1px #dfdcd2",
+    "radius": "4px",
+    "pad": "9px 14px",
+    "h": 41,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10170
+   }
+  ]
+ }
+}

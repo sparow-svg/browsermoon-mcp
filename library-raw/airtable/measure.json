@@ -1,0 +1,3537 @@
+{
+ "url": "https://www.airtable.com",
+ "slug": "airtable",
+ "measuredAt": "2026-12-21T09:19:30.031Z",
+ "desktop": {
+  "title": "Airtable: Build Enterprise-ready AI Workflows, Apps & Agents | Airtable",
+  "lang": "en",
+  "pageHeight": 7708,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--mainNavWidth",
+    "818.734375px"
+   ],
+   [
+    "--mainNavHeight",
+    "120.984375px"
+   ],
+   [
+    "--theme_background",
+    "#f8fafc"
+   ],
+   [
+    "--theme_background-weak",
+    "#fff"
+   ],
+   [
+    "--theme_background-medium",
+    "#f8fafc"
+   ],
+   [
+    "--theme_background-strong",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_success-text",
+    "#006400"
+   ],
+   [
+    "--theme_info-text",
+    "#254fad"
+   ],
+   [
+    "--theme_text",
+    "#333840"
+   ],
+   [
+    "--theme_text-weak",
+    "#040e20b0"
+   ],
+   [
+    "--theme_text-strong",
+    "#181d26"
+   ],
+   [
+    "--theme_upsell-text",
+    "#181d26"
+   ],
+   [
+    "--theme_upsell-text-weak",
+    "#41454d"
+   ],
+   [
+    "--theme_upsell-text-strong",
+    "#333840"
+   ],
+   [
+    "--theme_info-border",
+    "#458fff"
+   ],
+   [
+    "--theme_success-border",
+    "#39bf45"
+   ],
+   [
+    "--theme_upsell-border",
+    "#9297a0"
+   ],
+   [
+    "--theme_border",
+    "#040e20b0"
+   ],
+   [
+    "--theme_border-weak",
+    "#0114351f"
+   ],
+   [
+    "--theme_button-theme",
+    "light"
+   ],
+   [
+    "--theme_anchor-theme",
+    "light"
+   ],
+   [
+    "--theme_spotlight-text-strong",
+    "#fff"
+   ],
+   [
+    "--theme_background-z20",
+    "#fff"
+   ],
+   [
+    "--theme_button-background-primary",
+    "#1b61c9"
+   ],
+   [
+    "--theme_button-background-primary-hover",
+    "linear-gradient(0deg, #00000040, #00000040), #254fad"
+   ],
+   [
+    "--theme_button-background-primary-active",
+    "#1a3866"
+   ],
+   [
+    "--theme_button-background-primary-focus",
+    "#254fad"
+   ],
+   [
+    "--theme_button-background-primary-loading",
+    "#1a3866"
+   ],
+   [
+    "--theme_button-background-primary-disabled",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_button-text-primary",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-hover",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-active",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-focus",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-loading",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-disabled",
+    "#41454d"
+   ],
+   [
+    "--theme_button-shadow-primary-disabled",
+    "inset 0 0 0 1px #9297a0"
+   ],
+   [
+    "--theme_button-filter-primary",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-hover",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-disabled",
+    "none"
+   ],
+   [
+    "--theme_button-background-secondary",
+    "#ffffff3d"
+   ],
+   [
+    "--theme_button-background-secondary-hover",
+    "#0d52ac14"
+   ],
+   [
+    "--theme_button-background-secondary-active",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-focus",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-loading",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-disabled",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_button-text-secondary",
+    "#181d26"
+   ],
+   [
+    "--theme_button-text-secondary-hover",
+    "#254fad"
+   ],
+   [
+    "--theme_button-text-secondary-active",
+    "#070c14d1"
+   ],
+   [
+    "--theme_button-text-secondary-focus",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-text-secondary-loading",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-text-secondary-disabled",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-shadow-secondary-disabled",
+    "inset 0 0 0 1px #9297a0"
+   ],
+   [
+    "--theme_button-filter-secondary",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-secondary-hover",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-secondary-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-disabled",
+    "none"
+   ],
+   [
+    "--theme_button-background-spotlight",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-hover",
+    "linear-gradient(80deg, #ff00a8 0%, #7c37ef 52.45%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-active",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-focus",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-loading",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-disabled",
+    "#1b61c9"
+   ],
+   [
+    "--theme_button-text-spotlight",
+    "#f9fcfff7"
+   ],
+   [
+    "--theme_button-text-spotlight-hover",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-active",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-focus",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-loading",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-disabled",
+    "#fff"
+   ],
+   [
+    "--theme_button-shadow-spotlight",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-hover",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-active",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-focus",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-loading",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-filter-spotlight",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-spotlight-hover",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-spotlight-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-disabled",
+    "none"
+   ],
+   [
+    "--theme_anchor-link-primary",
+    "#1b61c9"
+   ],
+   [
+    "--theme_anchor-link-primary-hover",
+    "#1b61c9cc"
+   ],
+   [
+    "--theme_anchor-link-primary-focus",
+    "#1b61c9"
+   ],
+   [
+    "--theme_anchor-link-primary-active",
+    "#1a3866"
+   ],
+   [
+    "--theme_anchor-link-primary-disabled",
+    "#000e263b"
+   ],
+   [
+    "--color-primitive-opacity-darken-1",
+    "#0f306a0d"
+   ],
+   [
+    "--color-primitive-opacity-darken-2",
+    "#0114351f"
+   ],
+   [
+    "--color-primitive-opacity-darken-3",
+    "#000e263b"
+   ],
+   [
+    "--color-primitive-opacity-darken-4",
+    "#020d206e"
+   ],
+   [
+    "--color-primitive-opacity-darken-5",
+    "#040e20b0"
+   ],
+   [
+    "--color-primitive-opacity-darken-6",
+    "#070c14d1"
+   ],
+   [
+    "--color-primitive-opacity-lighten-1",
+    "#f9fcfff7"
+   ],
+   [
+    "--color-primitive-opacity-lighten-2",
+    "#f2f4f7eb"
+   ],
+   [
+    "--color-primitive-opacity-lighten-3",
+    "#e1e4eadb"
+   ],
+   [
+    "--color-primitive-opacity-lighten-4",
+    "#c0c6d1b8"
+   ],
+   [
+    "--color-primitive-opacity-lighten-5",
+    "#8f98a97d"
+   ],
+   [
+    "--color-primitive-opacity-lighten-6",
+    "#90959d38"
+   ],
+   [
+    "--color-primitive-ui-error",
+    "#dc043b"
+   ],
+   [
+    "--color-primitive-ui-warning",
+    "#ffba05"
+   ],
+   [
+    "--color-primitive-ui-link-1",
+    "#5aa2ff"
+   ],
+   [
+    "--color-primitive-ui-link-2",
+    "#0768f8"
+   ],
+   [
+    "--color-primitive-ui-link-3",
+    "#1b61c9"
+   ],
+   [
+    "--color-primitive-neutrals-black",
+    "#181d26"
+   ],
+   [
+    "--color-primitive-neutrals-white",
+    "#fff"
+   ],
+   [
+    "--color-primitive-gray-brand",
+    "#9297a0"
+   ],
+   [
+    "--color-primitive-warm-gray-100",
+    "#f8f6f6"
+   ],
+   [
+    "--color-primitive-warm-gray-200",
+    "#f5f1f0"
+   ],
+   [
+    "--color-primitive-warm-gray-300",
+    "#e0dcdb"
+   ],
+   [
+    "--color-primitive-warm-gray-400",
+    "#ccc8c6"
+   ],
+   [
+    "--color-primitive-warm-gray-500",
+    "#a39e9e"
+   ],
+   [
+    "--color-primitive-warm-gray-600",
+    "#696666"
+   ],
+   [
+    "--color-primitive-warm-gray-700",
+    "#474444"
+   ],
+   [
+    "--color-primitive-warm-gray-800",
+    "#3b3737"
+   ],
+   [
+    "--color-primitive-warm-gray-900",
+    "#262323"
+   ],
+   [
+    "--color-primitive-yellow-100",
+    "#fff8dd"
+   ],
+   [
+    "--color-primitive-yellow-200",
+    "#fff0b6"
+   ],
+   [
+    "--color-primitive-yellow-300",
+    "#ffdf80"
+   ],
+   [
+    "--color-primitive-yellow-400",
+    "#ffd755"
+   ],
+   [
+    "--color-primitive-yellow-500",
+    "#ffcd05"
+   ],
+   [
+    "--color-primitive-yellow-600",
+    "#e8b314"
+   ],
+   [
+    "--color-primitive-yellow-700",
+    "#b27d00"
+   ],
+   [
+    "--color-primitive-yellow-800",
+    "#774f00"
+   ],
+   [
+    "--color-primitive-yellow-900",
+    "#4e3400"
+   ],
+   [
+    "--color-primitive-orange-100",
+    "#ffefdd"
+   ],
+   [
+    "--color-primitive-orange-200",
+    "#ffddb6"
+   ],
+   [
+    "--color-primitive-orange-300",
+    "#ffbe74"
+   ],
+   [
+    "--color-primitive-orange-400",
+    "#ffa244"
+   ],
+   [
+    "--color-primitive-orange-500",
+    "#ff9113"
+   ],
+   [
+    "--color-primitive-orange-600",
+    "#e77f00"
+   ],
+   [
+    "--color-primitive-orange-700",
+    "#af6102"
+   ],
+   [
+    "--color-primitive-orange-800",
+    "#743800"
+   ],
+   [
+    "--color-primitive-orange-900",
+    "#4e2300"
+   ],
+   [
+    "--color-primitive-vermilion-100",
+    "#ffece3"
+   ],
+   [
+    "--color-primitive-vermilion-200",
+    "#ffceb6"
+   ],
+   [
+    "--color-primitive-vermilion-300",
+    "#ff9c6c"
+   ],
+   [
+    "--color-primitive-vermilion-400",
+    "#ff7e3e"
+   ],
+   [
+    "--color-primitive-vermilion-500",
+    "#f85c0e"
+   ],
+   [
+    "--color-primitive-vermilion-600",
+    "#e54c00"
+   ],
+   [
+    "--color-primitive-vermilion-700",
+    "#bf4000"
+   ],
+   [
+    "--color-primitive-vermilion-800",
+    "#933100"
+   ],
+   [
+    "--color-primitive-vermilion-900",
+    "#621901"
+   ],
+   [
+    "--color-primitive-red-100",
+    "#ffecec"
+   ],
+   [
+    "--color-primitive-red-200",
+    "#fcc"
+   ],
+   [
+    "--color-primitive-red-300",
+    "#ff9597"
+   ],
+   [
+    "--color-primitive-red-400",
+    "#f86063"
+   ],
+   [
+    "--color-primitive-red-500",
+    "#e33a3d"
+   ],
+   [
+    "--color-primitive-red-600",
+    "#d41316"
+   ],
+   [
+    "--color-primitive-red-700",
+    "#b10f1d"
+   ],
+   [
+    "--color-primitive-red-800",
+    "#7f1414"
+   ],
+   [
+    "--color-primitive-red-900",
+    "#5e0000"
+   ],
+   [
+    "--color-primitive-pink-100",
+    "#ffe9ff"
+   ],
+   [
+    "--color-primitive-pink-200",
+    "#fdd5ff"
+   ],
+   [
+    "--color-primitive-pink-300",
+    "#ffb0fa"
+   ],
+   [
+    "--color-primitive-pink-400",
+    "#f884ee"
+   ],
+   [
+    "--color-primitive-pink-500",
+    "#ea4ecb"
+   ],
+   [
+    "--color-primitive-pink-600",
+    "#dd04a8"
+   ],
+   [
+    "--color-primitive-pink-700",
+    "#ab0a83"
+   ],
+   [
+    "--color-primitive-pink-800",
+    "#7a015c"
+   ],
+   [
+    "--color-primitive-pink-900",
+    "#57003e"
+   ],
+   [
+    "--color-primitive-purple-100",
+    "#f4e9ff"
+   ],
+   [
+    "--color-primitive-purple-200",
+    "#e8d1ff"
+   ],
+   [
+    "--color-primitive-purple-300",
+    "#d7b0ff"
+   ],
+   [
+    "--color-primitive-purple-400",
+    "#c58aff"
+   ],
+   [
+    "--color-primitive-purple-500",
+    "#ac59ff"
+   ],
+   [
+    "--color-primitive-purple-600",
+    "#7a19db"
+   ],
+   [
+    "--color-primitive-purple-700",
+    "#5700ae"
+   ],
+   [
+    "--color-primitive-purple-800",
+    "#47008f"
+   ],
+   [
+    "--color-primitive-purple-900",
+    "#2e005c"
+   ],
+   [
+    "--color-primitive-indigo-100",
+    "#ece9ff"
+   ],
+   [
+    "--color-primitive-indigo-200",
+    "#d3caff"
+   ],
+   [
+    "--color-primitive-indigo-300",
+    "#bbadff"
+   ],
+   [
+    "--color-primitive-indigo-400",
+    "#a492ff"
+   ],
+   [
+    "--color-primitive-indigo-500",
+    "#775cff"
+   ],
+   [
+    "--color-primitive-indigo-600",
+    "#4b2bef"
+   ],
+   [
+    "--color-primitive-indigo-700",
+    "#3215c5"
+   ],
+   [
+    "--color-primitive-indigo-800",
+    "#260f99"
+   ],
+   [
+    "--color-primitive-indigo-900",
+    "#0f0058"
+   ],
+   [
+    "--color-primitive-blue-100",
+    "#f1f5ff"
+   ],
+   [
+    "--color-primitive-blue-200",
+    "#cadcff"
+   ],
+   [
+    "--color-primitive-blue-300",
+    "#94bfff"
+   ],
+   [
+    "--color-primitive-blue-400",
+    "#6f9fff"
+   ],
+   [
+    "--color-primitive-blue-500",
+    "#2572ff"
+   ],
+   [
+    "--color-primitive-blue-600",
+    "#0046d1"
+   ],
+   [
+    "--color-primitive-blue-700",
+    "#039"
+   ],
+   [
+    "--color-primitive-blue-800",
+    "#012978"
+   ],
+   [
+    "--color-primitive-blue-900",
+    "#001a4d"
+   ],
+   [
+    "--color-primitive-cyan-100",
+    "#e3fafd"
+   ],
+   [
+    "--color-primitive-cyan-200",
+    "#b8f3ff"
+   ],
+   [
+    "--color-primitive-cyan-300",
+    "#8decff"
+   ],
+   [
+    "--color-primitive-cyan-400",
+    "#35cbfd"
+   ],
+   [
+    "--color-primitive-cyan-500",
+    "#00b1ec"
+   ],
+   [
+    "--color-primitive-cyan-600",
+    "#0091ca"
+   ],
+   [
+    "--color-primitive-cyan-700",
+    "#007399"
+   ],
+   [
+    "--color-primitive-cyan-800",
+    "#004157"
+   ],
+   [
+    "--color-primitive-cyan-900",
+    "#002c3b"
+   ],
+   [
+    "--color-primitive-teal-100",
+    "#d9fff2"
+   ],
+   [
+    "--color-primitive-teal-200",
+    "#b8f5eb"
+   ],
+   [
+    "--color-primitive-teal-300",
+    "#9df2e4"
+   ],
+   [
+    "--color-primitive-teal-400",
+    "#73e9d6"
+   ],
+   [
+    "--color-primitive-teal-500",
+    "#4fd7c1"
+   ],
+   [
+    "--color-primitive-teal-600",
+    "#29b79f"
+   ],
+   [
+    "--color-primitive-teal-700",
+    "#178270"
+   ],
+   [
+    "--color-primitive-teal-800",
+    "#014d47"
+   ],
+   [
+    "--color-primitive-teal-900",
+    "#00302c"
+   ],
+   [
+    "--color-primitive-green-100",
+    "#efffd9"
+   ],
+   [
+    "--color-primitive-green-200",
+    "#dcffa4"
+   ],
+   [
+    "--color-primitive-green-300",
+    "#c2f275"
+   ],
+   [
+    "--color-primitive-green-400",
+    "#acea48"
+   ],
+   [
+    "--color-primitive-green-500",
+    "#74cf24"
+   ],
+   [
+    "--color-primitive-green-600",
+    "#4eb413"
+   ],
+   [
+    "--color-primitive-green-700",
+    "#248d01"
+   ],
+   [
+    "--color-primitive-green-800",
+    "#004d0d"
+   ],
+   [
+    "--color-primitive-green-900",
+    "#03330b"
+   ],
+   [
+    "--color-primitive-chartreuse-100",
+    "#fcffd9"
+   ],
+   [
+    "--color-primitive-chartreuse-200",
+    "#f8ffa7"
+   ],
+   [
+    "--color-primitive-chartreuse-300",
+    "#eff892"
+   ]
+  ],
+  "text": [
+   [
+    "#41454d",
+    673
+   ],
+   [
+    "#333840",
+    652
+   ],
+   [
+    "#040e20@0.69",
+    562
+   ],
+   [
+    "#ffffff",
+    478
+   ],
+   [
+    "#181d26",
+    418
+   ],
+   [
+    "#040e20@0.70",
+    154
+   ],
+   [
+    "#214224",
+    141
+   ],
+   [
+    "#254fad",
+    139
+   ],
+   [
+    "#333333",
+    90
+   ],
+   [
+    "#fcab79",
+    16
+   ],
+   [
+    "#c7e5f2",
+    16
+   ],
+   [
+    "#0a2e0e",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    907
+   ],
+   [
+    "#faf5e8",
+    77
+   ],
+   [
+    "#912e1f",
+    68
+   ],
+   [
+    "#cccccc",
+    55
+   ],
+   [
+    "#011435@0.12",
+    55
+   ],
+   [
+    "#f8fafc",
+    50
+   ],
+   [
+    "#fcab79",
+    35
+   ],
+   [
+    "#0a2e0e",
+    27
+   ],
+   [
+    "#254fad",
+    26
+   ],
+   [
+    "#c7e5f2",
+    17
+   ],
+   [
+    "#f0f6ff",
+    5
+   ],
+   [
+    "#181d26",
+    5
+   ],
+   [
+    "#aa2d00",
+    1
+   ],
+   [
+    "#fa91e0",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    54
+   ],
+   [
+    "1px #181d26",
+    8
+   ],
+   [
+    "1px #e0e2e6",
+    8
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Archivo, -apple-system, BlinkMacSystemFont",
+    3355
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1039
+   ],
+   [
+    "16px/400",
+    1006
+   ],
+   [
+    "16px/500",
+    325
+   ],
+   [
+    "40px/400",
+    159
+   ],
+   [
+    "24px/400",
+    152
+   ],
+   [
+    "20px/400",
+    146
+   ],
+   [
+    "32px/400",
+    143
+   ],
+   [
+    "14px/500",
+    89
+   ],
+   [
+    "18px/500",
+    89
+   ],
+   [
+    "18px/400",
+    74
+   ],
+   [
+    "16px/600",
+    69
+   ],
+   [
+    "15.659px/500",
+    64
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    10
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 0.5px inset",
+    5
+   ],
+   [
+    "rgba(15, 48, 106, 0.05) 0px 0px 20px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px, rgba(1, 20, 53, 0.12) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1536px",
+    18
+   ],
+   [
+    "1344px",
+    3
+   ],
+   [
+    "1114px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "40px/40px",
+   "0px/0px",
+   "0px/0px",
+   "0px/40px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 121,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #333333"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All your teams, all their workflows—connected in one workspace",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 161
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 500,000 leading teams",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.16px",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 1150
+   },
+   {
+    "tag": "h2",
+    "text": "Sophisticated workflows in minutes, not months",
+    "size": "32px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 1301
+   },
+   {
+    "tag": "h3",
+    "text": "Production apps at prototype speed",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32.4px",
+    "ls": "0.12px",
+    "family": "Archivo, -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1448
+   },
+   {
+    "tag": "h2",
+    "text": "Don’t just ask AI. Deploy it.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 2649
+   },
+   {
+    "tag": "h2",
+    "text": "Say hello to Omni",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#254fad",
+    "transform": "none",
+    "y": 3152
+   },
+   {
+    "tag": "h2",
+    "text": "The power of AI with the industrial-grade platform your business deman",
+    "size": "24px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#214224",
+    "transform": "none",
+    "y": 3657
+   },
+   {
+    "tag": "h2",
+    "text": "The path to 10x every person in your organization",
+    "size": "32px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 4399
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with AirtableTeams at over 500,000 forward-thinking org",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 6820
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build AI-powered workflows that unify data, maximize collaboration, an",
+    "size": "16px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "0.16px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.69",
+    "transform": "none",
+    "y": 289
+   },
+   {
+    "tag": "p",
+    "text": "Streamline your team’s critical data through conversational building. ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.08px",
+    "family": "Archivo, -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1503
+   },
+   {
+    "tag": "p",
+    "text": "Embed intelligence into every workflow—Airtable agents think dynamical",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.08px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.70",
+    "transform": "none",
+    "y": 2704
+   },
+   {
+    "tag": "p",
+    "text": "Use it to build any enterprise-grade applications with your data. The ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "0.08px",
+    "family": "Archivo, -apple-system",
+    "color": "#254fad",
+    "transform": "none",
+    "y": 3211
+   },
+   {
+    "tag": "p",
+    "text": "Hear from top product leaders as they share the pivotal insights and d",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.69",
+    "transform": "none",
+    "y": 6094
+   },
+   {
+    "tag": "p",
+    "text": "Learn how to prep your marketing organization for AI integration and l",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.69",
+    "transform": "none",
+    "y": 6094
+   },
+   {
+    "tag": "p",
+    "text": "See how Airtable ProductCentral delivers a complete view of product in",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.69",
+    "transform": "none",
+    "y": 6094
+   },
+   {
+    "tag": "p",
+    "text": "Teams at over 500,000 forward-thinking organizations use Airtable ever",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 6876
+   }
+  ],
+  "btns": [
+   {
+    "text": "Book Demo",
+    "bg": null,
+    "color": "#181d26",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 54
+   },
+   {
+    "text": "Sign up for freeSign up",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 54
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 356
+   },
+   {
+    "text": "Book demo",
+    "bg": null,
+    "color": "#181d26",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px, rgba(1, 2",
+    "y": 356
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#181d26",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1448
+   },
+   {
+    "text": "Learn more",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 2700
+   },
+   {
+    "text": "Learn more",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 3283
+   },
+   {
+    "text": "See AI plays",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 4430
+   },
+   {
+    "text": "Explore all customer stories",
+    "bg": "#ffffff",
+    "color": "#181d26",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6610
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 6920
+   },
+   {
+    "text": "Airtable home",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 31,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7153
+   },
+   {
+    "text": "Platform",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Solutions",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Enterprise",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Book Demo",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7158
+   },
+   {
+    "text": "Facebook",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7157
+   },
+   {
+    "text": "Linkedin",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7157
+   },
+   {
+    "text": "Twitter",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7156
+   },
+   {
+    "text": "Instagram",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7157
+   },
+   {
+    "text": "Youtube",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 19,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7159
+   },
+   {
+    "text": "AI App Building",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7290
+   },
+   {
+    "text": "AI Agents",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7332
+   },
+   {
+    "text": "Airtable Platform",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7374
+   },
+   {
+    "text": "Portals",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7416
+   },
+   {
+    "text": "Scale",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7458
+   },
+   {
+    "text": "Automations",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7500
+   },
+   {
+    "text": "See more",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7538
+   },
+   {
+    "text": "Use Cases",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7290
+   },
+   {
+    "text": "Product",
+    "bg": null,
+    "color": "#333840",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7332
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Airtable: Build Enterprise-ready AI Workflows, Apps & Agents | Airtable",
+  "lang": "en",
+  "pageHeight": 8624,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--mainNavWidth",
+    "188.390625px"
+   ],
+   [
+    "--mainNavHeight",
+    "143.6875px"
+   ],
+   [
+    "--theme_background",
+    "#f8fafc"
+   ],
+   [
+    "--theme_background-weak",
+    "#fff"
+   ],
+   [
+    "--theme_background-medium",
+    "#f8fafc"
+   ],
+   [
+    "--theme_background-strong",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_success-text",
+    "#006400"
+   ],
+   [
+    "--theme_info-text",
+    "#254fad"
+   ],
+   [
+    "--theme_text",
+    "#333840"
+   ],
+   [
+    "--theme_text-weak",
+    "#040e20b0"
+   ],
+   [
+    "--theme_text-strong",
+    "#181d26"
+   ],
+   [
+    "--theme_upsell-text",
+    "#181d26"
+   ],
+   [
+    "--theme_upsell-text-weak",
+    "#41454d"
+   ],
+   [
+    "--theme_upsell-text-strong",
+    "#333840"
+   ],
+   [
+    "--theme_info-border",
+    "#458fff"
+   ],
+   [
+    "--theme_success-border",
+    "#39bf45"
+   ],
+   [
+    "--theme_upsell-border",
+    "#9297a0"
+   ],
+   [
+    "--theme_border",
+    "#040e20b0"
+   ],
+   [
+    "--theme_border-weak",
+    "#0114351f"
+   ],
+   [
+    "--theme_button-theme",
+    "light"
+   ],
+   [
+    "--theme_anchor-theme",
+    "light"
+   ],
+   [
+    "--theme_spotlight-text-strong",
+    "#fff"
+   ],
+   [
+    "--theme_background-z20",
+    "#fff"
+   ],
+   [
+    "--theme_button-background-primary",
+    "#1b61c9"
+   ],
+   [
+    "--theme_button-background-primary-hover",
+    "linear-gradient(0deg, #00000040, #00000040), #254fad"
+   ],
+   [
+    "--theme_button-background-primary-active",
+    "#1a3866"
+   ],
+   [
+    "--theme_button-background-primary-focus",
+    "#254fad"
+   ],
+   [
+    "--theme_button-background-primary-loading",
+    "#1a3866"
+   ],
+   [
+    "--theme_button-background-primary-disabled",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_button-text-primary",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-hover",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-active",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-focus",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-loading",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-primary-disabled",
+    "#41454d"
+   ],
+   [
+    "--theme_button-shadow-primary-disabled",
+    "inset 0 0 0 1px #9297a0"
+   ],
+   [
+    "--theme_button-filter-primary",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-hover",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-primary-disabled",
+    "none"
+   ],
+   [
+    "--theme_button-background-secondary",
+    "#ffffff3d"
+   ],
+   [
+    "--theme_button-background-secondary-hover",
+    "#0d52ac14"
+   ],
+   [
+    "--theme_button-background-secondary-active",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-focus",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-loading",
+    "#ffffffa6"
+   ],
+   [
+    "--theme_button-background-secondary-disabled",
+    "#e0e2e6"
+   ],
+   [
+    "--theme_button-text-secondary",
+    "#181d26"
+   ],
+   [
+    "--theme_button-text-secondary-hover",
+    "#254fad"
+   ],
+   [
+    "--theme_button-text-secondary-active",
+    "#070c14d1"
+   ],
+   [
+    "--theme_button-text-secondary-focus",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-text-secondary-loading",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-text-secondary-disabled",
+    "#040e20b0"
+   ],
+   [
+    "--theme_button-shadow-secondary-disabled",
+    "inset 0 0 0 1px #9297a0"
+   ],
+   [
+    "--theme_button-filter-secondary",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-secondary-hover",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-secondary-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-secondary-disabled",
+    "none"
+   ],
+   [
+    "--theme_button-background-spotlight",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-hover",
+    "linear-gradient(80deg, #ff00a8 0%, #7c37ef 52.45%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-active",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-focus",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-loading",
+    "linear-gradient(81deg, #ff00a8 0%, #7c37ef 100%), #1b61c9"
+   ],
+   [
+    "--theme_button-background-spotlight-disabled",
+    "#1b61c9"
+   ],
+   [
+    "--theme_button-text-spotlight",
+    "#f9fcfff7"
+   ],
+   [
+    "--theme_button-text-spotlight-hover",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-active",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-focus",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-loading",
+    "#fff"
+   ],
+   [
+    "--theme_button-text-spotlight-disabled",
+    "#fff"
+   ],
+   [
+    "--theme_button-shadow-spotlight",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-hover",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-active",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-focus",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-shadow-spotlight-loading",
+    "0px 0px 1px 0px #00000052, 0px 0px 2px 0px #00000014, 0px 1px 3px 0px #2d7ff947"
+   ],
+   [
+    "--theme_button-filter-spotlight",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-spotlight-hover",
+    "blur(6px)"
+   ],
+   [
+    "--theme_button-filter-spotlight-active",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-focus",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-loading",
+    "none"
+   ],
+   [
+    "--theme_button-filter-spotlight-disabled",
+    "none"
+   ],
+   [
+    "--theme_anchor-link-primary",
+    "#1b61c9"
+   ],
+   [
+    "--theme_anchor-link-primary-hover",
+    "#1b61c9cc"
+   ],
+   [
+    "--theme_anchor-link-primary-focus",
+    "#1b61c9"
+   ],
+   [
+    "--theme_anchor-link-primary-active",
+    "#1a3866"
+   ],
+   [
+    "--theme_anchor-link-primary-disabled",
+    "#000e263b"
+   ],
+   [
+    "--color-primitive-opacity-darken-1",
+    "#0f306a0d"
+   ],
+   [
+    "--color-primitive-opacity-darken-2",
+    "#0114351f"
+   ],
+   [
+    "--color-primitive-opacity-darken-3",
+    "#000e263b"
+   ],
+   [
+    "--color-primitive-opacity-darken-4",
+    "#020d206e"
+   ],
+   [
+    "--color-primitive-opacity-darken-5",
+    "#040e20b0"
+   ],
+   [
+    "--color-primitive-opacity-darken-6",
+    "#070c14d1"
+   ],
+   [
+    "--color-primitive-opacity-lighten-1",
+    "#f9fcfff7"
+   ],
+   [
+    "--color-primitive-opacity-lighten-2",
+    "#f2f4f7eb"
+   ],
+   [
+    "--color-primitive-opacity-lighten-3",
+    "#e1e4eadb"
+   ],
+   [
+    "--color-primitive-opacity-lighten-4",
+    "#c0c6d1b8"
+   ],
+   [
+    "--color-primitive-opacity-lighten-5",
+    "#8f98a97d"
+   ],
+   [
+    "--color-primitive-opacity-lighten-6",
+    "#90959d38"
+   ],
+   [
+    "--color-primitive-ui-error",
+    "#dc043b"
+   ],
+   [
+    "--color-primitive-ui-warning",
+    "#ffba05"
+   ],
+   [
+    "--color-primitive-ui-link-1",
+    "#5aa2ff"
+   ],
+   [
+    "--color-primitive-ui-link-2",
+    "#0768f8"
+   ],
+   [
+    "--color-primitive-ui-link-3",
+    "#1b61c9"
+   ],
+   [
+    "--color-primitive-neutrals-black",
+    "#181d26"
+   ],
+   [
+    "--color-primitive-neutrals-white",
+    "#fff"
+   ],
+   [
+    "--color-primitive-gray-brand",
+    "#9297a0"
+   ],
+   [
+    "--color-primitive-warm-gray-100",
+    "#f8f6f6"
+   ],
+   [
+    "--color-primitive-warm-gray-200",
+    "#f5f1f0"
+   ],
+   [
+    "--color-primitive-warm-gray-300",
+    "#e0dcdb"
+   ],
+   [
+    "--color-primitive-warm-gray-400",
+    "#ccc8c6"
+   ],
+   [
+    "--color-primitive-warm-gray-500",
+    "#a39e9e"
+   ],
+   [
+    "--color-primitive-warm-gray-600",
+    "#696666"
+   ],
+   [
+    "--color-primitive-warm-gray-700",
+    "#474444"
+   ],
+   [
+    "--color-primitive-warm-gray-800",
+    "#3b3737"
+   ],
+   [
+    "--color-primitive-warm-gray-900",
+    "#262323"
+   ],
+   [
+    "--color-primitive-yellow-100",
+    "#fff8dd"
+   ],
+   [
+    "--color-primitive-yellow-200",
+    "#fff0b6"
+   ],
+   [
+    "--color-primitive-yellow-300",
+    "#ffdf80"
+   ],
+   [
+    "--color-primitive-yellow-400",
+    "#ffd755"
+   ],
+   [
+    "--color-primitive-yellow-500",
+    "#ffcd05"
+   ],
+   [
+    "--color-primitive-yellow-600",
+    "#e8b314"
+   ],
+   [
+    "--color-primitive-yellow-700",
+    "#b27d00"
+   ],
+   [
+    "--color-primitive-yellow-800",
+    "#774f00"
+   ],
+   [
+    "--color-primitive-yellow-900",
+    "#4e3400"
+   ],
+   [
+    "--color-primitive-orange-100",
+    "#ffefdd"
+   ],
+   [
+    "--color-primitive-orange-200",
+    "#ffddb6"
+   ],
+   [
+    "--color-primitive-orange-300",
+    "#ffbe74"
+   ],
+   [
+    "--color-primitive-orange-400",
+    "#ffa244"
+   ],
+   [
+    "--color-primitive-orange-500",
+    "#ff9113"
+   ],
+   [
+    "--color-primitive-orange-600",
+    "#e77f00"
+   ],
+   [
+    "--color-primitive-orange-700",
+    "#af6102"
+   ],
+   [
+    "--color-primitive-orange-800",
+    "#743800"
+   ],
+   [
+    "--color-primitive-orange-900",
+    "#4e2300"
+   ],
+   [
+    "--color-primitive-vermilion-100",
+    "#ffece3"
+   ],
+   [
+    "--color-primitive-vermilion-200",
+    "#ffceb6"
+   ],
+   [
+    "--color-primitive-vermilion-300",
+    "#ff9c6c"
+   ],
+   [
+    "--color-primitive-vermilion-400",
+    "#ff7e3e"
+   ],
+   [
+    "--color-primitive-vermilion-500",
+    "#f85c0e"
+   ],
+   [
+    "--color-primitive-vermilion-600",
+    "#e54c00"
+   ],
+   [
+    "--color-primitive-vermilion-700",
+    "#bf4000"
+   ],
+   [
+    "--color-primitive-vermilion-800",
+    "#933100"
+   ],
+   [
+    "--color-primitive-vermilion-900",
+    "#621901"
+   ],
+   [
+    "--color-primitive-red-100",
+    "#ffecec"
+   ],
+   [
+    "--color-primitive-red-200",
+    "#fcc"
+   ],
+   [
+    "--color-primitive-red-300",
+    "#ff9597"
+   ],
+   [
+    "--color-primitive-red-400",
+    "#f86063"
+   ],
+   [
+    "--color-primitive-red-500",
+    "#e33a3d"
+   ],
+   [
+    "--color-primitive-red-600",
+    "#d41316"
+   ],
+   [
+    "--color-primitive-red-700",
+    "#b10f1d"
+   ],
+   [
+    "--color-primitive-red-800",
+    "#7f1414"
+   ],
+   [
+    "--color-primitive-red-900",
+    "#5e0000"
+   ],
+   [
+    "--color-primitive-pink-100",
+    "#ffe9ff"
+   ],
+   [
+    "--color-primitive-pink-200",
+    "#fdd5ff"
+   ],
+   [
+    "--color-primitive-pink-300",
+    "#ffb0fa"
+   ],
+   [
+    "--color-primitive-pink-400",
+    "#f884ee"
+   ],
+   [
+    "--color-primitive-pink-500",
+    "#ea4ecb"
+   ],
+   [
+    "--color-primitive-pink-600",
+    "#dd04a8"
+   ],
+   [
+    "--color-primitive-pink-700",
+    "#ab0a83"
+   ],
+   [
+    "--color-primitive-pink-800",
+    "#7a015c"
+   ],
+   [
+    "--color-primitive-pink-900",
+    "#57003e"
+   ],
+   [
+    "--color-primitive-purple-100",
+    "#f4e9ff"
+   ],
+   [
+    "--color-primitive-purple-200",
+    "#e8d1ff"
+   ],
+   [
+    "--color-primitive-purple-300",
+    "#d7b0ff"
+   ],
+   [
+    "--color-primitive-purple-400",
+    "#c58aff"
+   ],
+   [
+    "--color-primitive-purple-500",
+    "#ac59ff"
+   ],
+   [
+    "--color-primitive-purple-600",
+    "#7a19db"
+   ],
+   [
+    "--color-primitive-purple-700",
+    "#5700ae"
+   ],
+   [
+    "--color-primitive-purple-800",
+    "#47008f"
+   ],
+   [
+    "--color-primitive-purple-900",
+    "#2e005c"
+   ],
+   [
+    "--color-primitive-indigo-100",
+    "#ece9ff"
+   ],
+   [
+    "--color-primitive-indigo-200",
+    "#d3caff"
+   ],
+   [
+    "--color-primitive-indigo-300",
+    "#bbadff"
+   ],
+   [
+    "--color-primitive-indigo-400",
+    "#a492ff"
+   ],
+   [
+    "--color-primitive-indigo-500",
+    "#775cff"
+   ],
+   [
+    "--color-primitive-indigo-600",
+    "#4b2bef"
+   ],
+   [
+    "--color-primitive-indigo-700",
+    "#3215c5"
+   ],
+   [
+    "--color-primitive-indigo-800",
+    "#260f99"
+   ],
+   [
+    "--color-primitive-indigo-900",
+    "#0f0058"
+   ],
+   [
+    "--color-primitive-blue-100",
+    "#f1f5ff"
+   ],
+   [
+    "--color-primitive-blue-200",
+    "#cadcff"
+   ],
+   [
+    "--color-primitive-blue-300",
+    "#94bfff"
+   ],
+   [
+    "--color-primitive-blue-400",
+    "#6f9fff"
+   ],
+   [
+    "--color-primitive-blue-500",
+    "#2572ff"
+   ],
+   [
+    "--color-primitive-blue-600",
+    "#0046d1"
+   ],
+   [
+    "--color-primitive-blue-700",
+    "#039"
+   ],
+   [
+    "--color-primitive-blue-800",
+    "#012978"
+   ],
+   [
+    "--color-primitive-blue-900",
+    "#001a4d"
+   ],
+   [
+    "--color-primitive-cyan-100",
+    "#e3fafd"
+   ],
+   [
+    "--color-primitive-cyan-200",
+    "#b8f3ff"
+   ],
+   [
+    "--color-primitive-cyan-300",
+    "#8decff"
+   ],
+   [
+    "--color-primitive-cyan-400",
+    "#35cbfd"
+   ],
+   [
+    "--color-primitive-cyan-500",
+    "#00b1ec"
+   ],
+   [
+    "--color-primitive-cyan-600",
+    "#0091ca"
+   ],
+   [
+    "--color-primitive-cyan-700",
+    "#007399"
+   ],
+   [
+    "--color-primitive-cyan-800",
+    "#004157"
+   ],
+   [
+    "--color-primitive-cyan-900",
+    "#002c3b"
+   ],
+   [
+    "--color-primitive-teal-100",
+    "#d9fff2"
+   ],
+   [
+    "--color-primitive-teal-200",
+    "#b8f5eb"
+   ],
+   [
+    "--color-primitive-teal-300",
+    "#9df2e4"
+   ],
+   [
+    "--color-primitive-teal-400",
+    "#73e9d6"
+   ],
+   [
+    "--color-primitive-teal-500",
+    "#4fd7c1"
+   ],
+   [
+    "--color-primitive-teal-600",
+    "#29b79f"
+   ],
+   [
+    "--color-primitive-teal-700",
+    "#178270"
+   ],
+   [
+    "--color-primitive-teal-800",
+    "#014d47"
+   ],
+   [
+    "--color-primitive-teal-900",
+    "#00302c"
+   ],
+   [
+    "--color-primitive-green-100",
+    "#efffd9"
+   ],
+   [
+    "--color-primitive-green-200",
+    "#dcffa4"
+   ],
+   [
+    "--color-primitive-green-300",
+    "#c2f275"
+   ],
+   [
+    "--color-primitive-green-400",
+    "#acea48"
+   ],
+   [
+    "--color-primitive-green-500",
+    "#74cf24"
+   ],
+   [
+    "--color-primitive-green-600",
+    "#4eb413"
+   ],
+   [
+    "--color-primitive-green-700",
+    "#248d01"
+   ],
+   [
+    "--color-primitive-green-800",
+    "#004d0d"
+   ],
+   [
+    "--color-primitive-green-900",
+    "#03330b"
+   ],
+   [
+    "--color-primitive-chartreuse-100",
+    "#fcffd9"
+   ],
+   [
+    "--color-primitive-chartreuse-200",
+    "#f8ffa7"
+   ],
+   [
+    "--color-primitive-chartreuse-300",
+    "#eff892"
+   ]
+  ],
+  "text": [
+   [
+    "#41454d",
+    673
+   ],
+   [
+    "#040e20@0.69",
+    562
+   ],
+   [
+    "#ffffff",
+    469
+   ],
+   [
+    "#181d26",
+    350
+   ],
+   [
+    "#333840",
+    302
+   ],
+   [
+    "#040e20@0.70",
+    154
+   ],
+   [
+    "#214224",
+    141
+   ],
+   [
+    "#254fad",
+    139
+   ],
+   [
+    "#333333",
+    90
+   ],
+   [
+    "#fa91e0",
+    88
+   ],
+   [
+    "#0a2e0e",
+    83
+   ],
+   [
+    "#fcb42a",
+    83
+   ],
+   [
+    "#aa2d00",
+    69
+   ],
+   [
+    "#fcab79",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    858
+   ],
+   [
+    "#f8fafc",
+    118
+   ],
+   [
+    "#faf5e8",
+    116
+   ],
+   [
+    "#912e1f",
+    53
+   ],
+   [
+    "#cccccc",
+    44
+   ],
+   [
+    "#011435@0.12",
+    44
+   ],
+   [
+    "#0a2e0e",
+    23
+   ],
+   [
+    "#fcab79",
+    21
+   ],
+   [
+    "#c7e5f2",
+    21
+   ],
+   [
+    "#254fad",
+    21
+   ],
+   [
+    "#181d26",
+    19
+   ],
+   [
+    "#f0f6ff",
+    8
+   ],
+   [
+    "#aa2d00",
+    2
+   ],
+   [
+    "#fa91e0",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    21
+   ],
+   [
+    "1px #e0e2e6",
+    8
+   ],
+   [
+    "1px #181d26",
+    7
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Archivo, -apple-system, BlinkMacSystemFont",
+    3235
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1584
+   ],
+   [
+    "14px/500",
+    396
+   ],
+   [
+    "18px/400",
+    268
+   ],
+   [
+    "16px/500",
+    216
+   ],
+   [
+    "32px/400",
+    157
+   ],
+   [
+    "24px/400",
+    145
+   ],
+   [
+    "16px/400",
+    143
+   ],
+   [
+    "20px/400",
+    104
+   ],
+   [
+    "18px/500",
+    89
+   ],
+   [
+    "18px/600",
+    69
+   ],
+   [
+    "12px/500",
+    64
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    9
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 0.5px inset",
+    5
+   ],
+   [
+    "rgba(15, 48, 106, 0.05) 0px 0px 20px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px, rgba(1, 20, 53, 0.12) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1536px",
+    18
+   ],
+   [
+    "1344px",
+    2
+   ],
+   [
+    "1114px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "0px/0px",
+   "0px/0px",
+   "0px/32px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 144,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #333333"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All your teams, all their workflows—connected in one workspace",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 176
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 500,000 leading teams",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "0.16px",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 796
+   },
+   {
+    "tag": "h2",
+    "text": "Sophisticated workflows in minutes, not months",
+    "size": "32px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 922
+   },
+   {
+    "tag": "h3",
+    "text": "Production apps at prototype speed",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24.3px",
+    "ls": "0.18px",
+    "family": "Archivo, -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1225
+   },
+   {
+    "tag": "h2",
+    "text": "Don’t just ask AI. Deploy it.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "0.09px",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 1968
+   },
+   {
+    "tag": "h2",
+    "text": "Say hello to Omni",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "0.09px",
+    "family": "Archivo, -apple-system",
+    "color": "#254fad",
+    "transform": "none",
+    "y": 2556
+   },
+   {
+    "tag": "h2",
+    "text": "The power of AI with the industrial-grade platform your business deman",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "0.09px",
+    "family": "Archivo, -apple-system",
+    "color": "#214224",
+    "transform": "none",
+    "y": 2991
+   },
+   {
+    "tag": "h2",
+    "text": "The path to 10x every person in your organization",
+    "size": "32px",
+    "weight": "400",
+    "lh": "41.6px",
+    "ls": "normal",
+    "family": "Archivo, -apple-system",
+    "color": "#181d26",
+    "transform": "none",
+    "y": 4088
+   },
+   {
+    "tag": "h2",
+    "text": "Start building with AirtableTeams at over 500,000 forward-thinking org",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "0.12px",
+    "family": "Archivo, -apple-system",
+    "color": "#333840",
+    "transform": "none",
+    "y": 7349
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Build AI-powered workflows that unify data, maximize collaboration, an",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.9px",
+    "ls": "0.28px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.69",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "Streamline your team’s critical data through conversational building. ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1308
+   },
+   {
+    "tag": "p",
+    "text": "Embed intelligence into every workflow—Airtable agents think dynamical",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#040e20@0.70",
+    "transform": "none",
+    "y": 2014
+   },
+   {
+    "tag": "p",
+    "text": "Use it to build any enterprise-grade applications with your data. The ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.75px",
+    "ls": "0.14px",
+    "family": "Archivo, -apple-system",
+    "color": "#254fad",
+    "transform": "none",
+    "y": 2606
+   },
+   {
+    "tag": "p",
+    "text": "Read this brief and generate 10 campaign ideas for our summer launch.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.9px",
+    "ls": "0.07px",
+    "family": "Archivo, -apple-system",
+    "color": "#aa2d00",
+    "transform": "none",
+    "y": 4556
+   },
+   {
+    "tag": "p",
+    "text": "Gather intel on all event invitees to help me personalize outreach.",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.9px",
+    "ls": "0.07px",
+    "family": "Archivo, -apple-system",
+    "color": "#0a2e0e",
+    "transform": "none",
+    "y": 4779
+   },
+   {
+    "tag": "p",
+    "text": "What are customers saying about our competitors and where are our bigg",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.9px",
+    "ls": "0.07px",
+    "family": "Archivo, -apple-system",
+    "color": "#fa91e0",
+    "transform": "none",
+    "y": 5002
+   },
+   {
+    "tag": "p",
+    "text": "Run language translation on 500 assets and check for local regulation ",
+    "size": "14px",
+    "weight": "500",
+    "lh": "18.9px",
+    "ls": "0.07px",
+    "family": "Archivo, -apple-system",
+    "color": "#fcb42a",
+    "transform": "none",
+    "y": 5225
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up for freeSign up",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 55,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 78
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 400
+   },
+   {
+    "text": "Book demo",
+    "bg": null,
+    "color": "#181d26",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px, rgba(1, 2",
+    "y": 468
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#181d26",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1445
+   },
+   {
+    "text": "Learn more",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 2129
+   },
+   {
+    "text": "Learn more",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 2694
+   },
+   {
+    "text": "See AI plays",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 4227
+   },
+   {
+    "text": "Explore all customer stories",
+    "bg": "#ffffff",
+    "color": "#181d26",
+    "border": "1px #ffffff",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7171
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#181d26",
+    "color": "#ffffff",
+    "border": "1px #181d26",
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0.32) 0px 0px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(45, 127, 249, 0.28) 0px 1px 3px 0px, rgba",
+    "y": 7514
+   },
+   {
+    "text": "Airtable home",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 31,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7747
+   },
+   {
+    "text": "Platform",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8108
+   },
+   {
+    "text": "Solutions",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8158
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8208
+   },
+   {
+    "text": "Enterprise",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8258
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8308
+   },
+   {
+    "text": "Book Demo",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 26,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8358
+   },
+   {
+    "text": "Facebook",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7750
+   },
+   {
+    "text": "Linkedin",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7750
+   },
+   {
+    "text": "Twitter",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7750
+   },
+   {
+    "text": "Instagram",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 21,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7750
+   },
+   {
+    "text": "Youtube",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 19,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7752
+   },
+   {
+    "text": "Security",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8429
+   },
+   {
+    "text": "API",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8429
+   },
+   {
+    "text": "Privacy",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8429
+   },
+   {
+    "text": "Terms",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8429
+   },
+   {
+    "text": "Do Not Sell/Share My Info",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8477
+   },
+   {
+    "text": "Cookie Preferences",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8525
+   },
+   {
+    "text": "Accessibility",
+    "bg": null,
+    "color": "#41454d",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 27,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8525
+   },
+   {
+    "text": "Download on the App Store",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 41,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8567
+   },
+   {
+    "text": "Get it on Google Play",
+    "bg": null,
+    "color": "#181d26",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "2px 6px",
+    "h": 41,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8567
+   }
+  ]
+ }
+}

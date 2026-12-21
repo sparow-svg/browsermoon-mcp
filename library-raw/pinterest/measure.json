@@ -1,0 +1,2446 @@
+{
+ "url": "https://www.pinterest.com",
+ "slug": "pinterest",
+ "measuredAt": "2026-12-21T09:26:11.651Z",
+ "desktop": {
+  "title": "Pinterest",
+  "lang": "en",
+  "pageHeight": 5423,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--base-color-transparent",
+    "#fff0"
+   ],
+   [
+    "--base-color-pinterest",
+    "#e60023"
+   ],
+   [
+    "--base-color-grayscale-0",
+    "#fff"
+   ],
+   [
+    "--base-color-grayscale-25",
+    "#fbfbf9"
+   ],
+   [
+    "--base-color-grayscale-50",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-grayscale-100",
+    "#e5e5e0"
+   ],
+   [
+    "--base-color-grayscale-150",
+    "#c8c8c1"
+   ],
+   [
+    "--base-color-grayscale-200",
+    "#91918c"
+   ],
+   [
+    "--base-color-grayscale-250",
+    "#74746c"
+   ],
+   [
+    "--base-color-grayscale-300",
+    "#62625b"
+   ],
+   [
+    "--base-color-grayscale-350",
+    "#494943"
+   ],
+   [
+    "--base-color-grayscale-400",
+    "#33332e"
+   ],
+   [
+    "--base-color-grayscale-450",
+    "#242421"
+   ],
+   [
+    "--base-color-grayscale-475",
+    "#181816"
+   ],
+   [
+    "--base-color-grayscale-500",
+    "#000"
+   ],
+   [
+    "--base-color-grayscale-translucent-0",
+    "#fff"
+   ],
+   [
+    "--base-color-grayscale-translucent-25",
+    "#fbfbf9"
+   ],
+   [
+    "--base-color-grayscale-translucent-50",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-grayscale-translucent-100",
+    "#e5e5e0"
+   ],
+   [
+    "--base-color-grayscale-translucent-150",
+    "#c8c8c1"
+   ],
+   [
+    "--base-color-grayscale-translucent-200",
+    "#91918c"
+   ],
+   [
+    "--base-color-grayscale-translucent-250",
+    "#74746c"
+   ],
+   [
+    "--base-color-grayscale-translucent-300",
+    "#62625b"
+   ],
+   [
+    "--base-color-grayscale-translucent-350",
+    "#494943"
+   ],
+   [
+    "--base-color-grayscale-translucent-400",
+    "#33332e"
+   ],
+   [
+    "--base-color-grayscale-translucent-450",
+    "#242421"
+   ],
+   [
+    "--base-color-grayscale-translucent-475",
+    "#181816"
+   ],
+   [
+    "--base-color-grayscale-translucent-500",
+    "#000"
+   ],
+   [
+    "--base-color-red-50",
+    "#ffebeb"
+   ],
+   [
+    "--base-color-red-100",
+    "#ffd7d7"
+   ],
+   [
+    "--base-color-red-200",
+    "#ff8f8f"
+   ],
+   [
+    "--base-color-red-300",
+    "#f84f4f"
+   ],
+   [
+    "--base-color-red-400",
+    "#dd0e0e"
+   ],
+   [
+    "--base-color-red-500",
+    "#b60c0c"
+   ],
+   [
+    "--base-color-red-600",
+    "#900909"
+   ],
+   [
+    "--base-color-red-700",
+    "#6b0000"
+   ],
+   [
+    "--base-color-red-800",
+    "#3d0000"
+   ],
+   [
+    "--base-color-purple-50",
+    "#fdebff"
+   ],
+   [
+    "--base-color-purple-100",
+    "#fbdfff"
+   ],
+   [
+    "--base-color-purple-200",
+    "#ef9ff9"
+   ],
+   [
+    "--base-color-purple-300",
+    "#d271df"
+   ],
+   [
+    "--base-color-purple-400",
+    "#b331c4"
+   ],
+   [
+    "--base-color-purple-500",
+    "#91289f"
+   ],
+   [
+    "--base-color-purple-600",
+    "#7a2286"
+   ],
+   [
+    "--base-color-purple-700",
+    "#51005c"
+   ],
+   [
+    "--base-color-purple-800",
+    "#2d0033"
+   ],
+   [
+    "--base-color-blue-50",
+    "#ebeeff"
+   ],
+   [
+    "--base-color-blue-100",
+    "#dbe1ff"
+   ],
+   [
+    "--base-color-blue-200",
+    "#92a4ff"
+   ],
+   [
+    "--base-color-blue-300",
+    "#677eee"
+   ],
+   [
+    "--base-color-blue-400",
+    "#435ee5"
+   ],
+   [
+    "--base-color-blue-500",
+    "#2b48d4"
+   ],
+   [
+    "--base-color-blue-600",
+    "#273eb0"
+   ],
+   [
+    "--base-color-blue-700",
+    "#17287d"
+   ],
+   [
+    "--base-color-blue-800",
+    "#0d1645"
+   ],
+   [
+    "--base-color-green-50",
+    "#e3f7ec"
+   ],
+   [
+    "--base-color-green-100",
+    "#c7f0da"
+   ],
+   [
+    "--base-color-green-200",
+    "#83ddad"
+   ],
+   [
+    "--base-color-green-300",
+    "#2db46c"
+   ],
+   [
+    "--base-color-green-400",
+    "#068440"
+   ],
+   [
+    "--base-color-green-500",
+    "#097239"
+   ],
+   [
+    "--base-color-green-600",
+    "#07552b"
+   ],
+   [
+    "--base-color-green-700",
+    "#103c25"
+   ],
+   [
+    "--base-color-green-800",
+    "#081c11"
+   ],
+   [
+    "--base-color-orange-50",
+    "#ffede0"
+   ],
+   [
+    "--base-color-orange-100",
+    "#ffe0cc"
+   ],
+   [
+    "--base-color-orange-200",
+    "#ffb380"
+   ],
+   [
+    "--base-color-orange-300",
+    "#fe9752"
+   ],
+   [
+    "--base-color-orange-400",
+    "#db5b06"
+   ],
+   [
+    "--base-color-orange-500",
+    "#b24700"
+   ],
+   [
+    "--base-color-orange-600",
+    "#943b00"
+   ],
+   [
+    "--base-color-orange-700",
+    "#5c2500"
+   ],
+   [
+    "--base-color-orange-800",
+    "#291000"
+   ],
+   [
+    "--base-color-hover-pinterest",
+    "#cc001f"
+   ],
+   [
+    "--base-color-hover-grayscale-0",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-hover-grayscale-25",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-hover-grayscale-50",
+    "#ebebe5"
+   ],
+   [
+    "--base-color-hover-grayscale-100",
+    "#dadad3"
+   ],
+   [
+    "--base-color-hover-grayscale-150",
+    "#bcbcb3"
+   ],
+   [
+    "--base-color-hover-grayscale-200",
+    "#85857f"
+   ],
+   [
+    "--base-color-hover-grayscale-250",
+    "#676760"
+   ],
+   [
+    "--base-color-hover-grayscale-300",
+    "#55554f"
+   ],
+   [
+    "--base-color-hover-grayscale-350",
+    "#3b3b36"
+   ],
+   [
+    "--base-color-hover-grayscale-400",
+    "#262622"
+   ],
+   [
+    "--base-color-hover-grayscale-450",
+    "#181816"
+   ],
+   [
+    "--base-color-hover-grayscale-475",
+    "#10100f"
+   ],
+   [
+    "--base-color-hover-grayscale-500",
+    "#181816"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-0",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-25",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-50",
+    "#ebebe5"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-100",
+    "#dadad3"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-150",
+    "#bcbcb3"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-200",
+    "#85857f"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-250",
+    "#676760"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-300",
+    "#55554f"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-350",
+    "#3b3b36"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-400",
+    "#262622"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-450",
+    "#181816"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-475",
+    "#10100f"
+   ],
+   [
+    "--base-color-hover-grayscale-translucent-500",
+    "#181816"
+   ],
+   [
+    "--base-color-hover-red-50",
+    "#ffd1d1"
+   ],
+   [
+    "--base-color-hover-red-100",
+    "#ffbdbd"
+   ],
+   [
+    "--base-color-hover-red-200",
+    "#ff7575"
+   ],
+   [
+    "--base-color-hover-red-300",
+    "#f72c2c"
+   ],
+   [
+    "--base-color-hover-red-400",
+    "#c50c0c"
+   ],
+   [
+    "--base-color-hover-red-500",
+    "#9e0a0a"
+   ],
+   [
+    "--base-color-hover-red-600",
+    "#780808"
+   ],
+   [
+    "--base-color-hover-red-700",
+    "#520000"
+   ],
+   [
+    "--base-color-hover-red-800",
+    "#290000"
+   ],
+   [
+    "--base-color-hover-purple-50",
+    "#fad1ff"
+   ],
+   [
+    "--base-color-hover-purple-100",
+    "#f8c7ff"
+   ],
+   [
+    "--base-color-hover-purple-200",
+    "#eb87f7"
+   ],
+   [
+    "--base-color-hover-purple-300",
+    "#cc5dda"
+   ],
+   [
+    "--base-color-hover-purple-400",
+    "#a02caf"
+   ],
+   [
+    "--base-color-hover-purple-500",
+    "#7e238b"
+   ],
+   [
+    "--base-color-hover-purple-600",
+    "#681d72"
+   ],
+   [
+    "--base-color-hover-purple-700",
+    "#3a0042"
+   ],
+   [
+    "--base-color-hover-purple-800",
+    "#1b001f"
+   ],
+   [
+    "--base-color-hover-blue-50",
+    "#d1d8ff"
+   ],
+   [
+    "--base-color-hover-blue-100",
+    "#c2ccff"
+   ],
+   [
+    "--base-color-hover-blue-200",
+    "#7a90ff"
+   ],
+   [
+    "--base-color-hover-blue-300",
+    "#5b74f0"
+   ],
+   [
+    "--base-color-hover-blue-400",
+    "#2c4be2"
+   ],
+   [
+    "--base-color-hover-blue-500",
+    "#2741bf"
+   ],
+   [
+    "--base-color-hover-blue-600",
+    "#22379b"
+   ],
+   [
+    "--base-color-hover-blue-700",
+    "#132167"
+   ],
+   [
+    "--base-color-hover-blue-800",
+    "#0a1033"
+   ],
+   [
+    "--base-color-hover-green-50",
+    "#cff1df"
+   ],
+   [
+    "--base-color-hover-green-100",
+    "#b3ebcd"
+   ],
+   [
+    "--base-color-hover-green-200",
+    "#6fd7a0"
+   ],
+   [
+    "--base-color-hover-green-300",
+    "#289f5f"
+   ],
+   [
+    "--base-color-hover-green-400",
+    "#056b34"
+   ],
+   [
+    "--base-color-hover-green-500",
+    "#075a2d"
+   ],
+   [
+    "--base-color-hover-green-600",
+    "#053d1f"
+   ],
+   [
+    "--base-color-hover-green-700",
+    "#0b2819"
+   ],
+   [
+    "--base-color-hover-green-800",
+    "#05100a"
+   ],
+   [
+    "--base-color-hover-orange-50",
+    "#ffdec7"
+   ],
+   [
+    "--base-color-hover-orange-100",
+    "#ffd0b2"
+   ],
+   [
+    "--base-color-hover-orange-200",
+    "#ffa366"
+   ],
+   [
+    "--base-color-hover-orange-300",
+    "#fe8839"
+   ],
+   [
+    "--base-color-hover-orange-400",
+    "#cf5606"
+   ],
+   [
+    "--base-color-hover-orange-500",
+    "#993d00"
+   ],
+   [
+    "--base-color-hover-orange-600",
+    "#7a3100"
+   ],
+   [
+    "--base-color-hover-orange-700",
+    "#421b00"
+   ],
+   [
+    "--base-color-hover-orange-800",
+    "#1a0a00"
+   ],
+   [
+    "--base-color-pressed-pinterest",
+    "#b2001b"
+   ],
+   [
+    "--base-color-pressed-grayscale-0",
+    "#efefeb"
+   ],
+   [
+    "--base-color-pressed-grayscale-25",
+    "#efefeb"
+   ],
+   [
+    "--base-color-pressed-grayscale-50",
+    "#e0e0d6"
+   ],
+   [
+    "--base-color-pressed-grayscale-100",
+    "#cecec5"
+   ],
+   [
+    "--base-color-pressed-grayscale-150",
+    "#b0b0a6"
+   ],
+   [
+    "--base-color-pressed-grayscale-200",
+    "#787873"
+   ],
+   [
+    "--base-color-pressed-grayscale-250",
+    "#5a5a54"
+   ],
+   [
+    "--base-color-pressed-grayscale-300",
+    "#474742"
+   ],
+   [
+    "--base-color-pressed-grayscale-350",
+    "#2d2d29"
+   ],
+   [
+    "--base-color-pressed-grayscale-400",
+    "#181816"
+   ],
+   [
+    "--base-color-pressed-grayscale-450",
+    "#0b0b0a"
+   ],
+   [
+    "--base-color-pressed-grayscale-475",
+    "#000"
+   ],
+   [
+    "--base-color-pressed-grayscale-500",
+    "#242421"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-0",
+    "#efefeb"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-25",
+    "#efefeb"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-50",
+    "#e0e0d6"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-100",
+    "#cecec5"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-150",
+    "#b0b0a6"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-200",
+    "#787873"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-250",
+    "#5a5a54"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-300",
+    "#474742"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-350",
+    "#2d2d29"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-400",
+    "#181816"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-450",
+    "#0b0b0a"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-475",
+    "#000"
+   ],
+   [
+    "--base-color-pressed-grayscale-translucent-500",
+    "#242421"
+   ],
+   [
+    "--base-color-pressed-red-50",
+    "#ffb8b8"
+   ],
+   [
+    "--base-color-pressed-red-100",
+    "#ffa3a3"
+   ],
+   [
+    "--base-color-pressed-red-200",
+    "#ff5c5c"
+   ],
+   [
+    "--base-color-pressed-red-300",
+    "#f50a0a"
+   ],
+   [
+    "--base-color-pressed-red-400",
+    "#ad0b0b"
+   ],
+   [
+    "--base-color-pressed-red-500",
+    "#860909"
+   ],
+   [
+    "--base-color-pressed-red-600",
+    "#600606"
+   ],
+   [
+    "--base-color-pressed-red-700",
+    "#380000"
+   ],
+   [
+    "--base-color-pressed-red-800",
+    "#140000"
+   ],
+   [
+    "--base-color-pressed-purple-50",
+    "#f8b8ff"
+   ],
+   [
+    "--base-color-pressed-purple-100",
+    "#f5adff"
+   ],
+   [
+    "--base-color-pressed-purple-200",
+    "#e76ff6"
+   ],
+   [
+    "--base-color-pressed-purple-300",
+    "#c548d6"
+   ],
+   [
+    "--base-color-pressed-purple-400",
+    "#8e279b"
+   ],
+   [
+    "--base-color-pressed-purple-500",
+    "#6c1e76"
+   ],
+   [
+    "--base-color-pressed-purple-600",
+    "#55185e"
+   ],
+   [
+    "--base-color-pressed-purple-700",
+    "#240029"
+   ],
+   [
+    "--base-color-pressed-purple-800",
+    "#09000a"
+   ],
+   [
+    "--base-color-pressed-blue-50",
+    "#b8c2ff"
+   ],
+   [
+    "--base-color-pressed-blue-100",
+    "#a8b7ff"
+   ],
+   [
+    "--base-color-pressed-blue-200",
+    "#617bff"
+   ],
+   [
+    "--base-color-pressed-blue-300",
+    "#5069e8"
+   ],
+   [
+    "--base-color-pressed-blue-400",
+    "#1e3dd7"
+   ],
+   [
+    "--base-color-pressed-blue-500",
+    "#223aaa"
+   ],
+   [
+    "--base-color-pressed-blue-600",
+    "#1d2f86"
+   ],
+   [
+    "--base-color-pressed-blue-700",
+    "#0f1a52"
+   ],
+   [
+    "--base-color-pressed-blue-800",
+    "#060b22"
+   ],
+   [
+    "--base-color-pressed-green-50",
+    "#bcecd1"
+   ],
+   [
+    "--base-color-pressed-green-100",
+    "#9ee5bf"
+   ],
+   [
+    "--base-color-pressed-green-200",
+    "#5bd292"
+   ],
+   [
+    "--base-color-pressed-green-300",
+    "#238b53"
+   ],
+   [
+    "--base-color-pressed-green-400",
+    "#045328"
+   ],
+   [
+    "--base-color-pressed-green-500",
+    "#054221"
+   ],
+   [
+    "--base-color-pressed-green-600",
+    "#032613"
+   ],
+   [
+    "--base-color-pressed-green-700",
+    "#05140c"
+   ],
+   [
+    "--base-color-pressed-green-800",
+    "#010402"
+   ],
+   [
+    "--base-color-pressed-orange-50",
+    "#ffd0ad"
+   ],
+   [
+    "--base-color-pressed-orange-100",
+    "#ffc199"
+   ],
+   [
+    "--base-color-pressed-orange-200",
+    "#ff944d"
+   ],
+   [
+    "--base-color-pressed-orange-300",
+    "#fe7920"
+   ],
+   [
+    "--base-color-pressed-orange-400",
+    "#c45205"
+   ],
+   [
+    "--base-color-pressed-orange-500",
+    "#803300"
+   ],
+   [
+    "--base-color-pressed-orange-600",
+    "#612700"
+   ],
+   [
+    "--base-color-pressed-orange-700",
+    "#291000"
+   ],
+   [
+    "--base-color-pressed-orange-800",
+    "#0a0400"
+   ],
+   [
+    "--base-font-lineheight-110",
+    "1.1"
+   ],
+   [
+    "--base-font-lineheight-120",
+    "1.2"
+   ],
+   [
+    "--base-font-lineheight-130",
+    "1.3"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    823
+   ],
+   [
+    "#ffffff",
+    242
+   ],
+   [
+    "#62625b",
+    167
+   ],
+   [
+    "#211922",
+    108
+   ],
+   [
+    "#0000ee",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    668
+   ],
+   [
+    "#242421@0.50",
+    165
+   ],
+   [
+    "#000000",
+    74
+   ],
+   [
+    "#f0f0eb",
+    22
+   ],
+   [
+    "#e5e5e0",
+    10
+   ],
+   [
+    "#e60023",
+    6
+   ],
+   [
+    "#000000@0.04",
+    5
+   ],
+   [
+    "#f6f6f3",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #91918c",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Pin Sans\", -apple-system, BlinkMacSystemFont",
+    1349
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/400",
+    350
+   ],
+   [
+    "16px/500",
+    319
+   ],
+   [
+    "12px/400",
+    192
+   ],
+   [
+    "16px/400",
+    98
+   ],
+   [
+    "16px/700",
+    75
+   ],
+   [
+    "38px/700",
+    75
+   ],
+   [
+    "48px/900",
+    72
+   ],
+   [
+    "14px/400",
+    46
+   ],
+   [
+    "50px/700",
+    33
+   ],
+   [
+    "36px/900",
+    29
+   ],
+   [
+    "70px/600",
+    25
+   ],
+   [
+    "24px/700",
+    20
+   ],
+   [
+    "14px/500",
+    13
+   ],
+   [
+    "14px/700",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    59
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 3px 12px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    4
+   ],
+   [
+    "1140px",
+    2
+   ],
+   [
+    "1782px",
+    2
+   ],
+   [
+    "1204px",
+    1
+   ],
+   [
+    "700px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": {
+   "h": 80,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #211922"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Sign up to get your ideas",
+    "size": "70px",
+    "weight": "600",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Pin Sans\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4488
+   },
+   {
+    "tag": "h1",
+    "text": "Welcome to Pinterest",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "-0.5px",
+    "family": "\"Pin Sans\", -apple-system",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4221
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Sign up",
+    "bg": "#e5e5e0",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Join Pinterest for free",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 384
+   },
+   {
+    "text": "I already have an account",
+    "bg": "#e5e5e0",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 384
+   },
+   {
+    "text": "See more",
+    "bg": "#e5e5e0",
+    "color": "#211922",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1495
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2497
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3147
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3797
+   },
+   {
+    "text": "Continue",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4624
+   },
+   {
+    "text": "Continue with Google",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #91918c",
+    "radius": "16px",
+    "pad": "8px 44px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4706
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Pinterest",
+  "lang": "en",
+  "pageHeight": 844,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--base-color-transparent",
+    "#fff0"
+   ],
+   [
+    "--base-color-pinterest",
+    "#e60023"
+   ],
+   [
+    "--base-color-grayscale-0",
+    "#fff"
+   ],
+   [
+    "--base-color-grayscale-50",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-grayscale-100",
+    "#e5e5e0"
+   ],
+   [
+    "--base-color-grayscale-150",
+    "#c8c8c1"
+   ],
+   [
+    "--base-color-grayscale-200",
+    "#91918c"
+   ],
+   [
+    "--base-color-grayscale-250",
+    "#74746c"
+   ],
+   [
+    "--base-color-grayscale-300",
+    "#62625b"
+   ],
+   [
+    "--base-color-grayscale-350",
+    "#494943"
+   ],
+   [
+    "--base-color-grayscale-400",
+    "#33332e"
+   ],
+   [
+    "--base-color-grayscale-450",
+    "#242421"
+   ],
+   [
+    "--base-color-grayscale-500",
+    "#000"
+   ],
+   [
+    "--base-color-red-50",
+    "#ffebeb"
+   ],
+   [
+    "--base-color-red-100",
+    "#ffd7d7"
+   ],
+   [
+    "--base-color-red-200",
+    "#ff8f8f"
+   ],
+   [
+    "--base-color-red-400",
+    "#dd0e0e"
+   ],
+   [
+    "--base-color-red-500",
+    "#b60c0c"
+   ],
+   [
+    "--base-color-purple-50",
+    "#fdebff"
+   ],
+   [
+    "--base-color-purple-100",
+    "#fbdfff"
+   ],
+   [
+    "--base-color-purple-200",
+    "#ef9ff9"
+   ],
+   [
+    "--base-color-purple-400",
+    "#b331c4"
+   ],
+   [
+    "--base-color-purple-500",
+    "#91289f"
+   ],
+   [
+    "--base-color-blue-50",
+    "#ebeeff"
+   ],
+   [
+    "--base-color-blue-100",
+    "#dbe1ff"
+   ],
+   [
+    "--base-color-blue-200",
+    "#92a4ff"
+   ],
+   [
+    "--base-color-blue-300",
+    "#677eee"
+   ],
+   [
+    "--base-color-blue-400",
+    "#435ee5"
+   ],
+   [
+    "--base-color-blue-500",
+    "#2b48d4"
+   ],
+   [
+    "--base-color-green-50",
+    "#e3f7ec"
+   ],
+   [
+    "--base-color-green-100",
+    "#c7f0da"
+   ],
+   [
+    "--base-color-green-200",
+    "#83ddad"
+   ],
+   [
+    "--base-color-green-400",
+    "#068440"
+   ],
+   [
+    "--base-color-green-500",
+    "#097239"
+   ],
+   [
+    "--base-color-orange-50",
+    "#ffede0"
+   ],
+   [
+    "--base-color-orange-100",
+    "#ffe0cc"
+   ],
+   [
+    "--base-color-orange-200",
+    "#ffb380"
+   ],
+   [
+    "--base-color-orange-400",
+    "#db5b06"
+   ],
+   [
+    "--base-color-orange-500",
+    "#b24700"
+   ],
+   [
+    "--base-color-hover-pinterest",
+    "#cc001f"
+   ],
+   [
+    "--base-color-hover-grayscale-0",
+    "#f6f6f3"
+   ],
+   [
+    "--base-color-hover-grayscale-50",
+    "#ebebe5"
+   ],
+   [
+    "--base-color-hover-grayscale-100",
+    "#dadad3"
+   ],
+   [
+    "--base-color-hover-grayscale-150",
+    "#bcbcb3"
+   ],
+   [
+    "--base-color-hover-grayscale-200",
+    "#85857f"
+   ],
+   [
+    "--base-color-hover-grayscale-250",
+    "#676760"
+   ],
+   [
+    "--base-color-hover-grayscale-300",
+    "#55554f"
+   ],
+   [
+    "--base-color-hover-grayscale-400",
+    "#262622"
+   ],
+   [
+    "--base-color-hover-grayscale-500",
+    "#181816"
+   ],
+   [
+    "--base-color-hover-red-50",
+    "#ffd1d1"
+   ],
+   [
+    "--base-color-hover-red-100",
+    "#ffbdbd"
+   ],
+   [
+    "--base-color-hover-red-200",
+    "#ff7575"
+   ],
+   [
+    "--base-color-hover-red-400",
+    "#c50c0c"
+   ],
+   [
+    "--base-color-hover-red-500",
+    "#9e0a0a"
+   ],
+   [
+    "--base-color-hover-purple-50",
+    "#fad1ff"
+   ],
+   [
+    "--base-color-hover-purple-100",
+    "#f8c7ff"
+   ],
+   [
+    "--base-color-hover-purple-200",
+    "#eb87f7"
+   ],
+   [
+    "--base-color-hover-purple-400",
+    "#a02caf"
+   ],
+   [
+    "--base-color-hover-purple-500",
+    "#7e238b"
+   ],
+   [
+    "--base-color-hover-blue-50",
+    "#d1d8ff"
+   ],
+   [
+    "--base-color-hover-blue-100",
+    "#c2ccff"
+   ],
+   [
+    "--base-color-hover-blue-200",
+    "#7a90ff"
+   ],
+   [
+    "--base-color-hover-blue-400",
+    "#2c4be2"
+   ],
+   [
+    "--base-color-hover-blue-500",
+    "#2741bf"
+   ],
+   [
+    "--base-color-hover-green-50",
+    "#cff1df"
+   ],
+   [
+    "--base-color-hover-green-100",
+    "#b3ebcd"
+   ],
+   [
+    "--base-color-hover-green-200",
+    "#6fd7a0"
+   ],
+   [
+    "--base-color-hover-green-400",
+    "#056b34"
+   ],
+   [
+    "--base-color-hover-green-500",
+    "#075a2d"
+   ],
+   [
+    "--base-color-hover-orange-50",
+    "#ffdec7"
+   ],
+   [
+    "--base-color-hover-orange-100",
+    "#ffd0b2"
+   ],
+   [
+    "--base-color-hover-orange-200",
+    "#ffa366"
+   ],
+   [
+    "--base-color-hover-orange-400",
+    "#cf5606"
+   ],
+   [
+    "--base-color-hover-orange-500",
+    "#993d00"
+   ],
+   [
+    "--base-color-pressed-pinterest",
+    "#b2001b"
+   ],
+   [
+    "--base-color-pressed-grayscale-0",
+    "#efefeb"
+   ],
+   [
+    "--base-color-pressed-grayscale-100",
+    "#cecec5"
+   ],
+   [
+    "--base-color-pressed-grayscale-150",
+    "#b0b0a6"
+   ],
+   [
+    "--base-color-pressed-grayscale-200",
+    "#787873"
+   ],
+   [
+    "--base-color-pressed-grayscale-250",
+    "#5a5a54"
+   ],
+   [
+    "--base-color-pressed-grayscale-300",
+    "#474742"
+   ],
+   [
+    "--base-color-pressed-grayscale-400",
+    "#181816"
+   ],
+   [
+    "--base-color-pressed-grayscale-500",
+    "#242421"
+   ],
+   [
+    "--base-color-pressed-red-50",
+    "#ffb8b8"
+   ],
+   [
+    "--base-color-pressed-red-100",
+    "#ffa3a3"
+   ],
+   [
+    "--base-color-pressed-red-200",
+    "#ff5c5c"
+   ],
+   [
+    "--base-color-pressed-red-400",
+    "#ad0b0b"
+   ],
+   [
+    "--base-color-pressed-red-500",
+    "#860909"
+   ],
+   [
+    "--base-color-pressed-purple-50",
+    "#f8b8ff"
+   ],
+   [
+    "--base-color-pressed-purple-100",
+    "#f5adff"
+   ],
+   [
+    "--base-color-pressed-purple-200",
+    "#e76ff6"
+   ],
+   [
+    "--base-color-pressed-purple-400",
+    "#8e279b"
+   ],
+   [
+    "--base-color-pressed-purple-500",
+    "#6c1e76"
+   ],
+   [
+    "--base-color-pressed-blue-50",
+    "#b8c2ff"
+   ],
+   [
+    "--base-color-pressed-blue-100",
+    "#a8b7ff"
+   ],
+   [
+    "--base-color-pressed-blue-200",
+    "#617bff"
+   ],
+   [
+    "--base-color-pressed-blue-400",
+    "#1e3dd7"
+   ],
+   [
+    "--base-color-pressed-blue-500",
+    "#223aaa"
+   ],
+   [
+    "--base-color-pressed-green-50",
+    "#bcecd1"
+   ],
+   [
+    "--base-color-pressed-green-100",
+    "#9ee5bf"
+   ],
+   [
+    "--base-color-pressed-green-200",
+    "#5bd292"
+   ],
+   [
+    "--base-color-pressed-green-400",
+    "#045328"
+   ],
+   [
+    "--base-color-pressed-green-500",
+    "#054221"
+   ],
+   [
+    "--base-color-pressed-orange-50",
+    "#ffd0ad"
+   ],
+   [
+    "--base-color-pressed-orange-100",
+    "#ffc199"
+   ],
+   [
+    "--base-color-pressed-orange-200",
+    "#ff944d"
+   ],
+   [
+    "--base-color-pressed-orange-400",
+    "#c45205"
+   ],
+   [
+    "--base-color-pressed-orange-500",
+    "#803300"
+   ],
+   [
+    "--base-font-lineheight-110",
+    "1.1"
+   ],
+   [
+    "--base-font-lineheight-120",
+    "1.2"
+   ],
+   [
+    "--base-font-lineheight-130",
+    "1.3"
+   ],
+   [
+    "--base-font-lineheight-140",
+    "1.4"
+   ],
+   [
+    "--base-font-lineheight-150",
+    "1.5"
+   ],
+   [
+    "--base-font-weight-400",
+    "400"
+   ],
+   [
+    "--base-font-weight-500",
+    "500"
+   ],
+   [
+    "--base-font-weight-700",
+    "700"
+   ],
+   [
+    "--base-font-weight-900",
+    "900"
+   ],
+   [
+    "--base-font-size-12",
+    "12px"
+   ],
+   [
+    "--base-font-size-14",
+    "14px"
+   ],
+   [
+    "--base-font-size-16",
+    "16px"
+   ],
+   [
+    "--base-font-size-20",
+    "20px"
+   ],
+   [
+    "--base-font-size-24",
+    "24px"
+   ],
+   [
+    "--base-font-size-28",
+    "28px"
+   ],
+   [
+    "--base-font-size-36",
+    "36px"
+   ],
+   [
+    "--base-font-letterspacing-0",
+    "0"
+   ],
+   [
+    "--base-font-letterspacing-negative-1",
+    "-1px"
+   ],
+   [
+    "--base-font-letterspacing-negative-05",
+    "-.5px"
+   ],
+   [
+    "--base-font-textdecoration-default",
+    "none"
+   ],
+   [
+    "--comp-badge-border-width-focus-inner",
+    "2px"
+   ],
+   [
+    "--comp-badge-border-width-focus-outer",
+    "2px"
+   ],
+   [
+    "--comp-button-border-width-primary-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-primary-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-primary-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-primary-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-secondary-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-secondary-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-secondary-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-secondary-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-light-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-light-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-light-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-light-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-dark-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-dark-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-dark-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-dark-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-semi-transparent-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-semi-transparent-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-semi-transparent-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-tertiary-semi-transparent-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-inverse-default",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-inverse-disabled",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-inverse-selected",
+    "0px"
+   ],
+   [
+    "--comp-button-border-width-transparent-inverse-selected-disabled",
+    "0px"
+   ],
+   [
+    "--comp-checkbox-border-width-focus-inner",
+    "2px"
+   ],
+   [
+    "--comp-checkbox-border-width-focus-outer",
+    "2px"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-icon-kakao-talk",
+    "#3e2723"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-facebook",
+    "#0866ff"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-whatsapp",
+    "#25d366"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-x-social",
+    "#000"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-snap",
+    "#fffc00"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-line",
+    "#06c755"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-kakao-talk",
+    "#ffeb3b"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-threads",
+    "#000"
+   ],
+   [
+    "--comp-iconbuttonsocial-color-background-container-viber",
+    "#7360f2"
+   ],
+   [
+    "--comp-indicator-border-width-numeric",
+    "1px"
+   ],
+   [
+    "--comp-radiobutton-border-width-container-default-deselected",
+    "1px"
+   ],
+   [
+    "--comp-radiobutton-border-width-focus-inner",
+    "2px"
+   ],
+   [
+    "--comp-radiobutton-border-width-focus-outer",
+    "2px"
+   ],
+   [
+    "--comp-spinner-color-background-1",
+    "#c85bd2"
+   ],
+   [
+    "--comp-spinner-color-background-2",
+    "#e57534"
+   ],
+   [
+    "--comp-spinner-color-background-3",
+    "#22a596"
+   ],
+   [
+    "--comp-switch-size-height-handle-enabled-off",
+    "22px"
+   ],
+   [
+    "--comp-switch-size-height-handle-enabled-on",
+    "20px"
+   ],
+   [
+    "--comp-switch-size-height-handle-disabled-off",
+    "22px"
+   ],
+   [
+    "--comp-switch-size-height-handle-disabled-on",
+    "20px"
+   ],
+   [
+    "--comp-switch-size-width-handle-enabled-off",
+    "22px"
+   ],
+   [
+    "--comp-switch-size-width-handle-enabled-on",
+    "20px"
+   ],
+   [
+    "--comp-switch-size-width-handle-disabled-off",
+    "22px"
+   ],
+   [
+    "--comp-switch-size-width-handle-disabled-on",
+    "20px"
+   ],
+   [
+    "--comp-iconbutton-color-background-wash-dark-disabled-deselected",
+    "#0006"
+   ],
+   [
+    "--comp-iconbutton-color-icon-wash-dark-disabled-deselected",
+    "#fff6"
+   ],
+   [
+    "--comp-iconbutton-color-icon-transparent-dark-always-icon-disabled-deselected",
+    "#0006"
+   ],
+   [
+    "--comp-iconbutton-color-icon-transparent-white-icon-disabled-deselected",
+    "#fff6"
+   ],
+   [
+    "--comp-iconbutton-color-icon-transparent-light-always-icon-disabled-deselected",
+    "#fff6"
+   ],
+   [
+    "--comp-iconbutton-border-width-white-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-white-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-white-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-white-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-light-gray-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-light-gray-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-light-gray-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-light-gray-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-gray-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-gray-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-gray-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-gray-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-red-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-red-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-red-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-red-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-dark-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-dark-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-dark-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-dark-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-light-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-light-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-light-disabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-wash-light-disabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-transparent-dark-gray-icon-enabled-deselected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-transparent-dark-gray-icon-enabled-selected",
+    "0px"
+   ],
+   [
+    "--comp-iconbutton-border-width-transparent-dark-gray-icon-disabled-deselected",
+    "0px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    585
+   ],
+   [
+    "#ffffff",
+    419
+   ],
+   [
+    "#211922",
+    193
+   ],
+   [
+    "#62625b",
+    154
+   ],
+   [
+    "#0000ee",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    7731
+   ],
+   [
+    "#000000",
+    751
+   ],
+   [
+    "#242421@0.50",
+    716
+   ],
+   [
+    "#e5e5e0",
+    233
+   ],
+   [
+    "#efefef",
+    175
+   ],
+   [
+    "#000000@0.04",
+    175
+   ],
+   [
+    "#e60023",
+    164
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    6
+   ],
+   [
+    "1px #91918c",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Pin Sans\", -apple-system, BlinkMacSystemFont",
+    1360
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    427
+   ],
+   [
+    "12px/400",
+    342
+   ],
+   [
+    "16px/500",
+    145
+   ],
+   [
+    "14px/700",
+    126
+   ],
+   [
+    "22px/700",
+    75
+   ],
+   [
+    "28px/900",
+    64
+   ],
+   [
+    "14px/400",
+    59
+   ],
+   [
+    "28px/700",
+    33
+   ],
+   [
+    "16px/700",
+    30
+   ],
+   [
+    "36px/700",
+    25
+   ],
+   [
+    "24px/900",
+    21
+   ],
+   [
+    "14px/500",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    39
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 1px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1140px",
+    2
+   ],
+   [
+    "1782px",
+    2
+   ],
+   [
+    "1204px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Sign up toget your ideas",
+    "size": "36px",
+    "weight": "700",
+    "lh": "39.6px",
+    "ls": "-0.5px",
+    "family": "\"Pin Sans\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3754
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "Log in",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Sign up",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "6px 12px",
+    "h": 36,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Continue with email",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 496
+   },
+   {
+    "text": "Continue with Google",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #91918c",
+    "radius": "16px",
+    "pad": "8px 44px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 552
+   },
+   {
+    "text": "I already have an account",
+    "bg": "#e5e5e0",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 608
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#211922",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2264
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#211922",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2877
+   },
+   {
+    "text": "Join Pinterest",
+    "bg": "#e60023",
+    "color": "#211922",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3490
+   },
+   {
+    "text": "Continue with email",
+    "bg": "#e60023",
+    "color": "#000000",
+    "border": null,
+    "radius": "16px",
+    "pad": "8px 16px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3857
+   },
+   {
+    "text": "Continue with Google",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #91918c",
+    "radius": "16px",
+    "pad": "8px 44px",
+    "h": 48,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3913
+   }
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "url": "https://www.midjourney.com",
+ "slug": "midjourney",
+ "measuredAt": "2026-12-21T09:11:54.041Z",
+ "desktop": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 900,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#313131",
+    240
+   ],
+   [
+    "#0000ee",
+    17
+   ]
+  ],
+  "bg": [],
+  "border": [
+   [
+    "1px #d9d9d9",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui, -apple-system, BlinkMacSystemFont",
+    241
+   ],
+   [
+    "monospace",
+    16
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    140
+   ],
+   [
+    "12px/400",
+    67
+   ],
+   [
+    "24px/600",
+    32
+   ],
+   [
+    "40px/600",
+    18
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "960px",
+    2
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "www.midjourney.com",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 128
+   },
+   {
+    "tag": "h2",
+    "text": "Performing security verification",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 186
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website uses a security service to protect against malicious bots",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 224
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgb(0, 0, 0)",
+ "mobile": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 844,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#313131",
+    240
+   ],
+   [
+    "#0000ee",
+    17
+   ]
+  ],
+  "bg": [],
+  "border": [
+   [
+    "1px #d9d9d9",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui, -apple-system, BlinkMacSystemFont",
+    241
+   ],
+   [
+    "monospace",
+    16
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    140
+   ],
+   [
+    "12px/400",
+    67
+   ],
+   [
+    "24px/600",
+    32
+   ],
+   [
+    "40px/600",
+    18
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "960px",
+    2
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "www.midjourney.com",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 128
+   },
+   {
+    "tag": "h2",
+    "text": "Performing security verification",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 236
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "This website uses a security service to protect against malicious bots",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "system-ui, -apple-system",
+    "color": "#313131",
+    "transform": "none",
+    "y": 304
+   }
+  ],
+  "btns": []
+ }
+}

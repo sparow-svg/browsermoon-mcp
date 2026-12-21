@@ -1,0 +1,1290 @@
+{
+ "url": "https://www.dji.com",
+ "slug": "dji",
+ "measuredAt": "2026-12-21T09:32:01.681Z",
+ "desktop": {
+  "title": "DJI - Official Website",
+  "lang": "en",
+  "pageHeight": 5577,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--black-bg",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--black-bg-hover",
+    "rgba(0,0,0,0.06)"
+   ],
+   [
+    "--black-border",
+    "rgba(0,0,0,0.15)"
+   ],
+   [
+    "--text-default",
+    "rgba(0,0,0,0.65)"
+   ],
+   [
+    "--text-blod",
+    "rgba(0,0,0,0.85)"
+   ],
+   [
+    "--black-disabled",
+    "rgba(0,0,0,0.25)"
+   ],
+   [
+    "--dialog-border",
+    "rgba(0,0,0,0.09)"
+   ],
+   [
+    "--link-color",
+    "#0070d5"
+   ],
+   [
+    "--link-color-hover",
+    "#2490e3"
+   ],
+   [
+    "--link-color-active",
+    "#0058b0"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--dialog-bg",
+    "#fff"
+   ],
+   [
+    "--button-bg",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--button-bg-hover",
+    "rgba(0,0,0,0.06)"
+   ],
+   [
+    "--button-bg-active",
+    "rgba(0,0,0,0.15)"
+   ],
+   [
+    "--button-border",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--button-border-size",
+    "0px"
+   ],
+   [
+    "--close-button-text",
+    "#000"
+   ],
+   [
+    "--close-button-bg-hover",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--check-input-bg",
+    "#fff"
+   ],
+   [
+    "--button-primary-color-1",
+    "#535759"
+   ],
+   [
+    "--button-primary-color-2",
+    "#3b3e40"
+   ],
+   [
+    "--button-primary-color-3",
+    "#6c7073"
+   ],
+   [
+    "--button-primary-text-color",
+    "#fff"
+   ],
+   [
+    "--button-primary-bg",
+    "linear-gradient(#535759,#3b3e40)"
+   ],
+   [
+    "--button-primary-bg-hover",
+    "linear-gradient(#6c7073,#535759)"
+   ],
+   [
+    "--button-primary-bg-active",
+    "linear-gradient(#3b3e40,#535759)"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff@0.85",
+    928
+   ],
+   [
+    "#ffffff",
+    691
+   ],
+   [
+    "#000000@0.85",
+    461
+   ],
+   [
+    "#000000@0.65",
+    308
+   ],
+   [
+    "#000000@0.45",
+    165
+   ],
+   [
+    "#ffffff@0.65",
+    109
+   ],
+   [
+    "#000000",
+    99
+   ],
+   [
+    "#0070d5",
+    32
+   ],
+   [
+    "#303233",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#ededed",
+    1721
+   ],
+   [
+    "#272727",
+    242
+   ],
+   [
+    "#3b63a9",
+    74
+   ],
+   [
+    "#f7f9fa",
+    52
+   ],
+   [
+    "#eeeeed",
+    50
+   ],
+   [
+    "#ffffff",
+    18
+   ],
+   [
+    "#fafafa",
+    9
+   ],
+   [
+    "#000000@0.04",
+    2
+   ],
+   [
+    "#ffffff@0.08",
+    1
+   ],
+   [
+    "#0070d5",
+    0
+   ],
+   [
+    "#0060e7",
+    0
+   ],
+   [
+    "#6c7073",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    16
+   ],
+   [
+    "1px #6c7073",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Open Sans\", \"PingFang SC\", \"Microsoft YaHei\"",
+    2806
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    928
+   ],
+   [
+    "16px/400",
+    604
+   ],
+   [
+    "14px/400",
+    534
+   ],
+   [
+    "32px/600",
+    129
+   ],
+   [
+    "18px/400",
+    123
+   ],
+   [
+    "20px/500",
+    111
+   ],
+   [
+    "12px/500",
+    106
+   ],
+   [
+    "40px/500",
+    76
+   ],
+   [
+    "14px/300",
+    57
+   ],
+   [
+    "40px/600",
+    39
+   ],
+   [
+    "32px/500",
+    37
+   ],
+   [
+    "24px/500",
+    27
+   ],
+   [
+    "18px/600",
+    25
+   ],
+   [
+    "14px/600",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "64px",
+    25
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "1408px",
+    1
+   ],
+   [
+    "99px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 16px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 8px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 16px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "900px",
+    1
+   ],
+   [
+    "693px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h3",
+    "text": "Please Change Your Browser",
+    "size": "32px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.96px",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 406
+   },
+   {
+    "tag": "h3",
+    "text": "Chase the View",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 244
+   },
+   {
+    "tag": "h3",
+    "text": "DJI RS 5",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2192
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Internet Explorer is no longer supported. It is recommended to use oth",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.65",
+    "transform": "none",
+    "y": 494
+   }
+  ],
+  "btns": [
+   {
+    "text": "Store",
+    "bg": "#0070d5",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "1408px",
+    "pad": "8px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 292
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 292
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "DJI AGRAS T100",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "DJI AGRAS T70P",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "64px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 232
+   },
+   {
+    "text": "Download App",
+    "bg": "#ffffff@0.08",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4852
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "DJI - Official Website",
+  "lang": "en",
+  "pageHeight": 6287,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--black-bg",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--black-bg-hover",
+    "rgba(0,0,0,0.06)"
+   ],
+   [
+    "--black-border",
+    "rgba(0,0,0,0.15)"
+   ],
+   [
+    "--text-default",
+    "rgba(0,0,0,0.65)"
+   ],
+   [
+    "--text-blod",
+    "rgba(0,0,0,0.85)"
+   ],
+   [
+    "--black-disabled",
+    "rgba(0,0,0,0.25)"
+   ],
+   [
+    "--dialog-border",
+    "rgba(0,0,0,0.09)"
+   ],
+   [
+    "--link-color",
+    "#0070d5"
+   ],
+   [
+    "--link-color-hover",
+    "#2490e3"
+   ],
+   [
+    "--link-color-active",
+    "#0058b0"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--dialog-bg",
+    "#fff"
+   ],
+   [
+    "--button-bg",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--button-bg-hover",
+    "rgba(0,0,0,0.06)"
+   ],
+   [
+    "--button-bg-active",
+    "rgba(0,0,0,0.15)"
+   ],
+   [
+    "--button-border",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--button-border-size",
+    "0px"
+   ],
+   [
+    "--close-button-text",
+    "#000"
+   ],
+   [
+    "--close-button-bg-hover",
+    "rgba(0,0,0,0.04)"
+   ],
+   [
+    "--check-input-bg",
+    "#fff"
+   ],
+   [
+    "--button-primary-color-1",
+    "#535759"
+   ],
+   [
+    "--button-primary-color-2",
+    "#3b3e40"
+   ],
+   [
+    "--button-primary-color-3",
+    "#6c7073"
+   ],
+   [
+    "--button-primary-text-color",
+    "#fff"
+   ],
+   [
+    "--button-primary-bg",
+    "linear-gradient(#535759,#3b3e40)"
+   ],
+   [
+    "--button-primary-bg-hover",
+    "linear-gradient(#6c7073,#535759)"
+   ],
+   [
+    "--button-primary-bg-active",
+    "linear-gradient(#3b3e40,#535759)"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff@0.85",
+    902
+   ],
+   [
+    "#000000@0.85",
+    722
+   ],
+   [
+    "#ffffff",
+    458
+   ],
+   [
+    "#000000@0.45",
+    220
+   ],
+   [
+    "#ebeff2",
+    115
+   ],
+   [
+    "#ffffff@0.65",
+    109
+   ],
+   [
+    "#4daff0",
+    26
+   ],
+   [
+    "#000000@0.65",
+    25
+   ],
+   [
+    "#f2f2f2",
+    11
+   ],
+   [
+    "#0000ee",
+    5
+   ],
+   [
+    "#000000",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#272727",
+    187
+   ],
+   [
+    "#ffffff",
+    183
+   ],
+   [
+    "#f0f1f2",
+    158
+   ],
+   [
+    "#3b63a9",
+    134
+   ],
+   [
+    "#eeeeed",
+    84
+   ],
+   [
+    "#f5f5f5",
+    8
+   ],
+   [
+    "#000000@0.85",
+    7
+   ],
+   [
+    "#ffffff@0.08",
+    4
+   ],
+   [
+    "#494b4d",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    16
+   ],
+   [
+    "1px #494b4d",
+    2
+   ],
+   [
+    "1px #ffffff@0.12",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Open Sans\", \"PingFang SC\", \"Microsoft YaHei\"",
+    2595
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    1074
+   ],
+   [
+    "14px/400",
+    609
+   ],
+   [
+    "16px/400",
+    406
+   ],
+   [
+    "24px/600",
+    243
+   ],
+   [
+    "18px/500",
+    111
+   ],
+   [
+    "28px/600",
+    54
+   ],
+   [
+    "20px/500",
+    27
+   ],
+   [
+    "12px/600",
+    25
+   ],
+   [
+    "18px/600",
+    25
+   ],
+   [
+    "28px/500",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "60px",
+    16
+   ],
+   [
+    "99px",
+    3
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "1408px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 8px 0px",
+    1
+   ]
+  ],
+  "widths": [],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px"
+  ],
+  "nav": {
+   "h": 50,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h4",
+    "text": "Specialized",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.28px",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 262
+   },
+   {
+    "tag": "h4",
+    "text": "Explore",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "-0.28px",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 314
+   },
+   {
+    "tag": "h3",
+    "text": "Chase the View",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 188
+   },
+   {
+    "tag": "h3",
+    "text": "DJI RS 5",
+    "size": "28px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2856
+   },
+   {
+    "tag": "h4",
+    "text": "Standing at the Forefront of Innovation",
+    "size": "28px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3312
+   },
+   {
+    "tag": "h4",
+    "text": "DJI Ronin 2 Gimbal System Honored with 2025 Scientific and Technical A",
+    "size": "24px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3572
+   },
+   {
+    "tag": "h4",
+    "text": "DJI Agriculture Annual Report",
+    "size": "24px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3572
+   },
+   {
+    "tag": "h4",
+    "text": "DJI Ronin 2 Gimbal System Honored with 2025 Scientific and Technical A",
+    "size": "24px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3572
+   },
+   {
+    "tag": "h4",
+    "text": "DJI Agriculture Annual Report",
+    "size": "24px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Open Sans\", \"PingFang SC\"",
+    "color": "#000000@0.85",
+    "transform": "none",
+    "y": 3572
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "Log in to DJI",
+    "bg": "#000000@0.85",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 788
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 236
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 236
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "DJI AGRAS T100",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "DJI AGRAS T70P",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 208
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 168
+   },
+   {
+    "text": "Learn More",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Buy Now",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "60px",
+    "pad": "5px 16px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 176
+   },
+   {
+    "text": "Download App",
+    "bg": "#ffffff@0.08",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "99px",
+    "pad": "6px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5282
+   }
+  ]
+ }
+}

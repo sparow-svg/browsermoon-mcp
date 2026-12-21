@@ -1,0 +1,3932 @@
+{
+ "url": "https://elevenlabs.io",
+ "slug": "elevenlabs",
+ "measuredAt": "2026-12-21T09:11:34.682Z",
+ "desktop": {
+  "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+  "lang": "en",
+  "pageHeight": 10596,
+  "bodyBg": "#fdfcfc",
+  "tokenVars": [
+   [
+    "--container-width",
+    "min(100%,81.625rem)"
+   ],
+   [
+    "--inner-gutter",
+    "20px"
+   ],
+   [
+    "--outer-gutter",
+    "64px"
+   ],
+   [
+    "--grid-column-bg",
+    "rgba(127,255,255,0.25)"
+   ],
+   [
+    "--shadcn-radius",
+    "0.5rem"
+   ],
+   [
+    "--spacing-outer-gutter",
+    "4rem"
+   ],
+   [
+    "--spacing-inner-gutter",
+    "1.25rem"
+   ],
+   [
+    "--spacing-container-gutter",
+    "0.625rem"
+   ],
+   [
+    "--spacing-outer-content",
+    "6.25rem"
+   ],
+   [
+    "--spacing-content-wide",
+    "10rem"
+   ],
+   [
+    "--spacing-content-xwide",
+    "12.5rem"
+   ],
+   [
+    "--f-display-01-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-display-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-display-01-font-size",
+    "6.25rem"
+   ],
+   [
+    "--f-display-02-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-display-02-font-weight",
+    "700"
+   ],
+   [
+    "--f-display-02-font-size",
+    "4rem"
+   ],
+   [
+    "--f-heading-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-01-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-01-font-size",
+    "3.75rem"
+   ],
+   [
+    "--f-heading-01-letter-spacing",
+    "-0.03em"
+   ],
+   [
+    "--f-heading-02-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-02-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-02-font-size",
+    "3rem"
+   ],
+   [
+    "--f-heading-02-letter-spacing",
+    "-0.03em"
+   ],
+   [
+    "--f-heading-03-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-03-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-03-font-size",
+    "2.25rem"
+   ],
+   [
+    "--f-heading-03-letter-spacing",
+    "-0.02em"
+   ],
+   [
+    "--f-heading-04-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-heading-04-font-size",
+    "1.5rem"
+   ],
+   [
+    "--f-heading-04-letter-spacing",
+    "-0.01em"
+   ],
+   [
+    "--f-heading-05-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-heading-05-font-size",
+    "1.25rem"
+   ],
+   [
+    "--f-heading-05-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-01-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-paragraph-01-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-02-font-size",
+    "1rem"
+   ],
+   [
+    "--f-paragraph-02-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-03-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-03-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-03-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-paragraph-03-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-04-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-04-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-paragraph-04-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-subhead-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-01-font-size",
+    "1.375rem"
+   ],
+   [
+    "--f-subhead-01-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-02-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-02-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-02-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-subhead-02-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-03-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-03-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-03-font-size",
+    "1rem"
+   ],
+   [
+    "--f-subhead-03-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-04-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-subhead-04-font-size",
+    "1rem"
+   ],
+   [
+    "--f-subhead-05-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-subhead-05-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-description-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-description-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-01-font-size",
+    "1.375rem"
+   ],
+   [
+    "--f-description-01-letter-spacing",
+    "-0.02em"
+   ],
+   [
+    "--f-description-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-02-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-description-02-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-03-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-03-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-03-font-size",
+    "1rem"
+   ],
+   [
+    "--f-description-03-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-04-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-04-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-description-04-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-05-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-05-font-size",
+    "1rem"
+   ],
+   [
+    "--f-description-05-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-body-01-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-body-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-body-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-ui-01-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-ui-01-letter-spacing",
+    "0.03em"
+   ],
+   [
+    "--f-ui-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-02-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-02-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-03-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-03-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-03-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-03-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-04-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-04-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-04-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-ui-04-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-05-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-05-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-ui-05-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-06-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-06-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-06-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-06-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-07-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-07-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-07-font-size",
+    "0.625rem"
+   ],
+   [
+    "--f-ui-07-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-08-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-08-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-08-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-description-blog-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-blog-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-blog-font-size",
+    "1.0625rem"
+   ],
+   [
+    "--f-description-blog-line-height",
+    "30px"
+   ],
+   [
+    "--f-description-blog-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-body-blog-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-body-blog-font-weight",
+    "400"
+   ],
+   [
+    "--f-body-blog-font-size",
+    "1.0625rem"
+   ],
+   [
+    "--f-body-blog-line-height",
+    "30px"
+   ],
+   [
+    "--tw-font-size-4xs",
+    "0.625rem"
+   ],
+   [
+    "--tw-letter-spacing-4xs",
+    "0em"
+   ],
+   [
+    "--tw-line-height-4xs",
+    "0.875rem"
+   ],
+   [
+    "--tw-line-height-4xs-loose",
+    "1rem"
+   ],
+   [
+    "--tw-trim-top-4xs",
+    "0.1875rem"
+   ],
+   [
+    "--tw-trim-bottom-4xs",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-4xs-loose",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-4xs-loose",
+    "0.28125rem"
+   ],
+   [
+    "--tw-cap-height-4xs",
+    "0.46875rem"
+   ],
+   [
+    "--tw-font-size-2xs",
+    "0.8125rem"
+   ],
+   [
+    "--tw-letter-spacing-2xs",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-2xs",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-2xs-tight",
+    "1rem"
+   ],
+   [
+    "--tw-line-height-2xs-loose",
+    "1.3125rem"
+   ],
+   [
+    "--tw-trim-top-2xs",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-2xs-tight",
+    "0.1875rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-2xs-loose",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs-loose",
+    "0.375rem"
+   ],
+   [
+    "--tw-cap-height-2xs",
+    "0.59375rem"
+   ],
+   [
+    "--tw-font-size-xs",
+    "0.875rem"
+   ],
+   [
+    "--tw-letter-spacing-xs",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-xs",
+    "1.3125rem"
+   ],
+   [
+    "--tw-line-height-xs-tight",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-xs-loose",
+    "1.5rem"
+   ],
+   [
+    "--tw-trim-top-xs",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-xs",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-top-xs-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-xs-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-top-xs-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-trim-bottom-xs-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-cap-height-xs",
+    "0.625rem"
+   ],
+   [
+    "--tw-font-size-sm",
+    "0.9375rem"
+   ],
+   [
+    "--tw-letter-spacing-sm",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-sm",
+    "1.375rem"
+   ],
+   [
+    "--tw-line-height-sm-tight",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-sm-loose",
+    "1.5625rem"
+   ],
+   [
+    "--tw-trim-top-sm",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-sm",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-top-sm-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-bottom-sm-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-sm-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-trim-bottom-sm-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-cap-height-sm",
+    "0.6875rem"
+   ],
+   [
+    "--tw-font-size-base",
+    "1rem"
+   ],
+   [
+    "--tw-letter-spacing-base",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-base",
+    "1.5rem"
+   ],
+   [
+    "--tw-line-height-base-tight",
+    "1.25rem"
+   ],
+   [
+    "--tw-line-height-base-loose",
+    "1.75rem"
+   ],
+   [
+    "--tw-trim-top-base",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-base",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-base-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-base-tight",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-base-loose",
+    "0.5rem"
+   ],
+   [
+    "--tw-trim-bottom-base-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-cap-height-base",
+    "0.71875rem"
+   ],
+   [
+    "--tw-font-size-lg",
+    "1.0625rem"
+   ],
+   [
+    "--tw-letter-spacing-lg",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-lg",
+    "1.5625rem"
+   ],
+   [
+    "--tw-line-height-lg-loose",
+    "1.875rem"
+   ],
+   [
+    "--tw-trim-top-lg",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-lg",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-lg-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-trim-bottom-lg-loose",
+    "0.5625rem"
+   ],
+   [
+    "--tw-cap-height-lg",
+    "0.78125rem"
+   ],
+   [
+    "--tw-font-size-xl",
+    "1.125rem"
+   ],
+   [
+    "--tw-letter-spacing-xl",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-xl",
+    "1.625rem"
+   ],
+   [
+    "--tw-line-height-xl-tight",
+    "1.375rem"
+   ],
+   [
+    "--tw-line-height-xl-loose",
+    "1.875rem"
+   ],
+   [
+    "--tw-trim-top-xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-bottom-xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-xl-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-xl-tight",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-xl-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-trim-bottom-xl-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-cap-height-xl",
+    "0.8125rem"
+   ],
+   [
+    "--tw-font-size-2xl",
+    "1.25rem"
+   ],
+   [
+    "--tw-letter-spacing-2xl",
+    "-0.01em"
+   ],
+   [
+    "--tw-line-height-2xl",
+    "1.6875rem"
+   ],
+   [
+    "--tw-line-height-2xl-loose",
+    "2rem"
+   ],
+   [
+    "--tw-trim-top-2xl",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-2xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-2xl-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-trim-bottom-2xl-loose",
+    "0.5625rem"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    3691
+   ],
+   [
+    "#777169",
+    2446
+   ],
+   [
+    "#ffffff",
+    610
+   ],
+   [
+    "#a59f97",
+    330
+   ],
+   [
+    "#44403b",
+    238
+   ],
+   [
+    "#052f70",
+    211
+   ],
+   [
+    "#ffffff@0.80",
+    194
+   ],
+   [
+    "#0a59d2",
+    86
+   ],
+   [
+    "#f41a2f",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfcfc",
+    883
+   ],
+   [
+    "#f5f3f1",
+    333
+   ],
+   [
+    "#ffffff",
+    91
+   ],
+   [
+    "#000000@0.30",
+    5
+   ],
+   [
+    "#000000",
+    2
+   ],
+   [
+    "#000000@0.05",
+    1
+   ],
+   [
+    "#000000@0.15",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.07",
+    2
+   ],
+   [
+    "1px #ebe8e4",
+    1
+   ],
+   [
+    "1px #e5e5e5",
+    1
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\"",
+    7246
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\"",
+    529
+   ],
+   [
+    "Waldenburg, \"Waldenburg Fallback\"",
+    370
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2471
+   ],
+   [
+    "15px/400",
+    2029
+   ],
+   [
+    "14px/500",
+    1076
+   ],
+   [
+    "16px/400",
+    1023
+   ],
+   [
+    "13px/400",
+    811
+   ],
+   [
+    "32px/300",
+    344
+   ],
+   [
+    "20px/400",
+    128
+   ],
+   [
+    "17px/400",
+    79
+   ],
+   [
+    "13px/500",
+    58
+   ],
+   [
+    "12px/500",
+    37
+   ],
+   [
+    "15px/500",
+    30
+   ],
+   [
+    "44px/300",
+    26
+   ],
+   [
+    "10px/400",
+    21
+   ],
+   [
+    "12px/400",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    127
+   ],
+   [
+    "16px",
+    74
+   ],
+   [
+    "9999px",
+    66
+   ],
+   [
+    "2px",
+    14
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "28px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    29
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.075) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    21
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    7
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(255, 255, 255, 0.6) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 1.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    2
+   ],
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ],
+   [
+    "1408px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Bringing technology to life",
+    "size": "44px",
+    "weight": "300",
+    "lh": "48px",
+    "ls": "-0.88px",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 232
+   },
+   {
+    "tag": "h2",
+    "text": "Powering the best enterprises, creators, and developers. From ElevenAg",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 257
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by leading developers and enterprises",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1158
+   },
+   {
+    "tag": "h2",
+    "text": "Two platforms built on the same research foundation",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1626
+   },
+   {
+    "tag": "h3",
+    "text": "ElevenCreative",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1725
+   },
+   {
+    "tag": "h3",
+    "text": "ElevenAgents",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1725
+   },
+   {
+    "tag": "h2",
+    "text": "Create, edit, and localize in one AI platform",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2441
+   },
+   {
+    "tag": "h3",
+    "text": "Create ultra-realistic speech, turn ideas into videos, compose music i",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2441
+   },
+   {
+    "tag": "h3",
+    "text": "All-in-one AI editor",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3100
+   },
+   {
+    "tag": "h3",
+    "text": "Ultra-realistic speech",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3121
+   },
+   {
+    "tag": "h3",
+    "text": "Music",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3322
+   },
+   {
+    "tag": "h3",
+    "text": "SFX",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3322
+   },
+   {
+    "tag": "h3",
+    "text": "Voices",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3322
+   },
+   {
+    "tag": "h3",
+    "text": "Image & Video",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3322
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy agents that talk, type, and take action",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3744
+   },
+   {
+    "tag": "h3",
+    "text": "Configure, deploy and monitor natural, human-sounding agents in 90+ la",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3748
+   },
+   {
+    "tag": "h3",
+    "text": "Omnichannel agents",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4403
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4424
+   },
+   {
+    "tag": "h3",
+    "text": "Testing",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4625
+   },
+   {
+    "tag": "h3",
+    "text": "Guardrails",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4625
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4625
+   },
+   {
+    "tag": "h2",
+    "text": "Or build anything with a powerful host of APIs",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5026
+   },
+   {
+    "tag": "h3",
+    "text": "Text to Speech API",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5162
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Flash",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5296
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Multilingual",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5296
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven v4",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5386
+   },
+   {
+    "tag": "h3",
+    "text": "Speech to Text API",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5496
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Scribe",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5607
+   },
+   {
+    "tag": "h3",
+    "text": "Music API",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5769
+   },
+   {
+    "tag": "h4",
+    "text": "Music",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5881
+   },
+   {
+    "tag": "h2",
+    "text": "Showcasing the global impact of AI audio research",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6178
+   },
+   {
+    "tag": "h2",
+    "text": "Research that redefines human technology interaction",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7030
+   },
+   {
+    "tag": "h3",
+    "text": "Eleven v4",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7245
+   },
+   {
+    "tag": "h3",
+    "text": "Advancing research beyond voice into transcription, music, voice cloni",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7665
+   },
+   {
+    "tag": "h2",
+    "text": "Safety, built in",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8109
+   },
+   {
+    "tag": "h3",
+    "text": "Moderation",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8505
+   },
+   {
+    "tag": "h3",
+    "text": "Accountability",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8527
+   },
+   {
+    "tag": "h3",
+    "text": "Provenance",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.17px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8505
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "32px",
+    "weight": "300",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8756
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing ElevenAI: Building for the hybrid workforce",
+    "size": "20px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "-0.2px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9219
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Expressive voices that bring audiobooks and podcasts to life.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.13px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 860
+   },
+   {
+    "tag": "p",
+    "text": "Generate ultra-realistic speech, videos, music, and sound effects.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 1752
+   },
+   {
+    "tag": "p",
+    "text": "Create podcasts, audiobooks and voiceovers in an editor built on all o",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff@0.80",
+    "transform": "none",
+    "y": 3127
+   },
+   {
+    "tag": "p",
+    "text": "Create controllable, expressive speech layered across 90+ languages.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3148
+   },
+   {
+    "tag": "p",
+    "text": "Generate studio-quality tracks instantly, any genre, any style, vocals",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3349
+   },
+   {
+    "tag": "p",
+    "text": "Create custom sound effects, soundscapes and ambient audio or search t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3349
+   },
+   {
+    "tag": "p",
+    "text": "Clone your voice, design one from a prompt, or explore 17,500+ voices ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3349
+   },
+   {
+    "tag": "p",
+    "text": "Create or edit images with our AI image generator and turn them into v",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3349
+   }
+  ],
+  "btns": [
+   {
+    "text": "Subscribe",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "13px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 8
+   },
+   {
+    "text": "Skip to content",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Log in",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 62
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 62
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 344
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 344
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 974
+   },
+   {
+    "text": "Read all stories",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 1141
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2532
+   },
+   {
+    "text": "Play",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 14px",
+    "h": 36,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2907
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 3469
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3835
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 4751
+   },
+   {
+    "text": "Explore docs",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 5041
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 7864
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 8099
+   },
+   {
+    "text": "All posts",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 8746
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 9484
+   },
+   {
+    "text": "Create an AI agent",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9484
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(253, 252, 252)",
+ "mobile": {
+  "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+  "lang": "en",
+  "pageHeight": 14786,
+  "bodyBg": "#fdfcfc",
+  "tokenVars": [
+   [
+    "--container-width",
+    "min(100%,81.625rem)"
+   ],
+   [
+    "--inner-gutter",
+    "8px"
+   ],
+   [
+    "--outer-gutter",
+    "20px"
+   ],
+   [
+    "--grid-column-bg",
+    "rgba(127,255,255,0.25)"
+   ],
+   [
+    "--shadcn-radius",
+    "0.5rem"
+   ],
+   [
+    "--spacing-outer-gutter",
+    "1.25rem"
+   ],
+   [
+    "--spacing-inner-gutter",
+    "0.5rem"
+   ],
+   [
+    "--spacing-container-gutter",
+    "1.25rem"
+   ],
+   [
+    "--spacing-outer-content",
+    "3.75rem"
+   ],
+   [
+    "--spacing-content-wide",
+    "7.5rem"
+   ],
+   [
+    "--spacing-content-xwide",
+    "10rem"
+   ],
+   [
+    "--f-display-01-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-display-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-display-01-font-size",
+    "3rem"
+   ],
+   [
+    "--f-display-02-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-display-02-font-weight",
+    "700"
+   ],
+   [
+    "--f-display-02-font-size",
+    "2.5rem"
+   ],
+   [
+    "--f-heading-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-01-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-01-font-size",
+    "2.25rem"
+   ],
+   [
+    "--f-heading-01-letter-spacing",
+    "-0.03em"
+   ],
+   [
+    "--f-heading-02-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-02-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-02-font-size",
+    "2rem"
+   ],
+   [
+    "--f-heading-02-letter-spacing",
+    "-0.03em"
+   ],
+   [
+    "--f-heading-03-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-03-font-weight",
+    "300"
+   ],
+   [
+    "--f-heading-03-font-size",
+    "1.75rem"
+   ],
+   [
+    "--f-heading-03-letter-spacing",
+    "-0.02em"
+   ],
+   [
+    "--f-heading-04-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-heading-04-font-size",
+    "1.25rem"
+   ],
+   [
+    "--f-heading-04-letter-spacing",
+    "-0.01em"
+   ],
+   [
+    "--f-heading-05-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-heading-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-heading-05-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-heading-05-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-01-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-paragraph-01-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-02-font-size",
+    "1rem"
+   ],
+   [
+    "--f-paragraph-02-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-03-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-03-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-03-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-paragraph-03-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-paragraph-04-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-paragraph-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-paragraph-04-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-paragraph-04-letter-spacing",
+    "0em"
+   ],
+   [
+    "--f-subhead-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-subhead-01-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-02-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-02-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-02-font-size",
+    "1rem"
+   ],
+   [
+    "--f-subhead-02-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-03-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-03-font-weight",
+    "700"
+   ],
+   [
+    "--f-subhead-03-font-size",
+    "1rem"
+   ],
+   [
+    "--f-subhead-03-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-subhead-04-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-subhead-04-font-size",
+    "1rem"
+   ],
+   [
+    "--f-subhead-05-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-subhead-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-subhead-05-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-description-01-font-family",
+    "\"Waldenburg\",\"Waldenburg Fallback\""
+   ],
+   [
+    "--f-description-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-01-font-size",
+    "1.125rem"
+   ],
+   [
+    "--f-description-01-letter-spacing",
+    "-0.02em"
+   ],
+   [
+    "--f-description-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-02-font-size",
+    "1rem"
+   ],
+   [
+    "--f-description-02-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-03-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-03-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-03-font-size",
+    "1rem"
+   ],
+   [
+    "--f-description-03-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-04-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-04-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-04-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-description-04-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-description-05-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-05-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-description-05-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-body-01-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-body-01-font-weight",
+    "400"
+   ],
+   [
+    "--f-body-01-font-size",
+    "1.0625rem"
+   ],
+   [
+    "--f-ui-01-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-01-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-01-font-size",
+    "1rem"
+   ],
+   [
+    "--f-ui-01-letter-spacing",
+    "0.03em"
+   ],
+   [
+    "--f-ui-02-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-02-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-02-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-02-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-03-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-03-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-03-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-03-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-04-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-04-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-04-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-ui-04-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-05-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-05-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-05-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-ui-05-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-06-font-family",
+    "\"WaldenburgFH\",\"WaldenburgFH Fallback\""
+   ],
+   [
+    "--f-ui-06-font-weight",
+    "700"
+   ],
+   [
+    "--f-ui-06-font-size",
+    "0.875rem"
+   ],
+   [
+    "--f-ui-06-letter-spacing",
+    "0.05em"
+   ],
+   [
+    "--f-ui-07-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-07-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-07-font-size",
+    "0.625rem"
+   ],
+   [
+    "--f-ui-07-letter-spacing",
+    "0.02em"
+   ],
+   [
+    "--f-ui-08-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-ui-08-font-weight",
+    "400"
+   ],
+   [
+    "--f-ui-08-font-size",
+    "0.75rem"
+   ],
+   [
+    "--f-description-blog-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-description-blog-font-weight",
+    "400"
+   ],
+   [
+    "--f-description-blog-font-size",
+    "1.0625rem"
+   ],
+   [
+    "--f-description-blog-line-height",
+    "30px"
+   ],
+   [
+    "--f-description-blog-letter-spacing",
+    "0.01em"
+   ],
+   [
+    "--f-body-blog-font-family",
+    "\"Inter\",\"Inter Fallback\""
+   ],
+   [
+    "--f-body-blog-font-weight",
+    "400"
+   ],
+   [
+    "--f-body-blog-font-size",
+    "1.0625rem"
+   ],
+   [
+    "--f-body-blog-line-height",
+    "30px"
+   ],
+   [
+    "--tw-font-size-4xs",
+    "0.625rem"
+   ],
+   [
+    "--tw-letter-spacing-4xs",
+    "0em"
+   ],
+   [
+    "--tw-line-height-4xs",
+    "0.875rem"
+   ],
+   [
+    "--tw-line-height-4xs-loose",
+    "1rem"
+   ],
+   [
+    "--tw-trim-top-4xs",
+    "0.1875rem"
+   ],
+   [
+    "--tw-trim-bottom-4xs",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-4xs-loose",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-4xs-loose",
+    "0.28125rem"
+   ],
+   [
+    "--tw-cap-height-4xs",
+    "0.46875rem"
+   ],
+   [
+    "--tw-font-size-2xs",
+    "0.8125rem"
+   ],
+   [
+    "--tw-letter-spacing-2xs",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-2xs",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-2xs-tight",
+    "1rem"
+   ],
+   [
+    "--tw-line-height-2xs-loose",
+    "1.3125rem"
+   ],
+   [
+    "--tw-trim-top-2xs",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-2xs-tight",
+    "0.1875rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-2xs-loose",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-2xs-loose",
+    "0.375rem"
+   ],
+   [
+    "--tw-cap-height-2xs",
+    "0.59375rem"
+   ],
+   [
+    "--tw-font-size-xs",
+    "0.875rem"
+   ],
+   [
+    "--tw-letter-spacing-xs",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-xs",
+    "1.3125rem"
+   ],
+   [
+    "--tw-line-height-xs-tight",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-xs-loose",
+    "1.5rem"
+   ],
+   [
+    "--tw-trim-top-xs",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-xs",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-top-xs-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-xs-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-top-xs-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-trim-bottom-xs-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-cap-height-xs",
+    "0.625rem"
+   ],
+   [
+    "--tw-font-size-sm",
+    "0.9375rem"
+   ],
+   [
+    "--tw-letter-spacing-sm",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-sm",
+    "1.375rem"
+   ],
+   [
+    "--tw-line-height-sm-tight",
+    "1.125rem"
+   ],
+   [
+    "--tw-line-height-sm-loose",
+    "1.5625rem"
+   ],
+   [
+    "--tw-trim-top-sm",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-bottom-sm",
+    "0.34375rem"
+   ],
+   [
+    "--tw-trim-top-sm-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-bottom-sm-tight",
+    "0.21875rem"
+   ],
+   [
+    "--tw-trim-top-sm-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-trim-bottom-sm-loose",
+    "0.4375rem"
+   ],
+   [
+    "--tw-cap-height-sm",
+    "0.6875rem"
+   ],
+   [
+    "--tw-font-size-base",
+    "1rem"
+   ],
+   [
+    "--tw-letter-spacing-base",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-base",
+    "1.5rem"
+   ],
+   [
+    "--tw-line-height-base-tight",
+    "1.25rem"
+   ],
+   [
+    "--tw-line-height-base-loose",
+    "1.75rem"
+   ],
+   [
+    "--tw-trim-top-base",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-base",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-base-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-base-tight",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-base-loose",
+    "0.5rem"
+   ],
+   [
+    "--tw-trim-bottom-base-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-cap-height-base",
+    "0.71875rem"
+   ],
+   [
+    "--tw-font-size-lg",
+    "1rem"
+   ],
+   [
+    "--tw-letter-spacing-lg",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-lg",
+    "1.5rem"
+   ],
+   [
+    "--tw-line-height-lg-loose",
+    "1.75rem"
+   ],
+   [
+    "--tw-trim-top-lg",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-lg",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-lg-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-trim-bottom-lg-loose",
+    "0.5625rem"
+   ],
+   [
+    "--tw-cap-height-lg",
+    "0.71875rem"
+   ],
+   [
+    "--tw-font-size-xl",
+    "1rem"
+   ],
+   [
+    "--tw-letter-spacing-xl",
+    "0.01em"
+   ],
+   [
+    "--tw-line-height-xl",
+    "1.5rem"
+   ],
+   [
+    "--tw-line-height-xl-tight",
+    "1.25rem"
+   ],
+   [
+    "--tw-line-height-xl-loose",
+    "1.75rem"
+   ],
+   [
+    "--tw-trim-top-xl",
+    "0.375rem"
+   ],
+   [
+    "--tw-trim-bottom-xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-xl-tight",
+    "0.25rem"
+   ],
+   [
+    "--tw-trim-bottom-xl-tight",
+    "0.28125rem"
+   ],
+   [
+    "--tw-trim-top-xl-loose",
+    "0.5rem"
+   ],
+   [
+    "--tw-trim-bottom-xl-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-cap-height-xl",
+    "0.71875rem"
+   ],
+   [
+    "--tw-font-size-2xl",
+    "1.125rem"
+   ],
+   [
+    "--tw-letter-spacing-2xl",
+    "-0.01em"
+   ],
+   [
+    "--tw-line-height-2xl",
+    "1.625rem"
+   ],
+   [
+    "--tw-line-height-2xl-loose",
+    "1.875rem"
+   ],
+   [
+    "--tw-trim-top-2xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-bottom-2xl",
+    "0.40625rem"
+   ],
+   [
+    "--tw-trim-top-2xl-loose",
+    "0.53125rem"
+   ],
+   [
+    "--tw-trim-bottom-2xl-loose",
+    "0.53125rem"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    3584
+   ],
+   [
+    "#777169",
+    2382
+   ],
+   [
+    "#ffffff",
+    610
+   ],
+   [
+    "#44403b",
+    226
+   ],
+   [
+    "#052f70",
+    211
+   ],
+   [
+    "#ffffff@0.80",
+    194
+   ],
+   [
+    "#a59f97",
+    118
+   ],
+   [
+    "#0a59d2",
+    86
+   ],
+   [
+    "#f41a2f",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfcfc",
+    870
+   ],
+   [
+    "#f5f3f1",
+    426
+   ],
+   [
+    "#ffffff",
+    111
+   ],
+   [
+    "#000000@0.30",
+    11
+   ],
+   [
+    "#000000",
+    6
+   ],
+   [
+    "#000000@0.05",
+    1
+   ],
+   [
+    "#000000@0.15",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.07",
+    2
+   ],
+   [
+    "1px #ebe8e4",
+    1
+   ],
+   [
+    "1px #e5e5e5",
+    1
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter, \"Inter Fallback\"",
+    6851
+   ],
+   [
+    "\"Geist Mono\", \"Geist Mono Fallback\"",
+    529
+   ],
+   [
+    "Waldenburg, \"Waldenburg Fallback\"",
+    370
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2392
+   ],
+   [
+    "15px/400",
+    2039
+   ],
+   [
+    "14px/500",
+    1076
+   ],
+   [
+    "16px/400",
+    1013
+   ],
+   [
+    "13px/400",
+    590
+   ],
+   [
+    "26px/300",
+    344
+   ],
+   [
+    "18px/400",
+    128
+   ],
+   [
+    "13px/500",
+    58
+   ],
+   [
+    "12px/500",
+    37
+   ],
+   [
+    "36px/300",
+    26
+   ],
+   [
+    "15px/500",
+    23
+   ],
+   [
+    "12px/400",
+    12
+   ],
+   [
+    "10px/400",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    127
+   ],
+   [
+    "12px",
+    72
+   ],
+   [
+    "9999px",
+    62
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "2px",
+    10
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "11.5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    27
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.075) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    22
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    7
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(255, 255, 255, 0.6) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(0, 0, 0) 0px 0px 0px 1.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "896px",
+    1
+   ],
+   [
+    "672px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 36,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e5e5"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Bringing technology to life",
+    "size": "36px",
+    "weight": "300",
+    "lh": "42px",
+    "ls": "-0.72px",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 192
+   },
+   {
+    "tag": "h2",
+    "text": "Powering the best enterprises, creators, and developers. From ElevenAg",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 288
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by leading developers and enterprises",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1183
+   },
+   {
+    "tag": "h2",
+    "text": "Two platforms built on the same research foundation",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1906
+   },
+   {
+    "tag": "h3",
+    "text": "ElevenCreative",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "ElevenAgents",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2353
+   },
+   {
+    "tag": "h2",
+    "text": "Create, edit, and localize in one AI platform",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2809
+   },
+   {
+    "tag": "h3",
+    "text": "Create ultra-realistic speech, turn ideas into videos, compose music i",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2887
+   },
+   {
+    "tag": "h3",
+    "text": "All-in-one AI editor",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3546
+   },
+   {
+    "tag": "h3",
+    "text": "Ultra-realistic speech",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3907
+   },
+   {
+    "tag": "h3",
+    "text": "Music",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4117
+   },
+   {
+    "tag": "h3",
+    "text": "SFX",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4327
+   },
+   {
+    "tag": "h3",
+    "text": "Voices",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4537
+   },
+   {
+    "tag": "h3",
+    "text": "Image & Video",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4768
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy agents that talk, type, and take action",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5256
+   },
+   {
+    "tag": "h3",
+    "text": "Configure, deploy and monitor natural, human-sounding agents in 90+ la",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5335
+   },
+   {
+    "tag": "h3",
+    "text": "Omnichannel agents",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5840
+   },
+   {
+    "tag": "h3",
+    "text": "Analytics",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6293
+   },
+   {
+    "tag": "h3",
+    "text": "Testing",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6503
+   },
+   {
+    "tag": "h3",
+    "text": "Guardrails",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6734
+   },
+   {
+    "tag": "h3",
+    "text": "Workflows",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6965
+   },
+   {
+    "tag": "h2",
+    "text": "Or build anything with a powerful host of APIs",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7453
+   },
+   {
+    "tag": "h3",
+    "text": "Text to Speech API",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7632
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Flash",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7809
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Multilingual",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7878
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven v4",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7947
+   },
+   {
+    "tag": "h3",
+    "text": "Speech to Text API",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8271
+   },
+   {
+    "tag": "h4",
+    "text": "Eleven Scribe",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8403
+   },
+   {
+    "tag": "h3",
+    "text": "Music API",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8659
+   },
+   {
+    "tag": "h4",
+    "text": "Music",
+    "size": "15px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "0.15px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8769
+   },
+   {
+    "tag": "h2",
+    "text": "Showcasing the global impact of AI audio research",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9226
+   },
+   {
+    "tag": "h2",
+    "text": "Research that redefines human technology interaction",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10337
+   },
+   {
+    "tag": "h3",
+    "text": "Eleven v4",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10640
+   },
+   {
+    "tag": "h3",
+    "text": "Advancing research beyond voice into transcription, music, voice cloni",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11032
+   },
+   {
+    "tag": "h2",
+    "text": "Safety, built in",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11726
+   },
+   {
+    "tag": "h3",
+    "text": "Moderation",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12115
+   },
+   {
+    "tag": "h3",
+    "text": "Accountability",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12115
+   },
+   {
+    "tag": "h3",
+    "text": "Provenance",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "0.16px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12115
+   },
+   {
+    "tag": "h2",
+    "text": "Latest updates",
+    "size": "26px",
+    "weight": "300",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Waldenburg, \"Waldenburg Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12322
+   },
+   {
+    "tag": "h3",
+    "text": "Introducing ElevenAI: Building for the hybrid workforce",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.18px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12764
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Expressive voices that bring audiobooks and podcasts to life.",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.13px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 932
+   },
+   {
+    "tag": "p",
+    "text": "Generate ultra-realistic speech, videos, music, and sound effects.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 2039
+   },
+   {
+    "tag": "p",
+    "text": "Create podcasts, audiobooks and voiceovers in an editor built on all o",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#ffffff@0.80",
+    "transform": "none",
+    "y": 3573
+   },
+   {
+    "tag": "p",
+    "text": "Create controllable, expressive speech layered across 90+ languages.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 3934
+   },
+   {
+    "tag": "p",
+    "text": "Generate studio-quality tracks instantly, any genre, any style, vocals",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 4144
+   },
+   {
+    "tag": "p",
+    "text": "Create custom sound effects, soundscapes and ambient audio or search t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 4354
+   },
+   {
+    "tag": "p",
+    "text": "Clone your voice, design one from a prompt, or explore 17,500+ voices ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 4564
+   },
+   {
+    "tag": "p",
+    "text": "Create or edit images with our AI image generator and turn them into v",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "0.14px",
+    "family": "Inter, \"Inter Fallback\"",
+    "color": "#777169",
+    "transform": "none",
+    "y": 4795
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 20
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 14px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 62
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 397
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 397
+   },
+   {
+    "text": "Sign up",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1043
+   },
+   {
+    "text": "Read all stories",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 1251
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3040
+   },
+   {
+    "text": "Play",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 14px",
+    "h": 36,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3820
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 5037
+   },
+   {
+    "text": "Learn more",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5444
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 7234
+   },
+   {
+    "text": "Explore docs",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 7535
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 11537
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 11777
+   },
+   {
+    "text": "All posts",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 12372
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.125) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0,",
+    "y": 13125
+   },
+   {
+    "text": "Create an AI agent",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "9999px",
+    "pad": "0px 20px",
+    "h": 44,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13069
+   }
+  ]
+ }
+}

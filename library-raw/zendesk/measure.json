@@ -1,0 +1,1772 @@
+{
+ "url": "https://www.zendesk.com",
+ "slug": "zendesk",
+ "measuredAt": "2026-12-21T09:17:38.003Z",
+ "desktop": {
+  "title": "AI-Powered Customer Service Platform | Zendesk",
+  "lang": "en-US",
+  "pageHeight": 12505,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    6785
+   ],
+   [
+    "#11110d",
+    2306
+   ],
+   [
+    "#f5f5f2",
+    718
+   ],
+   [
+    "#d1f470",
+    11
+   ],
+   [
+    "#70a32a",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2437
+   ],
+   [
+    "#11110d",
+    156
+   ],
+   [
+    "#203524",
+    154
+   ],
+   [
+    "#f5f5f2",
+    113
+   ],
+   [
+    "#11110d@0.05",
+    59
+   ],
+   [
+    "#42433e",
+    49
+   ],
+   [
+    "#11110d@0.18",
+    31
+   ],
+   [
+    "#355e34",
+    20
+   ],
+   [
+    "#ffffff@0.90",
+    9
+   ],
+   [
+    "#11110d@0.11",
+    6
+   ],
+   [
+    "#d1f470",
+    6
+   ],
+   [
+    "#11110d@0.50",
+    4
+   ],
+   [
+    "#11110d@0.32",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #d5d5d2",
+    6
+   ],
+   [
+    "1px null",
+    5
+   ],
+   [
+    "1px #11110d@0.11",
+    3
+   ],
+   [
+    "1px #11110d@0.18",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Vanilla Sans\", Arial, sans-serif",
+    9827
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5775
+   ],
+   [
+    "14px/400",
+    1331
+   ],
+   [
+    "16px/600",
+    1215
+   ],
+   [
+    "26px/500",
+    378
+   ],
+   [
+    "42px/500",
+    352
+   ],
+   [
+    "16px/700",
+    283
+   ],
+   [
+    "18px/600",
+    247
+   ],
+   [
+    "14px/700",
+    191
+   ],
+   [
+    "68px/500",
+    25
+   ],
+   [
+    "14px/600",
+    12
+   ],
+   [
+    "42px/600",
+    11
+   ],
+   [
+    "40px/500",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    101
+   ],
+   [
+    "16px",
+    36
+   ],
+   [
+    "40px",
+    12
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(213, 213, 210) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgb(213, 213, 210) 0px 2px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(23, 73, 77, 0.15) 0px 20px 30px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1150px",
+    18
+   ],
+   [
+    "1600px",
+    2
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "1080px",
+    1
+   ],
+   [
+    "1070px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px",
+   "88px/88px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI-powered customer service platform",
+    "size": "14px",
+    "weight": "700",
+    "lh": "18.2px",
+    "ls": "0.75px",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "uppercase",
+    "y": 392
+   },
+   {
+    "tag": "h1",
+    "text": "Build for better outcomes",
+    "size": "68px",
+    "weight": "500",
+    "lh": "71.4px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 419
+   },
+   {
+    "tag": "h2",
+    "text": "32,000+ service teams trust Zendesk AI",
+    "size": "14px",
+    "weight": "700",
+    "lh": "18.2px",
+    "ls": "0.75px",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "uppercase",
+    "y": 1050
+   },
+   {
+    "tag": "h4",
+    "text": "Zendesk Bridge",
+    "size": "16px",
+    "weight": "700",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 1324
+   },
+   {
+    "tag": "h4",
+    "text": "Specialized AI Agents",
+    "size": "16px",
+    "weight": "700",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 1571
+   },
+   {
+    "tag": "h4",
+    "text": "Self Improving Service",
+    "size": "16px",
+    "weight": "700",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 1818
+   },
+   {
+    "tag": "h2",
+    "text": "AI that gets smarter with every resolution.",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 2241
+   },
+   {
+    "tag": "h3",
+    "text": "Every conversation becomes a learning signal",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 2709
+   },
+   {
+    "tag": "h3",
+    "text": "Zendesk AI turns signals into improvement",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 3167
+   },
+   {
+    "tag": "h3",
+    "text": "Faster resolutions. Stronger loyalty. Better outcomes.",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 3625
+   },
+   {
+    "tag": "h3",
+    "text": "Trillions of data points turned into billions of successful outcomes.",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 4150
+   },
+   {
+    "tag": "h2",
+    "text": "Standalone AI agents for any platform",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 4639
+   },
+   {
+    "tag": "h2",
+    "text": "CX Trends 2027 Digital Event",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 5198
+   },
+   {
+    "tag": "h2",
+    "text": "Designed for AI-first customer service",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 5553
+   },
+   {
+    "tag": "h2",
+    "text": "Extend the power of AI-first service across your entire organization.",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 6576
+   },
+   {
+    "tag": "h3",
+    "text": "Employee Service",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 7096
+   },
+   {
+    "tag": "h3",
+    "text": "Contact Center",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 7096
+   },
+   {
+    "tag": "h2",
+    "text": "Zendesk named a Leader in the 2026 Gartner® Magic Quadrant™ for CRM Cu",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 7677
+   },
+   {
+    "tag": "h2",
+    "text": "Built for businesses of all sizes",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 8290
+   },
+   {
+    "tag": "h2",
+    "text": "Connect your ecosystem. Your way.",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 9254
+   },
+   {
+    "tag": "h2",
+    "text": "Additional resources",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 9787
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing built for your success",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 10511
+   },
+   {
+    "tag": "h2",
+    "text": "Launch your first AI agent today",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 10902
+   },
+   {
+    "tag": "h3",
+    "text": "Need to know more?",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11198
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11467
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11467
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11467
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11467
+   },
+   {
+    "tag": "h3",
+    "text": "Compare",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11906
+   },
+   {
+    "tag": "h3",
+    "text": "Popular topics",
+    "size": "16px",
+    "weight": "600",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 11467
+   },
+   {
+    "tag": "h3",
+    "text": "How can we help? Contact us.",
+    "size": "42px",
+    "weight": "500",
+    "lh": "48.3px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 12259
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Go beyond answers to improve customer and employee experiences with th",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 585
+   },
+   {
+    "tag": "p",
+    "text": "By submitting my personal data, I consent to Zendesk collecting, proce",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 755
+   },
+   {
+    "tag": "p",
+    "text": "Turn AI ambition into outcomes. Watch unscripted sessions with leaders",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1611
+   },
+   {
+    "tag": "p",
+    "text": "Deliver better service outcomes through any AI agent or app by connect",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1363
+   },
+   {
+    "tag": "p",
+    "text": "AI agents that understand your business and take action across complex",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1610
+   },
+   {
+    "tag": "p",
+    "text": "Finds where service is falling short and why, recommends and tests cha",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1857
+   },
+   {
+    "tag": "p",
+    "text": "Achieve up to 80% automation with AI Agents that continuously learn fr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 2361
+   },
+   {
+    "tag": "p",
+    "text": "Deploy self-improving AI agents in Zendesk or your existing service pl",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 4759
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 106
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 699
+   },
+   {
+    "text": "Watch now",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1743
+   },
+   {
+    "text": "Explore the platform",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2448
+   },
+   {
+    "text": "Request Forethought demo",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4869
+   },
+   {
+    "text": "Register now",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5217
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5760
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7246
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7246
+   },
+   {
+    "text": "Read the report",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7917
+   },
+   {
+    "text": "Learn more",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9484
+   },
+   {
+    "text": "See plans & pricing",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10646
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10974
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "AI-Powered Customer Service Platform | Zendesk",
+  "lang": "en-US",
+  "pageHeight": 14845,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#ffffff",
+    6839
+   ],
+   [
+    "#11110d",
+    2687
+   ],
+   [
+    "#f5f5f2",
+    761
+   ],
+   [
+    "#70a32a",
+    19
+   ],
+   [
+    "#d1f470",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2599
+   ],
+   [
+    "#f5f5f2",
+    224
+   ],
+   [
+    "#203524",
+    209
+   ],
+   [
+    "#42433e",
+    114
+   ],
+   [
+    "#11110d",
+    75
+   ],
+   [
+    "#11110d@0.05",
+    58
+   ],
+   [
+    "#d1f470",
+    34
+   ],
+   [
+    "#355e34",
+    22
+   ],
+   [
+    "#ffffff@0.90",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "1px #d5d5d2",
+    11
+   ],
+   [
+    "1px null",
+    6
+   ],
+   [
+    "1px #ffffff@0.10",
+    5
+   ],
+   [
+    "1px #11110d@0.11",
+    3
+   ],
+   [
+    "1px #11110d@0.18",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Vanilla Sans\", Arial, sans-serif",
+    10317
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/400",
+    6331
+   ],
+   [
+    "14px/400",
+    1071
+   ],
+   [
+    "15px/600",
+    1018
+   ],
+   [
+    "22px/500",
+    378
+   ],
+   [
+    "30px/500",
+    359
+   ],
+   [
+    "15px/700",
+    283
+   ],
+   [
+    "18px/600",
+    247
+   ],
+   [
+    "13px/400",
+    235
+   ],
+   [
+    "12px/700",
+    145
+   ],
+   [
+    "16px/600",
+    144
+   ],
+   [
+    "13px/700",
+    46
+   ],
+   [
+    "43px/500",
+    25
+   ],
+   [
+    "14px/600",
+    12
+   ],
+   [
+    "56px/500",
+    12
+   ],
+   [
+    "30px/600",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    99
+   ],
+   [
+    "16px",
+    29
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "100%",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(213, 213, 210) 0px 2px 0px 0px inset",
+    2
+   ],
+   [
+    "rgb(213, 213, 210) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgb(209, 244, 112) 0px 2px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(23, 73, 77, 0.15) 0px 20px 30px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "0px/24px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI-powered customer service platform",
+    "size": "12px",
+    "weight": "700",
+    "lh": "15.6px",
+    "ls": "0.75px",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "uppercase",
+    "y": 228
+   },
+   {
+    "tag": "h1",
+    "text": "Build for better outcomes",
+    "size": "43px",
+    "weight": "500",
+    "lh": "45.15px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 252
+   },
+   {
+    "tag": "h2",
+    "text": "32,000+ service teams trust Zendesk AI",
+    "size": "12px",
+    "weight": "700",
+    "lh": "15.6px",
+    "ls": "0.75px",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "uppercase",
+    "y": 1129
+   },
+   {
+    "tag": "h4",
+    "text": "Zendesk Bridge",
+    "size": "15px",
+    "weight": "700",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 2102
+   },
+   {
+    "tag": "h4",
+    "text": "Specialized AI Agents",
+    "size": "15px",
+    "weight": "700",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 2582
+   },
+   {
+    "tag": "h4",
+    "text": "Self Improving Service",
+    "size": "15px",
+    "weight": "700",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 3063
+   },
+   {
+    "tag": "h2",
+    "text": "AI that gets smarter with every resolution.",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 3386
+   },
+   {
+    "tag": "h3",
+    "text": "Every conversation becomes a learning signal",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 3807
+   },
+   {
+    "tag": "h3",
+    "text": "Zendesk AI turns signals into improvement",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 4282
+   },
+   {
+    "tag": "h3",
+    "text": "Faster resolutions. Stronger loyalty. Better outcomes.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 4757
+   },
+   {
+    "tag": "h3",
+    "text": "Trillions of data points turned into billions of successful outcomes.",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 5223
+   },
+   {
+    "tag": "h2",
+    "text": "Standalone AI agents for any platform",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 5988
+   },
+   {
+    "tag": "h2",
+    "text": "CX Trends 2027 Digital Event",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 6921
+   },
+   {
+    "tag": "h2",
+    "text": "Designed for AI-first customer service",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 7229
+   },
+   {
+    "tag": "h3",
+    "text": "Manage high volume autonomously",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 7626
+   },
+   {
+    "tag": "h3",
+    "text": "Launch in minutes, not months",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 8032
+   },
+   {
+    "tag": "h3",
+    "text": "Scale without adding headcount",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 8094
+   },
+   {
+    "tag": "h3",
+    "text": "Trust every AI-driven resolution",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 8157
+   },
+   {
+    "tag": "h3",
+    "text": "Modernize voice with Agentic AI",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 8220
+   },
+   {
+    "tag": "h2",
+    "text": "Extend the power of AI-first service across your entire organization.",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 8358
+   },
+   {
+    "tag": "h3",
+    "text": "Employee Service",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 8758
+   },
+   {
+    "tag": "h3",
+    "text": "Contact Center",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 9348
+   },
+   {
+    "tag": "h2",
+    "text": "Zendesk named a Leader in the 2026 Gartner® Magic Quadrant™ for CRM Cu",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 9832
+   },
+   {
+    "tag": "h2",
+    "text": "Built for businesses of all sizes",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 10632
+   },
+   {
+    "tag": "h2",
+    "text": "Connect your ecosystem. Your way.",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 11575
+   },
+   {
+    "tag": "h2",
+    "text": "Additional resources",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 12239
+   },
+   {
+    "tag": "h2",
+    "text": "Pricing built for your success",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 12931
+   },
+   {
+    "tag": "h2",
+    "text": "Launch your first AI agent today",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 13390
+   },
+   {
+    "tag": "h3",
+    "text": "Need to know more?",
+    "size": "22px",
+    "weight": "500",
+    "lh": "27.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 13735
+   },
+   {
+    "tag": "h3",
+    "text": "How can we help? Contact us.",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#f5f5f2",
+    "transform": "none",
+    "y": 13905
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Go beyond answers to improve customer and employee experiences with th",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 366
+   },
+   {
+    "tag": "p",
+    "text": "By submitting my personal data, I consent to Zendesk collecting, proce",
+    "size": "13px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 644
+   },
+   {
+    "tag": "p",
+    "text": "Turn AI ambition into outcomes. Watch unscripted sessions with leaders",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1567
+   },
+   {
+    "tag": "p",
+    "text": "Deliver better service outcomes through any AI agent or app by connect",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2136
+   },
+   {
+    "tag": "p",
+    "text": "AI agents that understand your business and take action across complex",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2616
+   },
+   {
+    "tag": "p",
+    "text": "Finds where service is falling short and why, recommends and tests cha",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3096
+   },
+   {
+    "tag": "p",
+    "text": "Achieve up to 80% automation with AI Agents that continuously learn fr",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 3479
+   },
+   {
+    "tag": "p",
+    "text": "Deploy self-improving AI agents in Zendesk or your existing service pl",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21.75px",
+    "ls": "normal",
+    "family": "\"Vanilla Sans\", Arial",
+    "color": "#11110d",
+    "transform": "none",
+    "y": 6081
+   }
+  ],
+  "btns": [
+   {
+    "text": "View demo",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 16px",
+    "h": 43,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 137
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 588
+   },
+   {
+    "text": "Watch now",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1706
+   },
+   {
+    "text": "Explore the platform",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 3606
+   },
+   {
+    "text": "Request Forethought demo",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6208
+   },
+   {
+    "text": "Register now",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7053
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7449
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8943
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9532
+   },
+   {
+    "text": "Read the report",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10049
+   },
+   {
+    "text": "Learn more",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 11773
+   },
+   {
+    "text": "See plans & pricing",
+    "bg": "#d1f470",
+    "color": "#11110d",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13106
+   },
+   {
+    "text": "Try for free",
+    "bg": "#d1f470",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "16px",
+    "pad": "10px 20px",
+    "h": 48,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13483
+   }
+  ]
+ }
+}

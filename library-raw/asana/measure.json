@@ -1,0 +1,3779 @@
+{
+ "url": "https://asana.com",
+ "slug": "asana",
+ "measuredAt": "2026-12-21T09:15:26.231Z",
+ "desktop": {
+  "title": "Asana: AI Project Management Software & Agentic Workflows",
+  "lang": "en",
+  "pageHeight": 9543,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--white",
+    "#ffffff"
+   ],
+   [
+    "--gray-1",
+    "#f6f8f9"
+   ],
+   [
+    "--gray-1a",
+    "#f4f6f6"
+   ],
+   [
+    "--gray-2",
+    "#edf1f2"
+   ],
+   [
+    "--gray-3",
+    "#e0e6e8"
+   ],
+   [
+    "--gray-4",
+    "#d5dce0"
+   ],
+   [
+    "--gray-5",
+    "#b7bfc6"
+   ],
+   [
+    "--gray-6",
+    "#9ca6af"
+   ],
+   [
+    "--gray-7",
+    "#848f99"
+   ],
+   [
+    "--gray-8",
+    "#646f79"
+   ],
+   [
+    "--gray-9",
+    "#222b37"
+   ],
+   [
+    "--gray-10",
+    "#151b26"
+   ],
+   [
+    "--green-1",
+    "#e2fffa"
+   ],
+   [
+    "--green-2",
+    "#b0fff1"
+   ],
+   [
+    "--green-3",
+    "#58f5d9"
+   ],
+   [
+    "--green-4",
+    "#25e8c8"
+   ],
+   [
+    "--green-5",
+    "#00bf9c"
+   ],
+   [
+    "--teal-1",
+    "#edf8ff"
+   ],
+   [
+    "--teal-2",
+    "#95e0ff"
+   ],
+   [
+    "--teal-3",
+    "#32c1ff"
+   ],
+   [
+    "--teal-4",
+    "#14aaf5"
+   ],
+   [
+    "--teal-5",
+    "#008ce3"
+   ],
+   [
+    "--purple-1",
+    "#f0f0ff"
+   ],
+   [
+    "--purple-2",
+    "#aba3ff"
+   ],
+   [
+    "--purple-3",
+    "#9287ff"
+   ],
+   [
+    "--purple-4",
+    "#796eff"
+   ],
+   [
+    "--purple-5",
+    "#635ac7"
+   ],
+   [
+    "--gold-1",
+    "#fffede"
+   ],
+   [
+    "--gold-2",
+    "#fff78f"
+   ],
+   [
+    "--gold-3",
+    "#ffe01b"
+   ],
+   [
+    "--gold-4",
+    "#fcbd01"
+   ],
+   [
+    "--gold-5",
+    "#f2a100"
+   ],
+   [
+    "--orange-1",
+    "#f9dc00"
+   ],
+   [
+    "--orange-2",
+    "#ffba00"
+   ],
+   [
+    "--orange-3",
+    "#ff7f00"
+   ],
+   [
+    "--coral-1",
+    "#ffedef"
+   ],
+   [
+    "--coral-2",
+    "#ff9ca5"
+   ],
+   [
+    "--coral-3",
+    "#ff7381"
+   ],
+   [
+    "--coral-4",
+    "#ff5263"
+   ],
+   [
+    "--coral-5",
+    "#ed4758"
+   ],
+   [
+    "--shadow-color",
+    "rgb(36, 50, 66)"
+   ],
+   [
+    "--shadow-10",
+    "0 3px 5px 0 rgba(36, 50, 66, 0.2)"
+   ],
+   [
+    "--shadow-20",
+    "0 11px 12px 0 rgba(36, 50, 66, 0.12)"
+   ],
+   [
+    "--shadow-30",
+    "0 20px 30px 0 rgba(36, 50, 66, 0.14)"
+   ],
+   [
+    "--shadow-40",
+    "0 50px 60px 0 rgba(36, 50, 66, 0.15)"
+   ],
+   [
+    "--spacing-1half",
+    "8px"
+   ],
+   [
+    "--spacing-1",
+    "16px"
+   ],
+   [
+    "--spacing-1plus",
+    "24px"
+   ],
+   [
+    "--spacing-2",
+    "32px"
+   ],
+   [
+    "--spacing-3",
+    "48px"
+   ],
+   [
+    "--spacing-4",
+    "64px"
+   ],
+   [
+    "--spacing-5",
+    "80px"
+   ],
+   [
+    "--spacing-6",
+    "96px"
+   ],
+   [
+    "--spacing-7",
+    "112px"
+   ],
+   [
+    "--spacing-8",
+    "128px"
+   ],
+   [
+    "--spacing-9",
+    "144px"
+   ],
+   [
+    "--spacing-10",
+    "160px"
+   ],
+   [
+    "--fontFamily-print",
+    "\"Georgia\",\"Times New Roman\",\"Times\",serif"
+   ],
+   [
+    "--fontFamily-mono",
+    "\"Consolas\",monospace"
+   ],
+   [
+    "--fontSize-base",
+    "16px"
+   ],
+   [
+    "--fontSize-larger",
+    "3.2rem"
+   ],
+   [
+    "--fontSize-large",
+    "2.2rem"
+   ],
+   [
+    "--fontSize-medium",
+    "2rem"
+   ],
+   [
+    "--fontSize-regular",
+    "1.6rem"
+   ],
+   [
+    "--fontSize-small",
+    "1.4rem"
+   ],
+   [
+    "--fontSize-smaller",
+    "1.2rem"
+   ],
+   [
+    "--fontSize-xl",
+    "82"
+   ],
+   [
+    "--fontSize-h1",
+    "56"
+   ],
+   [
+    "--fontSize-h2",
+    "56"
+   ],
+   [
+    "--fontSize-h3",
+    "45"
+   ],
+   [
+    "--fontSize-h4",
+    "31"
+   ],
+   [
+    "--fontSize-h5",
+    "22"
+   ],
+   [
+    "--fontSize-h6",
+    "16"
+   ],
+   [
+    "--fontWeight-thin",
+    "300"
+   ],
+   [
+    "--fontWeight-light",
+    "300"
+   ],
+   [
+    "--fontWeight-normal",
+    "normal"
+   ],
+   [
+    "--fontWeight-medium",
+    "400"
+   ],
+   [
+    "--fontWeight-semibold",
+    "500"
+   ],
+   [
+    "--fontWeight-bold",
+    "500"
+   ],
+   [
+    "--media-xsmall-min",
+    "cacl(480 / 16px)"
+   ],
+   [
+    "--media-small-min",
+    "cacl(768 / 16px)"
+   ],
+   [
+    "--media-medium-min",
+    "cacl(960 / 16px)"
+   ],
+   [
+    "--media-large-min",
+    "cacl(1120 / 16px)"
+   ],
+   [
+    "--media-xlarge-min",
+    "cacl(1280 / 16px)"
+   ],
+   [
+    "--media-xxlarge-min",
+    "cacl(1440 / 16px)"
+   ],
+   [
+    "--media-xxxlarge-min",
+    "cacl(1920 / 16px)"
+   ],
+   [
+    "--media-xsmall-max",
+    "cacl((768 - 1) / 16px)"
+   ],
+   [
+    "--media-small-max",
+    "cacl((960 - 1) / 16px)"
+   ],
+   [
+    "--media-medium-max",
+    "cacl((1120 - 1) / 16px)"
+   ],
+   [
+    "--media-large-max",
+    "cacl((1280 - 1) / 16px)"
+   ],
+   [
+    "--media-xlarge-max",
+    "cacl((1440 - 1) / 16px)"
+   ],
+   [
+    "--grid-gutter-width",
+    "32px"
+   ],
+   [
+    "--border-radius",
+    "3px"
+   ],
+   [
+    "--lightmode-text-weak",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-text",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-text-strong",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-bg",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-bg-inverted",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-bg-strong",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-bg-hover",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med-hover",
+    "#e7e7e7"
+   ],
+   [
+    "--lightmode-bg-strong-hover",
+    "#b6b6b6"
+   ],
+   [
+    "--lightmode-bg-active",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med-active",
+    "#e7e7e7"
+   ],
+   [
+    "--lightmode-bg-strong-active",
+    "#b6b6b6"
+   ],
+   [
+    "--lightmode-border-weak",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-border",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-border-strong",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-border-hover",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-border-active",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-icon",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-icon-hover",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-icon-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-button-primary",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-button-primary-hover",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-button-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-button-secondary",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-secondary-hover",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-button-text-primary",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-primary-hover",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-disabled",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-secondary",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-button-text-secondary-hover",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-link-text",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-link-hover",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-link-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-link-text-weak",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-link-text-weak-hover",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-link-text-weak-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-inline-link-text",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-inline-link-hover",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-inline-link-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-error",
+    "#a82424"
+   ],
+   [
+    "--lightmode-warning",
+    "#7a4b00"
+   ],
+   [
+    "--lightmode-success",
+    "#0c6410"
+   ],
+   [
+    "--lightmode-accent-yellow",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-yellow-light",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-orange",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-orange-light",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-red",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-red-light",
+    "#f7dee3"
+   ],
+   [
+    "--lightmode-accent-purple",
+    "#f0c6f3"
+   ],
+   [
+    "--lightmode-accent-purple-light",
+    "#f0c6f3"
+   ],
+   [
+    "--lightmode-accent-blue",
+    "#badbf1"
+   ],
+   [
+    "--lightmode-accent-blue-light",
+    "#cbefff"
+   ],
+   [
+    "--lightmode-accent-green",
+    "#b5e9ca"
+   ],
+   [
+    "--lightmode-accent-green-light",
+    "#b5e9ca"
+   ],
+   [
+    "--lightmode-accent-black",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-accent-gray",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-accent-gray-light",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-accent-white",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-a11y-focus-primary",
+    "#879fc8"
+   ],
+   [
+    "--lightmode-a11y-focus-black",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-a11y-focus-white",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-text-weak",
+    "rgba(255, 255, 255, 0.55)"
+   ],
+   [
+    "--darkmode-text",
+    "rgba(255, 255, 255, 0.85)"
+   ],
+   [
+    "--darkmode-text-strong",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-bg",
+    "#1e1f21"
+   ],
+   [
+    "--darkmode-bg-inverted",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-bg-med",
+    "#252628"
+   ],
+   [
+    "--darkmode-bg-strong",
+    "#2a2b2d"
+   ],
+   [
+    "--darkmode-bg-hover",
+    "#38383a"
+   ],
+   [
+    "--darkmode-bg-med-hover",
+    "#3e3f41"
+   ],
+   [
+    "--darkmode-bg-strong-hover",
+    "#434445"
+   ],
+   [
+    "--darkmode-bg-active",
+    "#4c4d4e"
+   ],
+   [
+    "--darkmode-bg-med-active",
+    "#525254"
+   ],
+   [
+    "--darkmode-bg-strong-active",
+    "#565658"
+   ],
+   [
+    "--darkmode-border-weak",
+    "rgba(217, 217, 217, 0.2)"
+   ],
+   [
+    "--darkmode-border",
+    "rgba(217, 217, 217, 0.3)"
+   ],
+   [
+    "--darkmode-border-strong",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-border-hover",
+    "rgba(217, 217, 217, 0.4)"
+   ],
+   [
+    "--darkmode-border-active",
+    "rgba(217, 217, 217, 0.7)"
+   ],
+   [
+    "--darkmode-icon",
+    "rgba(245, 244, 243, 0.6)"
+   ],
+   [
+    "--darkmode-icon-hover",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-icon-disabled",
+    "rgba(245, 244, 243, 0.15)"
+   ],
+   [
+    "--darkmode-button-primary",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-button-primary-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-button-disabled",
+    "#38393d"
+   ],
+   [
+    "--darkmode-button-secondary",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-secondary-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-button-text-primary",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-text-primary-hover",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-text-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-button-text-secondary",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-button-text-secondary-hover",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-link-text",
+    "#dbdbdb"
+   ],
+   [
+    "--darkmode-link-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-link-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-link-text-weak",
+    "#989898"
+   ],
+   [
+    "--darkmode-link-text-weak-hover",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-link-text-weak-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-inline-inline-link-text",
+    "#dbdbdb"
+   ],
+   [
+    "--darkmode-inline-link-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-inline-link-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-error",
+    "#a82424"
+   ],
+   [
+    "--darkmode-warning",
+    "#7a4b00"
+   ],
+   [
+    "--darkmode-success",
+    "#0c6410"
+   ],
+   [
+    "--darkmode-accent-yellow",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-yellow-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-orange",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-orange-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-red",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-red-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-purple",
+    "#6a0085"
+   ],
+   [
+    "--darkmode-accent-purple-dark",
+    "#6a0085"
+   ],
+   [
+    "--darkmode-accent-blue",
+    "#222875"
+   ],
+   [
+    "--darkmode-accent-blue-dark",
+    "#222875"
+   ],
+   [
+    "--darkmode-accent-green",
+    "#004232"
+   ],
+   [
+    "--darkmode-accent-green-dark",
+    "#004232"
+   ],
+   [
+    "--darkmode-accent-black",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-gray",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-gray-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-white",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-a11y-focus-primary",
+    "#879fc8"
+   ],
+   [
+    "--darkmode-a11y-focus-black",
+    "#0d0d0d"
+   ],
+   [
+    "--darkmode-a11y-focus-white",
+    "#ffffff"
+   ],
+   [
+    "--blue-0",
+    "#cbefff"
+   ],
+   [
+    "--blue-20",
+    "#c8ebfc"
+   ],
+   [
+    "--blue-50",
+    "#c3e5f8"
+   ]
+  ],
+  "text": [
+   [
+    "#0d0d0d",
+    4809
+   ],
+   [
+    "#f3f3f3",
+    2480
+   ],
+   [
+    "#e7e7e7",
+    1503
+   ],
+   [
+    "#ffffff",
+    1128
+   ],
+   [
+    "#3d3d3d",
+    581
+   ],
+   [
+    "#6e6e6e",
+    190
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    985
+   ],
+   [
+    "#3d3d3d",
+    697
+   ],
+   [
+    "#0d0d0d",
+    595
+   ],
+   [
+    "#fafafa",
+    78
+   ],
+   [
+    "#f3f3f3",
+    16
+   ],
+   [
+    "#ffc9ff",
+    1
+   ],
+   [
+    "#252525",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f3f3",
+    27
+   ],
+   [
+    "1px #fafafa",
+    15
+   ],
+   [
+    "1px #e7e7e7",
+    12
+   ],
+   [
+    "1px null",
+    10
+   ],
+   [
+    "1px #6e6e6e",
+    9
+   ],
+   [
+    "4px null",
+    1
+   ],
+   [
+    "1px #cfcfcf",
+    1
+   ],
+   [
+    "1px #d5dce0",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"TWK Lausanne\", \"Helvetica Neue\", Helvetica",
+    10691
+   ]
+  ],
+  "sizes": [
+   [
+    "20px/300",
+    3966
+   ],
+   [
+    "16px/300",
+    1627
+   ],
+   [
+    "13px/300",
+    1362
+   ],
+   [
+    "16px/500",
+    790
+   ],
+   [
+    "16px/400",
+    783
+   ],
+   [
+    "54px/300",
+    545
+   ],
+   [
+    "11px/500",
+    475
+   ],
+   [
+    "24px/500",
+    303
+   ],
+   [
+    "30px/400",
+    226
+   ],
+   [
+    "36px/300",
+    163
+   ],
+   [
+    "13px/500",
+    150
+   ],
+   [
+    "14px/500",
+    119
+   ],
+   [
+    "11px/600",
+    70
+   ],
+   [
+    "14px/400",
+    37
+   ],
+   [
+    "12px/500",
+    34
+   ],
+   [
+    "64px/300",
+    30
+   ],
+   [
+    "20px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    47
+   ],
+   [
+    "8px",
+    36
+   ],
+   [
+    "50%",
+    30
+   ],
+   [
+    "20px",
+    27
+   ],
+   [
+    "4px",
+    25
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "7px",
+    18
+   ],
+   [
+    "100%",
+    12
+   ],
+   [
+    "3px",
+    7
+   ],
+   [
+    "146px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(13, 13, 13) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "color(srgb 0 0 0 / 0) 0px 0px 50px 10px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1312px",
+    2
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "160px/80px",
+   "0px/0px",
+   "0px/120px",
+   "0px/160px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/160px",
+   "0px/40px",
+   "0px/0px",
+   "80px/0px",
+   "80px/0px",
+   "80px/80px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #646f79"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Supercharge your teams with AI",
+    "size": "64px",
+    "weight": "300",
+    "lh": "64px",
+    "ls": "-1.28px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h2",
+    "text": "Stop chasing. Start deciding.",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "Less coordination overhead. More campaigns shipped.",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "Every engagement, orchestrated across your team and agents",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "IT requests, resolved by governed agents and owned by your team",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "One workflow, orchestrated across your whole organization",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h2",
+    "text": "Better releases start with shared context",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 787
+   },
+   {
+    "tag": "h4",
+    "text": "85% of Fortune 100 companies choose Asana1",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1339
+   },
+   {
+    "tag": "h2",
+    "text": "AI that works the way your team works",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1563
+   },
+   {
+    "tag": "h2",
+    "text": "Your team just got bigger",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2583
+   },
+   {
+    "tag": "h2",
+    "text": "Deliver real productivity for every team",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4049
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4333
+   },
+   {
+    "tag": "h2",
+    "text": "Get started easily",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5965
+   },
+   {
+    "tag": "h4",
+    "text": "Try the Asana demo",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5997
+   },
+   {
+    "tag": "h4",
+    "text": "Discover resources",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6155
+   },
+   {
+    "tag": "h4",
+    "text": "Start with a template",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6313
+   },
+   {
+    "tag": "h2",
+    "text": "Why projects slip when work is scattered",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6830
+   },
+   {
+    "tag": "h4",
+    "text": "The plan doesn't reach the teams doing the work",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 7038
+   },
+   {
+    "tag": "h4",
+    "text": "Status updates eat the week",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 7038
+   },
+   {
+    "tag": "h4",
+    "text": "The lists and decisions behind the plan live elsewhere",
+    "size": "30px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 7038
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7572
+   },
+   {
+    "tag": "h2",
+    "text": "The only platform that can support your company at any scale",
+    "size": "54px",
+    "weight": "300",
+    "lh": "54px",
+    "ls": "-1.08px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8308
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "AI that understands your work, keeps projects moving, and gets smarter",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 320
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, I agree to Asana's Terms of Service and acknowledge the",
+    "size": "13px",
+    "weight": "300",
+    "lh": "19.5px",
+    "ls": "0.26px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 603
+   },
+   {
+    "tag": "p",
+    "text": "AI Teammates surface what needs your attention—intake is routed, portf",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 919
+   },
+   {
+    "tag": "p",
+    "text": "AI Teammates handle the repeatable work across every channel—your team",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 973
+   },
+   {
+    "tag": "p",
+    "text": "Agents build the plan and track status; you own the client relationshi",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 973
+   },
+   {
+    "tag": "p",
+    "text": "Agents execute and audit the routine work; your team owns what needs a",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 973
+   },
+   {
+    "tag": "p",
+    "text": "Architects build a flow in StackAI—so every team and agent works the s",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 973
+   },
+   {
+    "tag": "p",
+    "text": "Keep engineers, managers, and coding agents working from the same cont",
+    "size": "20px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "0.4px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 919
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact sales",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "100px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgb(13, 13, 13) 0px 0px 0px 1px inset",
+    "y": 12
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "100px",
+    "pad": "0px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign up",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "12px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 537
+   },
+   {
+    "text": "Operations",
+    "bg": "#ffc9ff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "Marketing",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "Client Delivery",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "IT",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "Process Transformation",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "R&D Builders",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "146px",
+    "pad": "10px 16px",
+    "h": 37,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 711
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1003
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1003
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Get a demo",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1057
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1033
+   },
+   {
+    "text": "Learn more",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1033
+   },
+   {
+    "text": "Explore AI Teammates",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 58,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2749
+   },
+   {
+    "text": "Agentic Work Management",
+    "bg": "#ffc9ff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "64px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4197
+   },
+   {
+    "text": "Asana Service Management",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4197
+   },
+   {
+    "text": "Asana Client Management",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4197
+   },
+   {
+    "text": "Command by Asana",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4197
+   },
+   {
+    "text": "StackAI by Asana",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4197
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "16px 32px",
+    "h": 64,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8308
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Asana: AI Project Management Software & Agentic Workflows",
+  "lang": "en",
+  "pageHeight": 9562,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--white",
+    "#ffffff"
+   ],
+   [
+    "--gray-1",
+    "#f6f8f9"
+   ],
+   [
+    "--gray-1a",
+    "#f4f6f6"
+   ],
+   [
+    "--gray-2",
+    "#edf1f2"
+   ],
+   [
+    "--gray-3",
+    "#e0e6e8"
+   ],
+   [
+    "--gray-4",
+    "#d5dce0"
+   ],
+   [
+    "--gray-5",
+    "#b7bfc6"
+   ],
+   [
+    "--gray-6",
+    "#9ca6af"
+   ],
+   [
+    "--gray-7",
+    "#848f99"
+   ],
+   [
+    "--gray-8",
+    "#646f79"
+   ],
+   [
+    "--gray-9",
+    "#222b37"
+   ],
+   [
+    "--gray-10",
+    "#151b26"
+   ],
+   [
+    "--green-1",
+    "#e2fffa"
+   ],
+   [
+    "--green-2",
+    "#b0fff1"
+   ],
+   [
+    "--green-3",
+    "#58f5d9"
+   ],
+   [
+    "--green-4",
+    "#25e8c8"
+   ],
+   [
+    "--green-5",
+    "#00bf9c"
+   ],
+   [
+    "--teal-1",
+    "#edf8ff"
+   ],
+   [
+    "--teal-2",
+    "#95e0ff"
+   ],
+   [
+    "--teal-3",
+    "#32c1ff"
+   ],
+   [
+    "--teal-4",
+    "#14aaf5"
+   ],
+   [
+    "--teal-5",
+    "#008ce3"
+   ],
+   [
+    "--purple-1",
+    "#f0f0ff"
+   ],
+   [
+    "--purple-2",
+    "#aba3ff"
+   ],
+   [
+    "--purple-3",
+    "#9287ff"
+   ],
+   [
+    "--purple-4",
+    "#796eff"
+   ],
+   [
+    "--purple-5",
+    "#635ac7"
+   ],
+   [
+    "--gold-1",
+    "#fffede"
+   ],
+   [
+    "--gold-2",
+    "#fff78f"
+   ],
+   [
+    "--gold-3",
+    "#ffe01b"
+   ],
+   [
+    "--gold-4",
+    "#fcbd01"
+   ],
+   [
+    "--gold-5",
+    "#f2a100"
+   ],
+   [
+    "--orange-1",
+    "#f9dc00"
+   ],
+   [
+    "--orange-2",
+    "#ffba00"
+   ],
+   [
+    "--orange-3",
+    "#ff7f00"
+   ],
+   [
+    "--coral-1",
+    "#ffedef"
+   ],
+   [
+    "--coral-2",
+    "#ff9ca5"
+   ],
+   [
+    "--coral-3",
+    "#ff7381"
+   ],
+   [
+    "--coral-4",
+    "#ff5263"
+   ],
+   [
+    "--coral-5",
+    "#ed4758"
+   ],
+   [
+    "--shadow-color",
+    "rgb(36, 50, 66)"
+   ],
+   [
+    "--shadow-10",
+    "0 3px 5px 0 rgba(36, 50, 66, 0.2)"
+   ],
+   [
+    "--shadow-20",
+    "0 11px 12px 0 rgba(36, 50, 66, 0.12)"
+   ],
+   [
+    "--shadow-30",
+    "0 20px 30px 0 rgba(36, 50, 66, 0.14)"
+   ],
+   [
+    "--shadow-40",
+    "0 50px 60px 0 rgba(36, 50, 66, 0.15)"
+   ],
+   [
+    "--spacing-1half",
+    "8px"
+   ],
+   [
+    "--spacing-1",
+    "16px"
+   ],
+   [
+    "--spacing-1plus",
+    "24px"
+   ],
+   [
+    "--spacing-2",
+    "32px"
+   ],
+   [
+    "--spacing-3",
+    "48px"
+   ],
+   [
+    "--spacing-4",
+    "64px"
+   ],
+   [
+    "--spacing-5",
+    "80px"
+   ],
+   [
+    "--spacing-6",
+    "96px"
+   ],
+   [
+    "--spacing-7",
+    "112px"
+   ],
+   [
+    "--spacing-8",
+    "128px"
+   ],
+   [
+    "--spacing-9",
+    "144px"
+   ],
+   [
+    "--spacing-10",
+    "160px"
+   ],
+   [
+    "--fontFamily-print",
+    "\"Georgia\",\"Times New Roman\",\"Times\",serif"
+   ],
+   [
+    "--fontFamily-mono",
+    "\"Consolas\",monospace"
+   ],
+   [
+    "--fontSize-base",
+    "16px"
+   ],
+   [
+    "--fontSize-larger",
+    "3.2rem"
+   ],
+   [
+    "--fontSize-large",
+    "2.2rem"
+   ],
+   [
+    "--fontSize-medium",
+    "2rem"
+   ],
+   [
+    "--fontSize-regular",
+    "1.6rem"
+   ],
+   [
+    "--fontSize-small",
+    "1.4rem"
+   ],
+   [
+    "--fontSize-smaller",
+    "1.2rem"
+   ],
+   [
+    "--fontSize-xl",
+    "82"
+   ],
+   [
+    "--fontSize-h1",
+    "56"
+   ],
+   [
+    "--fontSize-h2",
+    "56"
+   ],
+   [
+    "--fontSize-h3",
+    "45"
+   ],
+   [
+    "--fontSize-h4",
+    "31"
+   ],
+   [
+    "--fontSize-h5",
+    "22"
+   ],
+   [
+    "--fontSize-h6",
+    "16"
+   ],
+   [
+    "--fontWeight-thin",
+    "300"
+   ],
+   [
+    "--fontWeight-light",
+    "300"
+   ],
+   [
+    "--fontWeight-normal",
+    "normal"
+   ],
+   [
+    "--fontWeight-medium",
+    "400"
+   ],
+   [
+    "--fontWeight-semibold",
+    "500"
+   ],
+   [
+    "--fontWeight-bold",
+    "500"
+   ],
+   [
+    "--media-xsmall-min",
+    "cacl(480 / 16px)"
+   ],
+   [
+    "--media-small-min",
+    "cacl(768 / 16px)"
+   ],
+   [
+    "--media-medium-min",
+    "cacl(960 / 16px)"
+   ],
+   [
+    "--media-large-min",
+    "cacl(1120 / 16px)"
+   ],
+   [
+    "--media-xlarge-min",
+    "cacl(1280 / 16px)"
+   ],
+   [
+    "--media-xxlarge-min",
+    "cacl(1440 / 16px)"
+   ],
+   [
+    "--media-xxxlarge-min",
+    "cacl(1920 / 16px)"
+   ],
+   [
+    "--media-xsmall-max",
+    "cacl((768 - 1) / 16px)"
+   ],
+   [
+    "--media-small-max",
+    "cacl((960 - 1) / 16px)"
+   ],
+   [
+    "--media-medium-max",
+    "cacl((1120 - 1) / 16px)"
+   ],
+   [
+    "--media-large-max",
+    "cacl((1280 - 1) / 16px)"
+   ],
+   [
+    "--media-xlarge-max",
+    "cacl((1440 - 1) / 16px)"
+   ],
+   [
+    "--grid-gutter-width",
+    "32px"
+   ],
+   [
+    "--border-radius",
+    "3px"
+   ],
+   [
+    "--lightmode-text-weak",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-text",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-text-strong",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-bg",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-bg-inverted",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-bg-strong",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-bg-hover",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med-hover",
+    "#e7e7e7"
+   ],
+   [
+    "--lightmode-bg-strong-hover",
+    "#b6b6b6"
+   ],
+   [
+    "--lightmode-bg-active",
+    "#fafafa"
+   ],
+   [
+    "--lightmode-bg-med-active",
+    "#e7e7e7"
+   ],
+   [
+    "--lightmode-bg-strong-active",
+    "#b6b6b6"
+   ],
+   [
+    "--lightmode-border-weak",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-border",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-border-strong",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-border-hover",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-border-active",
+    "#cfcfcf"
+   ],
+   [
+    "--lightmode-icon",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-icon-hover",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-icon-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-button-primary",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-button-primary-hover",
+    "#3d3d3d"
+   ],
+   [
+    "--lightmode-button-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-button-secondary",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-secondary-hover",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-button-text-primary",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-primary-hover",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-disabled",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-button-text-secondary",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-button-text-secondary-hover",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-link-text",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-link-hover",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-link-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-link-text-weak",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-link-text-weak-hover",
+    "#6e6e6e"
+   ],
+   [
+    "--lightmode-link-text-weak-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-inline-link-text",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-inline-link-hover",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-inline-link-disabled",
+    "#9e9e9e"
+   ],
+   [
+    "--lightmode-error",
+    "#a82424"
+   ],
+   [
+    "--lightmode-warning",
+    "#7a4b00"
+   ],
+   [
+    "--lightmode-success",
+    "#0c6410"
+   ],
+   [
+    "--lightmode-accent-yellow",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-yellow-light",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-orange",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-orange-light",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-red",
+    "#f0d3d9"
+   ],
+   [
+    "--lightmode-accent-red-light",
+    "#f7dee3"
+   ],
+   [
+    "--lightmode-accent-purple",
+    "#f0c6f3"
+   ],
+   [
+    "--lightmode-accent-purple-light",
+    "#f0c6f3"
+   ],
+   [
+    "--lightmode-accent-blue",
+    "#badbf1"
+   ],
+   [
+    "--lightmode-accent-blue-light",
+    "#cbefff"
+   ],
+   [
+    "--lightmode-accent-green",
+    "#b5e9ca"
+   ],
+   [
+    "--lightmode-accent-green-light",
+    "#b5e9ca"
+   ],
+   [
+    "--lightmode-accent-black",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-accent-gray",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-accent-gray-light",
+    "#f3f3f3"
+   ],
+   [
+    "--lightmode-accent-white",
+    "#ffffff"
+   ],
+   [
+    "--lightmode-a11y-focus-primary",
+    "#879fc8"
+   ],
+   [
+    "--lightmode-a11y-focus-black",
+    "#0d0d0d"
+   ],
+   [
+    "--lightmode-a11y-focus-white",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-text-weak",
+    "rgba(255, 255, 255, 0.55)"
+   ],
+   [
+    "--darkmode-text",
+    "rgba(255, 255, 255, 0.85)"
+   ],
+   [
+    "--darkmode-text-strong",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-bg",
+    "#1e1f21"
+   ],
+   [
+    "--darkmode-bg-inverted",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-bg-med",
+    "#252628"
+   ],
+   [
+    "--darkmode-bg-strong",
+    "#2a2b2d"
+   ],
+   [
+    "--darkmode-bg-hover",
+    "#38383a"
+   ],
+   [
+    "--darkmode-bg-med-hover",
+    "#3e3f41"
+   ],
+   [
+    "--darkmode-bg-strong-hover",
+    "#434445"
+   ],
+   [
+    "--darkmode-bg-active",
+    "#4c4d4e"
+   ],
+   [
+    "--darkmode-bg-med-active",
+    "#525254"
+   ],
+   [
+    "--darkmode-bg-strong-active",
+    "#565658"
+   ],
+   [
+    "--darkmode-border-weak",
+    "rgba(217, 217, 217, 0.2)"
+   ],
+   [
+    "--darkmode-border",
+    "rgba(217, 217, 217, 0.3)"
+   ],
+   [
+    "--darkmode-border-strong",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-border-hover",
+    "rgba(217, 217, 217, 0.4)"
+   ],
+   [
+    "--darkmode-border-active",
+    "rgba(217, 217, 217, 0.7)"
+   ],
+   [
+    "--darkmode-icon",
+    "rgba(245, 244, 243, 0.6)"
+   ],
+   [
+    "--darkmode-icon-hover",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-icon-disabled",
+    "rgba(245, 244, 243, 0.15)"
+   ],
+   [
+    "--darkmode-button-primary",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-button-primary-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-button-disabled",
+    "#38393d"
+   ],
+   [
+    "--darkmode-button-secondary",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-secondary-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-button-text-primary",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-text-primary-hover",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-button-text-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-button-text-secondary",
+    "#f5f4f3"
+   ],
+   [
+    "--darkmode-button-text-secondary-hover",
+    "#0d0e10"
+   ],
+   [
+    "--darkmode-link-text",
+    "#dbdbdb"
+   ],
+   [
+    "--darkmode-link-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-link-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-link-text-weak",
+    "#989898"
+   ],
+   [
+    "--darkmode-link-text-weak-hover",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-link-text-weak-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-inline-inline-link-text",
+    "#dbdbdb"
+   ],
+   [
+    "--darkmode-inline-link-hover",
+    "#f06a6a"
+   ],
+   [
+    "--darkmode-inline-link-disabled",
+    "#6a696a"
+   ],
+   [
+    "--darkmode-error",
+    "#a82424"
+   ],
+   [
+    "--darkmode-warning",
+    "#7a4b00"
+   ],
+   [
+    "--darkmode-success",
+    "#0c6410"
+   ],
+   [
+    "--darkmode-accent-yellow",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-yellow-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-orange",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-orange-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-red",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-red-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-purple",
+    "#6a0085"
+   ],
+   [
+    "--darkmode-accent-purple-dark",
+    "#6a0085"
+   ],
+   [
+    "--darkmode-accent-blue",
+    "#222875"
+   ],
+   [
+    "--darkmode-accent-blue-dark",
+    "#222875"
+   ],
+   [
+    "--darkmode-accent-green",
+    "#004232"
+   ],
+   [
+    "--darkmode-accent-green-dark",
+    "#004232"
+   ],
+   [
+    "--darkmode-accent-black",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-gray",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-gray-dark",
+    "#690031"
+   ],
+   [
+    "--darkmode-accent-white",
+    "#ffffff"
+   ],
+   [
+    "--darkmode-a11y-focus-primary",
+    "#879fc8"
+   ],
+   [
+    "--darkmode-a11y-focus-black",
+    "#0d0d0d"
+   ],
+   [
+    "--darkmode-a11y-focus-white",
+    "#ffffff"
+   ],
+   [
+    "--blue-0",
+    "#cbefff"
+   ],
+   [
+    "--blue-20",
+    "#c8ebfc"
+   ],
+   [
+    "--blue-50",
+    "#c3e5f8"
+   ]
+  ],
+  "text": [
+   [
+    "#0d0d0d",
+    3635
+   ],
+   [
+    "#f3f3f3",
+    2480
+   ],
+   [
+    "#e7e7e7",
+    1507
+   ],
+   [
+    "#ffffff",
+    1073
+   ],
+   [
+    "#3d3d3d",
+    587
+   ],
+   [
+    "#6e6e6e",
+    190
+   ],
+   [
+    "#3e3e3e@0.80",
+    80
+   ],
+   [
+    "#0d0e10",
+    30
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1271
+   ],
+   [
+    "#0d0d0d",
+    656
+   ],
+   [
+    "#3d3d3d",
+    537
+   ],
+   [
+    "#fafafa",
+    62
+   ],
+   [
+    "#f3f3f3",
+    31
+   ],
+   [
+    "#ffc9ff",
+    3
+   ],
+   [
+    "#252525",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #f3f3f3",
+    27
+   ],
+   [
+    "1px #fafafa",
+    15
+   ],
+   [
+    "1px #e7e7e7",
+    12
+   ],
+   [
+    "1px null",
+    4
+   ],
+   [
+    "1px #6e6e6e",
+    3
+   ],
+   [
+    "1px #cfcfcf",
+    1
+   ],
+   [
+    "1px #565656",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"TWK Lausanne\", \"Helvetica Neue\", Helvetica",
+    9582
+   ]
+  ],
+  "sizes": [
+   [
+    "15px/300",
+    3270
+   ],
+   [
+    "12px/300",
+    2814
+   ],
+   [
+    "12px/400",
+    783
+   ],
+   [
+    "14px/500",
+    654
+   ],
+   [
+    "11px/500",
+    487
+   ],
+   [
+    "18px/500",
+    303
+   ],
+   [
+    "30px/300",
+    246
+   ],
+   [
+    "20px/400",
+    226
+   ],
+   [
+    "14px/300",
+    207
+   ],
+   [
+    "15px/500",
+    180
+   ],
+   [
+    "20px/300",
+    163
+   ],
+   [
+    "18px/300",
+    80
+   ],
+   [
+    "12px/500",
+    60
+   ],
+   [
+    "16px/500",
+    42
+   ],
+   [
+    "14px/400",
+    37
+   ],
+   [
+    "48px/300",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    45
+   ],
+   [
+    "100px",
+    30
+   ],
+   [
+    "50%",
+    29
+   ],
+   [
+    "4px",
+    25
+   ],
+   [
+    "7px",
+    18
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "100%",
+    12
+   ],
+   [
+    "3px",
+    11
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "16px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1312px",
+    2
+   ],
+   [
+    "900px",
+    1
+   ],
+   [
+    "600px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "48px/48px",
+   "0px/48px",
+   "0px/48px",
+   "0px/48px",
+   "0px/0px",
+   "48px/0px",
+   "48px/0px",
+   "48px/48px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #646f79"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Supercharge your teams with AI",
+    "size": "48px",
+    "weight": "300",
+    "lh": "43.2px",
+    "ls": "-0.96px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0e10",
+    "transform": "none",
+    "y": 96
+   },
+   {
+    "tag": "h4",
+    "text": "85% of Fortune 100 companies choose Asana1",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 935
+   },
+   {
+    "tag": "h2",
+    "text": "AI that works the way your team works",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 1133
+   },
+   {
+    "tag": "h2",
+    "text": "Your team just got bigger",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2053
+   },
+   {
+    "tag": "h2",
+    "text": "Deliver real productivity for every team",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3213
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Agentic Work Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Service Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Asana Client Management",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "Command by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h3",
+    "text": "StackAI by Asana",
+    "size": "14px",
+    "weight": "500",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3624
+   },
+   {
+    "tag": "h2",
+    "text": "Get started easily",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 4889
+   },
+   {
+    "tag": "h4",
+    "text": "Try the Asana demo",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5042
+   },
+   {
+    "tag": "h4",
+    "text": "Discover resources",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5136
+   },
+   {
+    "tag": "h4",
+    "text": "Start with a template",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5231
+   },
+   {
+    "tag": "h2",
+    "text": "Why projects slip when work is scattered",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5478
+   },
+   {
+    "tag": "h4",
+    "text": "The plan doesn't reach the teams doing the work",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5652
+   },
+   {
+    "tag": "h4",
+    "text": "Status updates eat the week",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 5941
+   },
+   {
+    "tag": "h4",
+    "text": "The lists and decisions behind the plan live elsewhere",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 6201
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6500
+   },
+   {
+    "tag": "h2",
+    "text": "The only platform that can support your company at any scale",
+    "size": "30px",
+    "weight": "300",
+    "lh": "33px",
+    "ls": "-0.6px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7079
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "AI that understands your work, keeps projects moving, and gets smarter",
+    "size": "18px",
+    "weight": "300",
+    "lh": "23.4px",
+    "ls": "0.36px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#3e3e3e@0.80",
+    "transform": "none",
+    "y": 242
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, I agree to Asana's Terms of Service and acknowledge the",
+    "size": "12px",
+    "weight": "300",
+    "lh": "18px",
+    "ls": "0.24px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 505
+   },
+   {
+    "tag": "p",
+    "text": "A neural network of everything your company is doing, every person, ta",
+    "size": "15px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "0.3px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#3d3d3d",
+    "transform": "none",
+    "y": 1275
+   },
+   {
+    "tag": "p",
+    "text": "Pre-built AI agents that work alongside your team inside real workflow",
+    "size": "14px",
+    "weight": "300",
+    "lh": "21px",
+    "ls": "0.28px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2098
+   },
+   {
+    "tag": "p",
+    "text": "More predictable launches with no missed milestones or surprises",
+    "size": "15px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "0.3px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#3d3d3d",
+    "transform": "none",
+    "y": 2571
+   },
+   {
+    "tag": "p",
+    "text": "Flag anything that could block a team from being ready on time",
+    "size": "12px",
+    "weight": "300",
+    "lh": "18px",
+    "ls": "0.24px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 3042
+   },
+   {
+    "tag": "p",
+    "text": "Early warning on delivery risk before it becomes a real problem",
+    "size": "15px",
+    "weight": "300",
+    "lh": "22.5px",
+    "ls": "0.3px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#3d3d3d",
+    "transform": "none",
+    "y": 2571
+   },
+   {
+    "tag": "p",
+    "text": "Give me a red/amber/green health check across all active initiatives",
+    "size": "12px",
+    "weight": "300",
+    "lh": "18px",
+    "ls": "0.24px",
+    "family": "\"TWK Lausanne\", \"Helvetica Neue\"",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 2954
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "100px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Log in",
+    "bg": "#f3f3f3",
+    "color": "#3d3d3d",
+    "border": null,
+    "radius": "100px",
+    "pad": "12px 24px",
+    "h": 47,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": -81
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "100px",
+    "pad": "12px 24px",
+    "h": 47,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": -14
+   },
+   {
+    "text": "Continue",
+    "bg": "#0d0d0d",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "12px 32px",
+    "h": 47,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 442
+   },
+   {
+    "text": "Explore AI Teammates",
+    "bg": "#fafafa",
+    "color": "#0d0d0d",
+    "border": "1px #6e6e6e",
+    "radius": "100px",
+    "pad": "12px 24px",
+    "h": 47,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2198
+   },
+   {
+    "text": "Agentic Work Management",
+    "bg": "#ffc9ff",
+    "color": "#0d0d0d",
+    "border": null,
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3303
+   },
+   {
+    "text": "Asana Service Management",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3356
+   },
+   {
+    "text": "Asana Client Management",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3409
+   },
+   {
+    "text": "Command by Asana",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3462
+   },
+   {
+    "text": "StackAI by Asana",
+    "bg": "#3d3d3d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "12px 24px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3515
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#0d0d0d",
+    "border": "1px null",
+    "radius": "100px",
+    "pad": "12px 24px",
+    "h": 49,
+    "size": "15px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7190
+   }
+  ]
+ }
+}

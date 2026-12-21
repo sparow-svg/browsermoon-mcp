@@ -1,0 +1,204 @@
+{
+ "url": "https://www.canva.com",
+ "slug": "canva",
+ "measuredAt": "2026-12-21T09:18:19.264Z",
+ "desktop": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 900,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#6b6b6b",
+    62
+   ],
+   [
+    "#1a1a1a",
+    35
+   ],
+   [
+    "#9e9e9e",
+    23
+   ],
+   [
+    "#a370fc",
+    21
+   ],
+   [
+    "#000000",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1000
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "canva-sans",
+    122
+   ],
+   [
+    "canva",
+    35
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    106
+   ],
+   [
+    "28px/400",
+    35
+   ],
+   [
+    "24px/700",
+    16
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "600px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "We’ll have you designing again soon",
+    "size": "28px",
+    "weight": "400",
+    "lh": "36.4px",
+    "ls": "normal",
+    "family": "canva",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 205
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "If you can’t get past this page, visit the Help Centre to see why this",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "canva-sans",
+    "color": "#6b6b6b",
+    "transform": "none",
+    "y": 413
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Just a moment...",
+  "lang": "en-us",
+  "pageHeight": 844,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#6b6b6b",
+    62
+   ],
+   [
+    "#1a1a1a",
+    35
+   ],
+   [
+    "#9e9e9e",
+    23
+   ],
+   [
+    "#a370fc",
+    21
+   ],
+   [
+    "#000000",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1000
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "canva-sans",
+    122
+   ],
+   [
+    "canva",
+    35
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    106
+   ],
+   [
+    "28px/400",
+    35
+   ],
+   [
+    "24px/700",
+    16
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [
+   [
+    "600px",
+    1
+   ]
+  ],
+  "sections": [],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "We’ll have you designing again soon",
+    "size": "28px",
+    "weight": "400",
+    "lh": "36.4px",
+    "ls": "normal",
+    "family": "canva",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 198
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "If you can’t get past this page, visit the Help Centre to see why this",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "canva-sans",
+    "color": "#6b6b6b",
+    "transform": "none",
+    "y": 442
+   }
+  ],
+  "btns": []
+ }
+}

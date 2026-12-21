@@ -1,0 +1,2082 @@
+{
+ "url": "https://calendly.com",
+ "slug": "calendly",
+ "measuredAt": "2026-12-21T09:18:37.978Z",
+ "desktop": {
+  "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+  "lang": "en",
+  "pageHeight": 10472,
+  "bodyBg": "#fcfbf8",
+  "tokenVars": [
+   [
+    "--section-padding-x",
+    "calc(.25rem*10)"
+   ],
+   [
+    "--section-rounded-divider-height",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--page-content-width-with-sidebar",
+    "880px"
+   ],
+   [
+    "--spacing-gap-xxs",
+    "calc(.25rem*1)"
+   ],
+   [
+    "--spacing-gap-xs",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-gap-sm",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-gap-md",
+    "calc(.25rem*4)"
+   ],
+   [
+    "--spacing-gap-lg",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--spacing-gap-xl",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--spacing-gap-2xl",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-gap-3xl",
+    "calc(.25rem*14)"
+   ],
+   [
+    "--spacing-gap-4xl",
+    "calc(.25rem*16)"
+   ],
+   [
+    "--spacing-gap-8xl",
+    "calc(.25rem*32)"
+   ],
+   [
+    "--spacing-gap-xxs-fixed",
+    "calc(.25rem*1)"
+   ],
+   [
+    "--spacing-gap-xs-fixed",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-gap-sm-fixed",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-gap-md-fixed",
+    "calc(.25rem*4)"
+   ],
+   [
+    "--spacing-gap-lg-fixed",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--spacing-gap-xl-fixed",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--spacing-gap-2xl-fixed",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-gap-3xl-fixed",
+    "calc(.25rem*14)"
+   ],
+   [
+    "--spacing-gap-4xl-fixed",
+    "calc(.25rem*16)"
+   ],
+   [
+    "--spacing-btn-vertical-standard",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-btn-vertical-small",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-btn-vertical-tertiary",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-section-default",
+    "calc(.25rem*30)"
+   ],
+   [
+    "--spacing-section-large",
+    "calc(.25rem*24)"
+   ],
+   [
+    "--spacing-section-medium",
+    "calc(.25rem*16)"
+   ],
+   [
+    "--spacing-section-small",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-section-padding-vertical-large",
+    "calc(.25rem*24)"
+   ],
+   [
+    "--spacing-page-padding-horizontal",
+    "120px"
+   ],
+   [
+    "--page-content-width-with-toc",
+    "680px"
+   ],
+   [
+    "--hc-main-max-width-with-toc",
+    "calc(680px + 2*32px)"
+   ],
+   [
+    "--hc-main-max-width",
+    "calc(880px + 2*32px)"
+   ],
+   [
+    "--toc-popover-height",
+    "0px"
+   ],
+   [
+    "--header-gab-height",
+    "0px"
+   ],
+   [
+    "--header-height",
+    "68px"
+   ],
+   [
+    "--header-height-mobile",
+    "56px"
+   ],
+   [
+    "--sidebar-width",
+    "280px"
+   ],
+   [
+    "--toc-width",
+    "304px"
+   ],
+   [
+    "--mobile-nav-height",
+    "64px"
+   ],
+   [
+    "--layout-max-width",
+    "1920px"
+   ],
+   [
+    "--input-focus-outline",
+    "1px solid Canvas"
+   ],
+   [
+    "--highlight-bg-color",
+    "#b400aa"
+   ],
+   [
+    "--highlight-selected-bg-color",
+    "#006400"
+   ]
+  ],
+  "text": [
+   [
+    "#5f6d77",
+    2255
+   ],
+   [
+    "#071a31",
+    1408
+   ],
+   [
+    "#fcfbf8@0.70",
+    595
+   ],
+   [
+    "#fcfbf8",
+    392
+   ],
+   [
+    "#3d464e",
+    194
+   ],
+   [
+    "#000000",
+    59
+   ],
+   [
+    "#ffffff",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfbf8",
+    1012
+   ],
+   [
+    "#ffffff",
+    198
+   ],
+   [
+    "#f5f3ee",
+    95
+   ],
+   [
+    "#071a31",
+    93
+   ],
+   [
+    "#e4e6e9",
+    45
+   ],
+   [
+    "#c3dffe",
+    26
+   ],
+   [
+    "#f2f8de",
+    17
+   ],
+   [
+    "#6bb1ff",
+    12
+   ],
+   [
+    "#baf0ec",
+    12
+   ],
+   [
+    "#d4c2ff",
+    12
+   ],
+   [
+    "#071a31@0.05",
+    3
+   ],
+   [
+    "#fcfbf8@0.05",
+    2
+   ],
+   [
+    "#6bb1ff@0.60",
+    0
+   ],
+   [
+    "#071a31@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #fcfbf8@0.10",
+    12
+   ],
+   [
+    "1px #071a31@0.05",
+    10
+   ],
+   [
+    "2px null",
+    5
+   ],
+   [
+    "1px #fcfbf8",
+    2
+   ],
+   [
+    "1px #071a31",
+    1
+   ],
+   [
+    "1px #0c2d54",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, system-ui, -apple-system",
+    3634
+   ],
+   [
+    "\"Calendly Sans\", system-ui, -apple-system",
+    893
+   ],
+   [
+    "\"Wulkan Text\", system-ui, -apple-system",
+    588
+   ],
+   [
+    "ui-sans-serif, system-ui, sans-serif",
+    28
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1485
+   ],
+   [
+    "14px/400",
+    859
+   ],
+   [
+    "36px/500",
+    598
+   ],
+   [
+    "18px/400",
+    502
+   ],
+   [
+    "20px/500",
+    351
+   ],
+   [
+    "28px/500",
+    298
+   ],
+   [
+    "12px/500",
+    252
+   ],
+   [
+    "60px/500",
+    181
+   ],
+   [
+    "16px/500",
+    170
+   ],
+   [
+    "14px/500",
+    123
+   ],
+   [
+    "48px/500",
+    116
+   ],
+   [
+    "12px/600",
+    65
+   ],
+   [
+    "18px/500",
+    60
+   ],
+   [
+    "72px/500",
+    38
+   ],
+   [
+    "24px/500",
+    27
+   ],
+   [
+    "12px/400",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    60
+   ],
+   [
+    "4px",
+    59
+   ],
+   [
+    "24px",
+    51
+   ],
+   [
+    "8px",
+    20
+   ],
+   [
+    "32px",
+    20
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(95, 109, 119, 0.04) 0px 4px 5px 0px, rgba(95, 109, 119, 0.04) 0px 10px 15px 0px, rgba(95, 109, 119, 0.1) 0px 40px 50px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(11, 53, 88, 0.16) 0",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "640px",
+    12
+   ],
+   [
+    "1280px",
+    8
+   ],
+   [
+    "1920px",
+    4
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "920px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/24px",
+   "24px/24px",
+   "120px/120px",
+   "120px/120px",
+   "120px/120px",
+   "152px/120px",
+   "120px/120px",
+   "120px/120px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "sticky",
+   "bg": "#fcfbf8",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All the work around meetings, handled.",
+    "size": "72px",
+    "weight": "500",
+    "lh": "79.2px",
+    "ls": "-2px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 188
+   },
+   {
+    "tag": "h2",
+    "text": "Book meetings with the world’s #1 scheduling tool",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 750
+   },
+   {
+    "tag": "h2",
+    "text": "Actionable, shareable recaps for every meeting",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 750
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible, built-in payment tools",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 770
+   },
+   {
+    "tag": "h2",
+    "text": "Built for people whose work runs on meetings",
+    "size": "60px",
+    "weight": "500",
+    "lh": "66px",
+    "ls": "-2px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1378
+   },
+   {
+    "tag": "h3",
+    "text": "Book",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1780
+   },
+   {
+    "tag": "h3",
+    "text": "Prep",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1780
+   },
+   {
+    "tag": "h3",
+    "text": "Capture",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1780
+   },
+   {
+    "tag": "h3",
+    "text": "Follow up",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1780
+   },
+   {
+    "tag": "h2",
+    "text": "A better way to book your meetings",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "-2px",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 2553
+   },
+   {
+    "tag": "h2",
+    "text": "Actionable recaps for every meeting",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "-2px",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 4748
+   },
+   {
+    "tag": "h3",
+    "text": "Clear summaries with next steps",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4944
+   },
+   {
+    "tag": "h3",
+    "text": "Pre-drafted follow-up emails",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5078
+   },
+   {
+    "tag": "h3",
+    "text": "Works with your tools",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5155
+   },
+   {
+    "tag": "h3",
+    "text": "Instant meeting recall",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5232
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible payment options that fit your business",
+    "size": "48px",
+    "weight": "500",
+    "lh": "52.8px",
+    "ls": "-2px",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 5568
+   },
+   {
+    "tag": "h3",
+    "text": "Upfront meeting payments",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5764
+   },
+   {
+    "tag": "h3",
+    "text": "Meeting packages",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5898
+   },
+   {
+    "tag": "h3",
+    "text": "Invoices",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5975
+   },
+   {
+    "tag": "h3",
+    "text": "Payment links",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6052
+   },
+   {
+    "tag": "h2",
+    "text": "Real customers. Real results.",
+    "size": "60px",
+    "weight": "500",
+    "lh": "66px",
+    "ls": "-2px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6413
+   },
+   {
+    "tag": "h3",
+    "text": "100% attendance rate",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 6641
+   },
+   {
+    "tag": "h3",
+    "text": "75 hours saved monthly",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 6641
+   },
+   {
+    "tag": "h3",
+    "text": "80% reduction in booking-related emails",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "-1px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 6641
+   },
+   {
+    "tag": "h2",
+    "text": "Connect Calendly with your favorite tools",
+    "size": "60px",
+    "weight": "500",
+    "lh": "66px",
+    "ls": "-2px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 7462
+   },
+   {
+    "tag": "h2",
+    "text": "From the first meeting to the follow-up",
+    "size": "60px",
+    "weight": "500",
+    "lh": "66px",
+    "ls": "-2px",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 8512
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9554
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9722
+   },
+   {
+    "tag": "h3",
+    "text": "Integrations",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9554
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9804
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9554
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9804
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "18px",
+    "weight": "500",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 9972
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "From AI-powered scheduling to automated meeting recaps and follow-ups,",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 370
+   },
+   {
+    "tag": "p",
+    "text": "Giving you complete control and total customization, Calendly is the e",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 885
+   },
+   {
+    "tag": "p",
+    "text": "Finish the day knowing every meeting was captured, next steps were tra",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 885
+   },
+   {
+    "tag": "p",
+    "text": "Charge upfront for meetings, sell packages, and send invoices with pay",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 865
+   },
+   {
+    "tag": "p",
+    "text": "Meetings move you forward, but the work around them can slow you down.",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 1526
+   },
+   {
+    "tag": "p",
+    "text": "A client reaches out to book a meeting. They pick a time that works fo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 1826
+   },
+   {
+    "tag": "p",
+    "text": "Connect your calendars, set your hours, and control exactly when you'r",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 2879
+   },
+   {
+    "tag": "p",
+    "text": "From one-on-one calls to multi-host meetings, pre-built event types ma",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 3081
+   }
+  ],
+  "btns": [
+   {
+    "text": "Talk to sales",
+    "bg": null,
+    "color": "#071a31",
+    "border": "2px null",
+    "radius": "8px",
+    "pad": "8px 4px",
+    "h": 48,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Log In",
+    "bg": null,
+    "color": "#071a31",
+    "border": "1px #071a31",
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Get startedGet started for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#fcfbf8",
+    "color": "#071a31",
+    "border": "1px #fcfbf8",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 453
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": "#fcfbf8",
+    "color": "#071a31",
+    "border": "1px #fcfbf8",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 453
+   },
+   {
+    "text": "Start for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1634
+   },
+   {
+    "text": "View all integrations",
+    "bg": null,
+    "color": "#071a31",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "8px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7667
+   },
+   {
+    "text": "Start for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8768
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(252, 251, 248)",
+ "mobile": {
+  "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+  "lang": "en",
+  "pageHeight": 16895,
+  "bodyBg": "#fcfbf8",
+  "tokenVars": [
+   [
+    "--section-padding-x",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--section-rounded-divider-height",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--page-content-width-with-sidebar",
+    "880px"
+   ],
+   [
+    "--spacing-gap-xxs",
+    "calc(.25rem*1)"
+   ],
+   [
+    "--spacing-gap-xs",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-gap-sm",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-gap-md",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-gap-lg",
+    "calc(.25rem*4)"
+   ],
+   [
+    "--spacing-gap-xl",
+    "calc(.25rem*5)"
+   ],
+   [
+    "--spacing-gap-2xl",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--spacing-gap-3xl",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--spacing-gap-4xl",
+    "calc(.25rem*10)"
+   ],
+   [
+    "--spacing-gap-8xl",
+    "calc(.25rem*20)"
+   ],
+   [
+    "--spacing-gap-xxs-fixed",
+    "calc(.25rem*1)"
+   ],
+   [
+    "--spacing-gap-xs-fixed",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-gap-sm-fixed",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-gap-md-fixed",
+    "calc(.25rem*4)"
+   ],
+   [
+    "--spacing-gap-lg-fixed",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--spacing-gap-xl-fixed",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--spacing-gap-2xl-fixed",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-gap-3xl-fixed",
+    "calc(.25rem*14)"
+   ],
+   [
+    "--spacing-gap-4xl-fixed",
+    "calc(.25rem*16)"
+   ],
+   [
+    "--spacing-btn-vertical-standard",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-btn-vertical-small",
+    "calc(.25rem*3)"
+   ],
+   [
+    "--spacing-btn-vertical-tertiary",
+    "calc(.25rem*2)"
+   ],
+   [
+    "--spacing-section-default",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-section-large",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-section-medium",
+    "calc(.25rem*8)"
+   ],
+   [
+    "--spacing-section-small",
+    "calc(.25rem*6)"
+   ],
+   [
+    "--spacing-section-padding-vertical-large",
+    "calc(.25rem*12)"
+   ],
+   [
+    "--spacing-page-padding-horizontal",
+    "24px"
+   ],
+   [
+    "--page-content-width-with-toc",
+    "680px"
+   ],
+   [
+    "--hc-main-max-width-with-toc",
+    "calc(680px + 2*24px)"
+   ],
+   [
+    "--hc-main-max-width",
+    "calc(880px + 2*24px)"
+   ],
+   [
+    "--toc-popover-height",
+    "0px"
+   ],
+   [
+    "--header-gab-height",
+    "0px"
+   ],
+   [
+    "--header-height",
+    "64px"
+   ],
+   [
+    "--header-height-mobile",
+    "56px"
+   ],
+   [
+    "--sidebar-width",
+    "280px"
+   ],
+   [
+    "--toc-width",
+    "304px"
+   ],
+   [
+    "--mobile-nav-height",
+    "64px"
+   ],
+   [
+    "--layout-max-width",
+    "1920px"
+   ],
+   [
+    "--input-focus-outline",
+    "1px solid Canvas"
+   ],
+   [
+    "--highlight-bg-color",
+    "#b400aa"
+   ],
+   [
+    "--highlight-selected-bg-color",
+    "#006400"
+   ]
+  ],
+  "text": [
+   [
+    "#5f6d77",
+    3989
+   ],
+   [
+    "#071a31",
+    1271
+   ],
+   [
+    "#fcfbf8@0.70",
+    595
+   ],
+   [
+    "#fcfbf8",
+    395
+   ],
+   [
+    "#3d464e",
+    194
+   ],
+   [
+    "#000000",
+    59
+   ],
+   [
+    "#ffffff",
+    45
+   ]
+  ],
+  "bg": [
+   [
+    "#fcfbf8",
+    1023
+   ],
+   [
+    "#ffffff",
+    518
+   ],
+   [
+    "#f5f3ee",
+    198
+   ],
+   [
+    "#071a31",
+    117
+   ],
+   [
+    "#c3dffe",
+    22
+   ],
+   [
+    "#f2f8de",
+    10
+   ],
+   [
+    "#6bb1ff",
+    8
+   ],
+   [
+    "#071a31@0.05",
+    8
+   ],
+   [
+    "#baf0ec",
+    8
+   ],
+   [
+    "#d4c2ff",
+    7
+   ],
+   [
+    "#fcfbf8@0.05",
+    4
+   ],
+   [
+    "#6bb1ff@0.60",
+    0
+   ],
+   [
+    "#071a31@0.10",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #071a31@0.05",
+    16
+   ],
+   [
+    "1px #fcfbf8@0.10",
+    12
+   ],
+   [
+    "2px null",
+    4
+   ],
+   [
+    "1px #fcfbf8",
+    2
+   ],
+   [
+    "1px #071a31",
+    2
+   ],
+   [
+    "1px #0c2d54",
+    1
+   ],
+   [
+    "1px #d8dce0",
+    1
+   ],
+   [
+    "1px #071a31@0.20",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist, system-ui, -apple-system",
+    5234
+   ],
+   [
+    "\"Calendly Sans\", system-ui, -apple-system",
+    893
+   ],
+   [
+    "\"Wulkan Text\", system-ui, -apple-system",
+    588
+   ],
+   [
+    "ui-sans-serif, system-ui, sans-serif",
+    28
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2478
+   ],
+   [
+    "12px/400",
+    1416
+   ],
+   [
+    "24px/500",
+    598
+   ],
+   [
+    "16px/400",
+    570
+   ],
+   [
+    "18px/500",
+    351
+   ],
+   [
+    "12px/500",
+    294
+   ],
+   [
+    "22px/500",
+    274
+   ],
+   [
+    "16px/500",
+    204
+   ],
+   [
+    "36px/500",
+    181
+   ],
+   [
+    "28px/500",
+    140
+   ],
+   [
+    "14px/500",
+    107
+   ],
+   [
+    "12px/600",
+    65
+   ],
+   [
+    "40px/500",
+    38
+   ],
+   [
+    "20px/500",
+    27
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    108
+   ],
+   [
+    "8px",
+    45
+   ],
+   [
+    "24px",
+    35
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "20px",
+    12
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(11, 53, 88, 0.16) 0",
+    4
+   ],
+   [
+    "rgba(95, 109, 119, 0.04) 0px 4px 5px 0px, rgba(95, 109, 119, 0.04) 0px 10px 15px 0px, rgba(95, 109, 119, 0.1) 0px 40px 50px 0px",
+    1
+   ],
+   [
+    "rgba(71, 103, 136, 0.04) 0px 1px 2px 0px, rgba(71, 103, 136, 0.03) 0px 4px 8px 0px, rgba(71, 103, 136, 0.08) 0px 12px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1280px",
+    8
+   ],
+   [
+    "1920px",
+    4
+   ],
+   [
+    "1440px",
+    2
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "700px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/8px",
+   "8px/8px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "80px/48px",
+   "48px/48px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 64,
+   "pos": "fixed",
+   "bg": "#fcfbf8",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "All the work around meetings, handled.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 112
+   },
+   {
+    "tag": "h2",
+    "text": "Book meetings with the world’s #1 scheduling tool",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 668
+   },
+   {
+    "tag": "h2",
+    "text": "Actionable, shareable recaps for every meeting",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 669
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible, built-in payment tools",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 669
+   },
+   {
+    "tag": "h2",
+    "text": "Built for people whose work runs on meetings",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1256
+   },
+   {
+    "tag": "h3",
+    "text": "Book",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 1633
+   },
+   {
+    "tag": "h3",
+    "text": "Prep",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 2112
+   },
+   {
+    "tag": "h3",
+    "text": "Capture",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 2608
+   },
+   {
+    "tag": "h3",
+    "text": "Follow up",
+    "size": "28px",
+    "weight": "500",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 3103
+   },
+   {
+    "tag": "h2",
+    "text": "A better way to book your meetings",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 3699
+   },
+   {
+    "tag": "h2",
+    "text": "Actionable recaps for every meeting",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 7228
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible payment options that fit your business",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "normal",
+    "family": "\"Wulkan Text\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 9589
+   },
+   {
+    "tag": "h2",
+    "text": "Real customers. Real results.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12010
+   },
+   {
+    "tag": "h3",
+    "text": "100% attendance rate",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 12145
+   },
+   {
+    "tag": "h3",
+    "text": "75 hours saved monthly",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 12145
+   },
+   {
+    "tag": "h3",
+    "text": "80% reduction in booking-related emails",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 12145
+   },
+   {
+    "tag": "h2",
+    "text": "Connect Calendly with your favorite tools",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 12802
+   },
+   {
+    "tag": "h2",
+    "text": "From the first meeting to the follow-up",
+    "size": "36px",
+    "weight": "500",
+    "lh": "39.6px",
+    "ls": "normal",
+    "family": "\"Calendly Sans\", system-ui",
+    "color": "#071a31",
+    "transform": "none",
+    "y": 14230
+   },
+   {
+    "tag": "h3",
+    "text": "Products",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 15077
+   },
+   {
+    "tag": "h3",
+    "text": "Features",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 15222
+   },
+   {
+    "tag": "h3",
+    "text": "Integrations",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 15471
+   },
+   {
+    "tag": "h3",
+    "text": "Solutions",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 15694
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 15814
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 16037
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 16183
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "From AI-powered scheduling to automated meeting recaps and follow-ups,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#fcfbf8",
+    "transform": "none",
+    "y": 260
+   },
+   {
+    "tag": "p",
+    "text": "Giving you complete control and total customization, Calendly is the e",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 760
+   },
+   {
+    "tag": "p",
+    "text": "Finish the day knowing every meeting was captured, next steps were tra",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 760
+   },
+   {
+    "tag": "p",
+    "text": "Charge upfront for meetings, sell packages, and send invoices with pay",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 734
+   },
+   {
+    "tag": "p",
+    "text": "Meetings move you forward, but the work around them can slow you down.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 1387
+   },
+   {
+    "tag": "p",
+    "text": "A client reaches out to book a meeting. They pick a time that works fo",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 1679
+   },
+   {
+    "tag": "p",
+    "text": "Before the meeting, get all of the info you need in one place. Callie ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 2158
+   },
+   {
+    "tag": "p",
+    "text": "While you run the meeting, Notetaker captures the conversation. The re",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Geist, system-ui",
+    "color": "#5f6d77",
+    "transform": "none",
+    "y": 2653
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get startedGet started for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#fcfbf8",
+    "color": "#071a31",
+    "border": "1px #fcfbf8",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 370
+   },
+   {
+    "text": "Sign up with Microsoft",
+    "bg": "#fcfbf8",
+    "color": "#071a31",
+    "border": "1px #fcfbf8",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 432
+   },
+   {
+    "text": "Start for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1519
+   },
+   {
+    "text": "View all integrations",
+    "bg": null,
+    "color": "#071a31",
+    "border": "2px null",
+    "radius": "0px",
+    "pad": "8px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 12998
+   },
+   {
+    "text": "Start for free",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "2px null",
+    "radius": "10px",
+    "pad": "12px 20px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 14515
+   },
+   {
+    "text": "Decline",
+    "bg": null,
+    "color": "#071a31",
+    "border": "1px #071a31",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 765
+   },
+   {
+    "text": "I understand",
+    "bg": "#071a31",
+    "color": "#fcfbf8",
+    "border": "1px #071a31",
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 765
+   }
+  ]
+ }
+}

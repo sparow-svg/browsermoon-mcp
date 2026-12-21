@@ -1,0 +1,1352 @@
+{
+ "url": "https://nothing.tech",
+ "slug": "nothing",
+ "measuredAt": "2026-12-21T09:31:49.749Z",
+ "desktop": {
+  "title": "Nothing | UK",
+  "lang": "en",
+  "pageHeight": 8232,
+  "bodyBg": "#f4f4f4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#040404",
+    594
+   ],
+   [
+    "#595a5a",
+    525
+   ],
+   [
+    "#333333",
+    511
+   ],
+   [
+    "#526e7a",
+    498
+   ],
+   [
+    "#ffffff",
+    249
+   ],
+   [
+    "#3c3c3c",
+    194
+   ],
+   [
+    "#ffffff@0.80",
+    46
+   ],
+   [
+    "#d8d9d9",
+    39
+   ],
+   [
+    "#b1b3b3",
+    18
+   ],
+   [
+    "#265974",
+    15
+   ],
+   [
+    "#000000",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#f4f4f4",
+    959
+   ],
+   [
+    "#ffffff@0.80",
+    154
+   ],
+   [
+    "#595a5a@0.05",
+    151
+   ],
+   [
+    "#d8d9d9@0.50",
+    128
+   ],
+   [
+    "#3c3c3c@0.74",
+    109
+   ],
+   [
+    "#040404",
+    69
+   ],
+   [
+    "#ededed",
+    43
+   ],
+   [
+    "#ffffff",
+    28
+   ],
+   [
+    "#ffc700",
+    6
+   ],
+   [
+    "#3c3c3c@0.60",
+    2
+   ],
+   [
+    "#eeeeee",
+    1
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#d8d9d9",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.30",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial, sans-serif",
+    1051
+   ],
+   [
+    "\"Geist Variable\", sans-serif",
+    591
+   ],
+   [
+    "NType82-Regular, sans-serif",
+    505
+   ],
+   [
+    "\"Geist Mono Variable\", monospace",
+    450
+   ],
+   [
+    "Ndot-Bold, sans-serif",
+    82
+   ],
+   [
+    "Ndot-Regular, sans-serif",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/700",
+    551
+   ],
+   [
+    "15px/400",
+    473
+   ],
+   [
+    "16px/400",
+    385
+   ],
+   [
+    "14px/400",
+    314
+   ],
+   [
+    "12px/400",
+    225
+   ],
+   [
+    "48px/400",
+    216
+   ],
+   [
+    "32px/400",
+    164
+   ],
+   [
+    "11px/400",
+    117
+   ],
+   [
+    "20px/57",
+    82
+   ],
+   [
+    "18px/400",
+    72
+   ],
+   [
+    "24px/400",
+    53
+   ],
+   [
+    "16px/700",
+    27
+   ],
+   [
+    "20px/55",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    14
+   ],
+   [
+    "4px",
+    12
+   ],
+   [
+    "3px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 20px 50px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "672px",
+    3
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "680px",
+    1
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "144px/144px",
+   "0px/8px"
+  ],
+  "nav": {
+   "h": 99,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Sounds like you’re saving on award-winning tech",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 692
+   },
+   {
+    "tag": "h2",
+    "text": "Shop by category",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 1000
+   },
+   {
+    "tag": "h2",
+    "text": "Work smarter",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2296
+   },
+   {
+    "tag": "h2",
+    "text": "Make it yours.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 2600
+   },
+   {
+    "tag": "h2",
+    "text": "On set with V, our newGlobal Brand Ambassadorfor Headphone (1) Pro",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3944
+   },
+   {
+    "tag": "h2",
+    "text": "A conversation in New York City with Kelela + Sage Elsesser",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 4461
+   },
+   {
+    "tag": "h2",
+    "text": "Pack your sound",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 4786
+   },
+   {
+    "tag": "h3",
+    "text": "CMF Speaker M",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 5457
+   },
+   {
+    "tag": "h3",
+    "text": "CMF Speaker S",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 5457
+   },
+   {
+    "tag": "h2",
+    "text": "We put Charli xcx in a room for five days to test the battery on Headp",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 6541
+   },
+   {
+    "tag": "h2",
+    "text": "Why buy on nothing.tech",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 6973
+   },
+   {
+    "tag": "h2",
+    "text": "Join our mailing list",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7450
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 7917
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 7917
+   },
+   {
+    "tag": "h2",
+    "text": "Store",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 7917
+   },
+   {
+    "tag": "h2",
+    "text": "Support",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 7917
+   },
+   {
+    "tag": "h2",
+    "text": "Store locator",
+    "size": "14px",
+    "weight": "400",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#040404",
+    "transform": "uppercase",
+    "y": 345
+   },
+   {
+    "tag": "h3",
+    "text": "Are you in the right place?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 386
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "With your agreement, we and our 28 partners use cookies or similar tec",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Arial, sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 301
+   },
+   {
+    "tag": "p",
+    "text": "We and our partners do the following data processing:Advertising, Anal",
+    "size": "12px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Arial, sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 460
+   },
+   {
+    "tag": "p",
+    "text": "At the Rockefeller Center for the launch of Headphone (1) Pro.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#595a5a",
+    "transform": "none",
+    "y": 4541
+   },
+   {
+    "tag": "p",
+    "text": "Take the party everywhere with Custom EQs, 18 hours of play and next l",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#3c3c3c",
+    "transform": "none",
+    "y": 4850
+   },
+   {
+    "tag": "p",
+    "text": "Boosted with a two driver system for deeper bass and sharper vocals.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#595a5a",
+    "transform": "none",
+    "y": 5494
+   },
+   {
+    "tag": "p",
+    "text": "It looks like you're in United States but browsing the store for Unite",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#3c3c3c",
+    "transform": "none",
+    "y": 421
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn More →",
+    "bg": "#eeeeee",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "2px 25px",
+    "h": 40,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 624
+   },
+   {
+    "text": "Agree and close",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000@0.30",
+    "radius": "8px",
+    "pad": "2px 25px",
+    "h": 40,
+    "size": "16px",
+    "weight": "700",
+    "shadow": null,
+    "y": 624
+   },
+   {
+    "text": "Shop sale",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 828
+   },
+   {
+    "text": "Discover",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2384
+   },
+   {
+    "text": "Discover the campaign",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4349
+   },
+   {
+    "text": "Read the interview",
+    "bg": "#040404",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4602
+   },
+   {
+    "text": "Discover Headphone (a)",
+    "bg": "#040404",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6645
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffc700",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7689
+   },
+   {
+    "text": "Go to United States",
+    "bg": "#ffc700",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 481
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(244, 244, 244)",
+ "mobile": {
+  "title": "Nothing | UK",
+  "lang": "en",
+  "pageHeight": 844,
+  "bodyBg": "#f4f4f4",
+  "tokenVars": [],
+  "text": [
+   [
+    "#040404",
+    560
+   ],
+   [
+    "#595a5a",
+    525
+   ],
+   [
+    "#333333",
+    511
+   ],
+   [
+    "#526e7a",
+    498
+   ],
+   [
+    "#ffffff",
+    249
+   ],
+   [
+    "#3c3c3c",
+    194
+   ],
+   [
+    "#ffffff@0.80",
+    46
+   ],
+   [
+    "#d8d9d9",
+    39
+   ],
+   [
+    "#b1b3b3",
+    18
+   ],
+   [
+    "#265974",
+    15
+   ],
+   [
+    "#000000",
+    12
+   ]
+  ],
+  "bg": [
+   [
+    "#f4f4f4",
+    7545
+   ],
+   [
+    "#595a5a@0.05",
+    2487
+   ],
+   [
+    "#ffffff@0.80",
+    2150
+   ],
+   [
+    "#ededed",
+    1402
+   ],
+   [
+    "#3c3c3c@0.74",
+    1000
+   ],
+   [
+    "#ffffff",
+    798
+   ],
+   [
+    "#d8d9d9@0.50",
+    709
+   ],
+   [
+    "#040404",
+    373
+   ],
+   [
+    "#ffc700",
+    116
+   ],
+   [
+    "#3c3c3c@0.60",
+    50
+   ],
+   [
+    "#eeeeee",
+    41
+   ],
+   [
+    "#000000",
+    41
+   ],
+   [
+    "#d8d9d9",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000@0.30",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial, sans-serif",
+    1051
+   ],
+   [
+    "\"Geist Variable\", sans-serif",
+    591
+   ],
+   [
+    "NType82-Regular, sans-serif",
+    505
+   ],
+   [
+    "\"Geist Mono Variable\", monospace",
+    416
+   ],
+   [
+    "Ndot-Bold, sans-serif",
+    82
+   ],
+   [
+    "Ndot-Regular, sans-serif",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    698
+   ],
+   [
+    "11px/700",
+    551
+   ],
+   [
+    "16px/400",
+    457
+   ],
+   [
+    "14px/400",
+    280
+   ],
+   [
+    "24px/400",
+    212
+   ],
+   [
+    "32px/400",
+    195
+   ],
+   [
+    "11px/400",
+    117
+   ],
+   [
+    "20px/57",
+    46
+   ],
+   [
+    "16px/57",
+    36
+   ],
+   [
+    "14px/700",
+    27
+   ],
+   [
+    "20px/400",
+    26
+   ],
+   [
+    "20px/55",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    14
+   ],
+   [
+    "4px",
+    12
+   ],
+   [
+    "3px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 20px 50px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "600px",
+    4
+   ],
+   [
+    "672px",
+    3
+   ],
+   [
+    "640px",
+    2
+   ],
+   [
+    "1152px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "40px/40px",
+   "0px/8px"
+  ],
+  "nav": {
+   "h": 95,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Sounds like you’re saving on award-winning tech",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 541
+   },
+   {
+    "tag": "h2",
+    "text": "Shop by category",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 743
+   },
+   {
+    "tag": "h2",
+    "text": "Work smarter",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1770
+   },
+   {
+    "tag": "h2",
+    "text": "Make it yours.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 1986
+   },
+   {
+    "tag": "h2",
+    "text": "On set with V, our newGlobal Brand Ambassadorfor Headphone (1) Pro",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3025
+   },
+   {
+    "tag": "h2",
+    "text": "A conversation in New York City with Kelela + Sage Elsesser",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 3357
+   },
+   {
+    "tag": "h2",
+    "text": "Pack your sound",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 3623
+   },
+   {
+    "tag": "h3",
+    "text": "CMF Speaker M",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 4047
+   },
+   {
+    "tag": "h3",
+    "text": "CMF Speaker S",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 4489
+   },
+   {
+    "tag": "h2",
+    "text": "We put Charli xcx in a room for five days to test the battery on Headp",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 5498
+   },
+   {
+    "tag": "h2",
+    "text": "Why buy on nothing.tech",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 5799
+   },
+   {
+    "tag": "h2",
+    "text": "Join our mailing list",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6080
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 6460
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 6669
+   },
+   {
+    "tag": "h2",
+    "text": "Store",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 6854
+   },
+   {
+    "tag": "h2",
+    "text": "Support",
+    "size": "12px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#595a5a",
+    "transform": "uppercase",
+    "y": 7015
+   },
+   {
+    "tag": "h2",
+    "text": "Store locator",
+    "size": "14px",
+    "weight": "400",
+    "lh": "17.5px",
+    "ls": "normal",
+    "family": "\"Geist Mono Variable\", monospace",
+    "color": "#040404",
+    "transform": "uppercase",
+    "y": 306
+   },
+   {
+    "tag": "h3",
+    "text": "Are you in the right place?",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "normal",
+    "family": "NType82-Regular, sans-serif",
+    "color": "#040404",
+    "transform": "none",
+    "y": 348
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "With your agreement, we and our 28 partners use cookies or similar tec",
+    "size": "12px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Arial, sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 216
+   },
+   {
+    "tag": "p",
+    "text": "We and our partners do the following data processing:Advertising, Anal",
+    "size": "12px",
+    "weight": "400",
+    "lh": "19.2px",
+    "ls": "normal",
+    "family": "Arial, sans-serif",
+    "color": "#333333",
+    "transform": "none",
+    "y": 384
+   },
+   {
+    "tag": "p",
+    "text": "At the Rockefeller Center for the launch of Headphone (1) Pro.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#595a5a",
+    "transform": "none",
+    "y": 3426
+   },
+   {
+    "tag": "p",
+    "text": "Take the party everywhere with Custom EQs, 18 hours of play and next l",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#3c3c3c",
+    "transform": "none",
+    "y": 3671
+   },
+   {
+    "tag": "p",
+    "text": "Boosted with a two driver system for deeper bass and sharper vocals.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#595a5a",
+    "transform": "none",
+    "y": 4081
+   },
+   {
+    "tag": "p",
+    "text": "It looks like you're in United States but browsing the store for Unite",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "\"Geist Variable\", sans-serif",
+    "color": "#3c3c3c",
+    "transform": "none",
+    "y": 382
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn More →",
+    "bg": "#eeeeee",
+    "color": "#000000",
+    "border": null,
+    "radius": "8px",
+    "pad": "2px 25px",
+    "h": 40,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 603
+   },
+   {
+    "text": "Agree and close",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px #000000@0.30",
+    "radius": "8px",
+    "pad": "2px 25px",
+    "h": 40,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 653
+   },
+   {
+    "text": "Shop sale",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 637
+   },
+   {
+    "text": "Discover",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1834
+   },
+   {
+    "text": "Discover the campaign",
+    "bg": "#ffffff",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3153
+   },
+   {
+    "text": "Read the interview",
+    "bg": "#040404",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3487
+   },
+   {
+    "text": "Discover Headphone (a)",
+    "bg": "#040404",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5623
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffc700",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6294
+   },
+   {
+    "text": "Go to United States",
+    "bg": "#ffc700",
+    "color": "#040404",
+    "border": null,
+    "radius": "4px",
+    "pad": "12px 16px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 464
+   }
+  ]
+ }
+}

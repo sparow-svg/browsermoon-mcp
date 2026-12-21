@@ -1,0 +1,1429 @@
+{
+ "url": "https://www.glossier.com",
+ "slug": "glossier",
+ "measuredAt": "2026-12-21T09:27:16.927Z",
+ "desktop": {
+  "title": "Glossier",
+  "lang": "en",
+  "pageHeight": 4814,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--promo-badge-background-color",
+    "#0600ff"
+   ],
+   [
+    "--promo-badge-text-color",
+    "#ffffff"
+   ],
+   [
+    "--value-badge-background-color",
+    "#fbd1da"
+   ],
+   [
+    "--value-badge-text-color",
+    "#000000"
+   ],
+   [
+    "--header-height",
+    "2.5rem"
+   ],
+   [
+    "--kl-reviews-color-light-gray",
+    "#e9e9eb"
+   ],
+   [
+    "--rc-color",
+    "#040404"
+   ],
+   [
+    "--rc-active-bg",
+    "#efefef"
+   ],
+   [
+    "--rc-active-color",
+    "#000000"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2093
+   ],
+   [
+    "#101010",
+    270
+   ],
+   [
+    "#666666",
+    237
+   ],
+   [
+    "#ffffff",
+    193
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f7",
+    333
+   ],
+   [
+    "#000000@0.60",
+    187
+   ],
+   [
+    "#ffffff",
+    185
+   ],
+   [
+    "#faf2f4",
+    159
+   ],
+   [
+    "#0600ff",
+    11
+   ],
+   [
+    "#e8e8e8",
+    5
+   ],
+   [
+    "#f0f0f0",
+    3
+   ],
+   [
+    "#f6e3e6",
+    2
+   ],
+   [
+    "#fbd1da",
+    1
+   ],
+   [
+    "#666666",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #e8e8e8",
+    2
+   ],
+   [
+    "1px #000000",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Apercu, \"Gill Sans\", sans-serif",
+    2236
+   ],
+   [
+    "Arial, \"Helvetica Neue\", Helvetica",
+    270
+   ],
+   [
+    "\"Apercu Mono\", monospace",
+    197
+   ],
+   [
+    "\"Apercu Pro\", Helvetica, Arial",
+    155
+   ],
+   [
+    "Apercu, Arial, \"Helvetica Neue\"",
+    79
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1601
+   ],
+   [
+    "12px/400",
+    796
+   ],
+   [
+    "16px/400",
+    372
+   ],
+   [
+    "20px/400",
+    119
+   ],
+   [
+    "12px/700",
+    14
+   ],
+   [
+    "32px/400",
+    13
+   ],
+   [
+    "32px/500",
+    11
+   ],
+   [
+    "11px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    8
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "16px/16px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "16px/30px"
+  ],
+  "nav": {
+   "h": 40,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #000000@0.06"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "SHOP FRAGRANCE",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 912
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Duo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Mini Glossier You Wardrobe Kit",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Doux",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Fragrance Duo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Fleur",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Rêve",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Soie",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1390
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1633
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1633
+   },
+   {
+    "tag": "h2",
+    "text": "FEELING CHEERFUL?",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2227
+   },
+   {
+    "tag": "h2",
+    "text": "GET FESTIVE",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3324
+   },
+   {
+    "tag": "h4",
+    "text": "How can we help?",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4202
+   },
+   {
+    "tag": "h4",
+    "text": "About Glossier",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4202
+   },
+   {
+    "tag": "h4",
+    "text": "Stores",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4202
+   },
+   {
+    "tag": "h4",
+    "text": "Social",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4202
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Take 20% off all full-size scents + body spritzes for a very limited t",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": null,
+    "transform": "none",
+    "y": 6
+   },
+   {
+    "tag": "p",
+    "text": "In the market for a new signature scent? Enjoy 20% off all full-size s",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 180
+   },
+   {
+    "tag": "p",
+    "text": "Get inspired, cross everyone off your list and treat yourself while yo",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2268
+   },
+   {
+    "tag": "p",
+    "text": "At Glossier, we make products inspired by real life, embracing the eth",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4065
+   },
+   {
+    "tag": "p",
+    "text": "You can unsubscribe anytime. For more details, review our Privacy Poli",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4134
+   },
+   {
+    "tag": "p",
+    "text": "Enter your email to be the first to know about offers, new product lau",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 327
+   },
+   {
+    "tag": "p",
+    "text": "By submitting this form and signing up for email, you agree to our Ter",
+    "size": "14px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 535
+   }
+  ],
+  "btns": [
+   {
+    "text": "Play Slideshow Pause Slideshow",
+    "bg": "#0600ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 16,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8
+   },
+   {
+    "text": "Shop now",
+    "bg": "#0600ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 255
+   },
+   {
+    "text": "Shop now",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 912
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Choose set",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1514
+   },
+   {
+    "text": "Shop now",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2376
+   },
+   {
+    "text": "Submit",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "8px 16px",
+    "h": 62,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4065
+   },
+   {
+    "text": "Sign up",
+    "bg": "#f7f7f7",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 473
+   },
+   {
+    "text": "No thanks",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 473
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Glossier",
+  "lang": "en",
+  "pageHeight": 4503,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--promo-badge-background-color",
+    "#0600ff"
+   ],
+   [
+    "--promo-badge-text-color",
+    "#ffffff"
+   ],
+   [
+    "--value-badge-background-color",
+    "#fbd1da"
+   ],
+   [
+    "--value-badge-text-color",
+    "#000000"
+   ],
+   [
+    "--header-height",
+    "2.5rem"
+   ],
+   [
+    "--kl-reviews-color-light-gray",
+    "#e9e9eb"
+   ],
+   [
+    "--rc-color",
+    "#040404"
+   ],
+   [
+    "--rc-active-bg",
+    "#efefef"
+   ],
+   [
+    "--rc-active-color",
+    "#000000"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1713
+   ],
+   [
+    "#101010",
+    272
+   ],
+   [
+    "#666666",
+    233
+   ],
+   [
+    "#ffffff",
+    193
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f7",
+    484
+   ],
+   [
+    "#ffffff",
+    283
+   ],
+   [
+    "#faf2f4",
+    204
+   ],
+   [
+    "#000000@0.60",
+    187
+   ],
+   [
+    "#0600ff",
+    25
+   ],
+   [
+    "#e8e8e8",
+    14
+   ],
+   [
+    "#f0f0f0",
+    10
+   ],
+   [
+    "#f6e3e6",
+    6
+   ],
+   [
+    "#fbd1da",
+    2
+   ],
+   [
+    "#666666",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000",
+    6
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #e8e8e8",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Apercu, \"Gill Sans\", sans-serif",
+    1852
+   ],
+   [
+    "Arial, \"Helvetica Neue\", Helvetica",
+    272
+   ],
+   [
+    "Apercu, Arial, \"Helvetica Neue\"",
+    205
+   ],
+   [
+    "\"Apercu Mono\", monospace",
+    197
+   ],
+   [
+    "\"Apercu Pro\", Helvetica, Arial",
+    29
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1027
+   ],
+   [
+    "12px/400",
+    604
+   ],
+   [
+    "20px/400",
+    391
+   ],
+   [
+    "16px/400",
+    342
+   ],
+   [
+    "28px/400",
+    142
+   ],
+   [
+    "12px/700",
+    14
+   ],
+   [
+    "54px/400",
+    13
+   ],
+   [
+    "28px/500",
+    11
+   ],
+   [
+    "11px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1920px",
+    8
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "12px/12px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "12px/18px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 40,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #000000@0.06"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "SHOP FRAGRANCE",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 828
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Duo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Mini Glossier You Wardrobe Kit",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Doux",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Fragrance Duo",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Fleur",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Rêve",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h3",
+    "text": "Glossier You Soie",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1192
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1452
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1751
+   },
+   {
+    "tag": "h2",
+    "text": "FEELING CHEERFUL?",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2089
+   },
+   {
+    "tag": "h2",
+    "text": "GET FESTIVE",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3066
+   },
+   {
+    "tag": "h3",
+    "text": "How can we help?",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 3912
+   },
+   {
+    "tag": "h3",
+    "text": "About Glossier",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 3959
+   },
+   {
+    "tag": "h3",
+    "text": "Find your store",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4008
+   },
+   {
+    "tag": "h3",
+    "text": "Social",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20.4px",
+    "ls": "0.04px",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 4054
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Take 20% off all full-size scents + body spritzes for a very limited t",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": null,
+    "transform": "none",
+    "y": 3
+   },
+   {
+    "tag": "p",
+    "text": "In the market for a new signature scent? Enjoy 20% off all full-size s",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 170
+   },
+   {
+    "tag": "p",
+    "text": "Get inspired, cross everyone off your list and treat yourself while yo",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2115
+   },
+   {
+    "tag": "p",
+    "text": "At Glossier, we make products inspired by real life, embracing the eth",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Apercu, \"Gill Sans\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3595
+   },
+   {
+    "tag": "p",
+    "text": "You can unsubscribe anytime. For more details, review our Privacy Poli",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3826
+   },
+   {
+    "tag": "p",
+    "text": "Enter your email to be the first to know about offers, new product lau",
+    "size": "14px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 396
+   },
+   {
+    "tag": "p",
+    "text": "By submitting this form and signing up for email, you agree to our Ter",
+    "size": "14px",
+    "weight": "400",
+    "lh": "19.6px",
+    "ls": "normal",
+    "family": "Arial, \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 601
+   }
+  ],
+  "btns": [
+   {
+    "text": "Play Slideshow Pause Slideshow",
+    "bg": "#0600ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 16,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Shop now",
+    "bg": "#0600ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 264
+   },
+   {
+    "text": "Shop now",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 828
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Choose set",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Add to bag",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1341
+   },
+   {
+    "text": "Shop now",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 44,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2223
+   },
+   {
+    "text": "Submit",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "6px 12px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3759
+   },
+   {
+    "text": "Find your store",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 47,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4007
+   },
+   {
+    "text": "Sign up",
+    "bg": "#f7f7f7",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 43,
+    "size": "28px",
+    "weight": "400",
+    "shadow": null,
+    "y": 542
+   },
+   {
+    "text": "No thanks",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 43,
+    "size": "28px",
+    "weight": "400",
+    "shadow": null,
+    "y": 542
+   }
+  ]
+ }
+}

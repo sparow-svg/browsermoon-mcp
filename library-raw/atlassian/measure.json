@@ -1,0 +1,1741 @@
+{
+ "url": "https://www.atlassian.com",
+ "slug": "atlassian",
+ "measuredAt": "2026-12-21T09:15:06.317Z",
+ "desktop": {
+  "title": "Collaboration software for software, IT and business teams | Atlassian",
+  "lang": "en",
+  "pageHeight": 7542,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--wac-color-heading",
+    "#101214"
+   ],
+   [
+    "--wac-color-body",
+    "#292a2e"
+   ]
+  ],
+  "text": [
+   [
+    "#292a2e",
+    2292
+   ],
+   [
+    "#101214",
+    1321
+   ],
+   [
+    "#ffffff",
+    1045
+   ],
+   [
+    "#505258",
+    471
+   ],
+   [
+    "#1868db",
+    165
+   ],
+   [
+    "#1c2b42",
+    54
+   ],
+   [
+    "#4c6b1f",
+    27
+   ],
+   [
+    "#1558bc",
+    15
+   ],
+   [
+    "#803fa5",
+    9
+   ],
+   [
+    "#42526e",
+    7
+   ],
+   [
+    "#63666b",
+    6
+   ],
+   [
+    "#9e4c00",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#1e1f21",
+    305
+   ],
+   [
+    "#ffffff",
+    155
+   ],
+   [
+    "#4c6b1f",
+    71
+   ],
+   [
+    "#f8f8f8",
+    62
+   ],
+   [
+    "#1558bc",
+    37
+   ],
+   [
+    "#803fa5",
+    35
+   ],
+   [
+    "#c75300",
+    35
+   ],
+   [
+    "#101214",
+    28
+   ],
+   [
+    "#1868db",
+    18
+   ],
+   [
+    "#cfe1fd",
+    16
+   ],
+   [
+    "#d3f1a7",
+    16
+   ],
+   [
+    "#ffe48f",
+    16
+   ],
+   [
+    "#eed7fc",
+    16
+   ],
+   [
+    "#f0f1f2",
+    4
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    4
+   ],
+   [
+    "1px #dddee1",
+    2
+   ],
+   [
+    "2px #101214",
+    2
+   ],
+   [
+    "2px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Charlie Text\", \"Charlie Text Fallback\", -apple-system",
+    3537
+   ],
+   [
+    "\"Charlie Display\", -apple-system, BlinkMacSystemFont",
+    1391
+   ],
+   [
+    "\"Charlie Display\"",
+    313
+   ],
+   [
+    "\"Charlie Text\"",
+    104
+   ],
+   [
+    "\"Atlassian Mono\", ui-monospace, Menlo",
+    37
+   ],
+   [
+    "\"Atlassian Mono\", monospace",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1555
+   ],
+   [
+    "20px/400",
+    889
+   ],
+   [
+    "12px/400",
+    606
+   ],
+   [
+    "32px/500",
+    494
+   ],
+   [
+    "24px/400",
+    459
+   ],
+   [
+    "14px/400",
+    377
+   ],
+   [
+    "40px/500",
+    210
+   ],
+   [
+    "48px/500",
+    192
+   ],
+   [
+    "18px/400",
+    126
+   ],
+   [
+    "14px/700",
+    119
+   ],
+   [
+    "16px/500",
+    109
+   ],
+   [
+    "64px/500",
+    61
+   ],
+   [
+    "14px/500",
+    54
+   ],
+   [
+    "18px/500",
+    38
+   ],
+   [
+    "12px/500",
+    37
+   ],
+   [
+    "16px/700",
+    29
+   ],
+   [
+    "96px/700",
+    22
+   ],
+   [
+    "13px/700",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    23
+   ],
+   [
+    "3px",
+    13
+   ],
+   [
+    "10000px",
+    11
+   ],
+   [
+    "100%",
+    10
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(248, 248, 248) 0px 0px 0px 0px",
+    6
+   ]
+  ],
+  "widths": [
+   [
+    "1632px",
+    17
+   ],
+   [
+    "1216px",
+    2
+   ],
+   [
+    "4000px",
+    1
+   ],
+   [
+    "1920px",
+    1
+   ],
+   [
+    "1200px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px",
+   "48px/48px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #292a2e"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Featured apps",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "0.8px",
+    "family": "\"Charlie Text\", -apple-system",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 196
+   },
+   {
+    "tag": "h2",
+    "text": "Atlassian Collections",
+    "size": "12px",
+    "weight": "500",
+    "lh": "15.6px",
+    "ls": "0.8px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 317
+   },
+   {
+    "tag": "h2",
+    "text": "Powered by",
+    "size": "12px",
+    "weight": "500",
+    "lh": "15.6px",
+    "ls": "0.8px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 759
+   },
+   {
+    "tag": "h1",
+    "text": "Discover the power of knowing",
+    "size": "64px",
+    "weight": "500",
+    "lh": "66.56px",
+    "ls": "-1.28px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 232
+   },
+   {
+    "tag": "h2",
+    "text": "Your context, wherever you need it",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 1439
+   },
+   {
+    "tag": "h2",
+    "text": "Connect the work behind the work",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.68px",
+    "ls": "-0.96px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2059
+   },
+   {
+    "tag": "h2",
+    "text": "Transform how your teams work",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.68px",
+    "ls": "-0.96px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3011
+   },
+   {
+    "tag": "h3",
+    "text": "The teamwork platform for the AI era",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h3",
+    "text": "AI-native strategic portfolio management",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h3",
+    "text": "Shatter the service quo",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3485
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver high quality software. Fast.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h3",
+    "text": "Better product decisions in the age of AI",
+    "size": "40px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-0.4px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3429
+   },
+   {
+    "tag": "h2",
+    "text": "Where 350,000+ teams turn context into delivery",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.68px",
+    "ls": "-0.96px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3758
+   },
+   {
+    "tag": "h2",
+    "text": "Built for how modern teams work",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.68px",
+    "ls": "-0.96px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 4728
+   },
+   {
+    "tag": "h3",
+    "text": "Designed for humans and AI collaboration",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5056
+   },
+   {
+    "tag": "h3",
+    "text": "Deep, connected context",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5056
+   },
+   {
+    "tag": "h3",
+    "text": "Secure from the start",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5056
+   },
+   {
+    "tag": "h3",
+    "text": "Proven ROI at scale",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5056
+   },
+   {
+    "tag": "h2",
+    "text": "Fueled by Atlassian’s teamwork expertise and research",
+    "size": "48px",
+    "weight": "500",
+    "lh": "55.68px",
+    "ls": "-0.96px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5418
+   },
+   {
+    "tag": "h3",
+    "text": "The Teamwork Lab reveals how more context = ROI from AI",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "Leading with context: Lessons from Atlassian’s AI journey",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "Inside AI Builders Week: How teams work in the AI era",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "How Cursor is navigating the new shape of product craft",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "Atlassian’s Chief AI officer on building products for humans and agent",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "How AI is changing developer workflows",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h3",
+    "text": "Why individual AI speed isn’t delivering the ROI CIOs expected",
+    "size": "32px",
+    "weight": "500",
+    "lh": "39.68px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6089
+   },
+   {
+    "tag": "h2",
+    "text": "Stop searching. Start shipping.",
+    "size": "64px",
+    "weight": "500",
+    "lh": "66.56px",
+    "ls": "-1.28px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 6556
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 7028
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 7028
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 7028
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Maximize savings on your in-person pass & build the future of teamwork",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 45
+   },
+   {
+    "tag": "p",
+    "text": "Give your teams and AI agents the shared context they need to make sma",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 310
+   },
+   {
+    "tag": "p",
+    "text": "Safely pull in context from wherever you work, from Jira and Confluenc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 1495
+   },
+   {
+    "tag": "p",
+    "text": "Findings based on Atlassian Engineering Productivity Study, 2026. In i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.72px",
+    "ls": "normal",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 1862
+   },
+   {
+    "tag": "p",
+    "text": "The Teamwork Graph connects knowledge, people, decisions, and relation",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 2178
+   },
+   {
+    "tag": "p",
+    "text": "Discover collections—curated apps and AI agents on a secure, compliant",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3075
+   },
+   {
+    "tag": "p",
+    "text": "Turn scattered tools into a seamless system for AI orchestration, plan",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3533
+   },
+   {
+    "tag": "p",
+    "text": "Make strategy actionable at every level, with context-aware insights o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3533
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#ffffff",
+    "color": "#101214",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 154
+   },
+   {
+    "text": "Get Jira free",
+    "bg": "#1868db",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 98
+   },
+   {
+    "text": "Get started with Jira",
+    "bg": "#1868db",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "10000px",
+    "pad": "10px 26px",
+    "h": 48,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 405
+   },
+   {
+    "text": "Explore Teamwork Graph",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "10000px",
+    "pad": "10px 26px",
+    "h": 48,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2335
+   },
+   {
+    "text": "Explore customers’ stories",
+    "bg": null,
+    "color": "#101214",
+    "border": "2px #101214",
+    "radius": "10000px",
+    "pad": "10px 26px",
+    "h": 48,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3980
+   },
+   {
+    "text": "Explore our platform",
+    "bg": null,
+    "color": "#101214",
+    "border": "2px #101214",
+    "radius": "10000px",
+    "pad": "10px 26px",
+    "h": 48,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4824
+   },
+   {
+    "text": "Get started with Jira",
+    "bg": "#1868db",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "10000px",
+    "pad": "10px 26px",
+    "h": 48,
+    "size": "20px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6804
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Collaboration software for software, IT and business teams | Atlassian",
+  "lang": "en",
+  "pageHeight": 8709,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--wac-color-heading",
+    "#101214"
+   ],
+   [
+    "--wac-color-body",
+    "#292a2e"
+   ]
+  ],
+  "text": [
+   [
+    "#292a2e",
+    2241
+   ],
+   [
+    "#101214",
+    1229
+   ],
+   [
+    "#ffffff",
+    921
+   ],
+   [
+    "#1868db",
+    165
+   ],
+   [
+    "#1c2b42",
+    54
+   ],
+   [
+    "#4c6b1f",
+    27
+   ],
+   [
+    "#505258",
+    26
+   ],
+   [
+    "#1558bc",
+    15
+   ],
+   [
+    "#803fa5",
+    9
+   ],
+   [
+    "#42526e",
+    7
+   ],
+   [
+    "#9e4c00",
+    5
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    399
+   ],
+   [
+    "#4c6b1f",
+    162
+   ],
+   [
+    "#f8f8f8",
+    147
+   ],
+   [
+    "#1e1f21",
+    147
+   ],
+   [
+    "#1558bc",
+    88
+   ],
+   [
+    "#c75300",
+    74
+   ],
+   [
+    "#803fa5",
+    74
+   ],
+   [
+    "#1868db",
+    33
+   ],
+   [
+    "#cfe1fd",
+    30
+   ],
+   [
+    "#d3f1a7",
+    30
+   ],
+   [
+    "#ffe48f",
+    30
+   ],
+   [
+    "#eed7fc",
+    30
+   ],
+   [
+    "#101214",
+    30
+   ],
+   [
+    "#f0f1f2",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    3
+   ],
+   [
+    "2px #101214",
+    2
+   ],
+   [
+    "2px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Charlie Text\", \"Charlie Text Fallback\", -apple-system",
+    2904
+   ],
+   [
+    "\"Charlie Display\", -apple-system, BlinkMacSystemFont",
+    1323
+   ],
+   [
+    "\"Charlie Display\"",
+    309
+   ],
+   [
+    "\"Charlie Text\"",
+    104
+   ],
+   [
+    "\"Atlassian Mono\", ui-monospace, Menlo",
+    37
+   ],
+   [
+    "\"Atlassian Mono\", monospace",
+    22
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1658
+   ],
+   [
+    "20px/400",
+    779
+   ],
+   [
+    "18px/400",
+    459
+   ],
+   [
+    "18px/500",
+    391
+   ],
+   [
+    "14px/400",
+    328
+   ],
+   [
+    "24px/500",
+    210
+   ],
+   [
+    "12px/400",
+    197
+   ],
+   [
+    "32px/500",
+    192
+   ],
+   [
+    "20px/500",
+    113
+   ],
+   [
+    "12px/500",
+    89
+   ],
+   [
+    "14px/700",
+    82
+   ],
+   [
+    "44px/500",
+    61
+   ],
+   [
+    "14px/500",
+    54
+   ],
+   [
+    "16px/500",
+    38
+   ],
+   [
+    "60px/700",
+    22
+   ],
+   [
+    "13px/700",
+    22
+   ],
+   [
+    "72px/700",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    16
+   ],
+   [
+    "10000px",
+    10
+   ],
+   [
+    "3px",
+    7
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1216px",
+    2
+   ],
+   [
+    "4000px",
+    1
+   ],
+   [
+    "1920px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px",
+   "32px/32px"
+  ],
+  "nav": {
+   "h": 68,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #292a2e"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Discover the power of knowing",
+    "size": "44px",
+    "weight": "500",
+    "lh": "45.76px",
+    "ls": "-0.88px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 100
+   },
+   {
+    "tag": "h2",
+    "text": "Your context, wherever you need it",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 1195
+   },
+   {
+    "tag": "h2",
+    "text": "Connect the work behind the work",
+    "size": "32px",
+    "weight": "500",
+    "lh": "37.12px",
+    "ls": "-0.64px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 1824
+   },
+   {
+    "tag": "h2",
+    "text": "Transform how your teams work",
+    "size": "32px",
+    "weight": "500",
+    "lh": "37.12px",
+    "ls": "-0.64px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2477
+   },
+   {
+    "tag": "h3",
+    "text": "The teamwork platform for the AI era",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2955
+   },
+   {
+    "tag": "h3",
+    "text": "AI-native strategic portfolio management",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2955
+   },
+   {
+    "tag": "h3",
+    "text": "Shatter the service quo",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3018
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver high quality software. Fast.",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2955
+   },
+   {
+    "tag": "h3",
+    "text": "Better product decisions in the age of AI",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "ls": "-0.24px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 2955
+   },
+   {
+    "tag": "h2",
+    "text": "Where 350,000+ teams turn context into delivery",
+    "size": "32px",
+    "weight": "500",
+    "lh": "37.12px",
+    "ls": "-0.64px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 3471
+   },
+   {
+    "tag": "h2",
+    "text": "Built for how modern teams work",
+    "size": "32px",
+    "weight": "500",
+    "lh": "37.12px",
+    "ls": "-0.64px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 4364
+   },
+   {
+    "tag": "h3",
+    "text": "Designed for humans and AI collaboration",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 4678
+   },
+   {
+    "tag": "h3",
+    "text": "Deep, connected context",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 4938
+   },
+   {
+    "tag": "h3",
+    "text": "Secure from the start",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5174
+   },
+   {
+    "tag": "h3",
+    "text": "Proven ROI at scale",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5410
+   },
+   {
+    "tag": "h2",
+    "text": "Fueled by Atlassian’s teamwork expertise and research",
+    "size": "32px",
+    "weight": "500",
+    "lh": "37.12px",
+    "ls": "-0.64px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 5661
+   },
+   {
+    "tag": "h3",
+    "text": "The Teamwork Lab reveals how more context = ROI from AI",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "Leading with context: Lessons from Atlassian’s AI journey",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "Inside AI Builders Week: How teams work in the AI era",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "How Cursor is navigating the new shape of product craft",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "Atlassian’s Chief AI officer on building products for humans and agent",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "How AI is changing developer workflows",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h3",
+    "text": "Why individual AI speed isn’t delivering the ROI CIOs expected",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6319
+   },
+   {
+    "tag": "h2",
+    "text": "Stop searching. Start shipping.",
+    "size": "44px",
+    "weight": "500",
+    "lh": "45.76px",
+    "ls": "-0.88px",
+    "family": "\"Charlie Display\", -apple-system",
+    "color": "#101214",
+    "transform": "none",
+    "y": 6618
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 7344
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 7750
+   },
+   {
+    "tag": "h2",
+    "text": "Learn",
+    "size": "13px",
+    "weight": "700",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "\"Charlie Text\"",
+    "color": "#101214",
+    "transform": "uppercase",
+    "y": 8123
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Give your teams and AI agents the shared context they need to make sma",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 257
+   },
+   {
+    "tag": "p",
+    "text": "Safely pull in context from wherever you work, from Jira and Confluenc",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 1261
+   },
+   {
+    "tag": "p",
+    "text": "Findings based on Atlassian Engineering Productivity Study, 2026. In i",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18.72px",
+    "ls": "normal",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 1589
+   },
+   {
+    "tag": "p",
+    "text": "The Teamwork Graph connects knowledge, people, decisions, and relation",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 1906
+   },
+   {
+    "tag": "p",
+    "text": "Discover collections—curated apps and AI agents on a secure, compliant",
+    "size": "20px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "-0.2px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 2559
+   },
+   {
+    "tag": "p",
+    "text": "Turn scattered tools into a seamless system for AI orchestration, plan",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3021
+   },
+   {
+    "tag": "p",
+    "text": "Make strategy actionable at every level, with context-aware insights o",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3021
+   },
+   {
+    "tag": "p",
+    "text": "Connect teams to elevate employee and customer experiences, improve se",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24.96px",
+    "ls": "-0.16px",
+    "family": "\"Charlie Text\", \"Charlie Text Fallback\"",
+    "color": "#292a2e",
+    "transform": "none",
+    "y": 3055
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to content",
+    "bg": "#ffffff",
+    "color": "#101214",
+    "border": null,
+    "radius": "0px",
+    "pad": "10px 16px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 70
+   },
+   {
+    "text": "Get started with Jira",
+    "bg": "#1868db",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 414
+   },
+   {
+    "text": "Explore Teamwork Graph",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2094
+   },
+   {
+    "text": "Teamwork",
+    "bg": "#101214",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10000px",
+    "pad": "8px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2701
+   },
+   {
+    "text": "Strategy",
+    "bg": "#f0f1f2",
+    "color": "#101214",
+    "border": null,
+    "radius": "10000px",
+    "pad": "8px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2701
+   },
+   {
+    "text": "Service",
+    "bg": "#f0f1f2",
+    "color": "#101214",
+    "border": null,
+    "radius": "10000px",
+    "pad": "8px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2701
+   },
+   {
+    "text": "Software",
+    "bg": "#f0f1f2",
+    "color": "#101214",
+    "border": null,
+    "radius": "10000px",
+    "pad": "8px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2701
+   },
+   {
+    "text": "Product",
+    "bg": "#f0f1f2",
+    "color": "#101214",
+    "border": null,
+    "radius": "10000px",
+    "pad": "8px 20px",
+    "h": 40,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2701
+   },
+   {
+    "text": "Explore customers’ stories",
+    "bg": null,
+    "color": "#101214",
+    "border": "2px #101214",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3787
+   },
+   {
+    "text": "Explore our platform",
+    "bg": null,
+    "color": "#101214",
+    "border": "2px #101214",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4470
+   },
+   {
+    "text": "Get started with Jira",
+    "bg": "#1868db",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "10000px",
+    "pad": "8px 22px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6833
+   }
+  ]
+ }
+}

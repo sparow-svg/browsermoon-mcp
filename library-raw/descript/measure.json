@@ -1,0 +1,2361 @@
+{
+ "url": "https://www.descript.com",
+ "slug": "descript",
+ "measuredAt": "2026-12-21T09:13:47.858Z",
+ "desktop": {
+  "title": "Descript: AI Video & Audio Text-based Editor — Try Free",
+  "lang": "en",
+  "pageHeight": 9715,
+  "bodyBg": "#fff7fa",
+  "tokenVars": [
+   [
+    "--Red-0",
+    "#fff8f4"
+   ],
+   [
+    "--Red-50",
+    "#ffe8db"
+   ],
+   [
+    "--Red-100",
+    "#ffd6c5"
+   ],
+   [
+    "--Red-200",
+    "#ffb297"
+   ],
+   [
+    "--Red-300",
+    "#ff8969"
+   ],
+   [
+    "--Red-400",
+    "#ff5340"
+   ],
+   [
+    "--Red-450",
+    "#f73b3b"
+   ],
+   [
+    "--Red-500",
+    "#e62324"
+   ],
+   [
+    "--Red-600",
+    "#b81b1e"
+   ],
+   [
+    "--Red-700",
+    "#8f0c10"
+   ],
+   [
+    "--Red-750",
+    "#7a080b"
+   ],
+   [
+    "--Red-800",
+    "#660607"
+   ],
+   [
+    "--Red-900",
+    "#400303"
+   ],
+   [
+    "--Red-950",
+    "#180101"
+   ],
+   [
+    "--Core-White",
+    "#fffafc"
+   ],
+   [
+    "--Core-Canvas-White",
+    "#fff7f2"
+   ],
+   [
+    "--Core-Canvas-Beige",
+    "#faf8f7"
+   ],
+   [
+    "--Core-Black",
+    "#000"
+   ],
+   [
+    "--Core-Screen-Black",
+    "#27181e"
+   ],
+   [
+    "--Maroon-0",
+    "#fff7fd"
+   ],
+   [
+    "--Maroon-50",
+    "#ffe5f7"
+   ],
+   [
+    "--Maroon-100",
+    "#f4d7ea"
+   ],
+   [
+    "--Maroon-200",
+    "#e5b6d5"
+   ],
+   [
+    "--Maroon-300",
+    "#d597bf"
+   ],
+   [
+    "--Maroon-400",
+    "#c576a7"
+   ],
+   [
+    "--Maroon-450",
+    "#b96a96"
+   ],
+   [
+    "--Maroon-500",
+    "#ab5c86"
+   ],
+   [
+    "--Maroon-600",
+    "#90436a"
+   ],
+   [
+    "--Maroon-700",
+    "#772a4d"
+   ],
+   [
+    "--Maroon-750",
+    "#651a39"
+   ],
+   [
+    "--Maroon-800",
+    "#5b142e"
+   ],
+   [
+    "--Maroon-900",
+    "#390a1a"
+   ],
+   [
+    "--Maroon-950",
+    "#190308"
+   ],
+   [
+    "--Lilac-0",
+    "#f9f9ff"
+   ],
+   [
+    "--Lilac-50",
+    "#ebebff"
+   ],
+   [
+    "--Lilac-100",
+    "#dcdcff"
+   ],
+   [
+    "--Lilac-200",
+    "#cdcdfe"
+   ],
+   [
+    "--Lilac-300",
+    "#a3a3ee"
+   ],
+   [
+    "--Lilac-400",
+    "#8787e0"
+   ],
+   [
+    "--Lilac-450",
+    "#7a79d6"
+   ],
+   [
+    "--Lilac-500",
+    "#6b6bcf"
+   ],
+   [
+    "--Lilac-600",
+    "#5050be"
+   ],
+   [
+    "--Lilac-700",
+    "#3434ab"
+   ],
+   [
+    "--Lilac-750",
+    "#2a2a96"
+   ],
+   [
+    "--Lilac-800",
+    "#1c1c8a"
+   ],
+   [
+    "--Lilac-900",
+    "#0c0b5f"
+   ],
+   [
+    "--Lilac-950",
+    "#030331"
+   ],
+   [
+    "--Neutral-0",
+    "#fff7fa"
+   ],
+   [
+    "--Neutral-50",
+    "#f1eaed"
+   ],
+   [
+    "--Neutral-100",
+    "#e4dde0"
+   ],
+   [
+    "--Neutral-200",
+    "#d1c7cb"
+   ],
+   [
+    "--Neutral-300",
+    "#b8a5ad"
+   ],
+   [
+    "--Neutral-400",
+    "#a28993"
+   ],
+   [
+    "--Neutral-450",
+    "#987c87"
+   ],
+   [
+    "--Neutral-500",
+    "#8b6f7a"
+   ],
+   [
+    "--Neutral-600",
+    "#715661"
+   ],
+   [
+    "--Neutral-700",
+    "#583f4a"
+   ],
+   [
+    "--Neutral-750",
+    "#4c343e"
+   ],
+   [
+    "--Neutral-800",
+    "#3f2a32"
+   ],
+   [
+    "--Neutral-900",
+    "#26171d"
+   ],
+   [
+    "--Neutral-950",
+    "#110a0d"
+   ],
+   [
+    "--Green-0",
+    "#f5fff7"
+   ],
+   [
+    "--Green-50",
+    "#daf1da"
+   ],
+   [
+    "--Green-100",
+    "#bbe3be"
+   ],
+   [
+    "--Green-150",
+    "#9ed5a8"
+   ],
+   [
+    "--Green-200",
+    "#84c696"
+   ],
+   [
+    "--Green-300",
+    "#5baa7b"
+   ],
+   [
+    "--Green-400",
+    "#3d8e66"
+   ],
+   [
+    "--Green-500",
+    "#277154"
+   ],
+   [
+    "--Green-600",
+    "#185542"
+   ],
+   [
+    "--Green-700",
+    "#0e392e"
+   ],
+   [
+    "--Green-800",
+    "#061c18"
+   ],
+   [
+    "--Green-900",
+    "#000"
+   ],
+   [
+    "--Gray-100",
+    "#f2f2f2"
+   ],
+   [
+    "--Gray-200",
+    "#e6e6e6"
+   ],
+   [
+    "--Gray-300",
+    "#ccc"
+   ],
+   [
+    "--Gray-400",
+    "#999"
+   ],
+   [
+    "--Gray-600",
+    "#666"
+   ],
+   [
+    "--Gray-700",
+    "#4d4d4d"
+   ],
+   [
+    "--Gray-800",
+    "#343434"
+   ],
+   [
+    "--Gray-900",
+    "#1a1a1a"
+   ],
+   [
+    "--Tools-Glow-audio",
+    "#ffd4bf"
+   ],
+   [
+    "--Tools-Glow-write",
+    "#bfd0f9"
+   ],
+   [
+    "--Tools-Glow-ai",
+    "#ebd6ff"
+   ],
+   [
+    "--Tools-Glow-collaborate",
+    "#ffe5bf"
+   ],
+   [
+    "--Tools-Glow-video",
+    "#d9f3ff"
+   ],
+   [
+    "--Tools-Glow-transcribe",
+    "#c7e9c7"
+   ],
+   [
+    "--Tools-Glow-record",
+    "#ffbfbf"
+   ],
+   [
+    "--Tools-Glow-convert",
+    "#ffdbe6"
+   ]
+  ],
+  "text": [
+   [
+    "#fff7fa",
+    2340
+   ],
+   [
+    "#390a1a",
+    1706
+   ],
+   [
+    "#fff8f4",
+    1146
+   ],
+   [
+    "#d1c7cb",
+    915
+   ],
+   [
+    "#4c343e",
+    439
+   ],
+   [
+    "#ffffff",
+    249
+   ],
+   [
+    "#b8a5ad",
+    210
+   ],
+   [
+    "#fff7fd",
+    180
+   ],
+   [
+    "#583f4a",
+    81
+   ],
+   [
+    "#a28993",
+    75
+   ],
+   [
+    "#26171d",
+    62
+   ],
+   [
+    "#f73b3b",
+    48
+   ],
+   [
+    "#190308",
+    26
+   ],
+   [
+    "#c4b5bb",
+    23
+   ]
+  ],
+  "bg": [
+   [
+    "#390a1a",
+    831
+   ],
+   [
+    "#190308",
+    223
+   ],
+   [
+    "#fff7fa",
+    124
+   ],
+   [
+    "#110a0d",
+    118
+   ],
+   [
+    "#180101",
+    80
+   ],
+   [
+    "#000000",
+    60
+   ],
+   [
+    "#f1eaed",
+    41
+   ],
+   [
+    "#ffffff",
+    31
+   ],
+   [
+    "#26171d",
+    20
+   ],
+   [
+    "#f73b3b",
+    7
+   ],
+   [
+    "#4c343e",
+    1
+   ],
+   [
+    "#772a4d",
+    1
+   ],
+   [
+    "#5b142e",
+    0
+   ],
+   [
+    "#651a39",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e4dde0",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "booton, \"booton Fallback\", system-ui",
+    7078
+   ],
+   [
+    "gamuthDisplay, \"gamuthDisplay Fallback\", Georgia",
+    373
+   ],
+   [
+    "brett, \"brett Fallback\", system-ui",
+    73
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2727
+   ],
+   [
+    "18px/400",
+    2660
+   ],
+   [
+    "24px/600",
+    735
+   ],
+   [
+    "18px/600",
+    648
+   ],
+   [
+    "16px/600",
+    328
+   ],
+   [
+    "56px/700",
+    131
+   ],
+   [
+    "56px/400",
+    57
+   ],
+   [
+    "28px/700",
+    44
+   ],
+   [
+    "72px/700",
+    42
+   ],
+   [
+    "56px/600",
+    36
+   ],
+   [
+    "88px/400",
+    34
+   ],
+   [
+    "40px/700",
+    29
+   ],
+   [
+    "20px/600",
+    27
+   ],
+   [
+    "72px/400",
+    15
+   ],
+   [
+    "14px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "8px",
+    23
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "16px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.16) 0px 3px 3px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1400px",
+    2
+   ],
+   [
+    "680px",
+    2
+   ],
+   [
+    "1200px",
+    2
+   ],
+   [
+    "940px",
+    1
+   ],
+   [
+    "1608px",
+    1
+   ],
+   [
+    "1208px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "160px/0px",
+   "0px/48px",
+   "0px/0px",
+   "32px/104px",
+   "100px/100px",
+   "87px/104px",
+   "80px/120px",
+   "104px/104px",
+   "80px/120px",
+   "96px/96px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 102,
+   "pos": "fixed",
+   "bg": "#fff7fa",
+   "blur": "blur(16px)",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI Video Editor",
+    "size": "18px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.72px",
+    "family": "brett, \"brett Fallback\"",
+    "color": "#f73b3b",
+    "transform": "uppercase",
+    "y": 158
+   },
+   {
+    "tag": "h2",
+    "text": "AI-editing for every kind of video",
+    "size": "88px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 197
+   },
+   {
+    "tag": "h2",
+    "text": "The whole workflow, right here",
+    "size": "56px",
+    "weight": "700",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1966
+   },
+   {
+    "tag": "h3",
+    "text": "Record",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "h3",
+    "text": "Edit",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "h3",
+    "text": "Refine",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "h3",
+    "text": "Share",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "h3",
+    "text": "Multiply",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2277
+   },
+   {
+    "tag": "h2",
+    "text": "AI tools that change what’s possible",
+    "size": "56px",
+    "weight": "600",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 2894
+   },
+   {
+    "tag": "h2",
+    "text": "All your video starts (and finishes) here",
+    "size": "56px",
+    "weight": "700",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 3664
+   },
+   {
+    "tag": "h3",
+    "text": "Your favorite podcasters use it. So can you.",
+    "size": "28px",
+    "weight": "700",
+    "lh": "33.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 4216
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security, brand controls, and collaboration",
+    "size": "56px",
+    "weight": "700",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 4730
+   },
+   {
+    "tag": "h2",
+    "text": "Don’t just take our word for it",
+    "size": "56px",
+    "weight": "400",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 5808
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "56px",
+    "weight": "400",
+    "lh": "61.6px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#190308",
+    "transform": "none",
+    "y": 6791
+   },
+   {
+    "tag": "h3",
+    "text": "What is Descript?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 6824
+   },
+   {
+    "tag": "h3",
+    "text": "How does editing by text work?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 6920
+   },
+   {
+    "tag": "h3",
+    "text": "Is Descript free?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 7016
+   },
+   {
+    "tag": "h3",
+    "text": "Is Descript good for beginners?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 7112
+   },
+   {
+    "tag": "h3",
+    "text": "What files can I bring into Descript?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 7208
+   },
+   {
+    "tag": "h3",
+    "text": "Will the AI edits look obviously AI?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 7304
+   },
+   {
+    "tag": "h3",
+    "text": "Is it secure enough for my team or company?",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 7400
+   },
+   {
+    "tag": "h2",
+    "text": "From raw footage to finished video, faster",
+    "size": "72px",
+    "weight": "700",
+    "lh": "79.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 7681
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Direct your AI co-editor to do your video editing for you, or do it yo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 439
+   },
+   {
+    "tag": "p",
+    "text": "Enterprise teams at Amazon, Canva, Salesforce, and tons of others use ",
+    "size": "18px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#d1c7cb",
+    "transform": "none",
+    "y": 1305
+   },
+   {
+    "tag": "p",
+    "text": "“Descript changed our workflow by turning hours of timeline scrubbing ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1546
+   },
+   {
+    "tag": "p",
+    "text": "“What sold me on Descript was the ease of having a recording solution ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1546
+   },
+   {
+    "tag": "p",
+    "text": "“If your plan is to scale your academy large and globally, and you hav",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1546
+   },
+   {
+    "tag": "p",
+    "text": "Some footage you shot. A script you wrote. A Zoom call. Whatever you’v",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2345
+   },
+   {
+    "tag": "p",
+    "text": "Edit your words to edit your video. Copy-paste, drag-and-drop. Cut fil",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2345
+   },
+   {
+    "tag": "p",
+    "text": "Clean up your audio, correct your eye contact, fix your lighting, smoo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 2345
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#772a4d",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 54,
+    "size": "16px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    "y": 34
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 80,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 552
+   },
+   {
+    "text": "Record",
+    "bg": "#5b142e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 24px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2083
+   },
+   {
+    "text": "Edit video now",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3254
+   },
+   {
+    "text": "Clean up your audio",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3257
+   },
+   {
+    "text": "Start editing with Underlord",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3267
+   },
+   {
+    "text": "Make clips now",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3270
+   },
+   {
+    "text": "Generate some video",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3270
+   },
+   {
+    "text": "Start your podcast",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4346
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#4c343e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4944
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7978
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#4c343e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 32px",
+    "h": 56,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7978
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 247, 250)",
+ "mobile": {
+  "title": "Descript: AI Video & Audio Text-based Editor — Try Free",
+  "lang": "en",
+  "pageHeight": 11365,
+  "bodyBg": "#fff7fa",
+  "tokenVars": [
+   [
+    "--Red-0",
+    "#fff8f4"
+   ],
+   [
+    "--Red-50",
+    "#ffe8db"
+   ],
+   [
+    "--Red-100",
+    "#ffd6c5"
+   ],
+   [
+    "--Red-200",
+    "#ffb297"
+   ],
+   [
+    "--Red-300",
+    "#ff8969"
+   ],
+   [
+    "--Red-400",
+    "#ff5340"
+   ],
+   [
+    "--Red-450",
+    "#f73b3b"
+   ],
+   [
+    "--Red-500",
+    "#e62324"
+   ],
+   [
+    "--Red-600",
+    "#b81b1e"
+   ],
+   [
+    "--Red-700",
+    "#8f0c10"
+   ],
+   [
+    "--Red-750",
+    "#7a080b"
+   ],
+   [
+    "--Red-800",
+    "#660607"
+   ],
+   [
+    "--Red-900",
+    "#400303"
+   ],
+   [
+    "--Red-950",
+    "#180101"
+   ],
+   [
+    "--Core-White",
+    "#fffafc"
+   ],
+   [
+    "--Core-Canvas-White",
+    "#fff7f2"
+   ],
+   [
+    "--Core-Canvas-Beige",
+    "#faf8f7"
+   ],
+   [
+    "--Core-Black",
+    "#000"
+   ],
+   [
+    "--Core-Screen-Black",
+    "#27181e"
+   ],
+   [
+    "--Maroon-0",
+    "#fff7fd"
+   ],
+   [
+    "--Maroon-50",
+    "#ffe5f7"
+   ],
+   [
+    "--Maroon-100",
+    "#f4d7ea"
+   ],
+   [
+    "--Maroon-200",
+    "#e5b6d5"
+   ],
+   [
+    "--Maroon-300",
+    "#d597bf"
+   ],
+   [
+    "--Maroon-400",
+    "#c576a7"
+   ],
+   [
+    "--Maroon-450",
+    "#b96a96"
+   ],
+   [
+    "--Maroon-500",
+    "#ab5c86"
+   ],
+   [
+    "--Maroon-600",
+    "#90436a"
+   ],
+   [
+    "--Maroon-700",
+    "#772a4d"
+   ],
+   [
+    "--Maroon-750",
+    "#651a39"
+   ],
+   [
+    "--Maroon-800",
+    "#5b142e"
+   ],
+   [
+    "--Maroon-900",
+    "#390a1a"
+   ],
+   [
+    "--Maroon-950",
+    "#190308"
+   ],
+   [
+    "--Lilac-0",
+    "#f9f9ff"
+   ],
+   [
+    "--Lilac-50",
+    "#ebebff"
+   ],
+   [
+    "--Lilac-100",
+    "#dcdcff"
+   ],
+   [
+    "--Lilac-200",
+    "#cdcdfe"
+   ],
+   [
+    "--Lilac-300",
+    "#a3a3ee"
+   ],
+   [
+    "--Lilac-400",
+    "#8787e0"
+   ],
+   [
+    "--Lilac-450",
+    "#7a79d6"
+   ],
+   [
+    "--Lilac-500",
+    "#6b6bcf"
+   ],
+   [
+    "--Lilac-600",
+    "#5050be"
+   ],
+   [
+    "--Lilac-700",
+    "#3434ab"
+   ],
+   [
+    "--Lilac-750",
+    "#2a2a96"
+   ],
+   [
+    "--Lilac-800",
+    "#1c1c8a"
+   ],
+   [
+    "--Lilac-900",
+    "#0c0b5f"
+   ],
+   [
+    "--Lilac-950",
+    "#030331"
+   ],
+   [
+    "--Neutral-0",
+    "#fff7fa"
+   ],
+   [
+    "--Neutral-50",
+    "#f1eaed"
+   ],
+   [
+    "--Neutral-100",
+    "#e4dde0"
+   ],
+   [
+    "--Neutral-200",
+    "#d1c7cb"
+   ],
+   [
+    "--Neutral-300",
+    "#b8a5ad"
+   ],
+   [
+    "--Neutral-400",
+    "#a28993"
+   ],
+   [
+    "--Neutral-450",
+    "#987c87"
+   ],
+   [
+    "--Neutral-500",
+    "#8b6f7a"
+   ],
+   [
+    "--Neutral-600",
+    "#715661"
+   ],
+   [
+    "--Neutral-700",
+    "#583f4a"
+   ],
+   [
+    "--Neutral-750",
+    "#4c343e"
+   ],
+   [
+    "--Neutral-800",
+    "#3f2a32"
+   ],
+   [
+    "--Neutral-900",
+    "#26171d"
+   ],
+   [
+    "--Neutral-950",
+    "#110a0d"
+   ],
+   [
+    "--Green-0",
+    "#f5fff7"
+   ],
+   [
+    "--Green-50",
+    "#daf1da"
+   ],
+   [
+    "--Green-100",
+    "#bbe3be"
+   ],
+   [
+    "--Green-150",
+    "#9ed5a8"
+   ],
+   [
+    "--Green-200",
+    "#84c696"
+   ],
+   [
+    "--Green-300",
+    "#5baa7b"
+   ],
+   [
+    "--Green-400",
+    "#3d8e66"
+   ],
+   [
+    "--Green-500",
+    "#277154"
+   ],
+   [
+    "--Green-600",
+    "#185542"
+   ],
+   [
+    "--Green-700",
+    "#0e392e"
+   ],
+   [
+    "--Green-800",
+    "#061c18"
+   ],
+   [
+    "--Green-900",
+    "#000"
+   ],
+   [
+    "--Gray-100",
+    "#f2f2f2"
+   ],
+   [
+    "--Gray-200",
+    "#e6e6e6"
+   ],
+   [
+    "--Gray-300",
+    "#ccc"
+   ],
+   [
+    "--Gray-400",
+    "#999"
+   ],
+   [
+    "--Gray-600",
+    "#666"
+   ],
+   [
+    "--Gray-700",
+    "#4d4d4d"
+   ],
+   [
+    "--Gray-800",
+    "#343434"
+   ],
+   [
+    "--Gray-900",
+    "#1a1a1a"
+   ],
+   [
+    "--Tools-Glow-audio",
+    "#ffd4bf"
+   ],
+   [
+    "--Tools-Glow-write",
+    "#bfd0f9"
+   ],
+   [
+    "--Tools-Glow-ai",
+    "#ebd6ff"
+   ],
+   [
+    "--Tools-Glow-collaborate",
+    "#ffe5bf"
+   ],
+   [
+    "--Tools-Glow-video",
+    "#d9f3ff"
+   ],
+   [
+    "--Tools-Glow-transcribe",
+    "#c7e9c7"
+   ],
+   [
+    "--Tools-Glow-record",
+    "#ffbfbf"
+   ],
+   [
+    "--Tools-Glow-convert",
+    "#ffdbe6"
+   ]
+  ],
+  "text": [
+   [
+    "#fff7fa",
+    2340
+   ],
+   [
+    "#390a1a",
+    1706
+   ],
+   [
+    "#fff8f4",
+    1146
+   ],
+   [
+    "#d1c7cb",
+    915
+   ],
+   [
+    "#4c343e",
+    439
+   ],
+   [
+    "#ffffff",
+    249
+   ],
+   [
+    "#b8a5ad",
+    210
+   ],
+   [
+    "#fff7fd",
+    180
+   ],
+   [
+    "#583f4a",
+    81
+   ],
+   [
+    "#a28993",
+    75
+   ],
+   [
+    "#f73b3b",
+    48
+   ],
+   [
+    "#190308",
+    26
+   ],
+   [
+    "#c4b5bb",
+    23
+   ],
+   [
+    "#e4dde0",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#390a1a",
+    1202
+   ],
+   [
+    "#190308",
+    267
+   ],
+   [
+    "#fff7fa",
+    185
+   ],
+   [
+    "#110a0d",
+    164
+   ],
+   [
+    "#f1eaed",
+    115
+   ],
+   [
+    "#180101",
+    78
+   ],
+   [
+    "#000000",
+    56
+   ],
+   [
+    "#ffffff",
+    50
+   ],
+   [
+    "#26171d",
+    50
+   ],
+   [
+    "#f73b3b",
+    26
+   ],
+   [
+    "#4c343e",
+    5
+   ],
+   [
+    "#772a4d",
+    1
+   ],
+   [
+    "#651a39",
+    1
+   ],
+   [
+    "#5b142e",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e4dde0",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "booton, \"booton Fallback\", system-ui",
+    7060
+   ],
+   [
+    "gamuthDisplay, \"gamuthDisplay Fallback\", Georgia",
+    329
+   ],
+   [
+    "brett, \"brett Fallback\", system-ui",
+    73
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2285
+   ],
+   [
+    "18px/400",
+    1869
+   ],
+   [
+    "15px/400",
+    1221
+   ],
+   [
+    "20px/600",
+    573
+   ],
+   [
+    "18px/600",
+    356
+   ],
+   [
+    "15px/600",
+    289
+   ],
+   [
+    "16.875px/600",
+    211
+   ],
+   [
+    "24px/600",
+    206
+   ],
+   [
+    "40px/700",
+    173
+   ],
+   [
+    "16px/600",
+    85
+   ],
+   [
+    "48px/400",
+    60
+   ],
+   [
+    "40px/600",
+    36
+   ],
+   [
+    "40px/400",
+    31
+   ],
+   [
+    "32px/700",
+    29
+   ],
+   [
+    "14px/400",
+    23
+   ],
+   [
+    "56px/400",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    20
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "11.25px",
+    11
+   ],
+   [
+    "4.75px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "9999px",
+    5
+   ],
+   [
+    "7.5px",
+    3
+   ],
+   [
+    "3.5625px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.16) 0px 3px 3px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "680px",
+    2
+   ],
+   [
+    "1200px",
+    2
+   ],
+   [
+    "940px",
+    1
+   ],
+   [
+    "1608px",
+    1
+   ],
+   [
+    "1208px",
+    1
+   ],
+   [
+    "1170px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "164px/32px",
+   "0px/15px",
+   "0px/15px",
+   "0px/0px",
+   "30px/45px",
+   "60px/60px",
+   "60px/60px",
+   "60px/60px",
+   "60px/60px",
+   "60px/60px",
+   "37.5px/37.5px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": "#fff7fa",
+   "blur": "blur(16px)",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI Video Editor",
+    "size": "18px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.72px",
+    "family": "brett, \"brett Fallback\"",
+    "color": "#f73b3b",
+    "transform": "uppercase",
+    "y": 154
+   },
+   {
+    "tag": "h2",
+    "text": "AI-editing for every kind of video",
+    "size": "48px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 193
+   },
+   {
+    "tag": "h2",
+    "text": "The whole workflow, right here",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1525
+   },
+   {
+    "tag": "h3",
+    "text": "Record",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1850
+   },
+   {
+    "tag": "h3",
+    "text": "Edit",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1850
+   },
+   {
+    "tag": "h3",
+    "text": "Refine",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1850
+   },
+   {
+    "tag": "h3",
+    "text": "Share",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1850
+   },
+   {
+    "tag": "h3",
+    "text": "Multiply",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35.2px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1850
+   },
+   {
+    "tag": "h2",
+    "text": "AI tools that change what’s possible",
+    "size": "40px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 2639
+   },
+   {
+    "tag": "h2",
+    "text": "All your video starts (and finishes) here",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 3528
+   },
+   {
+    "tag": "h3",
+    "text": "Your favorite podcasters use it. So can you.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 4100
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security, brand controls, and collaboration",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 4811
+   },
+   {
+    "tag": "h2",
+    "text": "Don’t just take our word for it",
+    "size": "40px",
+    "weight": "400",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 6799
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#190308",
+    "transform": "none",
+    "y": 7823
+   },
+   {
+    "tag": "h3",
+    "text": "What is Descript?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8031
+   },
+   {
+    "tag": "h3",
+    "text": "How does editing by text work?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8101
+   },
+   {
+    "tag": "h3",
+    "text": "Is Descript free?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8171
+   },
+   {
+    "tag": "h3",
+    "text": "Is Descript good for beginners?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8240
+   },
+   {
+    "tag": "h3",
+    "text": "What files can I bring into Descript?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8310
+   },
+   {
+    "tag": "h3",
+    "text": "Will the AI edits look obviously AI?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8399
+   },
+   {
+    "tag": "h3",
+    "text": "Is it secure enough for my team or company?",
+    "size": "16.875px",
+    "weight": "600",
+    "lh": "25.3125px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#390a1a",
+    "transform": "none",
+    "y": 8488
+   },
+   {
+    "tag": "h2",
+    "text": "From raw footage to finished video, faster",
+    "size": "40px",
+    "weight": "700",
+    "lh": "44px",
+    "ls": "normal",
+    "family": "gamuthDisplay, \"gamuthDisplay Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 8656
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Direct your AI co-editor to do your video editing for you, or do it yo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff8f4",
+    "transform": "none",
+    "y": 386
+   },
+   {
+    "tag": "p",
+    "text": "Enterprise teams at Amazon, Canva, Salesforce, and tons of others use ",
+    "size": "15px",
+    "weight": "600",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#d1c7cb",
+    "transform": "none",
+    "y": 927
+   },
+   {
+    "tag": "p",
+    "text": "“Descript changed our workflow by turning hours of timeline scrubbing ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1118
+   },
+   {
+    "tag": "p",
+    "text": "“What sold me on Descript was the ease of having a recording solution ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1118
+   },
+   {
+    "tag": "p",
+    "text": "“If your plan is to scale your academy large and globally, and you hav",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1118
+   },
+   {
+    "tag": "p",
+    "text": "Some footage you shot. A script you wrote. A Zoom call. Whatever you’v",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1908
+   },
+   {
+    "tag": "p",
+    "text": "Edit your words to edit your video. Copy-paste, drag-and-drop. Cut fil",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1908
+   },
+   {
+    "tag": "p",
+    "text": "Clean up your audio, correct your eye contact, fix your lighting, smoo",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "booton, \"booton Fallback\"",
+    "color": "#fff7fa",
+    "transform": "none",
+    "y": 1908
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up",
+    "bg": "#651a39",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "15px 22.5px",
+    "h": 53,
+    "size": "15px",
+    "weight": "600",
+    "shadow": "rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    "y": 15
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 68,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 553
+   },
+   {
+    "text": "Record",
+    "bg": "#5b142e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "8px",
+    "pad": "14px 22.5px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1694
+   },
+   {
+    "text": "Edit video now",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3000
+   },
+   {
+    "text": "Clean up your audio",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3009
+   },
+   {
+    "text": "Start editing with Underlord",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3054
+   },
+   {
+    "text": "Make clips now",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3031
+   },
+   {
+    "text": "Generate some video",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3031
+   },
+   {
+    "text": "Start your podcast",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4272
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#4c343e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5100
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#f73b3b",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9024
+   },
+   {
+    "text": "Book a demo",
+    "bg": "#4c343e",
+    "color": "#fff7fd",
+    "border": null,
+    "radius": "11.25px",
+    "pad": "11.25px 30px",
+    "h": 45,
+    "size": "15px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9084
+   }
+  ]
+ }
+}

@@ -1,0 +1,2765 @@
+{
+ "url": "https://www.wix.com",
+ "slug": "wix",
+ "measuredAt": "2026-12-21T09:21:41.259Z",
+ "desktop": {
+  "title": "Wix.com - The platform trusted by millions of businesses",
+  "lang": "en",
+  "pageHeight": 18160,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--section-max-width",
+    "9999px"
+   ],
+   [
+    "--spx-stopper-max",
+    "9999px"
+   ],
+   [
+    "--spx-stopper-min",
+    "0px"
+   ],
+   [
+    "--wst-button-color-fill-primary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-border-primary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-primary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-primary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-border-primary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-primary-hover",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-primary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-border-primary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-text-primary-disabled",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-secondary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary-hover",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-secondary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary-disabled",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-text-secondary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-fill-base-1",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-color-fill-base-2",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-fill-base-shade-1",
+    "rgb(240,240,240)"
+   ],
+   [
+    "--wst-color-fill-base-shade-2",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-fill-base-shade-3",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-fill-accent-1",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-2",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-3",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-4",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-background-primary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-color-fill-background-secondary",
+    "rgb(240,240,240)"
+   ],
+   [
+    "--wst-color-text-primary",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-text-secondary",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-action",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-title",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-subtitle",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-line",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-font-style-body-x-small",
+    "normal normal normal 12px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--wst-color-custom-1",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-custom-2",
+    "rgb(220,232,255)"
+   ],
+   [
+    "--wst-color-custom-3",
+    "rgb(149,185,255)"
+   ],
+   [
+    "--wst-color-custom-4",
+    "rgb(9,75,204)"
+   ],
+   [
+    "--wst-color-custom-5",
+    "rgb(8,47,123)"
+   ],
+   [
+    "--wst-color-custom-6",
+    "rgb(243,248,240)"
+   ],
+   [
+    "--wst-color-custom-7",
+    "rgb(210,228,199)"
+   ],
+   [
+    "--wst-color-custom-8",
+    "rgb(146,176,121)"
+   ],
+   [
+    "--wst-color-custom-9",
+    "rgb(97,135,65)"
+   ],
+   [
+    "--wst-color-custom-10",
+    "rgb(57,100,29)"
+   ],
+   [
+    "--wst-color-custom-11",
+    "rgb(242,234,231)"
+   ],
+   [
+    "--wst-color-custom-12",
+    "rgb(229,206,192)"
+   ],
+   [
+    "--wst-color-custom-13",
+    "rgb(169,128,111)"
+   ],
+   [
+    "--wst-color-custom-14",
+    "rgb(139,97,79)"
+   ],
+   [
+    "--wst-color-custom-15",
+    "rgb(99,60,43)"
+   ],
+   [
+    "--wst-color-custom-16",
+    "rgb(255,233,223)"
+   ],
+   [
+    "--wst-color-custom-17",
+    "rgb(255,191,161)"
+   ],
+   [
+    "--wst-color-custom-18",
+    "rgb(250,133,79)"
+   ],
+   [
+    "--wst-color-custom-19",
+    "rgb(234,96,32)"
+   ],
+   [
+    "--wst-color-custom-20",
+    "rgb(201,64,1)"
+   ],
+   [
+    "--scaling-factor",
+    "clamp(0px, 100 * 1cqw * 1, min(9999px, 9999px))"
+   ],
+   [
+    "--theme-spx-ratio",
+    "clamp(0px, 100 * 1cqw * 1, min(9999px, 9999px)) / 1920"
+   ],
+   [
+    "--wix-ads-height",
+    "0px"
+   ],
+   [
+    "--sticky-offset",
+    "0px"
+   ],
+   [
+    "--wix-ads-top-height",
+    "0px"
+   ],
+   [
+    "--site-width",
+    "980px"
+   ],
+   [
+    "--font_1",
+    "normal normal normal 16px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--font_10",
+    "normal normal normal 12px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--customScaleViewportLimit",
+    "clamp(320 * 1px, 100 * 1cqw * 1, min(9999px, 1920 * 1px))"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    7374
+   ],
+   [
+    "#514b3d",
+    363
+   ],
+   [
+    "#2f2f30",
+    362
+   ],
+   [
+    "#272834",
+    208
+   ],
+   [
+    "#ffffff",
+    176
+   ],
+   [
+    "#535a85",
+    106
+   ],
+   [
+    "#c9c9c9",
+    66
+   ],
+   [
+    "#1e56c3",
+    46
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1867
+   ],
+   [
+    "#9feaff",
+    78
+   ],
+   [
+    "#f0f0f0",
+    48
+   ],
+   [
+    "#d2e4c7",
+    27
+   ],
+   [
+    "#000000",
+    4
+   ],
+   [
+    "#ffffff@0.04",
+    1
+   ],
+   [
+    "#ffffff@0.30",
+    0
+   ],
+   [
+    "#3f4ace",
+    0
+   ],
+   [
+    "#166aea",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    6
+   ],
+   [
+    "1px #455466",
+    2
+   ],
+   [
+    "1px #1e56c3@0.20",
+    1
+   ],
+   [
+    "1px #e3e3e3",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "wix-madefor-text-v2, sans-serif",
+    4526
+   ],
+   [
+    "wix-madefor-display-v2, sans-serif",
+    2671
+   ],
+   [
+    "Madefor-Text, Madefor, \"Helvetica Neue\"",
+    1084
+   ],
+   [
+    "wix-madefor-text-v2",
+    239
+   ],
+   [
+    "Madefor-Display, \"Madefor Display\", \"Helvetica Neue\"",
+    79
+   ],
+   [
+    "Madefor-Text-MediumBold, Madefor, \"Helvetica Neue\"",
+    54
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4704
+   ],
+   [
+    "14px/400",
+    1358
+   ],
+   [
+    "14px/500",
+    497
+   ],
+   [
+    "16px/500",
+    480
+   ],
+   [
+    "48px/400",
+    367
+   ],
+   [
+    "12px/400",
+    309
+   ],
+   [
+    "7.49995px/400",
+    162
+   ],
+   [
+    "72px/400",
+    147
+   ],
+   [
+    "21px/500",
+    136
+   ],
+   [
+    "54px/400",
+    118
+   ],
+   [
+    "18px/400",
+    93
+   ],
+   [
+    "16.2px/500",
+    83
+   ],
+   [
+    "14.4px/400",
+    61
+   ],
+   [
+    "82.5px/400",
+    40
+   ],
+   [
+    "21px/400",
+    37
+   ],
+   [
+    "20px/400",
+    35
+   ],
+   [
+    "97.5px/400",
+    30
+   ],
+   [
+    "14px/700",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    25
+   ],
+   [
+    "11.25px",
+    24
+   ],
+   [
+    "749.25px",
+    21
+   ],
+   [
+    "50px",
+    21
+   ],
+   [
+    "999px",
+    11
+   ],
+   [
+    "8.64px",
+    10
+   ],
+   [
+    "11.2464px",
+    10
+   ],
+   [
+    "7.49995px",
+    9
+   ],
+   [
+    "75px",
+    8
+   ],
+   [
+    "13.5px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) -1px -1px 1px 0px inset, rgb(252, 252, 252) 1px 1px 1px 0px inset, rgba(130, 178, 255, 0.25) -1px 2px 6px 0px",
+    16
+   ],
+   [
+    "rgb(255, 255, 255) -2.51px -2.51px 2.51px 0px inset, rgb(252, 252, 252) 2.51px 2.51px 2.51px 0px inset, rgba(0, 0, 0, 0.1) 0px 19.19px 39.51px 0px",
+    12
+   ],
+   [
+    "rgba(60, 125, 196, 0.1) 0px 38px 40px -27px",
+    1
+   ],
+   [
+    "rgba(51, 64, 128, 0.16) 0px 22px 59px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 17px 83px 0px",
+    1
+   ],
+   [
+    "rgba(133, 154, 255, 0.4) 0px 30px 250px 20px, rgba(139, 142, 238, 0.16) 0px 16px 50px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "99999px",
+    463
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A website for the future you’re building",
+    "size": "82.5px",
+    "weight": "400",
+    "lh": "99.0001px",
+    "ls": "-1.65px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 122
+   },
+   {
+    "tag": "h2",
+    "text": "Wix helps millions of businesses go the distance with solutions built ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 338
+   },
+   {
+    "tag": "h2",
+    "text": "Online creation, as natural as thinking",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.72px",
+    "ls": "-0.48px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1328
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions to fuel every business move",
+    "size": "21px",
+    "weight": "500",
+    "lh": "23.9399px",
+    "ls": "-0.21px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2239
+   },
+   {
+    "tag": "h3",
+    "text": "Ecommerce",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 2471
+   },
+   {
+    "tag": "h3",
+    "text": "Scheduling",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 2572
+   },
+   {
+    "tag": "h3",
+    "text": "Lead management",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 2673
+   },
+   {
+    "tag": "h3",
+    "text": "Portfolio",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2773
+   },
+   {
+    "tag": "h3",
+    "text": "Blog",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 2998
+   },
+   {
+    "tag": "h3",
+    "text": "Online courses",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 3099
+   },
+   {
+    "tag": "h3",
+    "text": "Events",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 3200
+   },
+   {
+    "tag": "h3",
+    "text": "Payments",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#c9c9c9",
+    "transform": "none",
+    "y": 3300
+   },
+   {
+    "tag": "h2",
+    "text": "Templates for any industry",
+    "size": "21px",
+    "weight": "500",
+    "lh": "23.9399px",
+    "ls": "-0.21px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3583
+   },
+   {
+    "tag": "h2",
+    "text": "Radical customization, remarkably simple",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.48px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4407
+   },
+   {
+    "tag": "h3",
+    "text": "Vibe-style creation",
+    "size": "16.2px",
+    "weight": "500",
+    "lh": "21.06px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5076
+   },
+   {
+    "tag": "h3",
+    "text": "Drag and drop freedom",
+    "size": "16.2px",
+    "weight": "500",
+    "lh": "21.06px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5076
+   },
+   {
+    "tag": "h3",
+    "text": "A library of possibilities",
+    "size": "16.2px",
+    "weight": "500",
+    "lh": "21.06px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5076
+   },
+   {
+    "tag": "h3",
+    "text": "Define your brand",
+    "size": "16.2px",
+    "weight": "500",
+    "lh": "21.06px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5076
+   },
+   {
+    "tag": "h2",
+    "text": "Build on a foundation you can count on",
+    "size": "21px",
+    "weight": "500",
+    "lh": "23.9399px",
+    "ls": "-0.21px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8743
+   },
+   {
+    "tag": "h3",
+    "text": "Reliability",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8942
+   },
+   {
+    "tag": "h3",
+    "text": "Security",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9054
+   },
+   {
+    "tag": "h3",
+    "text": "Expert core",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9165
+   },
+   {
+    "tag": "h3",
+    "text": "Functionality",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "-1.08px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9277
+   },
+   {
+    "tag": "h2",
+    "text": "Design your website anywhere. Run your business on Wix.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9539
+   },
+   {
+    "tag": "h2",
+    "text": "Find the perfect match with easy domain registration",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.7999px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10440
+   },
+   {
+    "tag": "h2",
+    "text": "Spot the gaps, grab the opportunities",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10932
+   },
+   {
+    "tag": "h2",
+    "text": "A better way to run your day-to-day",
+    "size": "21px",
+    "weight": "500",
+    "lh": "23.0999px",
+    "ls": "-0.21px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11815
+   },
+   {
+    "tag": "h3",
+    "text": "Custom automations",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12147
+   },
+   {
+    "tag": "h3",
+    "text": "Contact management",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12307
+   },
+   {
+    "tag": "h3",
+    "text": "Unified inbox",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12392
+   },
+   {
+    "tag": "h2",
+    "text": "Turn first click into repeat visits",
+    "size": "48px",
+    "weight": "400",
+    "lh": "54.7199px",
+    "ls": "-0.48px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12620
+   },
+   {
+    "tag": "h3",
+    "text": "GEO and AI visibility",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13238
+   },
+   {
+    "tag": "h3",
+    "text": "Social media",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13146
+   },
+   {
+    "tag": "h3",
+    "text": "Google and Meta ads",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13238
+   },
+   {
+    "tag": "h3",
+    "text": "Email marketing",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13238
+   },
+   {
+    "tag": "h3",
+    "text": "SEO",
+    "size": "16px",
+    "weight": "500",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13146
+   },
+   {
+    "tag": "h2",
+    "text": "Manage it all, wherever you are",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.7999px",
+    "ls": "-0.48px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13500
+   },
+   {
+    "tag": "h3",
+    "text": "Owner App",
+    "size": "16px",
+    "weight": "500",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14093
+   },
+   {
+    "tag": "h3",
+    "text": "Dashboard",
+    "size": "16px",
+    "weight": "500",
+    "lh": "17.6px",
+    "ls": "-0.32px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14281
+   },
+   {
+    "tag": "h2",
+    "text": "You’re in good company",
+    "size": "48px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.959999px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 15405
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Experience Wix Harmony, the AI website builder that lets you flow betw",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1341
+   },
+   {
+    "tag": "p",
+    "text": "Tap into a stack of ready-to-go business tools so your vision can grow",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2238
+   },
+   {
+    "tag": "p",
+    "text": "Sell products, services and memberships from one dashboard and keep yo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2550
+   },
+   {
+    "tag": "p",
+    "text": "Manage appointments, staff and client memberships from one central sch",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2651
+   },
+   {
+    "tag": "p",
+    "text": "Capture every inquiry and manage your entire sales pipeline—from price",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2751
+   },
+   {
+    "tag": "p",
+    "text": "Display your work with a polished, easy-to-manage portfolio that wins ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2852
+   },
+   {
+    "tag": "p",
+    "text": "Turn your expertise into a blog that grows your community, with AI to ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3077
+   },
+   {
+    "tag": "p",
+    "text": "Sell your own online programs and easily manage participants to boost ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "23.04px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3178
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#166aea",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "42px",
+    "pad": "8px 30px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 54,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 379
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1422
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2298
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3644
+   },
+   {
+    "text": "View",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #ffffff",
+    "radius": "300px",
+    "pad": "12px 18px",
+    "h": 44,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4419
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4493
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 14px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8297
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8804
+   },
+   {
+    "text": "Start with Claude",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #455466",
+    "radius": "300px",
+    "pad": "0px 58px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9654
+   },
+   {
+    "text": "Start with ChatGPT",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #455466",
+    "radius": "300px",
+    "pad": "0px 58px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9654
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11026
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11875
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12712
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13593
+   },
+   {
+    "text": "Explore Sites",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 54,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15513
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 10px",
+    "h": 54,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16387
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Wix.com - The platform trusted by millions of businesses",
+  "lang": "en",
+  "pageHeight": 16013,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--section-max-width",
+    "9999px"
+   ],
+   [
+    "--spx-stopper-max",
+    "9999px"
+   ],
+   [
+    "--spx-stopper-min",
+    "0px"
+   ],
+   [
+    "--wst-button-color-fill-primary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-border-primary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-primary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-primary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-border-primary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-primary-hover",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-primary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-border-primary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-text-primary-disabled",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-secondary",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary-hover",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-text-secondary-hover",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-button-color-fill-secondary-disabled",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-button-color-border-secondary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-button-color-text-secondary-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-fill-base-1",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-color-fill-base-2",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-fill-base-shade-1",
+    "rgb(240,240,240)"
+   ],
+   [
+    "--wst-color-fill-base-shade-2",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-fill-base-shade-3",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-fill-accent-1",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-2",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-3",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-accent-4",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-fill-background-primary",
+    "rgb(255,255,255)"
+   ],
+   [
+    "--wst-color-fill-background-secondary",
+    "rgb(240,240,240)"
+   ],
+   [
+    "--wst-color-text-primary",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-text-secondary",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-action",
+    "rgb(26,106,255)"
+   ],
+   [
+    "--wst-color-disabled",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-title",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-color-subtitle",
+    "rgb(110,110,110)"
+   ],
+   [
+    "--wst-color-line",
+    "rgb(0,0,0)"
+   ],
+   [
+    "--wst-font-style-body-x-small",
+    "normal normal normal 12px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--wst-color-custom-1",
+    "rgb(194,194,194)"
+   ],
+   [
+    "--wst-color-custom-2",
+    "rgb(220,232,255)"
+   ],
+   [
+    "--wst-color-custom-3",
+    "rgb(149,185,255)"
+   ],
+   [
+    "--wst-color-custom-4",
+    "rgb(9,75,204)"
+   ],
+   [
+    "--wst-color-custom-5",
+    "rgb(8,47,123)"
+   ],
+   [
+    "--wst-color-custom-6",
+    "rgb(243,248,240)"
+   ],
+   [
+    "--wst-color-custom-7",
+    "rgb(210,228,199)"
+   ],
+   [
+    "--wst-color-custom-8",
+    "rgb(146,176,121)"
+   ],
+   [
+    "--wst-color-custom-9",
+    "rgb(97,135,65)"
+   ],
+   [
+    "--wst-color-custom-10",
+    "rgb(57,100,29)"
+   ],
+   [
+    "--wst-color-custom-11",
+    "rgb(242,234,231)"
+   ],
+   [
+    "--wst-color-custom-12",
+    "rgb(229,206,192)"
+   ],
+   [
+    "--wst-color-custom-13",
+    "rgb(169,128,111)"
+   ],
+   [
+    "--wst-color-custom-14",
+    "rgb(139,97,79)"
+   ],
+   [
+    "--wst-color-custom-15",
+    "rgb(99,60,43)"
+   ],
+   [
+    "--wst-color-custom-16",
+    "rgb(255,233,223)"
+   ],
+   [
+    "--wst-color-custom-17",
+    "rgb(255,191,161)"
+   ],
+   [
+    "--wst-color-custom-18",
+    "rgb(250,133,79)"
+   ],
+   [
+    "--wst-color-custom-19",
+    "rgb(234,96,32)"
+   ],
+   [
+    "--wst-color-custom-20",
+    "rgb(201,64,1)"
+   ],
+   [
+    "--scaling-factor",
+    "clamp(0px, 100 * 1cqw * 1, min(9999px, 9999px))"
+   ],
+   [
+    "--theme-spx-ratio",
+    "clamp(0px, 100 * 1cqw * 1, min(9999px, 9999px)) / 1920"
+   ],
+   [
+    "--wix-ads-height",
+    "0px"
+   ],
+   [
+    "--sticky-offset",
+    "0px"
+   ],
+   [
+    "--wix-ads-top-height",
+    "0px"
+   ],
+   [
+    "--site-width",
+    "980px"
+   ],
+   [
+    "--font_1",
+    "normal normal normal 16px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--font_10",
+    "normal normal normal 12px/1.4em din-next-w01-light,sans-serif"
+   ],
+   [
+    "--customScaleViewportLimit",
+    "clamp(320 * 1px, 100 * 1cqw * 1, min(9999px, 1920 * 1px))"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    6138
+   ],
+   [
+    "#514b3d",
+    363
+   ],
+   [
+    "#2f2f30",
+    362
+   ],
+   [
+    "#272834",
+    208
+   ],
+   [
+    "#ffffff",
+    178
+   ],
+   [
+    "#535a85",
+    106
+   ],
+   [
+    "#1e56c3",
+    46
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1702
+   ],
+   [
+    "#dcf0ff",
+    49
+   ],
+   [
+    "#f0f0f0",
+    49
+   ],
+   [
+    "#000000",
+    11
+   ],
+   [
+    "#ffffff@0.04",
+    10
+   ],
+   [
+    "#166aea",
+    3
+   ],
+   [
+    "#3f4ace",
+    3
+   ],
+   [
+    "#ffffff@0.30",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #455466",
+    2
+   ],
+   [
+    "1px #000000",
+    1
+   ],
+   [
+    "1px #1e56c3@0.20",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ],
+   [
+    "1px #e3e3e3",
+    1
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "wix-madefor-text-v2, sans-serif",
+    3948
+   ],
+   [
+    "wix-madefor-display-v2, sans-serif",
+    2633
+   ],
+   [
+    "Madefor-Text, Madefor, \"Helvetica Neue\"",
+    456
+   ],
+   [
+    "wix-madefor-text-v2",
+    239
+   ],
+   [
+    "madefor-text-mediumbold, helveticaneuew01-45ligh, helveticaneuew02-45ligh",
+    46
+   ],
+   [
+    "Madefor-Text-MediumBold, Madefor, \"Helvetica Neue\"",
+    39
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    4211
+   ],
+   [
+    "14px/400",
+    1020
+   ],
+   [
+    "17.3333px/500",
+    335
+   ],
+   [
+    "30.3333px/500",
+    294
+   ],
+   [
+    "15.1668px/500",
+    179
+   ],
+   [
+    "2.03124px/400",
+    162
+   ],
+   [
+    "21.6667px/500",
+    156
+   ],
+   [
+    "36.8333px/400",
+    147
+   ],
+   [
+    "15.1667px/400",
+    143
+   ],
+   [
+    "21.6667px/400",
+    133
+   ],
+   [
+    "13px/400",
+    114
+   ],
+   [
+    "17.3333px/400",
+    93
+   ],
+   [
+    "17.16px/400",
+    61
+   ],
+   [
+    "31.6522px/500",
+    55
+   ],
+   [
+    "34.6667px/500",
+    52
+   ],
+   [
+    "41.1667px/400",
+    40
+   ],
+   [
+    "18px/500",
+    39
+   ],
+   [
+    "30.3333px/400",
+    31
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    40
+   ],
+   [
+    "50px",
+    21
+   ],
+   [
+    "202.922px",
+    20
+   ],
+   [
+    "999px",
+    10
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "2.34px",
+    8
+   ],
+   [
+    "21.6667px",
+    8
+   ],
+   [
+    "10.8333px",
+    6
+   ],
+   [
+    "9.75px",
+    5
+   ],
+   [
+    "8.66666px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) -1px -1px 1px 0px inset, rgb(252, 252, 252) 1px 1px 1px 0px inset, rgba(130, 178, 255, 0.25) -1px 2px 6px 0px",
+    16
+   ],
+   [
+    "rgb(255, 255, 255) -2.51px -2.51px 2.51px 0px inset, rgb(252, 252, 252) 2.51px 2.51px 2.51px 0px inset, rgba(0, 0, 0, 0.1) 0px 19.19px 39.51px 0px",
+    5
+   ],
+   [
+    "rgba(60, 125, 196, 0.35) 0px 38px 40px -32px",
+    2
+   ],
+   [
+    "rgba(60, 125, 196, 0.1) 0px 38px 40px -27px",
+    1
+   ],
+   [
+    "rgba(15, 31, 145, 0.2) 0px 3px 23px 0px",
+    1
+   ],
+   [
+    "rgba(51, 64, 128, 0.16) 0px 11px 29px 0px",
+    1
+   ],
+   [
+    "rgba(133, 154, 255, 0.4) 0px 30px 250px 20px, rgba(139, 142, 238, 0.16) 0px 16px 50px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "99999px",
+    482
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 54,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "A website for the future you’re building",
+    "size": "41.1667px",
+    "weight": "400",
+    "lh": "45.2833px",
+    "ls": "-0.823334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 103
+   },
+   {
+    "tag": "h2",
+    "text": "Wix helps millions of businesses go the distance with solutions built ",
+    "size": "17.3333px",
+    "weight": "400",
+    "lh": "22.5333px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 255
+   },
+   {
+    "tag": "h2",
+    "text": "Online creation, as natural as thinking",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.58px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1155
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions to fuel every business move",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.5799px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1730
+   },
+   {
+    "tag": "h3",
+    "text": "Ecommerce",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2015
+   },
+   {
+    "tag": "h3",
+    "text": "Scheduling",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2550
+   },
+   {
+    "tag": "h3",
+    "text": "Lead management",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2608
+   },
+   {
+    "tag": "h3",
+    "text": "Portfolio",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2667
+   },
+   {
+    "tag": "h3",
+    "text": "Blog",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2725
+   },
+   {
+    "tag": "h3",
+    "text": "Online courses",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2784
+   },
+   {
+    "tag": "h3",
+    "text": "Events",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2842
+   },
+   {
+    "tag": "h3",
+    "text": "Payments",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26.0001px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2901
+   },
+   {
+    "tag": "h2",
+    "text": "Templates for any industry",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.5799px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3066
+   },
+   {
+    "tag": "h2",
+    "text": "Radical customization, remarkably simple",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.58px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4094
+   },
+   {
+    "tag": "h3",
+    "text": "Vibe-style creation",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4624
+   },
+   {
+    "tag": "h3",
+    "text": "Drag and drop freedom",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5060
+   },
+   {
+    "tag": "h3",
+    "text": "A library of possibilities",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5495
+   },
+   {
+    "tag": "h3",
+    "text": "Define your brand",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5931
+   },
+   {
+    "tag": "h2",
+    "text": "Build on a foundation you can count on",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.58px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6854
+   },
+   {
+    "tag": "h2",
+    "text": "Design your website anywhere. Run your business on Wix.",
+    "size": "31.6522px",
+    "weight": "500",
+    "lh": "36.0835px",
+    "ls": "-0.316522px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7673
+   },
+   {
+    "tag": "h2",
+    "text": "Find the perfect match with easy domain registration",
+    "size": "34.6667px",
+    "weight": "500",
+    "lh": "39.52px",
+    "ls": "-0.693333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8659
+   },
+   {
+    "tag": "h2",
+    "text": "Spot the gaps, grab the opportunities",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.5799px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9104
+   },
+   {
+    "tag": "h2",
+    "text": "A better way to run your day-to-day",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.58px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9830
+   },
+   {
+    "tag": "h3",
+    "text": "Custom automations",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10100
+   },
+   {
+    "tag": "h3",
+    "text": "Contact management",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10500
+   },
+   {
+    "tag": "h3",
+    "text": "Unified inbox",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10572
+   },
+   {
+    "tag": "h2",
+    "text": "Turn first click into repeat visits",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "34.5799px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 10738
+   },
+   {
+    "tag": "h3",
+    "text": "GEO and AI visibility",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11248
+   },
+   {
+    "tag": "h3",
+    "text": "Google and Meta ads",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11248
+   },
+   {
+    "tag": "h3",
+    "text": "Email marketing",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "28.1667px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11248
+   },
+   {
+    "tag": "h2",
+    "text": "Manage it all, wherever you are",
+    "size": "30.3333px",
+    "weight": "400",
+    "lh": "34.58px",
+    "ls": "-0.303333px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 11533
+   },
+   {
+    "tag": "h3",
+    "text": "Owner App",
+    "size": "21.6667px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12132
+   },
+   {
+    "tag": "h3",
+    "text": "Dashboard",
+    "size": "21.6667px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "-0.433334px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12603
+   },
+   {
+    "tag": "h2",
+    "text": "You’re in good company",
+    "size": "30.3331px",
+    "weight": "500",
+    "lh": "36.3998px",
+    "ls": "-0.303331px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 12833
+   },
+   {
+    "tag": "h2",
+    "text": "This is what ready feels like.",
+    "size": "52px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "-1.04px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13527
+   },
+   {
+    "tag": "h2",
+    "text": "Wix FAQ",
+    "size": "30.3333px",
+    "weight": "500",
+    "lh": "33.3667px",
+    "ls": "-0.606667px",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 13901
+   },
+   {
+    "tag": "h3",
+    "text": "What is Wix?",
+    "size": "17.3333px",
+    "weight": "500",
+    "lh": "25.9999px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14026
+   },
+   {
+    "tag": "h3",
+    "text": "Is Wix only for websites?",
+    "size": "17.3333px",
+    "weight": "500",
+    "lh": "25.9999px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14274
+   },
+   {
+    "tag": "h3",
+    "text": "How do I get started on a site with Wix?",
+    "size": "17.3333px",
+    "weight": "500",
+    "lh": "25.9999px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14352
+   },
+   {
+    "tag": "h3",
+    "text": "Can I create a site from ChatGPT, Claude or another AI tool?",
+    "size": "17.3333px",
+    "weight": "500",
+    "lh": "25.9999px",
+    "ls": "normal",
+    "family": "wix-madefor-display-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 14456
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Experience Wix Harmony, the AI website builder that lets you flow betw",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1235
+   },
+   {
+    "tag": "p",
+    "text": "Tap into a stack of ready-to-go business tools so your vision can grow",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1810
+   },
+   {
+    "tag": "p",
+    "text": "Sell products, services and memberships from one dashboard and keep yo",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2061
+   },
+   {
+    "tag": "p",
+    "text": "Manage appointments, staff and client memberships from one central sch",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2596
+   },
+   {
+    "tag": "p",
+    "text": "Capture every inquiry and manage your entire sales pipeline—from price",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2655
+   },
+   {
+    "tag": "p",
+    "text": "Display your work with a polished, easy-to-manage portfolio that wins ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2713
+   },
+   {
+    "tag": "p",
+    "text": "Turn your expertise into a blog that grows your community, with AI to ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2772
+   },
+   {
+    "tag": "p",
+    "text": "Sell your own online programs and easily manage participants to boost ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "wix-madefor-text-v2, sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2830
+   }
+  ],
+  "btns": [
+   {
+    "text": "Start for free",
+    "bg": "#166aea",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "30px",
+    "pad": "6px 15px",
+    "h": 30,
+    "size": "12px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1328
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1903
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3269
+   },
+   {
+    "text": "View",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #ffffff",
+    "radius": "300px",
+    "pad": "4px 4px",
+    "h": 23,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3819
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4263
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6509
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7039
+   },
+   {
+    "text": "Start with Claude",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #455466",
+    "radius": "300px",
+    "pad": "1px 58px",
+    "h": 47,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7931
+   },
+   {
+    "text": "Start with ChatGPT",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #455466",
+    "radius": "300px",
+    "pad": "1px 58px",
+    "h": 47,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7992
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9300
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9978
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10933
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "1px 24px",
+    "h": 40,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11706
+   },
+   {
+    "text": "Explore Sites",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12965
+   },
+   {
+    "text": "Get Started",
+    "bg": "#000000",
+    "color": "#000000",
+    "border": null,
+    "radius": "50px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "10px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13659
+   }
+  ]
+ }
+}

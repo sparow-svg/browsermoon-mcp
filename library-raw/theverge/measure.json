@@ -1,0 +1,1459 @@
+{
+ "url": "https://www.theverge.com",
+ "slug": "theverge",
+ "measuredAt": "2026-12-21T09:28:36.965Z",
+ "desktop": {
+  "title": "The Verge",
+  "lang": "en-US",
+  "pageHeight": 26575,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-fkroman",
+    "'fkRomanStandard', 'fkRomanStandard Fallback', Georgia, serif"
+   ],
+   [
+    "--font-manuka",
+    "'manuka', 'manuka Fallback', Impact, Helvetica, sans-serif"
+   ],
+   [
+    "--font-polysans",
+    "'polySans', 'polySans Fallback', Helvetica, Arial, sans-serif"
+   ],
+   [
+    "--font-polysans-mono",
+    "'polySansMono', 'polySansMono Fallback', Courier New, Courier, monospace"
+   ]
+  ],
+  "text": [
+   [
+    "#4a4a4a",
+    11941
+   ],
+   [
+    "#131313",
+    8172
+   ],
+   [
+    "#5200ff",
+    1259
+   ],
+   [
+    "#ffffff",
+    996
+   ],
+   [
+    "#636363",
+    663
+   ],
+   [
+    "#000000",
+    137
+   ],
+   [
+    "#949494",
+    128
+   ],
+   [
+    "#d6f31f",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    999
+   ],
+   [
+    "#131313",
+    15
+   ],
+   [
+    "#f6f6f6",
+    9
+   ],
+   [
+    "#1a1a1a",
+    6
+   ],
+   [
+    "#e9e9e9",
+    3
+   ],
+   [
+    "#ffffff@0.55",
+    1
+   ],
+   [
+    "#eee6ff",
+    1
+   ],
+   [
+    "#ee0033",
+    0
+   ],
+   [
+    "#5200ff@0.85",
+    0
+   ],
+   [
+    "#5200ff",
+    0
+   ],
+   [
+    "#111111",
+    0
+   ],
+   [
+    "#3cffd0@0.80",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e9e9e9",
+    31
+   ],
+   [
+    "3px #5200ff",
+    12
+   ],
+   [
+    "1px null",
+    6
+   ],
+   [
+    "1px #3cffd0",
+    5
+   ],
+   [
+    "1px #5200ff",
+    2
+   ],
+   [
+    "5px #111111",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "fkRomanStandard, \"fkRomanStandard Fallback\", Georgia",
+    12889
+   ],
+   [
+    "polySans, \"polySans Fallback\", Helvetica",
+    10059
+   ],
+   [
+    "polySansMono, \"polySansMono Fallback\", \"Courier New\"",
+    316
+   ],
+   [
+    "manuka, \"manuka Fallback\", Impact",
+    30
+   ],
+   [
+    "ui-sans-serif, system-ui, -apple-system",
+    12
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    12367
+   ],
+   [
+    "11px/400",
+    2345
+   ],
+   [
+    "20px/700",
+    2292
+   ],
+   [
+    "16px/700",
+    1775
+   ],
+   [
+    "18px/700",
+    1405
+   ],
+   [
+    "13px/400",
+    762
+   ],
+   [
+    "15px/700",
+    570
+   ],
+   [
+    "20px/400",
+    366
+   ],
+   [
+    "24px/300",
+    244
+   ],
+   [
+    "26px/700",
+    228
+   ],
+   [
+    "24px/700",
+    201
+   ],
+   [
+    "34px/700",
+    118
+   ],
+   [
+    "11px/500",
+    117
+   ],
+   [
+    "24px/400",
+    98
+   ],
+   [
+    "16px/500",
+    93
+   ],
+   [
+    "31px/300",
+    91
+   ],
+   [
+    "31px/700",
+    50
+   ],
+   [
+    "19px/300",
+    39
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    33
+   ],
+   [
+    "3px",
+    29
+   ],
+   [
+    "2px",
+    22
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "1px",
+    2
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(82, 0, 255) 0px -1px 0px 0px inset",
+    72
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px -1px 0px 0px inset",
+    71
+   ],
+   [
+    "rgb(19, 19, 19) 0px -1px 0px 0px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 2px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    2
+   ],
+   [
+    "rgb(255, 255, 255) 0px 3px 0px 20px, rgba(0, 0, 0, 0.3) 0px -25px 40px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
+    1
+   ],
+   [
+    "rgb(60, 255, 208) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1333px",
+    6
+   ],
+   [
+    "1100px",
+    5
+   ],
+   [
+    "680px",
+    2
+   ],
+   [
+    "600px",
+    2
+   ],
+   [
+    "1300px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "8px/0px",
+   "0px/0px",
+   "0px/0px",
+   "8px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 37,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #131313"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Weekend reads / Catch up on our favorite stories.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 2091
+   },
+   {
+    "tag": "h2",
+    "text": "2026 in review / Reflecting on the wild, sometimes terrifying, occasio",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 2918
+   },
+   {
+    "tag": "h2",
+    "text": "Most Popular",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 4024
+   },
+   {
+    "tag": "h2",
+    "text": "Rise of the shoppelgangers / AI agents are buying things online, wheth",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 4906
+   },
+   {
+    "tag": "h2",
+    "text": "GTA blotter / The biggest game of the year is still going strong.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 5961
+   },
+   {
+    "tag": "h2",
+    "text": "Most Discussed",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 6762
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Tech",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 22870
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Reviews",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 23324
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from AI",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 23926
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Policy",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 24415
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Science",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 25013
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Entertainment",
+    "size": "24px",
+    "weight": "700",
+    "lh": "26.4px",
+    "ls": "0.24px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 25502
+   },
+   {
+    "tag": "h4",
+    "text": "Our Sites",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 26524
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "AI boosters are missing what makes great art like GTA and Nolan’s Odys",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 1045
+   },
+   {
+    "tag": "p",
+    "text": "The Russo bros.’ latest superhero spectacle embodies everything that h",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2654
+   },
+   {
+    "tag": "p",
+    "text": "Skydive is the rare AI assistant that keeps quiet and gets things done",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2228
+   },
+   {
+    "tag": "p",
+    "text": "Banning foreign competitors until 2042 won’t force legacy carmakers to",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2406
+   },
+   {
+    "tag": "p",
+    "text": "Our latest holiday cheat sheet is jam-packed with our favorite tech, a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2652
+   },
+   {
+    "tag": "p",
+    "text": "By killing off the Model S, Model X, and Cybertruck to make room for s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 3060
+   },
+   {
+    "tag": "p",
+    "text": "The year was filled with films and movies featuring AI, but few of the",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 3343
+   },
+   {
+    "tag": "p",
+    "text": "Millions of people have access to AI agents that take action on behalf",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 5471
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": null,
+    "color": "#5200ff",
+    "border": "1px #5200ff",
+    "radius": "1px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "11px",
+    "weight": "500",
+    "shadow": null,
+    "y": -40
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#5200ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "4px 5px",
+    "h": 22,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    "y": 268
+   },
+   {
+    "text": "PlayPlay video",
+    "bg": "#111111",
+    "color": "#d6f31f",
+    "border": null,
+    "radius": "999px",
+    "pad": "11px 16px",
+    "h": 34,
+    "size": "12px",
+    "weight": "700",
+    "shadow": null,
+    "y": 7750
+   },
+   {
+    "text": "Latest",
+    "bg": "#5200ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 380
+   },
+   {
+    "text": "Following",
+    "bg": "#e9e9e9",
+    "color": "#4a4a4a",
+    "border": null,
+    "radius": "24px",
+    "pad": "10px 24px",
+    "h": 44,
+    "size": "12px",
+    "weight": "600",
+    "shadow": null,
+    "y": 380
+   },
+   {
+    "text": "More Stories",
+    "bg": null,
+    "color": "#5200ff",
+    "border": "1px #5200ff",
+    "radius": "1px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "11px",
+    "weight": "500",
+    "shadow": null,
+    "y": 22673
+   },
+   {
+    "text": "Facebook",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 26261
+   },
+   {
+    "text": "Threads",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 26261
+   },
+   {
+    "text": "Instagram",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 26261
+   },
+   {
+    "text": "Youtube",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 26261
+   },
+   {
+    "text": "RSS",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 26261
+   },
+   {
+    "text": "Our Sites",
+    "bg": "#131313",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "0px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "13px",
+    "weight": "800",
+    "shadow": null,
+    "y": 26524
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "The Verge",
+  "lang": "en-US",
+  "pageHeight": 17728,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-fkroman",
+    "'fkRomanStandard', 'fkRomanStandard Fallback', Georgia, serif"
+   ],
+   [
+    "--font-manuka",
+    "'manuka', 'manuka Fallback', Impact, Helvetica, sans-serif"
+   ],
+   [
+    "--font-polysans",
+    "'polySans', 'polySans Fallback', Helvetica, Arial, sans-serif"
+   ],
+   [
+    "--font-polysans-mono",
+    "'polySansMono', 'polySansMono Fallback', Courier New, Courier, monospace"
+   ]
+  ],
+  "text": [
+   [
+    "#131313",
+    3718
+   ],
+   [
+    "#4a4a4a",
+    2835
+   ],
+   [
+    "#ffffff",
+    981
+   ],
+   [
+    "#5200ff",
+    818
+   ],
+   [
+    "#636363",
+    229
+   ],
+   [
+    "#949494",
+    128
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1009
+   ],
+   [
+    "#131313",
+    34
+   ],
+   [
+    "#1a1a1a",
+    17
+   ],
+   [
+    "#e9e9e9",
+    3
+   ],
+   [
+    "#eee6ff",
+    3
+   ],
+   [
+    "#ee0033",
+    1
+   ],
+   [
+    "#5200ff",
+    1
+   ],
+   [
+    "#5200ff@0.85",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #e9e9e9",
+    42
+   ],
+   [
+    "3px #5200ff",
+    13
+   ],
+   [
+    "1px #3cffd0",
+    5
+   ],
+   [
+    "1px null",
+    2
+   ],
+   [
+    "1px #5200ff",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "polySans, \"polySans Fallback\", Helvetica",
+    5819
+   ],
+   [
+    "fkRomanStandard, \"fkRomanStandard Fallback\", Georgia",
+    2735
+   ],
+   [
+    "polySansMono, \"polySansMono Fallback\", \"Courier New\"",
+    125
+   ],
+   [
+    "manuka, \"manuka Fallback\", Impact",
+    30
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/700",
+    2878
+   ],
+   [
+    "16px/400",
+    2271
+   ],
+   [
+    "11px/400",
+    1188
+   ],
+   [
+    "13px/400",
+    762
+   ],
+   [
+    "18px/400",
+    366
+   ],
+   [
+    "20px/300",
+    244
+   ],
+   [
+    "26px/700",
+    228
+   ],
+   [
+    "20px/700",
+    223
+   ],
+   [
+    "16px/700",
+    149
+   ],
+   [
+    "20px/400",
+    98
+   ],
+   [
+    "16px/500",
+    93
+   ],
+   [
+    "11px/500",
+    85
+   ],
+   [
+    "15px/700",
+    59
+   ],
+   [
+    "65px/900",
+    30
+   ],
+   [
+    "11px/600",
+    26
+   ],
+   [
+    "13px/800",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    40
+   ],
+   [
+    "2px",
+    19
+   ],
+   [
+    "50%",
+    11
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "1px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px -1px 0px 0px inset",
+    55
+   ],
+   [
+    "rgb(19, 19, 19) 0px -1px 0px 0px inset",
+    6
+   ],
+   [
+    "rgb(82, 0, 255) 0px -1px 0px 0px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 2px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 3px 0px 20px, rgba(0, 0, 0, 0.3) 0px -40px 30px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "600px",
+    1
+   ],
+   [
+    "1333px",
+    1
+   ],
+   [
+    "1100px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/10px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "8px/0px",
+   "0px/0px",
+   "0px/0px",
+   "8px/0px",
+   "35px/25px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "absolute",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #131313"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "The latest Quick Posts",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 1905
+   },
+   {
+    "tag": "h2",
+    "text": "Weekend reads / Catch up on our favorite stories.",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 3297
+   },
+   {
+    "tag": "h2",
+    "text": "2026 in review / Reflecting on the wild, sometimes terrifying, occasio",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 5238
+   },
+   {
+    "tag": "h2",
+    "text": "Most Popular",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 7116
+   },
+   {
+    "tag": "h2",
+    "text": "Rise of the shoppelgangers / AI agents are buying things online, wheth",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 7734
+   },
+   {
+    "tag": "h2",
+    "text": "GTA blotter / The biggest game of the year is still going strong.",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 9633
+   },
+   {
+    "tag": "h2",
+    "text": "Most Discussed",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 10874
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Tech",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 12117
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Reviews",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 12732
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from AI",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 13947
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Policy",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 14580
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Science",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 15555
+   },
+   {
+    "tag": "h2",
+    "text": "Latest from Entertainment",
+    "size": "20px",
+    "weight": "700",
+    "lh": "22px",
+    "ls": "0.2px",
+    "family": "polySans, \"polySans Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 16193
+   },
+   {
+    "tag": "h4",
+    "text": "Our Sites",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-sans-serif, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 17676
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "AI boosters are missing what makes great art like GTA and Nolan’s Odys",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#131313",
+    "transform": "none",
+    "y": 580
+   },
+   {
+    "tag": "p",
+    "text": "Lance Henriksen — best known for playing the Aliens android, and a cou",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2004
+   },
+   {
+    "tag": "p",
+    "text": "The company is making a big pitch in the teaser video it just dropped ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2359
+   },
+   {
+    "tag": "p",
+    "text": "This new investigation looking into alleged chip smuggling activities ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 2898
+   },
+   {
+    "tag": "p",
+    "text": "“If we get tarred with the same brush and said to be a place where smu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "-0.16px",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 3060
+   },
+   {
+    "tag": "p",
+    "text": "The Russo bros.’ latest superhero spectacle embodies everything that h",
+    "size": "18px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 3828
+   },
+   {
+    "tag": "p",
+    "text": "Skydive is the rare AI assistant that keeps quiet and gets things done",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 4344
+   },
+   {
+    "tag": "p",
+    "text": "Banning foreign competitors until 2042 won’t force legacy carmakers to",
+    "size": "16px",
+    "weight": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "family": "fkRomanStandard, \"fkRomanStandard Fallback\"",
+    "color": "#4a4a4a",
+    "transform": "none",
+    "y": 4502
+   }
+  ],
+  "btns": [
+   {
+    "text": "Skip to main content",
+    "bg": null,
+    "color": "#5200ff",
+    "border": "1px #5200ff",
+    "radius": "1px",
+    "pad": "0px 20px",
+    "h": 40,
+    "size": "11px",
+    "weight": "500",
+    "shadow": null,
+    "y": -40
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#5200ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "2px",
+    "pad": "4px 5px",
+    "h": 22,
+    "size": "11px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    "y": 24
+   },
+   {
+    "text": "Top Stories",
+    "bg": "#5200ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "24px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 135
+   },
+   {
+    "text": "Latest",
+    "bg": "#e9e9e9",
+    "color": "#4a4a4a",
+    "border": null,
+    "radius": "24px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 135
+   },
+   {
+    "text": "Following",
+    "bg": "#e9e9e9",
+    "color": "#4a4a4a",
+    "border": null,
+    "radius": "24px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 135
+   },
+   {
+    "text": "Facebook",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17280
+   },
+   {
+    "text": "Threads",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17280
+   },
+   {
+    "text": "Instagram",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17280
+   },
+   {
+    "text": "Youtube",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17280
+   },
+   {
+    "text": "RSS",
+    "bg": null,
+    "color": "#3cffd0",
+    "border": "1px #3cffd0",
+    "radius": "50%",
+    "pad": "6px 6px",
+    "h": 39,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 17280
+   },
+   {
+    "text": "Our Sites",
+    "bg": "#131313",
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "0px",
+    "pad": "10px 12px",
+    "h": 36,
+    "size": "13px",
+    "weight": "800",
+    "shadow": null,
+    "y": 17676
+   }
+  ]
+ }
+}

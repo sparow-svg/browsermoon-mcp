@@ -1,0 +1,156 @@
+{
+ "url": "https://www.warbyparker.com",
+ "slug": "warbyparker",
+ "measuredAt": "2026-12-21T09:27:54.423Z",
+ "desktop": {
+  "title": "Warby Parker",
+  "lang": "en-us",
+  "pageHeight": 900,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#414b56",
+    107
+   ],
+   [
+    "#00a2e1",
+    86
+   ]
+  ],
+  "bg": [],
+  "border": [
+   [
+    "2px #fcfcfc",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "proxima-nova, Helvetica, Verdana",
+    136
+   ],
+   [
+    "utopia-std, Georgia, serif",
+    57
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    89
+   ],
+   [
+    "24px/700",
+    57
+   ],
+   [
+    "16px/400",
+    47
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": {
+   "h": 60,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #d2d6d9"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Warby Parker is currently down for scheduled maintenance.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "utopia-std, Georgia",
+    "color": "#414b56",
+    "transform": "none",
+    "y": 182
+   }
+  ],
+  "bodyP": [],
+  "btns": []
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Warby Parker",
+  "lang": "en-us",
+  "pageHeight": 896,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#414b56",
+    107
+   ],
+   [
+    "#00a2e1",
+    86
+   ]
+  ],
+  "bg": [],
+  "border": [
+   [
+    "2px #fcfcfc",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "proxima-nova, Helvetica, Verdana",
+    136
+   ],
+   [
+    "utopia-std, Georgia, serif",
+    57
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    89
+   ],
+   [
+    "24px/700",
+    57
+   ],
+   [
+    "16px/400",
+    47
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "widths": [],
+  "sections": [],
+  "nav": {
+   "h": 61,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "1px #d2d6d9"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Warby Parker is currently down for scheduled maintenance.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "utopia-std, Georgia",
+    "color": "#414b56",
+    "transform": "none",
+    "y": 183
+   }
+  ],
+  "bodyP": [],
+  "btns": []
+ }
+}

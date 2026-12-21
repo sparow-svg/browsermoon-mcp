@@ -1,0 +1,1222 @@
+{
+ "url": "https://tailwindcss.com",
+ "slug": "tailwind",
+ "measuredAt": "2026-12-21T09:25:04.092Z",
+ "desktop": {
+  "title": "Tailwind CSS - Rapidly build modern websites without ever leaving your HTML.",
+  "lang": "en",
+  "pageHeight": 10345,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#4a5565",
+    2196
+   ],
+   [
+    "#030712",
+    1010
+   ],
+   [
+    "#74d4ff",
+    490
+   ],
+   [
+    "#f8fafc",
+    268
+   ],
+   [
+    "#96f7e4",
+    217
+   ],
+   [
+    "#000000@0.20",
+    208
+   ],
+   [
+    "#cad5e2",
+    174
+   ],
+   [
+    "#fb64b6",
+    163
+   ],
+   [
+    "#030711@0.75",
+    156
+   ],
+   [
+    "#6a7282",
+    153
+   ],
+   [
+    "#90a1b9",
+    153
+   ],
+   [
+    "#ffffff",
+    141
+   ],
+   [
+    "#364153",
+    51
+   ],
+   [
+    "#bedbff",
+    50
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    562
+   ],
+   [
+    "#000000@0.05",
+    554
+   ],
+   [
+    "#030712",
+    122
+   ],
+   [
+    "#ffffff@0.10",
+    112
+   ],
+   [
+    "#ffffff@0.15",
+    33
+   ],
+   [
+    "#00000a@0.10",
+    11
+   ],
+   [
+    "#000000",
+    1
+   ],
+   [
+    "#f6339a",
+    1
+   ],
+   [
+    "#00bcff",
+    1
+   ],
+   [
+    "#00a6f4",
+    0
+   ],
+   [
+    "#7c86ff",
+    0
+   ],
+   [
+    "#c27aff",
+    0
+   ],
+   [
+    "#fb64b6",
+    0
+   ],
+   [
+    "#460809",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #00050f@0.20",
+    8
+   ],
+   [
+    "1px #73d4ff@0.60",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", system-ui",
+    3516
+   ],
+   [
+    "plexMono, \"plexMono Fallback\", monospace",
+    2046
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    1716
+   ],
+   [
+    "14px/400",
+    1664
+   ],
+   [
+    "16px/400",
+    752
+   ],
+   [
+    "18px/500",
+    268
+   ],
+   [
+    "12px/400",
+    264
+   ],
+   [
+    "40px/500",
+    127
+   ],
+   [
+    "14px/500",
+    121
+   ],
+   [
+    "24px/500",
+    118
+   ],
+   [
+    "14px/600",
+    116
+   ],
+   [
+    "16px/500",
+    80
+   ],
+   [
+    "96px/400",
+    61
+   ],
+   [
+    "12px/600",
+    57
+   ],
+   [
+    "20px/500",
+    49
+   ],
+   [
+    "12px/500",
+    37
+   ],
+   [
+    "30px/600",
+    37
+   ],
+   [
+    "36px/600",
+    32
+   ],
+   [
+    "17px/500",
+    28
+   ],
+   [
+    "14px/700",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    36
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "3.35544e+07px",
+    18
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px ",
+    188
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.004",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px ",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.05) 0px 0px 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.1) 0px 0px 0px 1p",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "768px",
+    5
+   ],
+   [
+    "1440px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Rapidly build modern websites without ever leaving your HTML.",
+    "size": "96px",
+    "weight": "400",
+    "lh": "96px",
+    "ls": "-4.8px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 153
+   },
+   {
+    "tag": "h2",
+    "text": "Supported by the best.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 1221
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the modern web.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 3095
+   },
+   {
+    "tag": "h3",
+    "text": "Browse properties",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 5423
+   },
+   {
+    "tag": "h3",
+    "text": "Redefining real-time performance",
+    "size": "36px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 6831
+   },
+   {
+    "tag": "h2",
+    "text": "Ship faster and smaller.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 7463
+   },
+   {
+    "tag": "h2",
+    "text": "Build whatever you want, without touching your CSS file.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 8485
+   },
+   {
+    "tag": "h3",
+    "text": "Tailwind CSS",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 9930
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 9930
+   },
+   {
+    "tag": "h3",
+    "text": "Community",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 9930
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "A utility-first CSS framework packed with classes like flex, pt-4, tex",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 385
+   },
+   {
+    "tag": "p",
+    "text": "Tailwind is supported by incredible partners and sponsors who make it ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 1301
+   },
+   {
+    "tag": "p",
+    "text": "Tailwind is unapologetically modern, and takes advantage of all the la",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 3175
+   },
+   {
+    "tag": "p",
+    "text": "Okay, it’s not exactly cutting edge, but just throw a screen size in f",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 3383
+   },
+   {
+    "tag": "p",
+    "text": "This sunny and spacious room is for those traveling light and looking ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 3851
+   },
+   {
+    "tag": "p",
+    "text": "What’s a website these days without a few backdrop blurs? Keep stackin",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 4031
+   },
+   {
+    "tag": "p",
+    "text": "If you’re not a fan of burning your retinas, just stick dark: in front",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 4031
+   },
+   {
+    "tag": "p",
+    "text": "Customizing your theme is as simple as creating a few CSS variables.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 4679
+   }
+  ],
+  "btns": [
+   {
+    "text": "v4.3",
+    "bg": "#000000@0.05",
+    "color": "#030712",
+    "border": null,
+    "radius": "16px",
+    "pad": "2px 6px",
+    "h": 24,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 481
+   },
+   {
+    "text": "Become a sponsor",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1397
+   },
+   {
+    "text": "Check availability",
+    "bg": "#f6339a",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3767
+   },
+   {
+    "text": "index.html",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 7731
+   },
+   {
+    "text": "Terminal",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 8077
+   },
+   {
+    "text": "build.css",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 7731
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Tailwind CSS - Rapidly build modern websites without ever leaving your HTML.",
+  "lang": "en",
+  "pageHeight": 15741,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#4a5565",
+    2196
+   ],
+   [
+    "#030712",
+    943
+   ],
+   [
+    "#74d4ff",
+    490
+   ],
+   [
+    "#f8fafc",
+    268
+   ],
+   [
+    "#96f7e4",
+    217
+   ],
+   [
+    "#000000@0.20",
+    196
+   ],
+   [
+    "#cad5e2",
+    174
+   ],
+   [
+    "#ffffff",
+    166
+   ],
+   [
+    "#fb64b6",
+    163
+   ],
+   [
+    "#030711@0.75",
+    156
+   ],
+   [
+    "#90a1b9",
+    153
+   ],
+   [
+    "#6a7282",
+    135
+   ],
+   [
+    "#364153",
+    51
+   ],
+   [
+    "#bedbff",
+    50
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    804
+   ],
+   [
+    "#000000@0.05",
+    745
+   ],
+   [
+    "#030712",
+    167
+   ],
+   [
+    "#ffffff@0.10",
+    154
+   ],
+   [
+    "#ffffff@0.15",
+    81
+   ],
+   [
+    "#00000a@0.10",
+    24
+   ],
+   [
+    "#000000",
+    4
+   ],
+   [
+    "#f6339a",
+    2
+   ],
+   [
+    "#00bcff",
+    1
+   ],
+   [
+    "#00a6f4",
+    0
+   ],
+   [
+    "#7c86ff",
+    0
+   ],
+   [
+    "#c27aff",
+    0
+   ],
+   [
+    "#fb64b6",
+    0
+   ],
+   [
+    "#460809",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #00050f@0.20",
+    8
+   ],
+   [
+    "1px #000000@0.05",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", system-ui",
+    3478
+   ],
+   [
+    "plexMono, \"plexMono Fallback\", monospace",
+    2020
+   ]
+  ],
+  "sizes": [
+   [
+    "13px/400",
+    1702
+   ],
+   [
+    "14px/400",
+    1632
+   ],
+   [
+    "16px/400",
+    752
+   ],
+   [
+    "18px/500",
+    268
+   ],
+   [
+    "12px/400",
+    246
+   ],
+   [
+    "14px/600",
+    185
+   ],
+   [
+    "20px/500",
+    167
+   ],
+   [
+    "40px/500",
+    127
+   ],
+   [
+    "14px/500",
+    121
+   ],
+   [
+    "16px/500",
+    68
+   ],
+   [
+    "36px/500",
+    61
+   ],
+   [
+    "12px/500",
+    37
+   ],
+   [
+    "36px/600",
+    32
+   ],
+   [
+    "17px/500",
+    28
+   ],
+   [
+    "20px/600",
+    25
+   ],
+   [
+    "14px/700",
+    18
+   ],
+   [
+    "16px/600",
+    17
+   ],
+   [
+    "30px/600",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    34
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "3.35544e+07px",
+    16
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px ",
+    188
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.004",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px ",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.05) 0px 0px 0px 1",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.1) 0px 0px 0px 1p",
+    3
+   ]
+  ],
+  "widths": [
+   [
+    "768px",
+    5
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": null,
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Rapidly build modern websites without ever leaving your HTML.",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-1.8px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 121
+   },
+   {
+    "tag": "h2",
+    "text": "Supported by the best.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 1417
+   },
+   {
+    "tag": "h2",
+    "text": "Built for the modern web.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 3133
+   },
+   {
+    "tag": "h3",
+    "text": "Browse properties",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 7461
+   },
+   {
+    "tag": "h3",
+    "text": "Redefining real-time performance",
+    "size": "36px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 11197
+   },
+   {
+    "tag": "h2",
+    "text": "Ship faster and smaller.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 12541
+   },
+   {
+    "tag": "h2",
+    "text": "Build whatever you want, without touching your CSS file.",
+    "size": "40px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "-2px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 13717
+   },
+   {
+    "tag": "h3",
+    "text": "Tailwind CSS",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 15006
+   },
+   {
+    "tag": "h3",
+    "text": "Resources",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 15250
+   },
+   {
+    "tag": "h3",
+    "text": "Community",
+    "size": "14px",
+    "weight": "600",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#030712",
+    "transform": "none",
+    "y": 15006
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "A utility-first CSS framework packed with classes like flex, pt-4, tex",
+    "size": "18px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 265
+   },
+   {
+    "tag": "p",
+    "text": "Tailwind is supported by incredible partners and sponsors who make it ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 1481
+   },
+   {
+    "tag": "p",
+    "text": "Tailwind is unapologetically modern, and takes advantage of all the la",
+    "size": "16px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 3237
+   },
+   {
+    "tag": "p",
+    "text": "Okay, it’s not exactly cutting edge, but just throw a screen size in f",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 3589
+   },
+   {
+    "tag": "p",
+    "text": "This sunny and spacious room is for those traveling light and looking ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 4049
+   },
+   {
+    "tag": "p",
+    "text": "What’s a website these days without a few backdrop blurs? Keep stackin",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 4345
+   },
+   {
+    "tag": "p",
+    "text": "If you’re not a fan of burning your retinas, just stick dark: in front",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 5129
+   },
+   {
+    "tag": "p",
+    "text": "Customizing your theme is as simple as creating a few CSS variables.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#4a5565",
+    "transform": "none",
+    "y": 5885
+   }
+  ],
+  "btns": [
+   {
+    "text": "v4.3",
+    "bg": "#000000@0.05",
+    "color": "#030712",
+    "border": null,
+    "radius": "16px",
+    "pad": "2px 6px",
+    "h": 24,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get started",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 417
+   },
+   {
+    "text": "Become a sponsor",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "32px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1633
+   },
+   {
+    "text": "Check availability",
+    "bg": "#f6339a",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 12px",
+    "h": 40,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 3993
+   },
+   {
+    "text": "index.html",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 12849
+   },
+   {
+    "text": "Terminal",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 13157
+   },
+   {
+    "text": "build.css",
+    "bg": "#ffffff@0.10",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 8px",
+    "h": 28,
+    "size": "12px",
+    "weight": "400",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, ",
+    "y": 13289
+   }
+  ]
+ }
+}

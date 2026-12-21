@@ -1,0 +1,2042 @@
+{
+ "url": "https://www.mongodb.com",
+ "slug": "mongodb",
+ "measuredAt": "2026-12-21T09:23:31.857Z",
+ "desktop": {
+  "title": "The Intelligent Data Platform & Database for the AI Era | MongoDB",
+  "lang": "en",
+  "pageHeight": 5731,
+  "bodyBg": "#fdfeec",
+  "tokenVars": [
+   [
+    "--mdb-green-main",
+    "#00ed64"
+   ],
+   [
+    "--mdb-green-2",
+    "#00684a"
+   ],
+   [
+    "--mdb-green-3",
+    "#023430"
+   ],
+   [
+    "--mdb-green-4",
+    "#014e3d"
+   ],
+   [
+    "--mdb-gray-1",
+    "#21313c"
+   ],
+   [
+    "--mdb-gray-2",
+    "#b8c4c2"
+   ],
+   [
+    "--mdb-gray-3",
+    "#061621"
+   ],
+   [
+    "--mdb-gray-4",
+    "#5d6c74"
+   ],
+   [
+    "--mdb-blue-1",
+    "#009ffd"
+   ],
+   [
+    "--mdb-blue-2",
+    "#001e2b"
+   ],
+   [
+    "--mdb-yellow-1",
+    "#e9ff99"
+   ],
+   [
+    "--mdb-white-2",
+    "#f5f7fa"
+   ],
+   [
+    "--hp-font-sans",
+    "Euclid Circular A,Helvetica Neue,Helvetica,Arial,sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    634
+   ],
+   [
+    "#061621",
+    534
+   ],
+   [
+    "#3d4f58",
+    532
+   ],
+   [
+    "#fdfeec",
+    525
+   ],
+   [
+    "#b8c4c2",
+    358
+   ],
+   [
+    "#001e2b",
+    252
+   ],
+   [
+    "#f5f7fa",
+    108
+   ],
+   [
+    "#e5e8dc",
+    77
+   ],
+   [
+    "#fafbfc",
+    73
+   ],
+   [
+    "#00d2ff",
+    29
+   ],
+   [
+    "#ffffff@0.50",
+    28
+   ],
+   [
+    "#e9ff99",
+    25
+   ],
+   [
+    "#e7eeec",
+    20
+   ],
+   [
+    "#00684a",
+    16
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfeec",
+    1246
+   ],
+   [
+    "#061621",
+    559
+   ],
+   [
+    "#001e2b",
+    444
+   ],
+   [
+    "#f3f5e6",
+    146
+   ],
+   [
+    "#00684a",
+    7
+   ],
+   [
+    "#061521@0.52",
+    5
+   ],
+   [
+    "#00ed64",
+    5
+   ],
+   [
+    "#6b737a",
+    2
+   ],
+   [
+    "#ffffff@0.07",
+    2
+   ],
+   [
+    "#f5f7fa",
+    0
+   ],
+   [
+    "#016bf8",
+    0
+   ],
+   [
+    "#b1ff05",
+    0
+   ],
+   [
+    "#006cfa",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #3d4f58",
+    6
+   ],
+   [
+    "1px #00684a",
+    4
+   ],
+   [
+    "1px #00ed64",
+    1
+   ],
+   [
+    "1px #ffffff@0.08",
+    1
+   ],
+   [
+    "1px #ffffff@0.24",
+    1
+   ],
+   [
+    "1px #ffffff@0.18",
+    1
+   ],
+   [
+    "1px #5d6c74",
+    1
+   ],
+   [
+    "1px #001e2b",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sohne, \"Helvetica Neue\", Helvetica",
+    1055
+   ],
+   [
+    "Sohne, Helvetica, Arial",
+    1007
+   ],
+   [
+    "\"Sohne Condensed\", \"Helvetica Neue\", Helvetica",
+    259
+   ],
+   [
+    "Sohne, \"Euclid Circular A\", \"Helvetica Neue\"",
+    248
+   ],
+   [
+    "\"MongoDB Value Serif\", Georgia, serif",
+    247
+   ],
+   [
+    "\"Euclid Circular A\", sans-serif",
+    128
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1171
+   ],
+   [
+    "14px/400",
+    406
+   ],
+   [
+    "16px/500",
+    301
+   ],
+   [
+    "36px/400",
+    247
+   ],
+   [
+    "20px/400",
+    180
+   ],
+   [
+    "36px/700",
+    127
+   ],
+   [
+    "24px/700",
+    115
+   ],
+   [
+    "18px/400",
+    108
+   ],
+   [
+    "12px/400",
+    105
+   ],
+   [
+    "20px/500",
+    80
+   ],
+   [
+    "36px/500",
+    59
+   ],
+   [
+    "11px/400",
+    57
+   ],
+   [
+    "56px/700",
+    57
+   ],
+   [
+    "64px/700",
+    55
+   ],
+   [
+    "11px/600",
+    50
+   ],
+   [
+    "106.56px/700",
+    40
+   ],
+   [
+    "24px/500",
+    23
+   ],
+   [
+    "14px/500",
+    22
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    30
+   ],
+   [
+    "2px",
+    13
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 30, 43, 0.12) 0px 26px 44px 0px, rgba(0, 0, 0, 0.13) 0px 7px 13px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.13) 0px 7px 12px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    6
+   ],
+   [
+    "1480px",
+    2
+   ],
+   [
+    "1420px",
+    1
+   ],
+   [
+    "1224px",
+    1
+   ],
+   [
+    "1700px",
+    1
+   ],
+   [
+    "624px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 95,
+   "pos": "relative",
+   "bg": "#001e2b",
+   "blur": "none",
+   "border": "0px #fdfeec"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Every workload. Any cloud. One platform.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 324
+   },
+   {
+    "tag": "h2",
+    "text": "Building a startup? Get up to $15K in free Atlas credits.",
+    "size": "56px",
+    "weight": "700",
+    "lh": "56px",
+    "ls": "0.56px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#fafbfc",
+    "transform": "none",
+    "y": 1084
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by builders, trusted by enterprises",
+    "size": "36px",
+    "weight": "700",
+    "lh": "34.2px",
+    "ls": "0.36px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 2919
+   },
+   {
+    "tag": "h2",
+    "text": "Works seamlessly with your tech stack",
+    "size": "36px",
+    "weight": "700",
+    "lh": "34.2px",
+    "ls": "0.36px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 3890
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy Your Way",
+    "size": "36px",
+    "weight": "700",
+    "lh": "34.2px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": null,
+    "transform": "none",
+    "y": 2444
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Atlas",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Atlas Infinite",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Community Edition",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Enterprise Advanced",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2459
+   },
+   {
+    "tag": "h2",
+    "text": "Atlas Command Line Interface",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2459
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Combine real-time operational data, vectors, and elastic scale in a si",
+    "size": "20px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sohne, \"Euclid Circular A\"",
+    "color": "#b8c4c2",
+    "transform": "none",
+    "y": 448
+   },
+   {
+    "tag": "p",
+    "text": "MongoDB Atlas integrates operational and vector databases in a single,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#fdfeec",
+    "transform": "none",
+    "y": 1920
+   },
+   {
+    "tag": "p",
+    "text": "On-premises, on any cloud, or hybrid, MongoDB gives you freedom to run",
+    "size": "20px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#fdfeec",
+    "transform": "none",
+    "y": 2482
+   },
+   {
+    "tag": "p",
+    "text": "Fully managed cloud database and data services that simplify and accel",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2522
+   },
+   {
+    "tag": "p",
+    "text": "Compute and storage scale independently, absorbing sudden spikes with ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2498
+   },
+   {
+    "tag": "p",
+    "text": "A free, source-available, self-managed version of MongoDB’s core datab",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2522
+   },
+   {
+    "tag": "p",
+    "text": "Self-managed MongoDB with expert support and robust tools for security",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2510
+   },
+   {
+    "tag": "p",
+    "text": "Use the Atlas CLI to develop in your preferred way—locally or in the c",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2522
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started",
+    "bg": "#00ed64",
+    "color": "#061621",
+    "border": "1px #00ed64",
+    "radius": "4px",
+    "pad": "15px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Builder",
+    "bg": "#016bf8",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 169
+   },
+   {
+    "text": "Get Started",
+    "bg": "#00ed64",
+    "color": "#001e2b",
+    "border": "1px #00684a",
+    "radius": "4px",
+    "pad": "16px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 572
+   },
+   {
+    "text": "Case Study",
+    "bg": "#ffffff@0.07",
+    "color": "#b8c4c2",
+    "border": null,
+    "radius": "999px",
+    "pad": "7px 14px",
+    "h": 32,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 900
+   },
+   {
+    "text": "Case Study",
+    "bg": "#ffffff@0.07",
+    "color": "#b8c4c2",
+    "border": null,
+    "radius": "999px",
+    "pad": "7px 14px",
+    "h": 32,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 900
+   },
+   {
+    "text": "Case Study",
+    "bg": "#ffffff@0.07",
+    "color": "#b8c4c2",
+    "border": null,
+    "radius": "999px",
+    "pad": "7px 14px",
+    "h": 32,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 900
+   },
+   {
+    "text": "Case Study",
+    "bg": "#ffffff@0.07",
+    "color": "#b8c4c2",
+    "border": null,
+    "radius": "999px",
+    "pad": "7px 14px",
+    "h": 32,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 900
+   },
+   {
+    "text": "Case Study",
+    "bg": "#ffffff@0.07",
+    "color": "#b8c4c2",
+    "border": null,
+    "radius": "999px",
+    "pad": "7px 14px",
+    "h": 32,
+    "size": "11px",
+    "weight": "600",
+    "shadow": null,
+    "y": 900
+   },
+   {
+    "text": "Read Case Study",
+    "bg": null,
+    "color": "#061621",
+    "border": "1px #001e2b",
+    "radius": "4px",
+    "pad": "16px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3584
+   },
+   {
+    "text": "confluent logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Vercel logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "AWS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Google Cloud logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Microsoft azure logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Accenture logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "IBM logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "confluent logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Vercel logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "AWS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Google Cloud logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Microsoft azure logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "Accenture logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "IBM logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4067
+   },
+   {
+    "text": "TCS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "Tech Mahindra logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "Infosys logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "Cognition logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "LangChain logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "Capgemini logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "Fireworks.ai logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   },
+   {
+    "text": "TCS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 128,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4219
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(253, 254, 236)",
+ "mobile": {
+  "title": "The Intelligent Data Platform & Database for the AI Era | MongoDB",
+  "lang": "en",
+  "pageHeight": 7641,
+  "bodyBg": "#fdfeec",
+  "tokenVars": [
+   [
+    "--mdb-green-main",
+    "#00ed64"
+   ],
+   [
+    "--mdb-green-2",
+    "#00684a"
+   ],
+   [
+    "--mdb-green-3",
+    "#023430"
+   ],
+   [
+    "--mdb-green-4",
+    "#014e3d"
+   ],
+   [
+    "--mdb-gray-1",
+    "#21313c"
+   ],
+   [
+    "--mdb-gray-2",
+    "#b8c4c2"
+   ],
+   [
+    "--mdb-gray-3",
+    "#061621"
+   ],
+   [
+    "--mdb-gray-4",
+    "#5d6c74"
+   ],
+   [
+    "--mdb-blue-1",
+    "#009ffd"
+   ],
+   [
+    "--mdb-blue-2",
+    "#001e2b"
+   ],
+   [
+    "--mdb-yellow-1",
+    "#e9ff99"
+   ],
+   [
+    "--mdb-white-2",
+    "#f5f7fa"
+   ],
+   [
+    "--hp-font-sans",
+    "Euclid Circular A,Helvetica Neue,Helvetica,Arial,sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    559
+   ],
+   [
+    "#3d4f58",
+    532
+   ],
+   [
+    "#061621",
+    523
+   ],
+   [
+    "#fdfeec",
+    488
+   ],
+   [
+    "#b8c4c2",
+    308
+   ],
+   [
+    "#001e2b",
+    265
+   ],
+   [
+    "#f5f7fa",
+    108
+   ],
+   [
+    "#fafbfc",
+    73
+   ],
+   [
+    "#00d2ff",
+    29
+   ],
+   [
+    "#ffffff@0.50",
+    28
+   ],
+   [
+    "#e9ff99",
+    25
+   ],
+   [
+    "#e7eeec",
+    20
+   ],
+   [
+    "#00684a",
+    16
+   ],
+   [
+    "#00ed64",
+    11
+   ]
+  ],
+  "bg": [
+   [
+    "#fdfeec",
+    1384
+   ],
+   [
+    "#061621",
+    460
+   ],
+   [
+    "#001e2b",
+    368
+   ],
+   [
+    "#f3f5e6",
+    159
+   ],
+   [
+    "#00ed64",
+    12
+   ],
+   [
+    "#061521@0.52",
+    8
+   ],
+   [
+    "#ffffff",
+    6
+   ],
+   [
+    "#00684a",
+    6
+   ],
+   [
+    "#6b737a",
+    3
+   ],
+   [
+    "#016bf8",
+    1
+   ],
+   [
+    "#b1ff05",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #3d4f58",
+    6
+   ],
+   [
+    "1px #00684a",
+    2
+   ],
+   [
+    "1px #ffffff@0.08",
+    1
+   ],
+   [
+    "1px #ffffff@0.24",
+    1
+   ],
+   [
+    "1px #ffffff@0.18",
+    1
+   ],
+   [
+    "1px #5d6c74",
+    1
+   ],
+   [
+    "1px #001e2b",
+    1
+   ],
+   [
+    "1px #b8c4c2",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sohne, \"Helvetica Neue\", Helvetica",
+    979
+   ],
+   [
+    "Sohne, Helvetica, Arial",
+    917
+   ],
+   [
+    "\"Sohne Condensed\", \"Helvetica Neue\", Helvetica",
+    259
+   ],
+   [
+    "\"MongoDB Value Serif\", Georgia, serif",
+    247
+   ],
+   [
+    "Sohne, \"Euclid Circular A\", \"Helvetica Neue\"",
+    180
+   ],
+   [
+    "\"Euclid Circular A\", sans-serif",
+    128
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    920
+   ],
+   [
+    "16px/400",
+    780
+   ],
+   [
+    "16px/500",
+    289
+   ],
+   [
+    "36px/400",
+    247
+   ],
+   [
+    "18px/700",
+    115
+   ],
+   [
+    "12px/400",
+    105
+   ],
+   [
+    "24px/700",
+    93
+   ],
+   [
+    "18px/500",
+    93
+   ],
+   [
+    "36px/700",
+    89
+   ],
+   [
+    "20px/500",
+    59
+   ],
+   [
+    "11px/400",
+    57
+   ],
+   [
+    "32px/700",
+    57
+   ],
+   [
+    "40.95px/700",
+    40
+   ],
+   [
+    "12px/500",
+    22
+   ],
+   [
+    "12px/300",
+    20
+   ],
+   [
+    "15px/600",
+    13
+   ],
+   [
+    "9px/600",
+    7
+   ],
+   [
+    "40px/400",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    31
+   ],
+   [
+    "2px",
+    12
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "40px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "999px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 30, 43, 0.12) 0px 26px 44px 0px, rgba(0, 0, 0, 0.13) 0px 7px 13px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.13) 0px 7px 12px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1416px",
+    6
+   ],
+   [
+    "1420px",
+    1
+   ],
+   [
+    "1700px",
+    1
+   ],
+   [
+    "1176px",
+    1
+   ],
+   [
+    "784px",
+    1
+   ],
+   [
+    "1100px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "relative",
+   "bg": "#001e2b",
+   "blur": "none",
+   "border": "0px #fdfeec"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Every workload. Any cloud. One platform.",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 264
+   },
+   {
+    "tag": "h2",
+    "text": "Building a startup? Get up to $15K in free Atlas credits.",
+    "size": "32px",
+    "weight": "700",
+    "lh": "48px",
+    "ls": "0.32px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#fafbfc",
+    "transform": "none",
+    "y": 957
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by builders, trusted by enterprises",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "0.24px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 3329
+   },
+   {
+    "tag": "h2",
+    "text": "Works seamlessly with your tech stack",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "0.24px",
+    "family": "Sohne, \"Helvetica Neue\"",
+    "color": "#061621",
+    "transform": "none",
+    "y": 4873
+   },
+   {
+    "tag": "h2",
+    "text": "Deploy Your Way",
+    "size": "24px",
+    "weight": "700",
+    "lh": "22.8px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": null,
+    "transform": "none",
+    "y": 2525
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Atlas",
+    "size": "18px",
+    "weight": "700",
+    "lh": "17.1px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2815
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Atlas Infinite",
+    "size": "18px",
+    "weight": "700",
+    "lh": "17.1px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2815
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Community Edition",
+    "size": "18px",
+    "weight": "700",
+    "lh": "17.1px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2815
+   },
+   {
+    "tag": "h2",
+    "text": "MongoDB Enterprise Advanced",
+    "size": "18px",
+    "weight": "700",
+    "lh": "17.1px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2815
+   },
+   {
+    "tag": "h2",
+    "text": "Atlas Command Line Interface",
+    "size": "18px",
+    "weight": "700",
+    "lh": "17.1px",
+    "ls": "normal",
+    "family": "\"Sohne Condensed\", \"Helvetica Neue\"",
+    "color": "#001e2b",
+    "transform": "none",
+    "y": 2815
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Combine real-time operational data, vectors, and elastic scale in a si",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Sohne, \"Euclid Circular A\"",
+    "color": "#b8c4c2",
+    "transform": "none",
+    "y": 364
+   },
+   {
+    "tag": "p",
+    "text": "MongoDB Atlas integrates operational and vector databases in a single,",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#fdfeec",
+    "transform": "none",
+    "y": 2129
+   },
+   {
+    "tag": "p",
+    "text": "On-premises, on any cloud, or hybrid, MongoDB gives you freedom to run",
+    "size": "18px",
+    "weight": "500",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#fdfeec",
+    "transform": "none",
+    "y": 2552
+   },
+   {
+    "tag": "p",
+    "text": "Fully managed cloud database and data services that simplify and accel",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2872
+   },
+   {
+    "tag": "p",
+    "text": "Compute and storage scale independently, absorbing sudden spikes with ",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2848
+   },
+   {
+    "tag": "p",
+    "text": "A free, source-available, self-managed version of MongoDB’s core datab",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2872
+   },
+   {
+    "tag": "p",
+    "text": "Self-managed MongoDB with expert support and robust tools for security",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2860
+   },
+   {
+    "tag": "p",
+    "text": "Use the Atlas CLI to develop in your preferred way—locally or in the c",
+    "size": "14px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Sohne, Helvetica",
+    "color": "#3d4f58",
+    "transform": "none",
+    "y": 2872
+   }
+  ],
+  "btns": [
+   {
+    "text": "Builder",
+    "bg": "#016bf8",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "7px 14px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 127
+   },
+   {
+    "text": "Get Started",
+    "bg": "#00ed64",
+    "color": "#001e2b",
+    "border": "1px #00684a",
+    "radius": "4px",
+    "pad": "16px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 488
+   },
+   {
+    "text": "Read Case Study",
+    "bg": null,
+    "color": "#061621",
+    "border": "1px #001e2b",
+    "radius": "4px",
+    "pad": "16px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4471
+   },
+   {
+    "text": "confluent logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Vercel logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "AWS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Google Cloud logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Microsoft azure logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Accenture logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "IBM logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "confluent logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Vercel logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "AWS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Google Cloud logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Microsoft azure logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "Accenture logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "IBM logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5101
+   },
+   {
+    "text": "TCS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Tech Mahindra logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Infosys logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Cognition logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "LangChain logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Capgemini logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Fireworks.ai logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "TCS logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Tech Mahindra logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Infosys logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Cognition logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "LangChain logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Capgemini logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   },
+   {
+    "text": "Fireworks.ai logo",
+    "bg": "#f3f5e6",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "16px",
+    "pad": "0px 24px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5213
+   }
+  ]
+ }
+}

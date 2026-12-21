@@ -1,0 +1,2606 @@
+{
+ "url": "https://www.datadoghq.com",
+ "slug": "datadog",
+ "measuredAt": "2026-12-21T09:22:14.799Z",
+ "desktop": {
+  "title": "Cloud Monitoring as a Service | Datadog",
+  "lang": "en",
+  "pageHeight": 5830,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--bs-blue",
+    "#0d6efd"
+   ],
+   [
+    "--bs-indigo",
+    "#6610f2"
+   ],
+   [
+    "--bs-pink",
+    "#d63384"
+   ],
+   [
+    "--bs-red",
+    "#dc3545"
+   ],
+   [
+    "--bs-orange",
+    "#fd7e14"
+   ],
+   [
+    "--bs-green",
+    "#198754"
+   ],
+   [
+    "--bs-teal",
+    "#20c997"
+   ],
+   [
+    "--bs-cyan",
+    "#0dcaf0"
+   ],
+   [
+    "--bs-gray-100",
+    "#f8f9fa"
+   ],
+   [
+    "--bs-gray-200",
+    "#e9ecef"
+   ],
+   [
+    "--bs-gray-300",
+    "#dee2e6"
+   ],
+   [
+    "--bs-gray-400",
+    "#ced4da"
+   ],
+   [
+    "--bs-gray-500",
+    "#adb5bd"
+   ],
+   [
+    "--bs-gray-600",
+    "#6c757d"
+   ],
+   [
+    "--bs-gray-700",
+    "#495057"
+   ],
+   [
+    "--bs-gray-800",
+    "#343a40"
+   ],
+   [
+    "--bs-gray-900",
+    "#212529"
+   ],
+   [
+    "--bs-primary",
+    "#632ca6"
+   ],
+   [
+    "--bs-secondary",
+    "#beaaff"
+   ],
+   [
+    "--bs-danger",
+    "#d9534f"
+   ],
+   [
+    "--bs-info",
+    "#3399cc"
+   ],
+   [
+    "--bs-success",
+    "#5cb85c"
+   ],
+   [
+    "--bs-warning",
+    "#f0ad4e"
+   ],
+   [
+    "--bs-black",
+    "#000000"
+   ],
+   [
+    "--bs-white",
+    "#ffffff"
+   ],
+   [
+    "--bs-purple",
+    "#632ca6"
+   ],
+   [
+    "--bs-yellow",
+    "#fbc906"
+   ],
+   [
+    "--bs-gray-darker",
+    "#333333"
+   ],
+   [
+    "--bs-gray-dark",
+    "#555555"
+   ],
+   [
+    "--bs-gray",
+    "#888888"
+   ],
+   [
+    "--bs-gray-light",
+    "#c7c7c7"
+   ],
+   [
+    "--bs-gray-lighter",
+    "#eeeeee"
+   ],
+   [
+    "--bs-gray-lightest",
+    "#f6f6f6"
+   ],
+   [
+    "--bs-gray-border",
+    "#e6e6e6"
+   ],
+   [
+    "--bs-light-gray",
+    "#eeeeee"
+   ],
+   [
+    "--bs-studio",
+    "#6e41bf"
+   ],
+   [
+    "--bs-rose",
+    "#ff0078"
+   ],
+   [
+    "--bs-silver",
+    "#c8c8c8"
+   ],
+   [
+    "--bs-wild-sand",
+    "#f4f4f4"
+   ],
+   [
+    "--bs-cornflower-blue",
+    "#6d87ef"
+   ],
+   [
+    "--bs-froly",
+    "#f2667f"
+   ],
+   [
+    "--bs-amethyst-violet",
+    "#955ed1"
+   ],
+   [
+    "--bs-amethyst",
+    "#a25acd"
+   ],
+   [
+    "--bs-medium-orchid-violet",
+    "#a651ca"
+   ],
+   [
+    "--bs-tru-v",
+    "#7758d3"
+   ],
+   [
+    "--bs-cranberry",
+    "#e45893"
+   ],
+   [
+    "--bs-persimmon",
+    "#ff635a"
+   ],
+   [
+    "--bs-mercury",
+    "#e4e4e4"
+   ],
+   [
+    "--bs-dodger-blue",
+    "#3d95ff"
+   ],
+   [
+    "--bs-alabaster",
+    "#f8f8f8"
+   ],
+   [
+    "--bs-boulder",
+    "#777777"
+   ],
+   [
+    "--bs-blue-ribbon",
+    "#3345ff"
+   ],
+   [
+    "--bs-onahau",
+    "#d3ecff"
+   ],
+   [
+    "--bs-mine-shaft",
+    "#333333"
+   ],
+   [
+    "--bs-lavender",
+    "#c86dd7"
+   ],
+   [
+    "--bs-orchid",
+    "#e571dc"
+   ],
+   [
+    "--bs-governor-bay",
+    "#3023ae"
+   ],
+   [
+    "--bs-purple-heart",
+    "#5636b8"
+   ],
+   [
+    "--bs-dark-purple",
+    "#110617"
+   ],
+   [
+    "--bs-state-blue",
+    "#7c48c3"
+   ],
+   [
+    "--bs-heliotrope",
+    "#a865f8"
+   ],
+   [
+    "--bs-neue",
+    "#70f"
+   ],
+   [
+    "--bs-white-translucent",
+    "rgba(255, 255, 255, 0.3)"
+   ],
+   [
+    "--bs-black-translucent",
+    "rgba(0, 0, 0, 0.3)"
+   ],
+   [
+    "--bs-docker-blue",
+    "#1d3461"
+   ],
+   [
+    "--bs-orch-green",
+    "#9ddb16"
+   ],
+   [
+    "--bs-serverless-purple",
+    "#9d3bff"
+   ],
+   [
+    "--bs-serverless-yellow",
+    "#fab207"
+   ],
+   [
+    "--bs-serverless-orange",
+    "#fe7d39"
+   ],
+   [
+    "--bs-serverless-teal",
+    "#4eee83"
+   ],
+   [
+    "--bs-serverless-blue",
+    "#2c57f2"
+   ],
+   [
+    "--bs-serverless-pink",
+    "#ff66b2"
+   ],
+   [
+    "--bs-serverless-cyan",
+    "#51d1e9"
+   ],
+   [
+    "--bs-serverless-magenta",
+    "#ff54b9"
+   ],
+   [
+    "--bs-serverless-lightblue",
+    "#46bcf9"
+   ],
+   [
+    "--bs-hwh-1",
+    "#3523b0"
+   ],
+   [
+    "--bs-hwh-2",
+    "#5724b0"
+   ],
+   [
+    "--bs-hwh-3",
+    "#8824b3"
+   ],
+   [
+    "--bs-hwh-4",
+    "#a225b4"
+   ],
+   [
+    "--bs-hwh-5",
+    "#a91892"
+   ],
+   [
+    "--bs-speaker-1",
+    "#000000"
+   ],
+   [
+    "--bs-speaker-2",
+    "#2f80ed"
+   ],
+   [
+    "--bs-speaker-3",
+    "#eb5757"
+   ],
+   [
+    "--bs-speaker-4",
+    "#219653"
+   ],
+   [
+    "--bs-speaker-5",
+    "#f2994a"
+   ],
+   [
+    "--bs-speaker-6",
+    "#632ca6"
+   ],
+   [
+    "--bs-speaker-7",
+    "#00abb6"
+   ],
+   [
+    "--bs-speaker-8",
+    "#d119b3"
+   ],
+   [
+    "--bs-speaker-9",
+    "#737373"
+   ],
+   [
+    "--bs-speaker-10",
+    "#737373"
+   ],
+   [
+    "--bs-speaker-11",
+    "#737373"
+   ],
+   [
+    "--bs-speaker-12",
+    "#737373"
+   ],
+   [
+    "--bs-speaker-13",
+    "#737373"
+   ],
+   [
+    "--bs-speaker-14",
+    "#737373"
+   ],
+   [
+    "--bs-primary-rgb",
+    "99, 44, 166"
+   ],
+   [
+    "--bs-secondary-rgb",
+    "190, 170, 255"
+   ],
+   [
+    "--bs-danger-rgb",
+    "217, 83, 79"
+   ],
+   [
+    "--bs-info-rgb",
+    "51, 153, 204"
+   ],
+   [
+    "--bs-success-rgb",
+    "92, 184, 92"
+   ],
+   [
+    "--bs-warning-rgb",
+    "240, 173, 78"
+   ],
+   [
+    "--bs-purple-rgb",
+    "99, 44, 166"
+   ],
+   [
+    "--bs-yellow-rgb",
+    "251, 201, 6"
+   ],
+   [
+    "--bs-gray-darker-rgb",
+    "51, 51, 51"
+   ],
+   [
+    "--bs-gray-dark-rgb",
+    "85, 85, 85"
+   ],
+   [
+    "--bs-gray-rgb",
+    "136, 136, 136"
+   ],
+   [
+    "--bs-gray-light-rgb",
+    "199, 199, 199"
+   ],
+   [
+    "--bs-gray-lighter-rgb",
+    "238, 238, 238"
+   ],
+   [
+    "--bs-gray-lightest-rgb",
+    "246, 246, 246"
+   ],
+   [
+    "--bs-gray-border-rgb",
+    "230, 230, 230"
+   ],
+   [
+    "--bs-light-gray-rgb",
+    "238, 238, 238"
+   ],
+   [
+    "--bs-studio-rgb",
+    "110, 65, 191"
+   ],
+   [
+    "--bs-rose-rgb",
+    "255, 0, 120"
+   ],
+   [
+    "--bs-silver-rgb",
+    "200, 200, 200"
+   ],
+   [
+    "--bs-wild-sand-rgb",
+    "244, 244, 244"
+   ],
+   [
+    "--bs-cornflower-blue-rgb",
+    "109, 135, 239"
+   ],
+   [
+    "--bs-froly-rgb",
+    "242, 102, 127"
+   ],
+   [
+    "--bs-amethyst-violet-rgb",
+    "149, 94, 209"
+   ],
+   [
+    "--bs-amethyst-rgb",
+    "162, 90, 205"
+   ],
+   [
+    "--bs-medium-orchid-violet-rgb",
+    "166, 81, 202"
+   ],
+   [
+    "--bs-tru-v-rgb",
+    "119, 88, 211"
+   ],
+   [
+    "--bs-cranberry-rgb",
+    "228, 88, 147"
+   ],
+   [
+    "--bs-persimmon-rgb",
+    "255, 99, 90"
+   ],
+   [
+    "--bs-mercury-rgb",
+    "228, 228, 228"
+   ],
+   [
+    "--bs-dodger-blue-rgb",
+    "61, 149, 255"
+   ],
+   [
+    "--bs-alabaster-rgb",
+    "248, 248, 248"
+   ],
+   [
+    "--bs-boulder-rgb",
+    "119, 119, 119"
+   ],
+   [
+    "--bs-blue-ribbon-rgb",
+    "51, 69, 255"
+   ],
+   [
+    "--bs-onahau-rgb",
+    "211, 236, 255"
+   ],
+   [
+    "--bs-mine-shaft-rgb",
+    "51, 51, 51"
+   ],
+   [
+    "--bs-lavender-rgb",
+    "200, 109, 215"
+   ],
+   [
+    "--bs-orchid-rgb",
+    "229, 113, 220"
+   ],
+   [
+    "--bs-governor-bay-rgb",
+    "48, 35, 174"
+   ],
+   [
+    "--bs-purple-heart-rgb",
+    "86, 54, 184"
+   ],
+   [
+    "--bs-dark-purple-rgb",
+    "17, 6, 23"
+   ],
+   [
+    "--bs-state-blue-rgb",
+    "124, 72, 195"
+   ],
+   [
+    "--bs-heliotrope-rgb",
+    "168, 101, 248"
+   ],
+   [
+    "--bs-neue-rgb",
+    "119, 0, 255"
+   ],
+   [
+    "--bs-white-translucent-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--bs-black-translucent-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--bs-transparent-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--bs-docker-blue-rgb",
+    "29, 52, 97"
+   ],
+   [
+    "--bs-orch-green-rgb",
+    "157, 219, 22"
+   ],
+   [
+    "--bs-serverless-purple-rgb",
+    "157, 59, 255"
+   ],
+   [
+    "--bs-serverless-yellow-rgb",
+    "250, 178, 7"
+   ],
+   [
+    "--bs-serverless-orange-rgb",
+    "254, 125, 57"
+   ],
+   [
+    "--bs-serverless-teal-rgb",
+    "78, 238, 131"
+   ],
+   [
+    "--bs-serverless-blue-rgb",
+    "44, 87, 242"
+   ],
+   [
+    "--bs-serverless-pink-rgb",
+    "255, 102, 178"
+   ],
+   [
+    "--bs-serverless-cyan-rgb",
+    "81, 209, 233"
+   ],
+   [
+    "--bs-serverless-magenta-rgb",
+    "255, 84, 185"
+   ],
+   [
+    "--bs-serverless-lightblue-rgb",
+    "70, 188, 249"
+   ],
+   [
+    "--bs-hwh-1-rgb",
+    "53, 35, 176"
+   ],
+   [
+    "--bs-hwh-2-rgb",
+    "87, 36, 176"
+   ],
+   [
+    "--bs-hwh-3-rgb",
+    "136, 36, 179"
+   ],
+   [
+    "--bs-hwh-4-rgb",
+    "162, 37, 180"
+   ],
+   [
+    "--bs-hwh-5-rgb",
+    "169, 24, 146"
+   ],
+   [
+    "--bs-speaker-1-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--bs-speaker-2-rgb",
+    "47, 128, 237"
+   ],
+   [
+    "--bs-speaker-3-rgb",
+    "235, 87, 87"
+   ],
+   [
+    "--bs-speaker-4-rgb",
+    "33, 150, 83"
+   ],
+   [
+    "--bs-speaker-5-rgb",
+    "242, 153, 74"
+   ],
+   [
+    "--bs-speaker-6-rgb",
+    "99, 44, 166"
+   ],
+   [
+    "--bs-speaker-7-rgb",
+    "0, 171, 182"
+   ],
+   [
+    "--bs-speaker-8-rgb",
+    "209, 25, 179"
+   ],
+   [
+    "--bs-speaker-9-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-speaker-10-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-speaker-11-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-speaker-12-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-speaker-13-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-speaker-14-rgb",
+    "115, 115, 115"
+   ],
+   [
+    "--bs-primary-text-emphasis",
+    "#052c65"
+   ],
+   [
+    "--bs-secondary-text-emphasis",
+    "#2b2f32"
+   ],
+   [
+    "--bs-success-text-emphasis",
+    "#0a3622"
+   ],
+   [
+    "--bs-info-text-emphasis",
+    "#055160"
+   ],
+   [
+    "--bs-warning-text-emphasis",
+    "#664d03"
+   ],
+   [
+    "--bs-danger-text-emphasis",
+    "#58151c"
+   ],
+   [
+    "--bs-light-text-emphasis",
+    "#495057"
+   ],
+   [
+    "--bs-dark-text-emphasis",
+    "#495057"
+   ],
+   [
+    "--bs-primary-bg-subtle",
+    "#cfe2ff"
+   ],
+   [
+    "--bs-secondary-bg-subtle",
+    "#e2e3e5"
+   ],
+   [
+    "--bs-success-bg-subtle",
+    "#d1e7dd"
+   ],
+   [
+    "--bs-info-bg-subtle",
+    "#cff4fc"
+   ],
+   [
+    "--bs-warning-bg-subtle",
+    "#fff3cd"
+   ],
+   [
+    "--bs-danger-bg-subtle",
+    "#f8d7da"
+   ],
+   [
+    "--bs-light-bg-subtle",
+    "#fcfcfd"
+   ],
+   [
+    "--bs-dark-bg-subtle",
+    "#ced4da"
+   ],
+   [
+    "--bs-primary-border-subtle",
+    "#9ec5fe"
+   ],
+   [
+    "--bs-secondary-border-subtle",
+    "#c4c8cb"
+   ],
+   [
+    "--bs-success-border-subtle",
+    "#a3cfbb"
+   ],
+   [
+    "--bs-info-border-subtle",
+    "#9eeaf9"
+   ],
+   [
+    "--bs-warning-border-subtle",
+    "#ffe69c"
+   ],
+   [
+    "--bs-danger-border-subtle",
+    "#f1aeb5"
+   ],
+   [
+    "--bs-light-border-subtle",
+    "#e9ecef"
+   ],
+   [
+    "--bs-dark-border-subtle",
+    "#adb5bd"
+   ],
+   [
+    "--bs-white-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--bs-black-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--bs-gradient",
+    "linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0))"
+   ],
+   [
+    "--bs-body-font-size",
+    "1rem"
+   ],
+   [
+    "--bs-body-font-weight",
+    "300"
+   ],
+   [
+    "--bs-body-color",
+    "#212529"
+   ],
+   [
+    "--bs-body-color-rgb",
+    "33, 37, 41"
+   ],
+   [
+    "--bs-body-bg",
+    "#ffffff"
+   ],
+   [
+    "--bs-body-bg-rgb",
+    "255, 255, 255"
+   ],
+   [
+    "--bs-emphasis-color",
+    "#000000"
+   ],
+   [
+    "--bs-emphasis-color-rgb",
+    "0, 0, 0"
+   ],
+   [
+    "--bs-secondary-color",
+    "rgba(33, 37, 41, 0.75)"
+   ],
+   [
+    "--bs-secondary-color-rgb",
+    "33, 37, 41"
+   ],
+   [
+    "--bs-secondary-bg",
+    "#e9ecef"
+   ],
+   [
+    "--bs-secondary-bg-rgb",
+    "233, 236, 239"
+   ],
+   [
+    "--bs-tertiary-color",
+    "rgba(33, 37, 41, 0.5)"
+   ],
+   [
+    "--bs-tertiary-color-rgb",
+    "33, 37, 41"
+   ],
+   [
+    "--bs-tertiary-bg",
+    "#f8f9fa"
+   ],
+   [
+    "--bs-tertiary-bg-rgb",
+    "248, 249, 250"
+   ],
+   [
+    "--bs-link-color",
+    "#70f"
+   ],
+   [
+    "--bs-link-color-rgb",
+    "119, 0, 255"
+   ],
+   [
+    "--bs-link-hover-color",
+    "#70f"
+   ],
+   [
+    "--bs-link-hover-color-rgb",
+    "119, 0, 255"
+   ],
+   [
+    "--bs-code-color",
+    "#c7254e"
+   ],
+   [
+    "--bs-highlight-color",
+    "#212529"
+   ],
+   [
+    "--bs-highlight-bg",
+    "#fff3cd"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    1884
+   ],
+   [
+    "#e2e2e2",
+    1728
+   ],
+   [
+    "#212529",
+    662
+   ],
+   [
+    "#969696",
+    97
+   ],
+   [
+    "#555555",
+    68
+   ],
+   [
+    "#632ca6",
+    50
+   ],
+   [
+    "#8000ff",
+    23
+   ],
+   [
+    "#ffffff@0.50",
+    19
+   ],
+   [
+    "#000000",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#110617",
+    240
+   ],
+   [
+    "#000000",
+    131
+   ],
+   [
+    "#f6f6f6",
+    80
+   ],
+   [
+    "#ffffff",
+    56
+   ],
+   [
+    "#eeeeee",
+    11
+   ],
+   [
+    "#632ca6",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    10
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #632ca6",
+    1
+   ],
+   [
+    "1px #333333",
+    1
+   ],
+   [
+    "1px #616161",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NationalWeb, Helvetica, Arial",
+    4585
+   ],
+   [
+    "RobotoMono-Regular",
+    17
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/300",
+    1728
+   ],
+   [
+    "22px/300",
+    988
+   ],
+   [
+    "18px/300",
+    497
+   ],
+   [
+    "16px/700",
+    310
+   ],
+   [
+    "18px/700",
+    260
+   ],
+   [
+    "18px/600",
+    138
+   ],
+   [
+    "36px/700",
+    118
+   ],
+   [
+    "22px/700",
+    114
+   ],
+   [
+    "20px/600",
+    91
+   ],
+   [
+    "36px/600",
+    88
+   ],
+   [
+    "36px/300",
+    61
+   ],
+   [
+    "32px/300",
+    56
+   ],
+   [
+    "16px/300",
+    46
+   ],
+   [
+    "68px/600",
+    37
+   ],
+   [
+    "14px/600",
+    23
+   ],
+   [
+    "16px/600",
+    19
+   ],
+   [
+    "16px/400",
+    17
+   ],
+   [
+    "17px/300",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    6
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0px 8px 8px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1342px",
+    11
+   ],
+   [
+    "804px",
+    9
+   ],
+   [
+    "1368px",
+    6
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 130,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #212529"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI-Powered Observability and Security",
+    "size": "68px",
+    "weight": "600",
+    "lh": "68px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#212529",
+    "transform": "none",
+    "y": 239
+   },
+   {
+    "tag": "h2",
+    "text": "Datadog has been named a Leader in The Forrester Wave™: AIOps Platform",
+    "size": "36px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1847
+   },
+   {
+    "tag": "h2",
+    "text": "Products",
+    "size": "36px",
+    "weight": "600",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2145
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Thank you to the thousands of engineers, developers, and security expe",
+    "size": "22px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1458
+   },
+   {
+    "tag": "p",
+    "text": "Our analysis of hundreds of thousands of production services reveals h",
+    "size": "22px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2987
+   },
+   {
+    "tag": "p",
+    "text": "Discover how integrating Security and Observability empowers organizat",
+    "size": "22px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#212529",
+    "transform": "none",
+    "y": 3384
+   },
+   {
+    "tag": "p",
+    "text": "We are building the monitoring and security platform for developers, I",
+    "size": "22px",
+    "weight": "300",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "NationalWeb, Helvetica",
+    "color": "#212529",
+    "transform": "none",
+    "y": 3855
+   }
+  ],
+  "btns": [
+   {
+    "text": "GET STARTED FREE Free Trial",
+    "bg": "#ffffff",
+    "color": "#555555",
+    "border": null,
+    "radius": "4px",
+    "pad": "8.5px 28px",
+    "h": 44,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 73
+   },
+   {
+    "text": "Free trial",
+    "bg": "#632ca6",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 54,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 395
+   },
+   {
+    "text": "SEE THE PLATFORM",
+    "bg": null,
+    "color": "#632ca6",
+    "border": "1px #632ca6",
+    "radius": "4px",
+    "pad": "14px 24px",
+    "h": 54,
+    "size": "18px",
+    "weight": "700",
+    "shadow": null,
+    "y": 395
+   },
+   {
+    "text": "Read the report",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "4px",
+    "pad": "11px 24px",
+    "h": 51,
+    "size": "18px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1954
+   },
+   {
+    "text": "learn more",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "4px",
+    "pad": "16px 24px",
+    "h": 51,
+    "size": "22px",
+    "weight": "300",
+    "shadow": null,
+    "y": 4319
+   },
+   {
+    "text": "Start with a free trial",
+    "bg": "#ffffff",
+    "color": "#8000ff",
+    "border": null,
+    "radius": "800px",
+    "pad": "4px 12px",
+    "h": 30,
+    "size": "14px",
+    "weight": "300",
+    "shadow": null,
+    "y": 4612
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Autonomous Observability & Security Platform | Datadog",
+  "lang": "en",
+  "pageHeight": 5306,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--grey-0-light",
+    "#fff"
+   ],
+   [
+    "--grey-0-dark",
+    "#000"
+   ],
+   [
+    "--grey-50-light",
+    "#fafafa"
+   ],
+   [
+    "--grey-50-dark",
+    "#0c0c0c"
+   ],
+   [
+    "--grey-100-light",
+    "#f5f5f5"
+   ],
+   [
+    "--grey-100-dark",
+    "#1a1a1a"
+   ],
+   [
+    "--grey-200-light",
+    "#eee"
+   ],
+   [
+    "--grey-200-dark",
+    "#2a2a2a"
+   ],
+   [
+    "--grey-300-light",
+    "#e0e0e0"
+   ],
+   [
+    "--grey-300-dark",
+    "#3d3d3d"
+   ],
+   [
+    "--grey-400-light",
+    "#bdbdbd"
+   ],
+   [
+    "--grey-400-dark",
+    "#525252"
+   ],
+   [
+    "--grey-500-light",
+    "#9e9e9e"
+   ],
+   [
+    "--grey-500-dark",
+    "#6e6e6e"
+   ],
+   [
+    "--grey-600-light",
+    "#757575"
+   ],
+   [
+    "--grey-600-dark",
+    "#8a8a8a"
+   ],
+   [
+    "--grey-700-light",
+    "#616161"
+   ],
+   [
+    "--grey-700-dark",
+    "#a3a3a3"
+   ],
+   [
+    "--grey-800-light",
+    "#424242"
+   ],
+   [
+    "--grey-800-dark",
+    "#c4c4c4"
+   ],
+   [
+    "--grey-900-light",
+    "#212121"
+   ],
+   [
+    "--grey-900-dark",
+    "#e0e0e0"
+   ],
+   [
+    "--grey-950-light",
+    "#121212"
+   ],
+   [
+    "--grey-950-dark",
+    "#f0f0f0"
+   ],
+   [
+    "--grey-1000-light",
+    "#000"
+   ],
+   [
+    "--grey-1000-dark",
+    "#fff"
+   ],
+   [
+    "--purple-50-light",
+    "#f7f0ff"
+   ],
+   [
+    "--purple-50-dark",
+    "#12071d"
+   ],
+   [
+    "--purple-100-light",
+    "#eddbff"
+   ],
+   [
+    "--purple-100-dark",
+    "#210a38"
+   ],
+   [
+    "--purple-200-light",
+    "#d6adff"
+   ],
+   [
+    "--purple-200-dark",
+    "#360c5f"
+   ],
+   [
+    "--purple-300-light",
+    "#ba75ff"
+   ],
+   [
+    "--purple-300-dark",
+    "#4d0990"
+   ],
+   [
+    "--purple-400-light",
+    "#9e3dff"
+   ],
+   [
+    "--purple-400-dark",
+    "#6b05d1"
+   ],
+   [
+    "--purple-500-light",
+    "#8000ff"
+   ],
+   [
+    "--purple-500-dark",
+    "#8d1aff"
+   ],
+   [
+    "--purple-600-light",
+    "#6900d1"
+   ],
+   [
+    "--purple-600-dark",
+    "#a651fb"
+   ],
+   [
+    "--purple-700-light",
+    "#5400a8"
+   ],
+   [
+    "--purple-700-dark",
+    "#bd84f5"
+   ],
+   [
+    "--purple-800-light",
+    "#400080"
+   ],
+   [
+    "--purple-800-dark",
+    "#d4b5f2"
+   ],
+   [
+    "--purple-900-light",
+    "#2e005c"
+   ],
+   [
+    "--purple-900-dark",
+    "#ebe0f5"
+   ],
+   [
+    "--purple-950-light",
+    "#1f003d"
+   ],
+   [
+    "--purple-950-dark",
+    "#f7f5fa"
+   ],
+   [
+    "--blue-50-light",
+    "#f0f5ff"
+   ],
+   [
+    "--blue-50-dark",
+    "#070f1d"
+   ],
+   [
+    "--blue-100-light",
+    "#dbe9ff"
+   ],
+   [
+    "--blue-100-dark",
+    "#0a1b38"
+   ],
+   [
+    "--blue-200-light",
+    "#adccff"
+   ],
+   [
+    "--blue-200-dark",
+    "#0c2b5f"
+   ],
+   [
+    "--blue-300-light",
+    "#75a9ff"
+   ],
+   [
+    "--blue-300-dark",
+    "#093c90"
+   ],
+   [
+    "--blue-400-light",
+    "#3d86ff"
+   ],
+   [
+    "--blue-400-dark",
+    "#0552d1"
+   ],
+   [
+    "--blue-500-light",
+    "#0060ff"
+   ],
+   [
+    "--blue-500-dark",
+    "#1a70ff"
+   ],
+   [
+    "--blue-600-light",
+    "#004fd1"
+   ],
+   [
+    "--blue-600-dark",
+    "#5191fb"
+   ],
+   [
+    "--blue-700-light",
+    "#003fa8"
+   ],
+   [
+    "--blue-700-dark",
+    "#84aff5"
+   ],
+   [
+    "--blue-800-light",
+    "#003080"
+   ],
+   [
+    "--blue-800-dark",
+    "#b5ccf2"
+   ],
+   [
+    "--blue-900-light",
+    "#00235c"
+   ],
+   [
+    "--blue-900-dark",
+    "#e0e8f5"
+   ],
+   [
+    "--blue-950-light",
+    "#00173d"
+   ],
+   [
+    "--blue-950-dark",
+    "#f5f7fa"
+   ],
+   [
+    "--cyan-50-light",
+    "#ecfeff"
+   ],
+   [
+    "--cyan-50-dark",
+    "#07181d"
+   ],
+   [
+    "--cyan-100-light",
+    "#cffafe"
+   ],
+   [
+    "--cyan-100-dark",
+    "#0a2f38"
+   ],
+   [
+    "--cyan-200-light",
+    "#a8edff"
+   ],
+   [
+    "--cyan-200-dark",
+    "#0c4e5f"
+   ],
+   [
+    "--cyan-300-light",
+    "#78e3ff"
+   ],
+   [
+    "--cyan-300-dark",
+    "#097490"
+   ],
+   [
+    "--cyan-400-light",
+    "#43d8ff"
+   ],
+   [
+    "--cyan-400-dark",
+    "#05a6d1"
+   ],
+   [
+    "--cyan-500-light",
+    "#00caff"
+   ],
+   [
+    "--cyan-500-dark",
+    "#1acfff"
+   ],
+   [
+    "--cyan-600-light",
+    "#00acdd"
+   ],
+   [
+    "--cyan-600-dark",
+    "#5cd8fb"
+   ],
+   [
+    "--cyan-700-light",
+    "#008ebb"
+   ],
+   [
+    "--cyan-700-dark",
+    "#8fe0f6"
+   ],
+   [
+    "--cyan-800-light",
+    "#006f99"
+   ],
+   [
+    "--cyan-800-dark",
+    "#b9e6f3"
+   ],
+   [
+    "--cyan-900-light",
+    "#005177"
+   ],
+   [
+    "--cyan-900-dark",
+    "#dbeef3"
+   ],
+   [
+    "--cyan-950-light",
+    "#035"
+   ],
+   [
+    "--cyan-950-dark",
+    "#f2f7f8"
+   ],
+   [
+    "--magenta-50-light",
+    "#fff0f7"
+   ],
+   [
+    "--magenta-50-dark",
+    "#1d0712"
+   ],
+   [
+    "--magenta-100-light",
+    "#ffdbed"
+   ],
+   [
+    "--magenta-100-dark",
+    "#380a21"
+   ],
+   [
+    "--magenta-200-light",
+    "#ffadd6"
+   ],
+   [
+    "--magenta-200-dark",
+    "#5f0c36"
+   ],
+   [
+    "--magenta-300-light",
+    "#ff75ba"
+   ],
+   [
+    "--magenta-300-dark",
+    "#90094d"
+   ],
+   [
+    "--magenta-400-light",
+    "#ff3d9e"
+   ],
+   [
+    "--magenta-400-dark",
+    "#d1056b"
+   ],
+   [
+    "--magenta-500-light",
+    "#ff0080"
+   ],
+   [
+    "--magenta-500-dark",
+    "#ff1a8d"
+   ],
+   [
+    "--magenta-600-light",
+    "#d10069"
+   ],
+   [
+    "--magenta-600-dark",
+    "#fb51a6"
+   ],
+   [
+    "--magenta-700-light",
+    "#a80054"
+   ],
+   [
+    "--magenta-700-dark",
+    "#f584bd"
+   ],
+   [
+    "--magenta-800-light",
+    "#800040"
+   ],
+   [
+    "--magenta-800-dark",
+    "#f2b5d4"
+   ],
+   [
+    "--magenta-900-light",
+    "#5c002e"
+   ],
+   [
+    "--magenta-900-dark",
+    "#f5e0eb"
+   ],
+   [
+    "--magenta-950-light",
+    "#3d001f"
+   ],
+   [
+    "--magenta-950-dark",
+    "#faf5f7"
+   ],
+   [
+    "--orange-50-light",
+    "#fff5f0"
+   ],
+   [
+    "--orange-50-dark",
+    "#1d0f07"
+   ],
+   [
+    "--orange-100-light",
+    "#ffe8db"
+   ],
+   [
+    "--orange-100-dark",
+    "#381b0a"
+   ],
+   [
+    "--orange-200-light",
+    "#ffcbad"
+   ],
+   [
+    "--orange-200-dark",
+    "#5f2b0c"
+   ],
+   [
+    "--orange-300-light",
+    "#ffa875"
+   ],
+   [
+    "--orange-300-dark",
+    "#903b09"
+   ],
+   [
+    "--orange-400-light",
+    "#ff853d"
+   ],
+   [
+    "--orange-400-dark",
+    "#d15005"
+   ],
+   [
+    "--orange-500-light",
+    "#ff5e00"
+   ],
+   [
+    "--orange-500-dark",
+    "#ff6e1a"
+   ],
+   [
+    "--orange-600-light",
+    "#d14d00"
+   ],
+   [
+    "--orange-600-dark",
+    "#fb8f51"
+   ],
+   [
+    "--orange-700-light",
+    "#a83e00"
+   ],
+   [
+    "--orange-700-dark",
+    "#f5ae84"
+   ],
+   [
+    "--orange-800-light",
+    "#802f00"
+   ],
+   [
+    "--orange-800-dark",
+    "#f2ccb5"
+   ],
+   [
+    "--orange-900-light",
+    "#5c2200"
+   ],
+   [
+    "--orange-900-dark",
+    "#f5e8e0"
+   ],
+   [
+    "--orange-950-light",
+    "#3d1700"
+   ],
+   [
+    "--orange-950-dark",
+    "#faf7f5"
+   ],
+   [
+    "--green-50-light",
+    "#eafcf4"
+   ],
+   [
+    "--green-50-dark",
+    "#051610"
+   ],
+   [
+    "--green-100-light",
+    "#cdf9e5"
+   ],
+   [
+    "--green-100-dark",
+    "#0a3823"
+   ],
+   [
+    "--green-200-light",
+    "#aaf6d4"
+   ],
+   [
+    "--green-200-dark",
+    "#0c5f3a"
+   ],
+   [
+    "--green-300-light",
+    "#82f1bf"
+   ],
+   [
+    "--green-300-dark",
+    "#099053"
+   ],
+   [
+    "--green-400-light",
+    "#4ceca4"
+   ],
+   [
+    "--green-400-dark",
+    "#12b46b"
+   ],
+   [
+    "--green-500-light",
+    "#00e37d"
+   ],
+   [
+    "--green-500-dark",
+    "#00d877"
+   ],
+   [
+    "--green-600-light",
+    "#00bd6e"
+   ],
+   [
+    "--green-600-dark",
+    "#07e782"
+   ],
+   [
+    "--green-700-light",
+    "#00995e"
+   ],
+   [
+    "--green-700-dark",
+    "#54eda7"
+   ],
+   [
+    "--green-800-light",
+    "#007a50"
+   ],
+   [
+    "--green-800-dark",
+    "#a9edcf"
+   ],
+   [
+    "--green-900-light",
+    "#00573b"
+   ],
+   [
+    "--green-900-dark",
+    "#d7efe1"
+   ],
+   [
+    "--green-950-light",
+    "#003828"
+   ],
+   [
+    "--green-950-dark",
+    "#f1f5f2"
+   ],
+   [
+    "--light-green-50-light",
+    "#eefcf4"
+   ],
+   [
+    "--light-green-50-dark",
+    "#08120c"
+   ],
+   [
+    "--light-green-100-light",
+    "#c7f9dd"
+   ],
+   [
+    "--light-green-100-dark",
+    "#173d26"
+   ],
+   [
+    "--light-green-200-light",
+    "#92f6bc"
+   ],
+   [
+    "--light-green-200-dark",
+    "#1a6336"
+   ],
+   [
+    "--light-green-300-light",
+    "#68eea0"
+   ],
+   [
+    "--light-green-300-dark",
+    "#158440"
+   ],
+   [
+    "--light-green-400-light",
+    "#37e67d"
+   ],
+   [
+    "--light-green-400-dark",
+    "#0da146"
+   ],
+   [
+    "--light-green-500-light",
+    "#15d15d"
+   ],
+   [
+    "--light-green-500-dark",
+    "#0fbd52"
+   ],
+   [
+    "--light-green-600-light",
+    "#0bb148"
+   ],
+   [
+    "--light-green-600-dark",
+    "#05cb5b"
+   ],
+   [
+    "--light-green-700-light",
+    "#068e36"
+   ],
+   [
+    "--light-green-700-dark",
+    "#12da73"
+   ],
+   [
+    "--light-green-800-light",
+    "#036d26"
+   ],
+   [
+    "--light-green-800-dark",
+    "#7ae7b4"
+   ],
+   [
+    "--light-green-900-light",
+    "#024b19"
+   ],
+   [
+    "--light-green-900-dark",
+    "#d3f0e4"
+   ],
+   [
+    "--light-green-950-light",
+    "#012d0e"
+   ],
+   [
+    "--light-green-950-dark",
+    "#f1f8f5"
+   ],
+   [
+    "--yellow-50-light",
+    "#fffef1"
+   ],
+   [
+    "--yellow-50-dark",
+    "#121008"
+   ],
+   [
+    "--yellow-100-light",
+    "#fffad4"
+   ],
+   [
+    "--yellow-100-dark",
+    "#3f3718"
+   ],
+   [
+    "--yellow-200-light",
+    "#fff2aa"
+   ],
+   [
+    "--yellow-200-dark",
+    "#68571c"
+   ],
+   [
+    "--yellow-300-light",
+    "#ffea85"
+   ],
+   [
+    "--yellow-300-dark",
+    "#8c7217"
+   ],
+   [
+    "--yellow-400-light",
+    "#ffe05c"
+   ],
+   [
+    "--yellow-400-dark",
+    "#ac8a0e"
+   ],
+   [
+    "--yellow-500-light",
+    "#ffd433"
+   ],
+   [
+    "--yellow-500-dark",
+    "#cba20b"
+   ],
+   [
+    "--yellow-600-light",
+    "#f5bf18"
+   ],
+   [
+    "--yellow-600-dark",
+    "#dcad06"
+   ],
+   [
+    "--yellow-700-light",
+    "#d6a30e"
+   ],
+   [
+    "--yellow-700-dark",
+    "#e9bb13"
+   ],
+   [
+    "--yellow-800-light",
+    "#b5850c"
+   ],
+   [
+    "--yellow-800-dark",
+    "#e9d384"
+   ],
+   [
+    "--yellow-900-light",
+    "#8a640e"
+   ],
+   [
+    "--yellow-900-dark",
+    "#f0ead3"
+   ],
+   [
+    "--yellow-950-light",
+    "#5c4310"
+   ],
+   [
+    "--yellow-950-dark",
+    "#f8f6f1"
+   ],
+   [
+    "--red-50-light",
+    "#fff9fb"
+   ],
+   [
+    "--red-50-dark",
+    "#190c0d"
+   ],
+   [
+    "--red-100-light",
+    "#ffeef1"
+   ],
+   [
+    "--red-100-dark",
+    "#2d1416"
+   ],
+   [
+    "--red-200-light",
+    "#ffd3da"
+   ],
+   [
+    "--red-200-dark",
+    "#4e1a1e"
+   ],
+   [
+    "--red-300-light",
+    "#ffb6c0"
+   ],
+   [
+    "--red-300-dark",
+    "#801b22"
+   ],
+   [
+    "--red-400-light",
+    "#ff929d"
+   ],
+   [
+    "--red-400-dark",
+    "#c4131f"
+   ],
+   [
+    "--red-500-light",
+    "#ff6975"
+   ],
+   [
+    "--red-500-dark",
+    "#f12735"
+   ],
+   [
+    "--red-600-light",
+    "#f3404c"
+   ],
+   [
+    "--red-600-dark",
+    "#fb515c"
+   ],
+   [
+    "--red-700-light",
+    "#d72331"
+   ],
+   [
+    "--red-700-dark",
+    "#f5848c"
+   ],
+   [
+    "--red-800-light",
+    "#b40e21"
+   ],
+   [
+    "--red-800-dark",
+    "#f2b5b9"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    432
+   ],
+   [
+    "#616161",
+    405
+   ],
+   [
+    "#dadcf0",
+    233
+   ],
+   [
+    "#ffffff",
+    190
+   ],
+   [
+    "#555555",
+    50
+   ],
+   [
+    "#0d0d0d",
+    43
+   ],
+   [
+    "#ffffff@0.50",
+    19
+   ],
+   [
+    "#c3b5ff",
+    14
+   ],
+   [
+    "#5cb6ff",
+    14
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    703
+   ],
+   [
+    "#0e0029",
+    386
+   ],
+   [
+    "#fafafa",
+    362
+   ],
+   [
+    "#f6f5f4",
+    105
+   ],
+   [
+    "#110617",
+    102
+   ],
+   [
+    "#00204f",
+    47
+   ],
+   [
+    "#190640",
+    45
+   ],
+   [
+    "#000000",
+    3
+   ],
+   [
+    "#24204b",
+    2
+   ],
+   [
+    "#000000@0.05",
+    1
+   ],
+   [
+    "#ffdc00",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    8
+   ],
+   [
+    "1px #e0e0e0",
+    7
+   ],
+   [
+    "1px #30305c",
+    4
+   ],
+   [
+    "1px #323232",
+    1
+   ],
+   [
+    "1px #616161",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NationalWeb-Book, NationalWeb, ui-sans-serif",
+    909
+   ],
+   [
+    "NationalWeb, ui-sans-serif, system-ui",
+    463
+   ],
+   [
+    "RobotoMono, ui-monospace, SFMono-Regular",
+    28
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    627
+   ],
+   [
+    "14px/400",
+    178
+   ],
+   [
+    "36px/700",
+    105
+   ],
+   [
+    "18px/400",
+    93
+   ],
+   [
+    "12px/700",
+    75
+   ],
+   [
+    "24px/700",
+    74
+   ],
+   [
+    "16px/700",
+    69
+   ],
+   [
+    "18px/600",
+    50
+   ],
+   [
+    "54px/700",
+    35
+   ],
+   [
+    "16px/600",
+    30
+   ],
+   [
+    "12px/400",
+    28
+   ],
+   [
+    "18px/700",
+    25
+   ],
+   [
+    "13px/400",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    7
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0px 8px 8px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "800px",
+    1
+   ]
+  ],
+  "sections": [
+   "48px/0px",
+   "0px/0px",
+   "48px/60px",
+   "48px/60px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "fixed",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Autonomous Observability & Security",
+    "size": "54px",
+    "weight": "700",
+    "lh": "50px",
+    "ls": "-1.08px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 156
+   },
+   {
+    "tag": "h2",
+    "text": "One AI platform to observe, secure, and act",
+    "size": "36px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#0d0d0d",
+    "transform": "none",
+    "y": 902
+   },
+   {
+    "tag": "h3",
+    "text": "Observability",
+    "size": "24px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1043
+   },
+   {
+    "tag": "h3",
+    "text": "Security",
+    "size": "24px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1487
+   },
+   {
+    "tag": "h3",
+    "text": "Digital Experience",
+    "size": "24px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1931
+   },
+   {
+    "tag": "h3",
+    "text": "Service Management",
+    "size": "24px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2388
+   },
+   {
+    "tag": "h3",
+    "text": "Software Delivery",
+    "size": "24px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "-0.24px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2845
+   },
+   {
+    "tag": "h2",
+    "text": "Meet Bits AI",
+    "size": "36px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3548
+   },
+   {
+    "tag": "h2",
+    "text": "Full visibility for the AI systems you’re building",
+    "size": "36px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "-0.72px",
+    "family": "NationalWeb, ui-sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4177
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Manage your most critical workloads on the platform trusted by AI nati",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.09px",
+    "family": "NationalWeb-Book, NationalWeb",
+    "color": "#000000",
+    "transform": "none",
+    "y": 322
+   },
+   {
+    "tag": "p",
+    "text": "Bits AI finds, investigates, and fixes issues, autonomously or with gu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "NationalWeb-Book, NationalWeb",
+    "color": "#dadcf0",
+    "transform": "none",
+    "y": 3600
+   },
+   {
+    "tag": "p",
+    "text": "Improve agent quality, enforce runtime policies, and manage AI costs f",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "normal",
+    "family": "NationalWeb-Book, NationalWeb",
+    "color": "#dadcf0",
+    "transform": "none",
+    "y": 4293
+   }
+  ],
+  "btns": [
+   {
+    "text": "Toggle navigation",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "0px",
+    "pad": "9px 10px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13
+   },
+   {
+    "text": "FREE TRIAL",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 406
+   },
+   {
+    "text": "SEE THE PLATFORM",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 406
+   },
+   {
+    "text": "EXPLORE PLATFORM",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3271
+   },
+   {
+    "text": "MEET BITS",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3682
+   },
+   {
+    "text": "EXPLORE AI OBSERVABILITY",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4375
+   }
+  ]
+ }
+}

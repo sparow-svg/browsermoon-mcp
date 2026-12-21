@@ -1,0 +1,1338 @@
+{
+ "url": "https://www.allbirds.com",
+ "slug": "allbirds",
+ "measuredAt": "2026-12-21T09:26:54.212Z",
+ "desktop": {
+  "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+  "lang": "en-US",
+  "pageHeight": 900,
+  "bodyBg": "#ece9e2",
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--ab-qa-ink",
+    "#212121"
+   ],
+   [
+    "--ab-qa-muted",
+    "#575757"
+   ],
+   [
+    "--ab-qa-badge",
+    "#e0dacf"
+   ],
+   [
+    "--ab-qa-divider",
+    "#ece9e2"
+   ],
+   [
+    "--ab-qa-border",
+    "#cdcdcd"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1115
+   ],
+   [
+    "#ffffff",
+    861
+   ],
+   [
+    "#212121",
+    118
+   ],
+   [
+    "#575757",
+    38
+   ],
+   [
+    "#9c0f0f",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    2905
+   ],
+   [
+    "#212121",
+    1030
+   ],
+   [
+    "#000000@0.15",
+    484
+   ],
+   [
+    "#e0dacf",
+    16
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    22
+   ],
+   [
+    "1px #212121",
+    8
+   ],
+   [
+    "1px #737373",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geograph, system-ui, sans-serif",
+    1928
+   ],
+   [
+    "\"Akkurat Mono\", ui-monospace, monospace",
+    176
+   ],
+   [
+    "\"Self Modern\", ui-serif, serif",
+    43
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    692
+   ],
+   [
+    "14px/400",
+    529
+   ],
+   [
+    "12px/500",
+    415
+   ],
+   [
+    "14px/500",
+    282
+   ],
+   [
+    "16px/400",
+    104
+   ],
+   [
+    "40px/400",
+    43
+   ],
+   [
+    "20px/400",
+    35
+   ],
+   [
+    "24px/400",
+    28
+   ],
+   [
+    "16px/500",
+    12
+   ],
+   [
+    "12px/700",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    39
+   ],
+   [
+    "16px",
+    23
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2560px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Cart (0)",
+    "size": "12px",
+    "weight": "500",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 14
+   },
+   {
+    "tag": "h1",
+    "text": "Gifts they'll actually wear.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "0.6px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 673
+   },
+   {
+    "tag": "h2",
+    "text": "New Arrivals",
+    "size": "12px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "0.3px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 1049
+   },
+   {
+    "tag": "h2",
+    "text": "Mens",
+    "size": "12px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "0.3px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 1057
+   },
+   {
+    "tag": "h2",
+    "text": "Terralux™ Collection",
+    "size": "40px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2256
+   },
+   {
+    "tag": "h2",
+    "text": "New Arrivals",
+    "size": "40px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2256
+   },
+   {
+    "tag": "h2",
+    "text": "All-Weather",
+    "size": "40px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2256
+   },
+   {
+    "tag": "h3",
+    "text": "Follow The Flock",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "0.6px",
+    "family": "\"Akkurat Mono\", ui-monospace",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 3467
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Holiday Sale Up to 60% off select styles. Shop Men Shop Women",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "0.6px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8
+   },
+   {
+    "tag": "p",
+    "text": "Lightweight, bouncy, and wildly comfortable, Allbirds shoes make any o",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2737
+   },
+   {
+    "tag": "p",
+    "text": "Easy-to-wear styles made for daily routines, weekend plans, travel, an",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2737
+   },
+   {
+    "tag": "p",
+    "text": "We replace petroleum-based synthetics with natural alternatives wherev",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2737
+   }
+  ],
+  "btns": [
+   {
+    "text": "Shop Womens",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 191
+   },
+   {
+    "text": "Shop Mens",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 244
+   },
+   {
+    "text": "Shop Socks",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 297
+   },
+   {
+    "text": "Shop Women's Sale",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 350
+   },
+   {
+    "text": "Shop Men's Sale",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 403
+   },
+   {
+    "text": "SHOP MEN",
+    "bg": "#ffffff",
+    "color": "#212121",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 729
+   },
+   {
+    "text": "SHOP WOMEN",
+    "bg": "#ffffff",
+    "color": "#212121",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 729
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1090
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1131
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1098
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1098
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1090
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1131
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2566
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(236, 233, 226)",
+ "mobile": {
+  "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+  "lang": "en-US",
+  "pageHeight": 844,
+  "bodyBg": "#ece9e2",
+  "tokenVars": [
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ],
+   [
+    "--ab-qa-ink",
+    "#212121"
+   ],
+   [
+    "--ab-qa-muted",
+    "#575757"
+   ],
+   [
+    "--ab-qa-badge",
+    "#e0dacf"
+   ],
+   [
+    "--ab-qa-divider",
+    "#ece9e2"
+   ],
+   [
+    "--ab-qa-border",
+    "#cdcdcd"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1055
+   ],
+   [
+    "#ffffff",
+    606
+   ],
+   [
+    "#212121",
+    90
+   ],
+   [
+    "#575757",
+    38
+   ],
+   [
+    "#9c0f0f",
+    15
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    6913
+   ],
+   [
+    "#212121",
+    1215
+   ],
+   [
+    "#000000@0.15",
+    1079
+   ],
+   [
+    "#ffffff@0.95",
+    317
+   ],
+   [
+    "#e0dacf",
+    43
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff",
+    20
+   ],
+   [
+    "1px #212121",
+    6
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #737373",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geograph, system-ui, sans-serif",
+    1585
+   ],
+   [
+    "\"Akkurat Mono\", ui-monospace, monospace",
+    176
+   ],
+   [
+    "\"Self Modern\", ui-serif, serif",
+    43
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    870
+   ],
+   [
+    "12px/500",
+    540
+   ],
+   [
+    "16px/400",
+    104
+   ],
+   [
+    "10px/400",
+    100
+   ],
+   [
+    "10px/500",
+    65
+   ],
+   [
+    "30px/400",
+    43
+   ],
+   [
+    "20px/400",
+    35
+   ],
+   [
+    "24px/400",
+    28
+   ],
+   [
+    "14px/500",
+    12
+   ],
+   [
+    "12px/700",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    36
+   ],
+   [
+    "16px",
+    23
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "250px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 2",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2560px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Cart (0)",
+    "size": "12px",
+    "weight": "500",
+    "lh": "16px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 14
+   },
+   {
+    "tag": "h1",
+    "text": "Gifts they'll actually wear.",
+    "size": "24px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "0.6px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 601
+   },
+   {
+    "tag": "h2",
+    "text": "New Arrivals",
+    "size": "12px",
+    "weight": "500",
+    "lh": "15px",
+    "ls": "0.3px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 854
+   },
+   {
+    "tag": "h2",
+    "text": "Terralux™ Collection",
+    "size": "30px",
+    "weight": "400",
+    "lh": "45px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1853
+   },
+   {
+    "tag": "h2",
+    "text": "New Arrivals",
+    "size": "30px",
+    "weight": "400",
+    "lh": "45px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2414
+   },
+   {
+    "tag": "h2",
+    "text": "All-Weather",
+    "size": "30px",
+    "weight": "400",
+    "lh": "45px",
+    "ls": "normal",
+    "family": "\"Self Modern\", ui-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2974
+   },
+   {
+    "tag": "h3",
+    "text": "Follow The Flock",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "0.6px",
+    "family": "\"Akkurat Mono\", ui-monospace",
+    "color": "#ffffff",
+    "transform": "uppercase",
+    "y": 4276
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Holiday Sale Up to 60% off select styles. Shop Men Shop Women",
+    "size": "10px",
+    "weight": "400",
+    "lh": "15px",
+    "ls": "0.5px",
+    "family": "Geograph, system-ui",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8
+   },
+   {
+    "tag": "p",
+    "text": "Lightweight, bouncy, and wildly comfortable, Allbirds shoes make any o",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3387
+   },
+   {
+    "tag": "p",
+    "text": "Easy-to-wear styles made for daily routines, weekend plans, travel, an",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3559
+   },
+   {
+    "tag": "p",
+    "text": "We replace petroleum-based synthetics with natural alternatives wherev",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "Geograph, system-ui",
+    "color": "#000000",
+    "transform": "none",
+    "y": 3713
+   }
+  ],
+  "btns": [
+   {
+    "text": "Shop Womens",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 219
+   },
+   {
+    "text": "Shop Mens",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 272
+   },
+   {
+    "text": "Shop Socks",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 325
+   },
+   {
+    "text": "Shop Women's Sale",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 378
+   },
+   {
+    "text": "Shop Men's Sale",
+    "bg": "#212121",
+    "color": "#ffffff",
+    "border": "1px #212121",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 431
+   },
+   {
+    "text": "SHOP MEN",
+    "bg": "#ffffff",
+    "color": "#212121",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 657
+   },
+   {
+    "text": "SHOP WOMEN",
+    "bg": "#ffffff",
+    "color": "#212121",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 657
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 895
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 936
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 938
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 938
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 930
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 971
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Add",
+    "bg": "#ffffff@0.95",
+    "color": "#000000",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 10px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1536
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2097
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2097
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2658
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2658
+   },
+   {
+    "text": "Shop Men",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3218
+   },
+   {
+    "text": "Shop Women",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 33,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3218
+   }
+  ]
+ }
+}

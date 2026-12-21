@@ -1,0 +1,1505 @@
+{
+ "url": "https://www.docusign.com",
+ "slug": "docusign",
+ "measuredAt": "2026-12-21T09:20:43.815Z",
+ "desktop": {
+  "title": "Docusign | #1 in Electronic Signature and Intelligent Agreement Management",
+  "lang": "en-us",
+  "pageHeight": 10458,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#130032@0.75",
+    2474
+   ],
+   [
+    "#130032",
+    2132
+   ],
+   [
+    "#ffffff",
+    825
+   ],
+   [
+    "#ffffff@0.60",
+    416
+   ],
+   [
+    "#4c00ff",
+    399
+   ],
+   [
+    "#000000",
+    145
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1023
+   ],
+   [
+    "#f8f3f0",
+    255
+   ],
+   [
+    "#26065d",
+    167
+   ],
+   [
+    "#ede5ff",
+    145
+   ],
+   [
+    "#4c00ff",
+    43
+   ],
+   [
+    "#ede9e4",
+    14
+   ],
+   [
+    "#ffffff@0.45",
+    2
+   ],
+   [
+    "#130032",
+    0
+   ],
+   [
+    "#cbc2ff",
+    0
+   ],
+   [
+    "#130032@0.25",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #130032@0.15",
+    7
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #ffffff@0.25",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "DSIndigo, Helvetica, Arial",
+    6391
+   ]
+  ],
+  "sizes": [
+   [
+    "18px/400",
+    1183
+   ],
+   [
+    "14px/500",
+    996
+   ],
+   [
+    "30px/400",
+    716
+   ],
+   [
+    "24px/400",
+    633
+   ],
+   [
+    "24px/500",
+    599
+   ],
+   [
+    "12px/400",
+    596
+   ],
+   [
+    "14px/400",
+    377
+   ],
+   [
+    "16px/500",
+    347
+   ],
+   [
+    "20px/500",
+    231
+   ],
+   [
+    "40px/400",
+    219
+   ],
+   [
+    "12px/500",
+    151
+   ],
+   [
+    "12px/600",
+    150
+   ],
+   [
+    "16px/400",
+    89
+   ],
+   [
+    "14px/600",
+    45
+   ],
+   [
+    "58px/300",
+    31
+   ],
+   [
+    "80px/300",
+    28
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    118
+   ],
+   [
+    "8px",
+    46
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "100.16px",
+    2
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(19, 0, 50, 0.15) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(19, 0, 50, 0.15) 0px 16px 32px 0px",
+    1
+   ],
+   [
+    "rgba(19, 0, 50, 0.15) 0px 4px 8px 0px",
+    1
+   ],
+   [
+    "rgba(19, 0, 50, 0.15) 0px 0px 0px 8px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    22
+   ],
+   [
+    "1500px",
+    3
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "600px",
+    1
+   ],
+   [
+    "890px",
+    1
+   ],
+   [
+    "1240px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "96px/80px",
+   "0px/48px",
+   "16px/8px",
+   "96px/64px",
+   "0px/0px",
+   "0px/0px",
+   "128px/128px",
+   "96px/96px",
+   "96px/96px",
+   "0px/128px",
+   "96px/96px",
+   "96px/96px",
+   "0px/32px"
+  ],
+  "nav": {
+   "h": 30,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #130032"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Everything you need to agree",
+    "size": "80px",
+    "weight": "300",
+    "lh": "86.4px",
+    "ls": "-1.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 195
+   },
+   {
+    "tag": "h2",
+    "text": "AI-powered agreement management",
+    "size": "58px",
+    "weight": "300",
+    "lh": "62.64px",
+    "ls": "-1.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 830
+   },
+   {
+    "tag": "h3",
+    "text": "Find, analyze, and act on agreements powered by AI",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 1274
+   },
+   {
+    "tag": "h3",
+    "text": "Send, sign, and track documents",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 1274
+   },
+   {
+    "tag": "h3",
+    "text": "Automate agreement processes",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Build and scale with developer tools, MCP servers, and APIs",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2371
+   },
+   {
+    "tag": "h3",
+    "text": "Handle complex agreement workflows with AI agents",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2371
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize your contract lifecycle",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3123
+   },
+   {
+    "tag": "h2",
+    "text": "Do (much) more with IAM",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3517
+   },
+   {
+    "tag": "h2",
+    "text": "Build custom contract workflows",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4887
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted the world over",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5825
+   },
+   {
+    "tag": "h2",
+    "text": "Companies do better with Docusign",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 6817
+   },
+   {
+    "tag": "h2",
+    "text": "Recommended for you",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 7970
+   },
+   {
+    "tag": "h2",
+    "text": "Momentum is back in New York City on May 5 & 6, 2027!",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8149
+   },
+   {
+    "tag": "h2",
+    "text": "The smartest way to navigate agreements",
+    "size": "24px",
+    "weight": "500",
+    "lh": "29.76px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8149
+   },
+   {
+    "tag": "h2",
+    "text": "Can AI Extract Data From Contracts? How to Turn Signed Agreements Into",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 8798
+   },
+   {
+    "tag": "h2",
+    "text": "Can AI Identify Contract Risk Across Your Whole Portfolio? What Legal ",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 8798
+   },
+   {
+    "tag": "h2",
+    "text": "How to Use AI to Manage Supplier Contracts in Procurement",
+    "size": "20px",
+    "weight": "500",
+    "lh": "24.8px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 8798
+   },
+   {
+    "tag": "h2",
+    "text": "Docusign IAM is the agreement platform your business needs",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9110
+   },
+   {
+    "tag": "h2",
+    "text": "Learn how organizations use Docusign",
+    "size": "24px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 807
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "By clicking the Get Started button, you agree to Docusign's Terms & Co",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.2px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 376
+   },
+   {
+    "tag": "p",
+    "text": "Turn signed agreements into data-rich assets to drive efficiency, unco",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 1357
+   },
+   {
+    "tag": "p",
+    "text": "Get signatures from anywhere, using almost any device. Finalize agreem",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 1327
+   },
+   {
+    "tag": "p",
+    "text": "Build customized workflows that automate and accelerate the various st",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2066
+   },
+   {
+    "tag": "p",
+    "text": "Integrate, customize, and scale agreement processes—creating solutions",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2455
+   },
+   {
+    "tag": "p",
+    "text": "Multiply your team's capacity, close more deals, and accelerate approv",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2455
+   },
+   {
+    "tag": "p",
+    "text": "Accelerate cycle times, maximize agreement value, and eliminate unnece",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 3177
+   },
+   {
+    "tag": "p",
+    "text": "Save time and unlock value from your agreements. With our pre-configur",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3589
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for Free",
+    "bg": "#4c00ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 45,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 42
+   },
+   {
+    "text": "Get Started",
+    "bg": "#130032",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "12px 16px",
+    "h": 61,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 402
+   },
+   {
+    "text": "Featured",
+    "bg": "#cbc2ff",
+    "color": "#130032",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    "y": 1113
+   },
+   {
+    "text": "View Plans and Pricing",
+    "bg": "#4c00ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3729
+   },
+   {
+    "text": "Pause animation",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5649
+   },
+   {
+    "text": "Save the Date",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8311
+   },
+   {
+    "text": "Dive In Now",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8311
+   },
+   {
+    "text": "Start for Free",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9286
+   },
+   {
+    "text": "United States",
+    "bg": null,
+    "color": "#130032",
+    "border": "1px #130032@0.15",
+    "radius": "2px",
+    "pad": "8px 48px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10283
+   },
+   {
+    "text": "4.4169K reviews",
+    "bg": "#ffffff@0.45",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 82,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10262
+   },
+   {
+    "text": "4.9819K ratings",
+    "bg": "#ffffff@0.45",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 82,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10262
+   },
+   {
+    "text": "Explore All Use Cases",
+    "bg": "#4c00ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 899
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Docusign | #1 in Electronic Signature and Intelligent Agreement Management",
+  "lang": "en-us",
+  "pageHeight": 12390,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#130032",
+    2327
+   ],
+   [
+    "#130032@0.75",
+    1268
+   ],
+   [
+    "#ffffff",
+    649
+   ],
+   [
+    "#ffffff@0.60",
+    416
+   ],
+   [
+    "#4c00ff",
+    379
+   ],
+   [
+    "#000000",
+    145
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    950
+   ],
+   [
+    "#f8f3f0",
+    289
+   ],
+   [
+    "#26065d",
+    227
+   ],
+   [
+    "#ede5ff",
+    136
+   ],
+   [
+    "#4c00ff",
+    66
+   ],
+   [
+    "#ede9e4",
+    23
+   ],
+   [
+    "#ffffff@0.45",
+    5
+   ],
+   [
+    "#130032",
+    3
+   ],
+   [
+    "#cbc2ff",
+    1
+   ],
+   [
+    "#130032@0.25",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #130032@0.15",
+    7
+   ],
+   [
+    "1px #ffffff@0.25",
+    6
+   ],
+   [
+    "1px null",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "DSIndigo, Helvetica, Arial",
+    5184
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    962
+   ],
+   [
+    "14px/500",
+    910
+   ],
+   [
+    "18px/500",
+    860
+   ],
+   [
+    "18px/400",
+    728
+   ],
+   [
+    "16px/500",
+    423
+   ],
+   [
+    "12px/400",
+    332
+   ],
+   [
+    "24px/500",
+    222
+   ],
+   [
+    "30px/400",
+    186
+   ],
+   [
+    "14px/400",
+    156
+   ],
+   [
+    "12px/600",
+    150
+   ],
+   [
+    "24px/400",
+    139
+   ],
+   [
+    "12px/500",
+    32
+   ],
+   [
+    "40px/400",
+    31
+   ],
+   [
+    "58px/300",
+    28
+   ],
+   [
+    "14px/600",
+    25
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    104
+   ],
+   [
+    "8px",
+    46
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "100.16px",
+    2
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(19, 0, 50, 0.15) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgb(76, 0, 255) 0px 0px 0px 1px inset",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(19, 0, 50, 0.15) 0px 16px 32px 0px",
+    1
+   ],
+   [
+    "rgba(19, 0, 50, 0.15) 0px 4px 8px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1080px",
+    17
+   ],
+   [
+    "1500px",
+    3
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "890px",
+    1
+   ],
+   [
+    "1240px",
+    1
+   ],
+   [
+    "1220px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "64px/80px",
+   "0px/48px",
+   "32px/0px",
+   "64px/32px",
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "64px/64px",
+   "64px/64px",
+   "0px/128px",
+   "64px/64px",
+   "64px/64px",
+   "0px/32px"
+  ],
+  "nav": {
+   "h": 30,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #130032"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Everything you need to agree",
+    "size": "58px",
+    "weight": "300",
+    "lh": "62.64px",
+    "ls": "-1.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 171
+   },
+   {
+    "tag": "h2",
+    "text": "AI-powered agreement management",
+    "size": "40px",
+    "weight": "400",
+    "lh": "48px",
+    "ls": "-0.5px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 992
+   },
+   {
+    "tag": "h3",
+    "text": "Find, analyze, and act on agreements powered by AI",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 1577
+   },
+   {
+    "tag": "h3",
+    "text": "Send, sign, and track documents",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2106
+   },
+   {
+    "tag": "h3",
+    "text": "Automate agreement processes",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2432
+   },
+   {
+    "tag": "h3",
+    "text": "Build and scale with developer tools, MCP servers, and APIs",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 2735
+   },
+   {
+    "tag": "h3",
+    "text": "Handle complex agreement workflows with AI agents",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3083
+   },
+   {
+    "tag": "h3",
+    "text": "Optimize your contract lifecycle",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3408
+   },
+   {
+    "tag": "h2",
+    "text": "Do (much) more with IAM",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3702
+   },
+   {
+    "tag": "h2",
+    "text": "Build custom contract workflows",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4479
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted the world over",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5210
+   },
+   {
+    "tag": "h2",
+    "text": "Companies do better with Docusign",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 7091
+   },
+   {
+    "tag": "h2",
+    "text": "Recommended for you",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 8174
+   },
+   {
+    "tag": "h2",
+    "text": "Momentum is back in New York City on May 5 & 6, 2027!",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8307
+   },
+   {
+    "tag": "h2",
+    "text": "The smartest way to navigate agreements",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8307
+   },
+   {
+    "tag": "h2",
+    "text": "Can AI Extract Data From Contracts? How to Turn Signed Agreements Into",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 9111
+   },
+   {
+    "tag": "h2",
+    "text": "Can AI Identify Contract Risk Across Your Whole Portfolio? What Legal ",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 9111
+   },
+   {
+    "tag": "h2",
+    "text": "How to Use AI to Manage Supplier Contracts in Procurement",
+    "size": "18px",
+    "weight": "500",
+    "lh": "22.32px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 9111
+   },
+   {
+    "tag": "h2",
+    "text": "Docusign IAM is the agreement platform your business needs",
+    "size": "30px",
+    "weight": "400",
+    "lh": "37.2px",
+    "ls": "-0.25px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9426
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "By clicking the Get Started button, you agree to Docusign's Terms & Co",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "0.2px",
+    "family": "DSIndigo, Helvetica",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 481
+   },
+   {
+    "tag": "p",
+    "text": "Turn signed agreements into data-rich assets to drive efficiency, unco",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 1646
+   },
+   {
+    "tag": "p",
+    "text": "Get signatures from anywhere, using almost any device. Finalize agreem",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2152
+   },
+   {
+    "tag": "p",
+    "text": "Build customized workflows that automate and accelerate the various st",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2479
+   },
+   {
+    "tag": "p",
+    "text": "Integrate, customize, and scale agreement processes—creating solutions",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 2803
+   },
+   {
+    "tag": "p",
+    "text": "Multiply your team's capacity, close more deals, and accelerate approv",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 3152
+   },
+   {
+    "tag": "p",
+    "text": "Accelerate cycle times, maximize agreement value, and eliminate unnece",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032@0.75",
+    "transform": "none",
+    "y": 3454
+   },
+   {
+    "tag": "p",
+    "text": "Save time and unlock value from your agreements. With our pre-configur",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "normal",
+    "family": "DSIndigo, Helvetica",
+    "color": "#130032",
+    "transform": "none",
+    "y": 3763
+   }
+  ],
+  "btns": [
+   {
+    "text": "Try for Free",
+    "bg": "#4c00ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 45,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 46
+   },
+   {
+    "text": "Get Started",
+    "bg": "#130032",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 602
+   },
+   {
+    "text": "Featured",
+    "bg": "#cbc2ff",
+    "color": "#130032",
+    "border": null,
+    "radius": "8px",
+    "pad": "12px 16px",
+    "h": 45,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    "y": 1432
+   },
+   {
+    "text": "View Plans and Pricing",
+    "bg": "#4c00ff",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3957
+   },
+   {
+    "text": "Pause animation",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 34,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5098
+   },
+   {
+    "text": "Save the Date",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8472
+   },
+   {
+    "text": "Dive In Now",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 8448
+   },
+   {
+    "text": "Start for Free",
+    "bg": "#ffffff",
+    "color": "#4c00ff",
+    "border": null,
+    "radius": "8px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "500",
+    "shadow": null,
+    "y": 9570
+   },
+   {
+    "text": "United States",
+    "bg": null,
+    "color": "#130032",
+    "border": "1px #130032@0.15",
+    "radius": "2px",
+    "pad": "8px 48px",
+    "h": 40,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11940
+   },
+   {
+    "text": "4.4169K reviews",
+    "bg": "#ffffff@0.45",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 82,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12076
+   },
+   {
+    "text": "4.9819K ratings",
+    "bg": "#ffffff@0.45",
+    "color": "#0000ee",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 8px",
+    "h": 82,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12076
+   }
+  ]
+ }
+}

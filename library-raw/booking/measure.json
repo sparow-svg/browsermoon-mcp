@@ -1,0 +1,1987 @@
+{
+ "url": "https://www.booking.com",
+ "slug": "booking",
+ "measuredAt": "2026-12-21T09:25:53.618Z",
+ "desktop": {
+  "title": "Booking.com | Official site | The best hotels, flights, car rentals & accommodations",
+  "lang": "en-us",
+  "pageHeight": 5858,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#1a1a1a",
+    4485
+   ],
+   [
+    "#595959",
+    3455
+   ],
+   [
+    "#ffffff",
+    585
+   ],
+   [
+    "#006ce4",
+    91
+   ],
+   [
+    "#d4111e",
+    44
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    1162
+   ],
+   [
+    "#1a1a1a@0.60",
+    154
+   ],
+   [
+    "#f5f5f5",
+    126
+   ],
+   [
+    "#003b95",
+    74
+   ],
+   [
+    "#ffb700",
+    8
+   ],
+   [
+    "#008234",
+    2
+   ],
+   [
+    "#595959",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    12
+   ],
+   [
+    "1px #e7e7e7",
+    8
+   ],
+   [
+    "1px #ffffff",
+    6
+   ],
+   [
+    "1px #008234",
+    6
+   ],
+   [
+    "1px #868686",
+    1
+   ],
+   [
+    "1px #006ce4",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "BlinkMacSystemFont, -apple-system, \"Segoe UI\"",
+    8003
+   ],
+   [
+    "\"Avenir Next\", BlinkMacSystemFont, -apple-system",
+    657
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2221
+   ],
+   [
+    "12px/400",
+    1780
+   ],
+   [
+    "16px/700",
+    1696
+   ],
+   [
+    "12px/500",
+    1635
+   ],
+   [
+    "24px/700",
+    471
+   ],
+   [
+    "16px/400",
+    431
+   ],
+   [
+    "14px/500",
+    145
+   ],
+   [
+    "20px/700",
+    118
+   ],
+   [
+    "14px/700",
+    46
+   ],
+   [
+    "16px/500",
+    43
+   ],
+   [
+    "24px/400",
+    43
+   ],
+   [
+    "48px/700",
+    25
+   ],
+   [
+    "20px/500",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    98
+   ],
+   [
+    "50%",
+    45
+   ],
+   [
+    "4.36364px",
+    37
+   ],
+   [
+    "4px",
+    35
+   ],
+   [
+    "9999px",
+    15
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(26, 26, 26, 0.16) 0px 2px 8px 0px",
+    84
+   ],
+   [
+    "rgb(0, 58, 122) 0px 0px 0px 0.2px inset",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1140px",
+    6
+   ],
+   [
+    "1000px",
+    2
+   ],
+   [
+    "1110px",
+    1
+   ],
+   [
+    "890px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 124,
+   "pos": "static",
+   "bg": "#003b95",
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Find deals for any season",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 188
+   },
+   {
+    "tag": "h2",
+    "text": "Why Booking.com?",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 506
+   },
+   {
+    "tag": "h3",
+    "text": "Book now, pay at the property",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 651
+   },
+   {
+    "tag": "h3",
+    "text": "300M+ reviews from fellow travelers",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 651
+   },
+   {
+    "tag": "h3",
+    "text": "2+ million properties worldwide",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 651
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted 24/7 customer service you can rely on",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 651
+   },
+   {
+    "tag": "h2",
+    "text": "Offers",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 796
+   },
+   {
+    "tag": "h3",
+    "text": "Earn 6% in Travel Credits on stays with the Genius Rewards Visa®",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 881
+   },
+   {
+    "tag": "h3",
+    "text": "15% or more off end-of-year stays",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 903
+   },
+   {
+    "tag": "h3",
+    "text": "15% or more off stays",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 903
+   },
+   {
+    "tag": "h2",
+    "text": "Trending destinations",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1119
+   },
+   {
+    "tag": "h2",
+    "text": "Explore United States",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1787
+   },
+   {
+    "tag": "h3",
+    "text": "Las Vegas",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Orlando",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "New York",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Atlanta",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Los Angeles",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Chicago",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "San Antonio",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Houston",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Myrtle Beach",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h3",
+    "text": "Miami",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2012
+   },
+   {
+    "tag": "h2",
+    "text": "Stay at our top unique properties",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2090
+   },
+   {
+    "tag": "h3",
+    "text": "Quality Inn Panguitch near Bryce Canyon",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Paris Las Vegas Hotel & Casino - A Caesars Rewards Destination",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "The Grand Hotel at the Grand Canyon",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Universal's Cabana Bay Beach Resort",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Yosemite View Lodge",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Ashland Hills Hotel & Suites",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "B Ocean Resort Fort Lauderdale Beach",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Anaheim Majestic Garden Hotel",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "The Venetian® Resort Las Vegas",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Cambria Pines Lodge",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "The Box House Hotel",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "The Hotel Chalet at The Choo Choo",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Hard Rock Hotel & Casino Biloxi",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "Little America Hotel Flagstaff",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h3",
+    "text": "The Queen Mary",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2408
+   },
+   {
+    "tag": "h2",
+    "text": "Property types unique to Seattle",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2556
+   },
+   {
+    "tag": "h2",
+    "text": "Deals for the weekend",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2876
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Sign in to save 10% or more with a free Booking.com membership",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 486
+   }
+  ],
+  "btns": [
+   {
+    "text": "Register",
+    "bg": "#ffffff",
+    "color": "#006ce4",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Sign in",
+    "bg": "#ffffff",
+    "color": "#006ce4",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 18
+   },
+   {
+    "text": "Stays",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Flights",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Flight + Hotel",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Car rental",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Cruises",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Attractions",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "Transfers",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 68
+   },
+   {
+    "text": "2 adults · 0 children · 1 room",
+    "bg": "#ffffff",
+    "color": "#1a1a1a",
+    "border": null,
+    "radius": "4px",
+    "pad": "0px 8px",
+    "h": 20,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 406
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#006ce4",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 993
+   },
+   {
+    "text": "Seattle",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 274,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1195
+   },
+   {
+    "text": "Tokyo",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 274,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1195
+   },
+   {
+    "text": "Wenatchee",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 270,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1485
+   },
+   {
+    "text": "Las Vegas",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 270,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1485
+   },
+   {
+    "text": "Spokane",
+    "bg": null,
+    "color": "#0000ee",
+    "border": "1px #ffffff",
+    "radius": "8px",
+    "pad": "0px 0px",
+    "h": 270,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1485
+   },
+   {
+    "text": "Domestic cities",
+    "bg": null,
+    "color": "#006ce4",
+    "border": "1px #006ce4",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   },
+   {
+    "text": "International cities",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   },
+   {
+    "text": "Regions",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   },
+   {
+    "text": "Countries",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   },
+   {
+    "text": "Places to stay",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   },
+   {
+    "text": "Things to do",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4889
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Booking.com | Official site | The best hotels, flights, car rentals & accommodations",
+  "lang": "en-us",
+  "pageHeight": 4424,
+  "bodyBg": "#ffffff",
+  "tokenVars": [],
+  "text": [
+   [
+    "#1a1a1a",
+    3285
+   ],
+   [
+    "#595959",
+    1676
+   ],
+   [
+    "#ffffff",
+    276
+   ],
+   [
+    "#006ce4",
+    75
+   ],
+   [
+    "#d4111e",
+    44
+   ]
+  ],
+  "bg": [
+   [
+    "#f5f5f5",
+    1147
+   ],
+   [
+    "#ffffff",
+    957
+   ],
+   [
+    "#ffb700",
+    45
+   ],
+   [
+    "#003b95",
+    30
+   ],
+   [
+    "#008234",
+    10
+   ],
+   [
+    "#595959",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    19
+   ],
+   [
+    "1px #e7e7e7",
+    13
+   ],
+   [
+    "1px #008234",
+    8
+   ],
+   [
+    "1px #e6e6e6",
+    4
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px #006ce4",
+    2
+   ],
+   [
+    "1px #868686",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "BlinkMacSystemFont, -apple-system, \"Segoe UI\"",
+    5194
+   ],
+   [
+    "\"Avenir Next\", BlinkMacSystemFont, -apple-system",
+    162
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/400",
+    2034
+   ],
+   [
+    "14px/400",
+    1031
+   ],
+   [
+    "10px/500",
+    916
+   ],
+   [
+    "16px/700",
+    730
+   ],
+   [
+    "16px/400",
+    266
+   ],
+   [
+    "20px/700",
+    143
+   ],
+   [
+    "14px/500",
+    99
+   ],
+   [
+    "14px/700",
+    87
+   ],
+   [
+    "24px/700",
+    19
+   ],
+   [
+    "10px/400",
+    18
+   ],
+   [
+    "16px/500",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    39
+   ],
+   [
+    "8px",
+    38
+   ],
+   [
+    "9999px",
+    23
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "4.36364px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(26, 26, 26, 0.16) 0px 2px 8px 0px",
+    25
+   ],
+   [
+    "rgb(206, 206, 206) 0px 0px 12px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1140px",
+    4
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "16px/16px",
+   "16px/16px",
+   "16px/16px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 116,
+   "pos": "static",
+   "bg": "#003b95",
+   "blur": "none",
+   "border": "0px #ffffff"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Find your next stay",
+    "size": "24px",
+    "weight": "700",
+    "lh": "32px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 140
+   },
+   {
+    "tag": "h3",
+    "text": "Book now, pay at the property",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 515
+   },
+   {
+    "tag": "h3",
+    "text": "2+ million properties worldwide",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 612
+   },
+   {
+    "tag": "h3",
+    "text": "Trusted 24/7 customer service you can rely on",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 717
+   },
+   {
+    "tag": "h2",
+    "text": "OffersPromotions, deals, and special offers for you",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 843
+   },
+   {
+    "tag": "h3",
+    "text": "Earn 6% in Travel Credits on stays with the Genius Rewards Visa®",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 922
+   },
+   {
+    "tag": "h3",
+    "text": "15% or more off stays",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1196
+   },
+   {
+    "tag": "h3",
+    "text": "15% off or more",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1382
+   },
+   {
+    "tag": "h2",
+    "text": "Quick and easy trip planner",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1550
+   },
+   {
+    "tag": "h3",
+    "text": "Bellevue",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Redmond",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Renton",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Everett",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Tacoma",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Olympia",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Bellingham",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Vancouver",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h3",
+    "text": "Spokane",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1827
+   },
+   {
+    "tag": "h2",
+    "text": "Explore United States",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 1923
+   },
+   {
+    "tag": "h3",
+    "text": "Las Vegas",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Orlando",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "New York",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Atlanta",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Los Angeles",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Chicago",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "San Antonio",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Houston",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Myrtle Beach",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h3",
+    "text": "Miami",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2107
+   },
+   {
+    "tag": "h2",
+    "text": "Deals for the weekend",
+    "size": "20px",
+    "weight": "700",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "\"Avenir Next\", BlinkMacSystemFont",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2522
+   },
+   {
+    "tag": "h3",
+    "text": "La Quinta by Wyndham Portland NW",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Cambria Hotel Spokane Airport",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Hotel Indigo Los Angeles Downtown by IHG",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2758
+   },
+   {
+    "tag": "h3",
+    "text": "Hotel DeLuxe",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Spokane Club Hotel",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "citizenM Los Angeles Downtown",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2758
+   },
+   {
+    "tag": "h3",
+    "text": "Hotel Eastlund - Best Western Premier Collection",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Hotel Ruby",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "Whisky Hotel",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   },
+   {
+    "tag": "h3",
+    "text": "The Hotel Zags Portland",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "BlinkMacSystemFont, -apple-system",
+    "color": "#1a1a1a",
+    "transform": "none",
+    "y": 2778
+   }
+  ],
+  "bodyP": [],
+  "btns": [
+   {
+    "text": "Stays",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Flights",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Flight + Hotel",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Car rental",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Cruises",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Activities",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Transfers",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 64
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#006ce4",
+    "border": null,
+    "radius": "4px",
+    "pad": "4px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1074
+   },
+   {
+    "text": "City Exploration",
+    "bg": null,
+    "color": "#006ce4",
+    "border": "1px #006ce4",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Arts & Culture",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Family Entertainment",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Beer & Wine Experiences",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Winter Sports",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Outdoor Adventures",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Wellness",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Luxurious Getaways",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Nature Adventures",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1644
+   },
+   {
+    "text": "Domestic cities",
+    "bg": null,
+    "color": "#006ce4",
+    "border": "1px #006ce4",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   },
+   {
+    "text": "International cities",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   },
+   {
+    "text": "Regions",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   },
+   {
+    "text": "Countries",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   },
+   {
+    "text": "Places to stay",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   },
+   {
+    "text": "Things to do",
+    "bg": null,
+    "color": "#1a1a1a",
+    "border": "1px null",
+    "radius": "9999px",
+    "pad": "11px 16px",
+    "h": 44,
+    "size": "14px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3317
+   }
+  ]
+ }
+}

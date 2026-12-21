@@ -1,0 +1,2567 @@
+{
+ "url": "https://monday.com",
+ "slug": "monday",
+ "measuredAt": "2026-12-21T09:16:12.605Z",
+ "desktop": {
+  "title": "The AI Workspace for People & Agents | monday.com",
+  "lang": "en",
+  "pageHeight": 11820,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--black",
+    "#000"
+   ],
+   [
+    "--purple",
+    "#6161ff"
+   ],
+   [
+    "--light",
+    "#f0f3ff"
+   ],
+   [
+    "--dark-green",
+    "#025231"
+   ],
+   [
+    "--green",
+    "#00ca72"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--text-color--white",
+    "#fff"
+   ],
+   [
+    "--dev--light",
+    "#bcfe90"
+   ],
+   [
+    "--dark-blue-crm",
+    "#0c86ab"
+   ],
+   [
+    "--turquoise",
+    "#00d2d2"
+   ],
+   [
+    "--crm--primary",
+    "#00d2d2"
+   ],
+   [
+    "--secondary",
+    "#676879"
+   ],
+   [
+    "--radius--16",
+    "1rem"
+   ],
+   [
+    "--products--service-contrast",
+    "#b11b4a"
+   ],
+   [
+    "--clay--grey-300",
+    "#cacbcd"
+   ],
+   [
+    "--products--service",
+    "#ff3a5d"
+   ],
+   [
+    "--wm-contrast",
+    "#311cac"
+   ],
+   [
+    "--flowui-component-library--gray-200",
+    "#f3f5fb"
+   ],
+   [
+    "--flowui-component-library--grey-300",
+    "#e4e6f1"
+   ],
+   [
+    "--elements-webflow-library--neutral--800",
+    "#211f54"
+   ],
+   [
+    "--grey-background-color",
+    "#f6f7fb"
+   ],
+   [
+    "--text-color--black",
+    "#000"
+   ],
+   [
+    "--elements-webflow-library--neutral--100",
+    "white"
+   ],
+   [
+    "--products--crm-contrast",
+    "#006278"
+   ],
+   [
+    "--bright-green",
+    "#73d5a4"
+   ],
+   [
+    "--primary-green",
+    "#00c875"
+   ],
+   [
+    "--yellow",
+    "#fc0"
+   ],
+   [
+    "--dev--primary",
+    "#00c875"
+   ],
+   [
+    "--dev--bright",
+    "#73d5a4"
+   ],
+   [
+    "--radius--8",
+    ".5rem"
+   ],
+   [
+    "--products--dev-contrast",
+    "#025231"
+   ],
+   [
+    "--products--service-bg-001",
+    "#f5eff1"
+   ],
+   [
+    "--dark-blue",
+    "#181b34"
+   ],
+   [
+    "--crm--dark",
+    "#0c86ab"
+   ],
+   [
+    "--flowui-component-library--gray-400",
+    "#b6b9ce"
+   ],
+   [
+    "--dark-grey",
+    "#323338"
+   ],
+   [
+    "--flowui-component-library--success-darker",
+    "#006638"
+   ],
+   [
+    "--bright-blue",
+    "#24c4e6"
+   ],
+   [
+    "--white-15",
+    "#ffffff1a"
+   ],
+   [
+    "--light-turquoise",
+    "#d1faff"
+   ],
+   [
+    "--dev--dark",
+    "#025231"
+   ],
+   [
+    "--crm--light",
+    "#d1faff"
+   ],
+   [
+    "--flowui-component-library--gray-100",
+    "#f7f9fd"
+   ],
+   [
+    "--intelligent-blue",
+    "#97aeff"
+   ],
+   [
+    "--elements-webflow-library--neutral--600",
+    "#6e7191"
+   ],
+   [
+    "--crm--surface",
+    "#e7f4f6"
+   ],
+   [
+    "--digital-purple",
+    "#e271ff"
+   ],
+   [
+    "--dev-light-green",
+    "#bcfe90"
+   ],
+   [
+    "--elements-webflow-library--neutral--300",
+    "#eff0f6"
+   ],
+   [
+    "--orange",
+    "#fdab3d"
+   ],
+   [
+    "--dev--surface",
+    "#e2f0e7"
+   ],
+   [
+    "--_font-sizes---fw1-font-48",
+    "3rem"
+   ],
+   [
+    "--flowui-component-library--gray-500",
+    "#7c7b7b"
+   ],
+   [
+    "--surface-light",
+    "#f3f4f5"
+   ],
+   [
+    "--status-purple",
+    "#9d50dd"
+   ],
+   [
+    "--_agents---agent-03",
+    "#6161ff"
+   ],
+   [
+    "--_agents---agent-04",
+    "#3ac9ff"
+   ],
+   [
+    "--_agents---agent-01",
+    "#c6dfff"
+   ],
+   [
+    "--_agents---agent-02",
+    "#ffe100"
+   ],
+   [
+    "--_agents---agent-08",
+    "#0074fd"
+   ],
+   [
+    "--_agents---agent-07",
+    "#ff84e4"
+   ],
+   [
+    "--_agents---agent-06",
+    "#fed4f5"
+   ],
+   [
+    "--_agents---agent-05",
+    "#fda900"
+   ],
+   [
+    "--elements-webflow-library--accent--primary-1",
+    "#4a3aff"
+   ],
+   [
+    "--radius--ai-60",
+    "3.75rem"
+   ],
+   [
+    "--flowui-component-library--primary-lighter",
+    "#f7f5ff"
+   ],
+   [
+    "--_typography---h1",
+    "0px"
+   ],
+   [
+    "--clay--white-smoke",
+    "#f3f4f5"
+   ],
+   [
+    "--clay--grey-ink",
+    "#7c7b7b"
+   ],
+   [
+    "--grey-ink",
+    "#7c7b7b"
+   ],
+   [
+    "--grey-graphite",
+    "#cacbcd"
+   ],
+   [
+    "--bright-purple",
+    "#9450fd"
+   ],
+   [
+    "--crm--bright",
+    "#24c4e6"
+   ],
+   [
+    "--light-green",
+    "#b8fce0"
+   ],
+   [
+    "--elements-webflow-library--neutral--200",
+    "#f7f7fc"
+   ],
+   [
+    "--dark",
+    "#181b34"
+   ],
+   [
+    "--_text-styles---font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---h3",
+    "3rem"
+   ],
+   [
+    "--_typography---text-main",
+    "1rem"
+   ],
+   [
+    "--crm-surface",
+    "#e7f4f6"
+   ],
+   [
+    "--dev-surface",
+    "#e2f0e7"
+   ],
+   [
+    "--elements-webflow-library--general--shadow-01",
+    "#14142b0f"
+   ],
+   [
+    "--elements-webflow-library--secondary--color-1",
+    "#281ca5"
+   ],
+   [
+    "--elements-webflow-library--secondary--color-2",
+    "#f2f1ff"
+   ],
+   [
+    "--flowui-component-library--gray-900",
+    "#160042"
+   ],
+   [
+    "--flowui-component-library--gray-700",
+    "#282556"
+   ],
+   [
+    "--flowui-component-library--success-lighter",
+    "#ebfff6"
+   ],
+   [
+    "--crm--orange",
+    "#fdab3d"
+   ],
+   [
+    "--dev--yellow",
+    "#fc0"
+   ],
+   [
+    "--products--service-blue",
+    "#2f304c"
+   ],
+   [
+    "--flowui-component-library--primary-base",
+    "#642eff"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    3948
+   ],
+   [
+    "#7c7b7b",
+    3557
+   ],
+   [
+    "#585965",
+    738
+   ],
+   [
+    "#ffffff",
+    354
+   ],
+   [
+    "#c3c6d4",
+    204
+   ],
+   [
+    "#535768",
+    149
+   ],
+   [
+    "#8f8a8a",
+    53
+   ],
+   [
+    "#fe81e4",
+    51
+   ],
+   [
+    "#676879",
+    35
+   ],
+   [
+    "#323338",
+    29
+   ],
+   [
+    "#6161ff",
+    27
+   ],
+   [
+    "#9450fd",
+    7
+   ],
+   [
+    "#222222",
+    7
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    631
+   ],
+   [
+    "#f3f4f5",
+    305
+   ],
+   [
+    "#000000",
+    34
+   ],
+   [
+    "#1a242e@0.06",
+    17
+   ],
+   [
+    "#f4cdff",
+    16
+   ],
+   [
+    "#ded4fc",
+    16
+   ],
+   [
+    "#fff0c8",
+    16
+   ],
+   [
+    "#4b00d7",
+    16
+   ],
+   [
+    "#24c4e6",
+    16
+   ],
+   [
+    "#6161ff",
+    2
+   ],
+   [
+    "#cccccc",
+    1
+   ],
+   [
+    "#d9d7ff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #000000",
+    53
+   ],
+   [
+    "1px #e6e7ea@0.70",
+    20
+   ],
+   [
+    "1px #f3f4f5",
+    7
+   ],
+   [
+    "1px #b6b9ce",
+    5
+   ],
+   [
+    "1px #6161ff",
+    4
+   ],
+   [
+    "1px #cacbcd",
+    3
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins, Arial, sans-serif",
+    9159
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    4579
+   ],
+   [
+    "16px/400",
+    1712
+   ],
+   [
+    "20px/400",
+    741
+   ],
+   [
+    "13px/300",
+    675
+   ],
+   [
+    "18px/400",
+    152
+   ],
+   [
+    "24px/400",
+    152
+   ],
+   [
+    "13px/400",
+    150
+   ],
+   [
+    "16px/600",
+    142
+   ],
+   [
+    "16.9656px/400",
+    122
+   ],
+   [
+    "128px/500",
+    104
+   ],
+   [
+    "44px/400",
+    93
+   ],
+   [
+    "56px/400",
+    90
+   ],
+   [
+    "16px/500",
+    87
+   ],
+   [
+    "16px/700",
+    61
+   ],
+   [
+    "14px/300",
+    59
+   ],
+   [
+    "52px/500",
+    55
+   ],
+   [
+    "18px/600",
+    43
+   ],
+   [
+    "28px/400",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    59
+   ],
+   [
+    "160px",
+    55
+   ],
+   [
+    "16px",
+    53
+   ],
+   [
+    "1600px",
+    31
+   ],
+   [
+    "50%",
+    10
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1.5px 8px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 7px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 20px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 20px 40px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "736px",
+    7
+   ],
+   [
+    "1376px",
+    6
+   ],
+   [
+    "1280px",
+    3
+   ],
+   [
+    "980px",
+    2
+   ],
+   [
+    "1152px",
+    2
+   ],
+   [
+    "720px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The AI workspace for people and agents",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-2.24px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h2",
+    "text": "Get more done with agents",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-1.68px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 977
+   },
+   {
+    "tag": "h3",
+    "text": "Posts, campaigns and ads. Done.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "36.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1303
+   },
+   {
+    "tag": "h2",
+    "text": "An agent for every use case",
+    "size": "56px",
+    "weight": "400",
+    "lh": "67.2px",
+    "ls": "-1.68px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1768
+   },
+   {
+    "tag": "h2",
+    "text": "Work in context",
+    "size": "96px",
+    "weight": "500",
+    "lh": "96px",
+    "ls": "-3.84px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2731
+   },
+   {
+    "tag": "h2",
+    "text": "Full control",
+    "size": "128px",
+    "weight": "500",
+    "lh": "102.4px",
+    "ls": "-5.12px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5205
+   },
+   {
+    "tag": "h2",
+    "text": "Consider yourself limitless",
+    "size": "128px",
+    "weight": "500",
+    "lh": "128px",
+    "ls": "-5.12px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5986
+   },
+   {
+    "tag": "h3",
+    "text": "Bring your own agent",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.88px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6746
+   },
+   {
+    "tag": "h3",
+    "text": "Use your favorite AI tools",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-0.88px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7342
+   },
+   {
+    "tag": "h2",
+    "text": "Let work flow",
+    "size": "128px",
+    "weight": "500",
+    "lh": "121.6px",
+    "ls": "-5.12px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7763
+   },
+   {
+    "tag": "h2",
+    "text": "Our customers achieve more",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "-1.44px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8966
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by enterprises. Recognized by industry leaders.",
+    "size": "52px",
+    "weight": "500",
+    "lh": "57.2px",
+    "ls": "-2.08px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9787
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security",
+    "size": "32px",
+    "weight": "500",
+    "lh": "41.6px",
+    "ls": "-0.96px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9999
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Get complex work done in minutes, build any tool, and automate manual ",
+    "size": "16.9656px",
+    "weight": "400",
+    "lh": "27.145px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 314
+   },
+   {
+    "tag": "p",
+    "text": "Marketing agents write posts, run campaigns, and drive insights while ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1392
+   },
+   {
+    "tag": "p",
+    "text": "Surface deep intelligence and actionable insights from any subject.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2040
+   },
+   {
+    "tag": "p",
+    "text": "Scans industry news and reports to surface new trends and technology a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2387
+   },
+   {
+    "tag": "p",
+    "text": "Identifies and sources the most suitable suppliers based on your speci",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2366
+   },
+   {
+    "tag": "p",
+    "text": "Tracks pricing, product launches, and hiring moves to build a clear sn",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2366
+   },
+   {
+    "tag": "p",
+    "text": "Scans industry news and reports to surface new trends and technology a",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2387
+   },
+   {
+    "tag": "p",
+    "text": "Identifies and sources the most suitable suppliers based on your speci",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#7c7b7b",
+    "transform": "none",
+    "y": 2366
+   }
+  ],
+  "btns": [
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#6161ff",
+    "border": "1px #6161ff",
+    "radius": "80px",
+    "pad": "12px 16px",
+    "h": 40,
+    "size": "13px",
+    "weight": "300",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "12px 16px",
+    "h": 42,
+    "size": "13px",
+    "weight": "300",
+    "shadow": null,
+    "y": 15
+   },
+   {
+    "text": "Marketing",
+    "bg": "#d9d7ff",
+    "color": "#6161ff",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 416
+   },
+   {
+    "text": "Operations",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 416
+   },
+   {
+    "text": "IT",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 416
+   },
+   {
+    "text": "Product",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 416
+   },
+   {
+    "text": "Sales",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 454
+   },
+   {
+    "text": "HR",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 454
+   },
+   {
+    "text": "PMO",
+    "bg": "#f3f4f5",
+    "color": "#323338",
+    "border": "1px #f3f4f5",
+    "radius": "32px",
+    "pad": "8px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 454
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 510
+   },
+   {
+    "text": "IT",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "Product",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "Sales",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "HR",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "PMO",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "Create any agent",
+    "bg": "#ffffff",
+    "color": "#676879",
+    "border": null,
+    "radius": "1600px",
+    "pad": "8px 24px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1116
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "10px 20px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1488
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2452
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2452
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2452
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2452
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 46,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2452
+   },
+   {
+    "text": "Get Started",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "12px 24px",
+    "h": 39,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2422
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "The AI Workspace for People & Agents | monday.com",
+  "lang": "en",
+  "pageHeight": 11077,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--black",
+    "#000"
+   ],
+   [
+    "--purple",
+    "#6161ff"
+   ],
+   [
+    "--light",
+    "#f0f3ff"
+   ],
+   [
+    "--dark-green",
+    "#025231"
+   ],
+   [
+    "--green",
+    "#00ca72"
+   ],
+   [
+    "--white",
+    "#fff"
+   ],
+   [
+    "--text-color--white",
+    "#fff"
+   ],
+   [
+    "--dev--light",
+    "#bcfe90"
+   ],
+   [
+    "--dark-blue-crm",
+    "#0c86ab"
+   ],
+   [
+    "--turquoise",
+    "#00d2d2"
+   ],
+   [
+    "--crm--primary",
+    "#00d2d2"
+   ],
+   [
+    "--secondary",
+    "#676879"
+   ],
+   [
+    "--radius--16",
+    "1rem"
+   ],
+   [
+    "--products--service-contrast",
+    "#b11b4a"
+   ],
+   [
+    "--clay--grey-300",
+    "#cacbcd"
+   ],
+   [
+    "--products--service",
+    "#ff3a5d"
+   ],
+   [
+    "--wm-contrast",
+    "#311cac"
+   ],
+   [
+    "--flowui-component-library--gray-200",
+    "#f3f5fb"
+   ],
+   [
+    "--flowui-component-library--grey-300",
+    "#e4e6f1"
+   ],
+   [
+    "--elements-webflow-library--neutral--800",
+    "#211f54"
+   ],
+   [
+    "--grey-background-color",
+    "#f6f7fb"
+   ],
+   [
+    "--text-color--black",
+    "#000"
+   ],
+   [
+    "--elements-webflow-library--neutral--100",
+    "white"
+   ],
+   [
+    "--products--crm-contrast",
+    "#006278"
+   ],
+   [
+    "--bright-green",
+    "#73d5a4"
+   ],
+   [
+    "--primary-green",
+    "#00c875"
+   ],
+   [
+    "--yellow",
+    "#fc0"
+   ],
+   [
+    "--dev--primary",
+    "#00c875"
+   ],
+   [
+    "--dev--bright",
+    "#73d5a4"
+   ],
+   [
+    "--radius--8",
+    ".5rem"
+   ],
+   [
+    "--products--dev-contrast",
+    "#025231"
+   ],
+   [
+    "--products--service-bg-001",
+    "#f5eff1"
+   ],
+   [
+    "--dark-blue",
+    "#181b34"
+   ],
+   [
+    "--crm--dark",
+    "#0c86ab"
+   ],
+   [
+    "--flowui-component-library--gray-400",
+    "#b6b9ce"
+   ],
+   [
+    "--dark-grey",
+    "#323338"
+   ],
+   [
+    "--flowui-component-library--success-darker",
+    "#006638"
+   ],
+   [
+    "--bright-blue",
+    "#24c4e6"
+   ],
+   [
+    "--white-15",
+    "#ffffff1a"
+   ],
+   [
+    "--light-turquoise",
+    "#d1faff"
+   ],
+   [
+    "--dev--dark",
+    "#025231"
+   ],
+   [
+    "--crm--light",
+    "#d1faff"
+   ],
+   [
+    "--flowui-component-library--gray-100",
+    "#f7f9fd"
+   ],
+   [
+    "--intelligent-blue",
+    "#97aeff"
+   ],
+   [
+    "--elements-webflow-library--neutral--600",
+    "#6e7191"
+   ],
+   [
+    "--crm--surface",
+    "#e7f4f6"
+   ],
+   [
+    "--digital-purple",
+    "#e271ff"
+   ],
+   [
+    "--dev-light-green",
+    "#bcfe90"
+   ],
+   [
+    "--elements-webflow-library--neutral--300",
+    "#eff0f6"
+   ],
+   [
+    "--orange",
+    "#fdab3d"
+   ],
+   [
+    "--dev--surface",
+    "#e2f0e7"
+   ],
+   [
+    "--_font-sizes---fw1-font-48",
+    "3rem"
+   ],
+   [
+    "--flowui-component-library--gray-500",
+    "#7c7b7b"
+   ],
+   [
+    "--surface-light",
+    "#f3f4f5"
+   ],
+   [
+    "--status-purple",
+    "#9d50dd"
+   ],
+   [
+    "--_agents---agent-03",
+    "#6161ff"
+   ],
+   [
+    "--_agents---agent-04",
+    "#3ac9ff"
+   ],
+   [
+    "--_agents---agent-01",
+    "#c6dfff"
+   ],
+   [
+    "--_agents---agent-02",
+    "#ffe100"
+   ],
+   [
+    "--_agents---agent-08",
+    "#0074fd"
+   ],
+   [
+    "--_agents---agent-07",
+    "#ff84e4"
+   ],
+   [
+    "--_agents---agent-06",
+    "#fed4f5"
+   ],
+   [
+    "--_agents---agent-05",
+    "#fda900"
+   ],
+   [
+    "--elements-webflow-library--accent--primary-1",
+    "#4a3aff"
+   ],
+   [
+    "--radius--ai-60",
+    "3.75rem"
+   ],
+   [
+    "--flowui-component-library--primary-lighter",
+    "#f7f5ff"
+   ],
+   [
+    "--_typography---h1",
+    "0px"
+   ],
+   [
+    "--clay--white-smoke",
+    "#f3f4f5"
+   ],
+   [
+    "--clay--grey-ink",
+    "#7c7b7b"
+   ],
+   [
+    "--grey-ink",
+    "#7c7b7b"
+   ],
+   [
+    "--grey-graphite",
+    "#cacbcd"
+   ],
+   [
+    "--bright-purple",
+    "#9450fd"
+   ],
+   [
+    "--crm--bright",
+    "#24c4e6"
+   ],
+   [
+    "--light-green",
+    "#b8fce0"
+   ],
+   [
+    "--elements-webflow-library--neutral--200",
+    "#f7f7fc"
+   ],
+   [
+    "--dark",
+    "#181b34"
+   ],
+   [
+    "--_text-styles---font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---h3",
+    "3rem"
+   ],
+   [
+    "--_typography---text-main",
+    "1rem"
+   ],
+   [
+    "--crm-surface",
+    "#e7f4f6"
+   ],
+   [
+    "--dev-surface",
+    "#e2f0e7"
+   ],
+   [
+    "--elements-webflow-library--general--shadow-01",
+    "#14142b0f"
+   ],
+   [
+    "--elements-webflow-library--secondary--color-1",
+    "#281ca5"
+   ],
+   [
+    "--elements-webflow-library--secondary--color-2",
+    "#f2f1ff"
+   ],
+   [
+    "--flowui-component-library--gray-900",
+    "#160042"
+   ],
+   [
+    "--flowui-component-library--gray-700",
+    "#282556"
+   ],
+   [
+    "--flowui-component-library--success-lighter",
+    "#ebfff6"
+   ],
+   [
+    "--crm--orange",
+    "#fdab3d"
+   ],
+   [
+    "--dev--yellow",
+    "#fc0"
+   ],
+   [
+    "--products--service-blue",
+    "#2f304c"
+   ],
+   [
+    "--flowui-component-library--primary-base",
+    "#642eff"
+   ],
+   [
+    "--swiper-theme-color",
+    "#007aff"
+   ],
+   [
+    "--swiper-navigation-size",
+    "44px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2129
+   ],
+   [
+    "#ffffff",
+    1257
+   ],
+   [
+    "#c3c6d4",
+    372
+   ],
+   [
+    "#535768",
+    361
+   ],
+   [
+    "#323338",
+    232
+   ],
+   [
+    "#676879",
+    137
+   ],
+   [
+    "#fe81e4",
+    51
+   ],
+   [
+    "#333333",
+    30
+   ],
+   [
+    "#181b34",
+    13
+   ],
+   [
+    "#6161ff",
+    13
+   ],
+   [
+    "#222222",
+    7
+   ],
+   [
+    "#6e7191",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#1c1d21",
+    582
+   ],
+   [
+    "#ffffff",
+    419
+   ],
+   [
+    "#000000",
+    272
+   ],
+   [
+    "#f0f3ff",
+    118
+   ],
+   [
+    "#f3f4f5",
+    77
+   ],
+   [
+    "#323338",
+    72
+   ],
+   [
+    "#f4cdff",
+    45
+   ],
+   [
+    "#ded4fc",
+    45
+   ],
+   [
+    "#fff0c8",
+    45
+   ],
+   [
+    "#4b00d7",
+    45
+   ],
+   [
+    "#24c4e6",
+    45
+   ],
+   [
+    "#6161ff",
+    11
+   ],
+   [
+    "#323338@0.60",
+    7
+   ],
+   [
+    "#404147",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #e6e7ea@0.70",
+    20
+   ],
+   [
+    "1px #000000",
+    10
+   ],
+   [
+    "1px null",
+    6
+   ],
+   [
+    "1px #6161ff",
+    5
+   ],
+   [
+    "1px #cacbcd",
+    3
+   ],
+   [
+    "1px #c3c6d4",
+    1
+   ],
+   [
+    "1px #f3f3f5",
+    1
+   ],
+   [
+    "1px #a4a1a1",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins, Arial, sans-serif",
+    4604
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1551
+   ],
+   [
+    "14px/400",
+    1479
+   ],
+   [
+    "13px/400",
+    361
+   ],
+   [
+    "18px/400",
+    255
+   ],
+   [
+    "32px/400",
+    214
+   ],
+   [
+    "20px/500",
+    98
+   ],
+   [
+    "18px/500",
+    89
+   ],
+   [
+    "16px/300",
+    68
+   ],
+   [
+    "12px/300",
+    65
+   ],
+   [
+    "14px/500",
+    62
+   ],
+   [
+    "16px/700",
+    61
+   ],
+   [
+    "25.35px/400",
+    47
+   ],
+   [
+    "24px/400",
+    46
+   ],
+   [
+    "33.25px/400",
+    37
+   ],
+   [
+    "13px/300",
+    32
+   ],
+   [
+    "14px/600",
+    30
+   ],
+   [
+    "48px/400",
+    26
+   ],
+   [
+    "28px/500",
+    25
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    65
+   ],
+   [
+    "16px",
+    55
+   ],
+   [
+    "1600px",
+    22
+   ],
+   [
+    "160px",
+    20
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 10px 40px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1.5px 8px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 7px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 3px 25px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 20px 40px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "736px",
+    7
+   ],
+   [
+    "1376px",
+    4
+   ],
+   [
+    "1280px",
+    2
+   ],
+   [
+    "720px",
+    2
+   ],
+   [
+    "700px",
+    2
+   ],
+   [
+    "1260px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "8px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "People and agents working as one team",
+    "size": "33.25px",
+    "weight": "400",
+    "lh": "39.9px",
+    "ls": "-1.33px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 94
+   },
+   {
+    "tag": "h2",
+    "text": "Get more done with agents and people",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2291
+   },
+   {
+    "tag": "h2",
+    "text": "An agent for every use case",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3144
+   },
+   {
+    "tag": "h2",
+    "text": "Consider yourself limitless",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4351
+   },
+   {
+    "tag": "h3",
+    "text": "Bring your own agent",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4656
+   },
+   {
+    "tag": "h3",
+    "text": "Use your favorite AI tools",
+    "size": "24px",
+    "weight": "400",
+    "lh": "26.4px",
+    "ls": "-0.48px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5152
+   },
+   {
+    "tag": "h2",
+    "text": "Let work flow",
+    "size": "32px",
+    "weight": "500",
+    "lh": "30.4px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 5635
+   },
+   {
+    "tag": "h2",
+    "text": "Gain full control",
+    "size": "32px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6305
+   },
+   {
+    "tag": "h2",
+    "text": "Our customers achieve more",
+    "size": "48px",
+    "weight": "400",
+    "lh": "52.8px",
+    "ls": "-1.44px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7006
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by enterprises. Recognized by industry leaders.",
+    "size": "32px",
+    "weight": "400",
+    "lh": "35.2px",
+    "ls": "-1.28px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7993
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise-grade security",
+    "size": "28px",
+    "weight": "500",
+    "lh": "36.4px",
+    "ls": "-0.84px",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8180
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "The AI workspace where people and agents drive business results togeth",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#676879",
+    "transform": "none",
+    "y": 198
+   },
+   {
+    "tag": "p",
+    "text": "Surface deep intelligence and actionable insights from any subject.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#c3c6d4",
+    "transform": "none",
+    "y": 3332
+   },
+   {
+    "tag": "p",
+    "text": "Automate status updates and performance reports on a set schedule.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#c3c6d4",
+    "transform": "none",
+    "y": 3642
+   },
+   {
+    "tag": "p",
+    "text": "Schedule meetings, summarize calls, and extract action items.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#c3c6d4",
+    "transform": "none",
+    "y": 3786
+   },
+   {
+    "tag": "p",
+    "text": "Identify, fix, and remove redundant or outdated data and processes.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#c3c6d4",
+    "transform": "none",
+    "y": 3858
+   },
+   {
+    "tag": "p",
+    "text": "Track every agent action across your organization with a real-time log",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6429
+   },
+   {
+    "tag": "p",
+    "text": "Define exactly which data the agent can access, and whether it has per",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6606
+   },
+   {
+    "tag": "p",
+    "text": "Validate your agents’ actions before activating it with simulation mod",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "normal",
+    "family": "Poppins, Arial",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6682
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "300",
+    "shadow": null,
+    "y": 441
+   },
+   {
+    "text": "PMO & Ops",
+    "bg": "#404147",
+    "color": "#ffffff",
+    "border": "1px #a4a1a1",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "Marketing",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "IT",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "Product",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "Sales",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "HR",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "Create any agent",
+    "bg": "#323338@0.60",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "160px",
+    "pad": "12px 28px",
+    "h": 47,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2393
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #ffffff",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2998
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3727
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4037
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4109
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4181
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4253
+   },
+   {
+    "text": "Get Started",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "10px 16px",
+    "h": 42,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4332
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4495
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5796
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7136
+   },
+   {
+    "text": "Get Started",
+    "bg": "#6161ff",
+    "color": "#ffffff",
+    "border": "1px #6161ff",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9538
+   },
+   {
+    "text": "Contact sales",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px #000000",
+    "radius": "160px",
+    "pad": "14px 32px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9604
+   }
+  ]
+ }
+}

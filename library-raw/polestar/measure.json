@@ -1,0 +1,838 @@
+{
+ "url": "https://www.polestar.com",
+ "slug": "polestar",
+ "measuredAt": "2026-12-21T09:31:37.352Z",
+ "desktop": {
+  "title": "Polestar – Electric cars | Polestar US",
+  "lang": "en",
+  "pageHeight": 4811,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--signalWhite",
+    "rgb(236, 236, 231)"
+   ],
+   [
+    "--agatheGrey",
+    "rgb(177, 179, 179)"
+   ],
+   [
+    "--greyNurse",
+    "rgb(200, 201, 199)"
+   ],
+   [
+    "--ironGrey",
+    "rgb(83, 86, 90)"
+   ],
+   [
+    "--ironGrey60",
+    "rgb(109, 111, 115)"
+   ],
+   [
+    "--stormGrey",
+    "rgb(117, 120, 123)"
+   ],
+   [
+    "--graphiteBlack",
+    "rgb(16, 24, 32)"
+   ],
+   [
+    "--graphiteBlack60",
+    "rgba(16, 24, 32, 0.6)"
+   ],
+   [
+    "--graphiteBlack15",
+    "rgba(16, 24, 32, 0.15)"
+   ],
+   [
+    "--greyWhite",
+    "#d9d9d6"
+   ],
+   [
+    "--graphiteBlackWhite15",
+    "#343b41"
+   ],
+   [
+    "--offlineRed",
+    "#e03c31"
+   ],
+   [
+    "--onlineGreen",
+    "#00e676"
+   ],
+   [
+    "--iconStrokeConfig",
+    "rgb(16, 24, 32)"
+   ],
+   [
+    "--iconStrokeMyorder",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--base-fontSize",
+    "16px"
+   ],
+   [
+    "--base-lineHeight",
+    "18px"
+   ],
+   [
+    "--lwc-sidebarWidth",
+    "360px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    1954
+   ],
+   [
+    "#000000@0.60",
+    1245
+   ],
+   [
+    "#ffffff",
+    591
+   ],
+   [
+    "#ffffff@0.60",
+    28
+   ]
+  ],
+  "bg": [
+   [
+    "#f0f0f0",
+    218
+   ],
+   [
+    "#ffffff",
+    170
+   ],
+   [
+    "#000000",
+    8
+   ],
+   [
+    "#3a3c3f",
+    0
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"Polestar Unica\", \"Helvetica Neue\", Helvetica",
+    3818
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1727
+   ],
+   [
+    "12px/400",
+    1246
+   ],
+   [
+    "30px/400",
+    794
+   ],
+   [
+    "110px/400",
+    43
+   ],
+   [
+    "106.213px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 1px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1760px",
+    6
+   ],
+   [
+    "1984px",
+    5
+   ],
+   [
+    "1824px",
+    3
+   ],
+   [
+    "912px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "40px/0px"
+  ],
+  "nav": {
+   "h": 22,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Polestar 3",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 192
+   },
+   {
+    "tag": "h2",
+    "text": "Only a few remain. $25,000 off cash purchases.¹",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 224
+   },
+   {
+    "tag": "h2",
+    "text": "Polestar 4",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 948
+   },
+   {
+    "tag": "h2",
+    "text": "Polestar 2",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 948
+   },
+   {
+    "tag": "h2",
+    "text": "The Polestar Promise",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2193
+   },
+   {
+    "tag": "h3",
+    "text": "Support for every mile ahead",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2225
+   },
+   {
+    "tag": "h2",
+    "text": "ChargingCharging",
+    "size": "16px",
+    "weight": "400",
+    "lh": "8px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2804
+   },
+   {
+    "tag": "h2",
+    "text": "Explore the EV Savings Calculator",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3230
+   },
+   {
+    "tag": "h3",
+    "text": "Stay up to date on all the latest Polestar news",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4265
+   },
+   {
+    "tag": "h4",
+    "text": "Explore & buy",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4265
+   },
+   {
+    "tag": "h4",
+    "text": "Shop",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4265
+   },
+   {
+    "tag": "h4",
+    "text": "Support",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4377
+   },
+   {
+    "tag": "h4",
+    "text": "About",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4265
+   },
+   {
+    "tag": "h4",
+    "text": "Social",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4265
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "No restocks. No next model years. Make a new Polestar 3 or Polestar 4 ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11
+   },
+   {
+    "tag": "p",
+    "text": "Shop the final Polestar 3s available in the U.S. with $25,000 off cash",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 296
+   },
+   {
+    "tag": "p",
+    "text": "As we transition our operations in the U.S., your ownership experience",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2265
+   },
+   {
+    "tag": "p",
+    "text": "Polestar owners benefit from convenient charging options, including ac",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2804
+   },
+   {
+    "tag": "p",
+    "text": "What does EV ownership look like for you? With the EV Savings Calculat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3302
+   },
+   {
+    "tag": "p",
+    "text": "Polestar will provide $25,000 Clean Vehicle Incentive off MSRP for cus",
+    "size": "12px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "-0.1px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 3913
+   }
+  ],
+  "btns": []
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Polestar – Electric cars | Polestar US",
+  "lang": "en",
+  "pageHeight": 5353,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--signalWhite",
+    "rgb(236, 236, 231)"
+   ],
+   [
+    "--agatheGrey",
+    "rgb(177, 179, 179)"
+   ],
+   [
+    "--greyNurse",
+    "rgb(200, 201, 199)"
+   ],
+   [
+    "--ironGrey",
+    "rgb(83, 86, 90)"
+   ],
+   [
+    "--ironGrey60",
+    "rgb(109, 111, 115)"
+   ],
+   [
+    "--stormGrey",
+    "rgb(117, 120, 123)"
+   ],
+   [
+    "--graphiteBlack",
+    "rgb(16, 24, 32)"
+   ],
+   [
+    "--graphiteBlack60",
+    "rgba(16, 24, 32, 0.6)"
+   ],
+   [
+    "--graphiteBlack15",
+    "rgba(16, 24, 32, 0.15)"
+   ],
+   [
+    "--greyWhite",
+    "#d9d9d6"
+   ],
+   [
+    "--graphiteBlackWhite15",
+    "#343b41"
+   ],
+   [
+    "--offlineRed",
+    "#e03c31"
+   ],
+   [
+    "--onlineGreen",
+    "#00e676"
+   ],
+   [
+    "--iconStrokeConfig",
+    "rgb(16, 24, 32)"
+   ],
+   [
+    "--iconStrokeMyorder",
+    "rgb(255, 255, 255)"
+   ],
+   [
+    "--base-fontSize",
+    "16px"
+   ],
+   [
+    "--base-lineHeight",
+    "18px"
+   ],
+   [
+    "--lwc-sidebarWidth",
+    "360px"
+   ]
+  ],
+  "text": [
+   [
+    "#000000",
+    2055
+   ],
+   [
+    "#000000@0.60",
+    1210
+   ],
+   [
+    "#ffffff",
+    591
+   ],
+   [
+    "#ffffff@0.60",
+    28
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    390
+   ],
+   [
+    "#f0f0f0",
+    259
+   ],
+   [
+    "#000000",
+    10
+   ],
+   [
+    "#3a3c3f",
+    1
+   ]
+  ],
+  "border": [],
+  "fonts": [
+   [
+    "\"Polestar Unica\", \"Helvetica Neue\", Helvetica",
+    3884
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    1619
+   ],
+   [
+    "12px/400",
+    1354
+   ],
+   [
+    "30px/400",
+    860
+   ],
+   [
+    "48.6422px/400",
+    43
+   ],
+   [
+    "60px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 1px 0px 0px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1984px",
+    5
+   ],
+   [
+    "832px",
+    5
+   ],
+   [
+    "1783.4px",
+    3
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "24px/48px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "relative",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Polestar 3",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 157
+   },
+   {
+    "tag": "h2",
+    "text": "Only a few remain. $25,000 off cash purchases.¹",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 189
+   },
+   {
+    "tag": "h2",
+    "text": "Polestar 4",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 876
+   },
+   {
+    "tag": "h2",
+    "text": "Polestar 2",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1232
+   },
+   {
+    "tag": "h2",
+    "text": "The Polestar Promise",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1995
+   },
+   {
+    "tag": "h3",
+    "text": "Support for every mile ahead",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff@0.60",
+    "transform": "none",
+    "y": 2027
+   },
+   {
+    "tag": "h2",
+    "text": "ChargingCharging",
+    "size": "16px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2713
+   },
+   {
+    "tag": "h2",
+    "text": "Explore the EV Savings Calculator",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3171
+   },
+   {
+    "tag": "h3",
+    "text": "Stay up to date on all the latest Polestar news",
+    "size": "30px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-1.2px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4608
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "No restocks. No next model years. Make a new Polestar 3 or Polestar 4 ",
+    "size": "12px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12
+   },
+   {
+    "tag": "p",
+    "text": "Shop the final Polestar 3s available in the U.S. with $25,000 off cash",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 261
+   },
+   {
+    "tag": "p",
+    "text": "As we transition our operations in the U.S., your ownership experience",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2099
+   },
+   {
+    "tag": "p",
+    "text": "Polestar owners benefit from convenient charging options, including ac",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2789
+   },
+   {
+    "tag": "p",
+    "text": "What does EV ownership look like for you? With the EV Savings Calculat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.3px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3243
+   },
+   {
+    "tag": "p",
+    "text": "Polestar will provide $25,000 Clean Vehicle Incentive off MSRP for cus",
+    "size": "12px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "-0.1px",
+    "family": "\"Polestar Unica\", \"Helvetica Neue\"",
+    "color": "#000000@0.60",
+    "transform": "none",
+    "y": 4176
+   }
+  ],
+  "btns": []
+ }
+}

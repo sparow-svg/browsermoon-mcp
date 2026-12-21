@@ -1,0 +1,1379 @@
+{
+ "url": "https://cohere.com",
+ "slug": "cohere",
+ "measuredAt": "2026-12-21T09:12:40.254Z",
+ "desktop": {
+  "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
+  "lang": "en-US",
+  "pageHeight": 9295,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--web3-fixed-header-offset",
+    "60px"
+   ],
+   [
+    "--cellHeight",
+    "calc(100% + 2px)"
+   ],
+   [
+    "--cellWidth",
+    "calc(100% + 2px)"
+   ],
+   [
+    "--volcanic",
+    "#212121"
+   ],
+   [
+    "--marble",
+    "#fafafa"
+   ],
+   [
+    "--green",
+    "#39594d"
+   ],
+   [
+    "--coral",
+    "#ff7759"
+   ],
+   [
+    "--coral-light",
+    "rgb(255 173 155)"
+   ]
+  ],
+  "text": [
+   [
+    "#17171c",
+    1741
+   ],
+   [
+    "#212121",
+    1526
+   ],
+   [
+    "#ffffff",
+    885
+   ],
+   [
+    "#73738a",
+    649
+   ],
+   [
+    "#000000",
+    631
+   ],
+   [
+    "#fafafa",
+    504
+   ],
+   [
+    "#93939f",
+    76
+   ],
+   [
+    "#2f2f37",
+    32
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    358
+   ],
+   [
+    "#f0eee9",
+    355
+   ],
+   [
+    "#062c22",
+    132
+   ],
+   [
+    "#17171c",
+    94
+   ],
+   [
+    "#f2f2f2",
+    93
+   ],
+   [
+    "#000000",
+    66
+   ],
+   [
+    "#355146",
+    65
+   ],
+   [
+    "#152717",
+    59
+   ],
+   [
+    "#2e2e2e",
+    28
+   ]
+  ],
+  "border": [
+   [
+    "2px null",
+    7
+   ],
+   [
+    "1px #17171c",
+    7
+   ],
+   [
+    "1px #000000",
+    5
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e5e7eb",
+    1
+   ],
+   [
+    "1px #d7cfc1",
+    1
+   ],
+   [
+    "1px #525260",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Unica77 Cohere Web\", Inter, Arial",
+    5887
+   ],
+   [
+    "CohereMono, Arial, ui-sans-serif",
+    113
+   ],
+   [
+    "CohereText, \"Space Grotesk\", Inter",
+    44
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1785
+   ],
+   [
+    "12px/400",
+    1092
+   ],
+   [
+    "18px/400",
+    1031
+   ],
+   [
+    "16px/400",
+    961
+   ],
+   [
+    "24px/400",
+    611
+   ],
+   [
+    "48px/400",
+    284
+   ],
+   [
+    "12px/500",
+    188
+   ],
+   [
+    "60px/400",
+    24
+   ],
+   [
+    "96px/400",
+    20
+   ],
+   [
+    "60px/500",
+    18
+   ],
+   [
+    "14px/500",
+    15
+   ],
+   [
+    "32px/400",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    20
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "22px",
+    7
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    11
+   ],
+   [
+    "1128px",
+    4
+   ],
+   [
+    "2280px",
+    4
+   ],
+   [
+    "1360px",
+    4
+   ],
+   [
+    "1112px",
+    4
+   ],
+   [
+    "620px",
+    4
+   ]
+  ],
+  "sections": [
+   "160px/80px",
+   "0px/80px",
+   "40px/80px",
+   "0px/0px",
+   "144px/40px",
+   "0px/144px",
+   "144px/80px",
+   "0px/0px",
+   "0px/144px",
+   "0px/0px",
+   "0px/0px",
+   "40px/80px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your AI. Your rules.",
+    "size": "96px",
+    "weight": "400",
+    "lh": "96px",
+    "ls": "-1.92px",
+    "family": "CohereText, \"Space Grotesk\"",
+    "color": "#212121",
+    "transform": "none",
+    "y": 160
+   },
+   {
+    "tag": "h3",
+    "text": "AI for Empowerment",
+    "size": "60px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "-1.2px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1572
+   },
+   {
+    "tag": "h3",
+    "text": "Purpose-built AI solutions",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 2048
+   },
+   {
+    "tag": "h3",
+    "text": "North: Enterprise AI without compromises",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2359
+   },
+   {
+    "tag": "h3",
+    "text": "North Code: Sovereign AI for software development",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2985
+   },
+   {
+    "tag": "h3",
+    "text": "Our models. Your business.",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3640
+   },
+   {
+    "tag": "h3",
+    "text": "Scalable, secure AI deployment",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 4237
+   },
+   {
+    "tag": "h3",
+    "text": "Powering progress across industries",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 4961
+   },
+   {
+    "tag": "h3",
+    "text": "Why leading teams trust Cohere",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 5937
+   },
+   {
+    "tag": "h3",
+    "text": "Ada finds the right ingredients for faster, more efficient AI agents",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6395
+   },
+   {
+    "tag": "h3",
+    "text": "How CoreWeave used Cohere North to transform its customer support in 9",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6395
+   },
+   {
+    "tag": "h3",
+    "text": "Integrating Cohere into Draftwise boosted the quality of search result",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6395
+   },
+   {
+    "tag": "h4",
+    "text": "The latest news",
+    "size": "32px",
+    "weight": "400",
+    "lh": "38.4px",
+    "ls": "-0.32px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6665
+   },
+   {
+    "tag": "h3",
+    "text": "Industry-leading AI security and data protection",
+    "size": "48px",
+    "weight": "400",
+    "lh": "57.6px",
+    "ls": "-0.48px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7379
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to put AI to work?",
+    "size": "60px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "-1.2px",
+    "family": "CohereText, \"Space Grotesk\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8056
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We and our partners use cookies, scripts and certain similar technolog",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 665
+   },
+   {
+    "tag": "p",
+    "text": "North by Cohere is a complete agentic enterprise AI platform that you ",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 368
+   },
+   {
+    "tag": "p",
+    "text": "Your freedom. Your focus. Cohere keeps it that way. Learn how AI helps",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1716
+   },
+   {
+    "tag": "p",
+    "text": "A sovereign agentic platform that brings together security, intelligen",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2491
+   },
+   {
+    "tag": "p",
+    "text": "Build and review code, catch vulnerabilities before they merge, and ru",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3117
+   },
+   {
+    "tag": "p",
+    "text": "Tools for generative AI, advanced search, and multilingual capabilitie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3714
+   },
+   {
+    "tag": "p",
+    "text": "Model Vault provides fully-isolated performance inference with end-to-",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 4369
+   },
+   {
+    "tag": "p",
+    "text": "AI solutions that drive growth, reduce risk, and enhance customer expe",
+    "size": "18px",
+    "weight": "400",
+    "lh": "25.2px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#17171c",
+    "transform": "none",
+    "y": 5205
+   }
+  ],
+  "btns": [
+   {
+    "text": "Request a demo",
+    "bg": "#17171c",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 12
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1790
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2575
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3201
+   },
+   {
+    "text": "Explore models",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3799
+   },
+   {
+    "text": "Learn more",
+    "bg": "#17171c",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4453
+   },
+   {
+    "text": "See all industries",
+    "bg": null,
+    "color": "#17171c",
+    "border": "1px #17171c",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5710
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8148
+   },
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #525260",
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9205
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
+  "lang": "en-US",
+  "pageHeight": 10584,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--web3-fixed-header-offset",
+    "60px"
+   ],
+   [
+    "--cellHeight",
+    "calc(100% + 2px)"
+   ],
+   [
+    "--cellWidth",
+    "calc(100% + 2px)"
+   ],
+   [
+    "--volcanic",
+    "#212121"
+   ],
+   [
+    "--marble",
+    "#fafafa"
+   ],
+   [
+    "--green",
+    "#39594d"
+   ],
+   [
+    "--coral",
+    "#ff7759"
+   ],
+   [
+    "--coral-light",
+    "rgb(255 173 155)"
+   ]
+  ],
+  "text": [
+   [
+    "#212121",
+    1519
+   ],
+   [
+    "#17171c",
+    1242
+   ],
+   [
+    "#ffffff",
+    885
+   ],
+   [
+    "#fafafa",
+    564
+   ],
+   [
+    "#000000",
+    45
+   ],
+   [
+    "#93939f",
+    13
+   ]
+  ],
+  "bg": [
+   [
+    "#f0eee9",
+    354
+   ],
+   [
+    "#ffffff",
+    207
+   ],
+   [
+    "#062c22",
+    113
+   ],
+   [
+    "#17171c",
+    89
+   ],
+   [
+    "#152717",
+    77
+   ],
+   [
+    "#000000",
+    56
+   ],
+   [
+    "#355146",
+    43
+   ],
+   [
+    "#2e2e2e",
+    26
+   ]
+  ],
+  "border": [
+   [
+    "1px #17171c",
+    8
+   ],
+   [
+    "2px null",
+    7
+   ],
+   [
+    "1px #000000",
+    5
+   ],
+   [
+    "1px null",
+    1
+   ],
+   [
+    "1px #e5e7eb",
+    1
+   ],
+   [
+    "1px #d7cfc1",
+    1
+   ],
+   [
+    "1px #525260",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Unica77 Cohere Web\", Inter, Arial",
+    4114
+   ],
+   [
+    "CohereMono, Arial, ui-sans-serif",
+    110
+   ],
+   [
+    "CohereText, \"Space Grotesk\", Inter",
+    44
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    2390
+   ],
+   [
+    "12px/400",
+    533
+   ],
+   [
+    "20px/400",
+    500
+   ],
+   [
+    "14px/400",
+    308
+   ],
+   [
+    "28px/400",
+    284
+   ],
+   [
+    "18px/400",
+    116
+   ],
+   [
+    "24px/400",
+    60
+   ],
+   [
+    "32px/400",
+    24
+   ],
+   [
+    "60px/400",
+    20
+   ],
+   [
+    "32px/500",
+    18
+   ],
+   [
+    "14px/500",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    15
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    10
+   ],
+   [
+    "2280px",
+    4
+   ],
+   [
+    "617px",
+    3
+   ]
+  ],
+  "sections": [
+   "112px/48px",
+   "0px/48px",
+   "40px/48px",
+   "0px/0px",
+   "64px/40px",
+   "0px/64px",
+   "64px/48px",
+   "0px/0px",
+   "0px/64px",
+   "0px/0px",
+   "0px/0px",
+   "40px/48px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "fixed",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #e5e7eb"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Your AI. Your rules.",
+    "size": "60px",
+    "weight": "400",
+    "lh": "60px",
+    "ls": "-1.2px",
+    "family": "CohereText, \"Space Grotesk\"",
+    "color": "#212121",
+    "transform": "none",
+    "y": 112
+   },
+   {
+    "tag": "h3",
+    "text": "AI for Empowerment",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1055
+   },
+   {
+    "tag": "h3",
+    "text": "Purpose-built AI solutions",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 1622
+   },
+   {
+    "tag": "h3",
+    "text": "North: Enterprise AI without compromises",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1768
+   },
+   {
+    "tag": "h3",
+    "text": "North Code: Sovereign AI for software development",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2367
+   },
+   {
+    "tag": "h3",
+    "text": "Our models. Your business.",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3051
+   },
+   {
+    "tag": "h3",
+    "text": "Scalable, secure AI deployment",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 3689
+   },
+   {
+    "tag": "h3",
+    "text": "Powering progress across industries",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 4394
+   },
+   {
+    "tag": "h3",
+    "text": "Why leading teams trust Cohere",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 5632
+   },
+   {
+    "tag": "h3",
+    "text": "Ada finds the right ingredients for faster, more efficient AI agents",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 5998
+   },
+   {
+    "tag": "h3",
+    "text": "How CoreWeave used Cohere North to transform its customer support in 9",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6416
+   },
+   {
+    "tag": "h3",
+    "text": "Integrating Cohere into Draftwise boosted the quality of search result",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 6859
+   },
+   {
+    "tag": "h4",
+    "text": "The latest news",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 7068
+   },
+   {
+    "tag": "h3",
+    "text": "Industry-leading AI security and data protection",
+    "size": "28px",
+    "weight": "400",
+    "lh": "33.6px",
+    "ls": "-0.28px",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8492
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to put AI to work?",
+    "size": "32px",
+    "weight": "400",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "CohereText, \"Space Grotesk\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9398
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "We and our partners use cookies, scripts and certain similar technolog",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 587
+   },
+   {
+    "tag": "p",
+    "text": "North by Cohere is a complete agentic enterprise AI platform that you ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 248
+   },
+   {
+    "tag": "p",
+    "text": "Your freedom. Your focus. Cohere keeps it that way. Learn how AI helps",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1135
+   },
+   {
+    "tag": "p",
+    "text": "A sovereign agentic platform that brings together security, intelligen",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 1851
+   },
+   {
+    "tag": "p",
+    "text": "Build and review code, catch vulnerabilities before they merge, and ru",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2518
+   },
+   {
+    "tag": "p",
+    "text": "Tools for generative AI, advanced search, and multilingual capabilitie",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3134
+   },
+   {
+    "tag": "p",
+    "text": "Model Vault provides fully-isolated performance inference with end-to-",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#212121",
+    "transform": "none",
+    "y": 3772
+   },
+   {
+    "tag": "p",
+    "text": "AI solutions that drive growth, reduce risk, and enhance customer expe",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "\"Unica77 Cohere Web\", Inter",
+    "color": "#17171c",
+    "transform": "none",
+    "y": 5014
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#17171c",
+    "border": "1px #17171c",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 716
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#17171c",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 779
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1218
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1943
+   },
+   {
+    "text": "Explore now",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2609
+   },
+   {
+    "text": "Explore models",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3226
+   },
+   {
+    "text": "Learn more",
+    "bg": "#17171c",
+    "color": "#ffffff",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3863
+   },
+   {
+    "text": "See all industries",
+    "bg": null,
+    "color": "#17171c",
+    "border": "1px #17171c",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5517
+   },
+   {
+    "text": "Request a demo",
+    "bg": "#ffffff",
+    "color": "#17171c",
+    "border": "2px null",
+    "radius": "9999px",
+    "pad": "12px 24px",
+    "h": 53,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9494
+   },
+   {
+    "text": "English",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #525260",
+    "radius": "4px",
+    "pad": "8px 12px",
+    "h": 42,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10494
+   }
+  ]
+ }
+}

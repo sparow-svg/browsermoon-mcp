@@ -1,0 +1,2706 @@
+{
+ "url": "https://monzo.com",
+ "slug": "monzo",
+ "measuredAt": "2026-12-21T09:29:38.923Z",
+ "desktop": {
+  "title": "Monzo | Open a Free Account",
+  "lang": "en-GB",
+  "pageHeight": 13791,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-stack-title",
+    "\"MonzoSansDisplay\",sans-serif"
+   ],
+   [
+    "--font-stack-body",
+    "\"MonzoSansText\",sans-serif"
+   ],
+   [
+    "--step--2",
+    "clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem)"
+   ],
+   [
+    "--step--1",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--step-0",
+    "clamp(1rem,1rem + 0vw,1rem)"
+   ],
+   [
+    "--step-1",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--step-2",
+    "clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)"
+   ],
+   [
+    "--step-3",
+    "clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)"
+   ],
+   [
+    "--step-4",
+    "clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)"
+   ],
+   [
+    "--step-5",
+    "clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)"
+   ],
+   [
+    "--step-6",
+    "clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)"
+   ],
+   [
+    "--text-billboard",
+    "clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)"
+   ],
+   [
+    "--text-heading-1",
+    "clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)"
+   ],
+   [
+    "--text-heading-2",
+    "clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)"
+   ],
+   [
+    "--text-heading-3",
+    "clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)"
+   ],
+   [
+    "--text-heading-4",
+    "clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)"
+   ],
+   [
+    "--text-heading-5",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--text-body-large",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--text-body",
+    "clamp(1rem,1rem + 0vw,1rem)"
+   ],
+   [
+    "--text-body-small",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--text-body-xsmall",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--default-font-stack",
+    "\"MonzoSansText\",sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#091723@0.60",
+    6487
+   ],
+   [
+    "#ffffff",
+    2067
+   ],
+   [
+    "#091723",
+    1201
+   ],
+   [
+    "#ffffff@0.90",
+    293
+   ],
+   [
+    "#ff4f40",
+    29
+   ]
+  ],
+  "bg": [
+   [
+    "#f2f8f3",
+    1179
+   ],
+   [
+    "#ffffff",
+    1038
+   ],
+   [
+    "#112231",
+    226
+   ],
+   [
+    "#ff4f40",
+    11
+   ],
+   [
+    "#091723",
+    8
+   ],
+   [
+    "#ffffff@0.70",
+    6
+   ],
+   [
+    "#ffffff@0.30",
+    1
+   ],
+   [
+    "#f2f8f3@0.31",
+    1
+   ],
+   [
+    "#ffffff@0.20",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    42
+   ],
+   [
+    "2px #091723",
+    24
+   ],
+   [
+    "2px null",
+    17
+   ],
+   [
+    "2px #091723@0.10",
+    3
+   ],
+   [
+    "1px #091723",
+    3
+   ],
+   [
+    "2px #ffffff",
+    2
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MonzoSansText, sans-serif",
+    8917
+   ],
+   [
+    "MonzoSansDisplay, sans-serif",
+    1160
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5112
+   ],
+   [
+    "16px/600",
+    1746
+   ],
+   [
+    "20px/400",
+    976
+   ],
+   [
+    "12.8px/400",
+    958
+   ],
+   [
+    "25px/700",
+    492
+   ],
+   [
+    "39.0624px/800",
+    222
+   ],
+   [
+    "31.2496px/700",
+    118
+   ],
+   [
+    "20px/600",
+    97
+   ],
+   [
+    "44px/800",
+    94
+   ],
+   [
+    "16px/700",
+    65
+   ],
+   [
+    "12.8px/600",
+    60
+   ],
+   [
+    "39.06px/800",
+    60
+   ],
+   [
+    "48.8288px/800",
+    48
+   ],
+   [
+    "24px/600",
+    25
+   ],
+   [
+    "32px/700",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    49
+   ],
+   [
+    "128px",
+    43
+   ],
+   [
+    "32px",
+    30
+   ],
+   [
+    "64px",
+    17
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "500px",
+    9
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "25%",
+    4
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1568px",
+    9
+   ],
+   [
+    "1440px",
+    7
+   ],
+   [
+    "720px",
+    6
+   ],
+   [
+    "1170px",
+    5
+   ],
+   [
+    "600px",
+    1
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/64px",
+   "0px/0px",
+   "64px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "64px/64px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 87,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Spend your money on life, not your life on money",
+    "size": "48.8288px",
+    "weight": "800",
+    "lh": "58.5946px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 426
+   },
+   {
+    "tag": "h2",
+    "text": "Get the most out of Monzo",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1099
+   },
+   {
+    "tag": "h3",
+    "text": "Current accounts",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h3",
+    "text": "Savings",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h3",
+    "text": "Credit",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h3",
+    "text": "Investments",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h3",
+    "text": "Pensions",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h3",
+    "text": "Homeownership",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1690
+   },
+   {
+    "tag": "h2",
+    "text": "Quit the app juggling act",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2076
+   },
+   {
+    "tag": "h3",
+    "text": "Sort your salary",
+    "size": "31.2496px",
+    "weight": "700",
+    "lh": "37.4995px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2461
+   },
+   {
+    "tag": "h3",
+    "text": "Put bills in their place",
+    "size": "31.2496px",
+    "weight": "700",
+    "lh": "37.4995px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2461
+   },
+   {
+    "tag": "h3",
+    "text": "Round up your spare change",
+    "size": "31.2496px",
+    "weight": "700",
+    "lh": "37.4995px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2512
+   },
+   {
+    "tag": "h3",
+    "text": "Earn cashback on brands you love",
+    "size": "31.2496px",
+    "weight": "700",
+    "lh": "37.4995px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 2453
+   },
+   {
+    "tag": "h3",
+    "text": "Invest automatically",
+    "size": "31.2496px",
+    "weight": "700",
+    "lh": "37.4995px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2419
+   },
+   {
+    "tag": "h2",
+    "text": "It all starts with a Hot Coral card",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3052
+   },
+   {
+    "tag": "h3",
+    "text": "Personal account",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3333
+   },
+   {
+    "tag": "h3",
+    "text": "Joint account",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3333
+   },
+   {
+    "tag": "h3",
+    "text": "Under 16s account",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3333
+   },
+   {
+    "tag": "h3",
+    "text": "Extra",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3637
+   },
+   {
+    "tag": "h3",
+    "text": "Perks",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3637
+   },
+   {
+    "tag": "h3",
+    "text": "Max",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3637
+   },
+   {
+    "tag": "h3",
+    "text": "Aura credit card",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3949
+   },
+   {
+    "tag": "h3",
+    "text": "Flex credit card",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3949
+   },
+   {
+    "tag": "h3",
+    "text": "Business account",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 3949
+   },
+   {
+    "tag": "h2",
+    "text": "The bank made for travel",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4043
+   },
+   {
+    "tag": "h3",
+    "text": "Fee-free spending abroad",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4634
+   },
+   {
+    "tag": "h3",
+    "text": "Live exchange rates",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4634
+   },
+   {
+    "tag": "h3",
+    "text": "No surprises at checkout",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4634
+   },
+   {
+    "tag": "h3",
+    "text": "Card freeze",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4634
+   },
+   {
+    "tag": "h3",
+    "text": "Multi-trip travel cover",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4634
+   },
+   {
+    "tag": "h2",
+    "text": "Save like a superhero",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4920
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Access Savings",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 5564
+   },
+   {
+    "tag": "h3",
+    "text": "Select Access Savings",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 5564
+   },
+   {
+    "tag": "h3",
+    "text": "Fixed Rate Savings",
+    "size": "25px",
+    "weight": "700",
+    "lh": "35px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 5564
+   },
+   {
+    "tag": "h2",
+    "text": "Make payday twice as nice",
+    "size": "39.06px",
+    "weight": "800",
+    "lh": "46.872px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6004
+   },
+   {
+    "tag": "h2",
+    "text": "A regulated bank with 24/7 support",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6961
+   },
+   {
+    "tag": "h2",
+    "text": "Which? recommended 3 years in a row",
+    "size": "39.06px",
+    "weight": "800",
+    "lh": "46.872px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7637
+   },
+   {
+    "tag": "h2",
+    "text": "Apply for an account in 10 minutes",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 8212
+   },
+   {
+    "tag": "h2",
+    "text": "Security you can bank on",
+    "size": "39.0624px",
+    "weight": "800",
+    "lh": "46.8749px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 9188
+   },
+   {
+    "tag": "h2",
+    "text": "Independent service quality survey results",
+    "size": "44px",
+    "weight": "800",
+    "lh": "52.8px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 10477
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Your salary sorted into Pots. Your spare change turned into savings. Y",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 626
+   },
+   {
+    "tag": "p",
+    "text": "Whatever stage of life you're at, we've got your money covered.",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1162
+   },
+   {
+    "tag": "p",
+    "text": "From joint accounts and accounts for kids, to accounts with worldwide ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   },
+   {
+    "tag": "p",
+    "text": "Grow your money in Monzo with up to 3.80% AER interest (variable), pai",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   },
+   {
+    "tag": "p",
+    "text": "Get a credit card with Monzo magic. Whether you're new to credit or a ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   },
+   {
+    "tag": "p",
+    "text": "Choose from a range of options to suit your interests and the level of",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   },
+   {
+    "tag": "p",
+    "text": "Track down and bring your old pensions together under one roof, and to",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   },
+   {
+    "tag": "p",
+    "text": "Connect a mortgage from any lender in 60 seconds. And get insights tha",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1733
+   }
+  ],
+  "btns": [
+   {
+    "text": "Switch to Belgium",
+    "bg": "#ffffff",
+    "color": "#091723",
+    "border": "2px #091723@0.10",
+    "radius": "12px",
+    "pad": "0px 0px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Join Monzo",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": "1px #091723",
+    "radius": "500px",
+    "pad": "12px 24px",
+    "h": 51,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 98
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#ffffff",
+    "color": "#091723",
+    "border": "1px #ffffff",
+    "radius": "500px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 706
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1250
+   },
+   {
+    "text": "Learn more Current accounts",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1839
+   },
+   {
+    "text": "Learn more Savings",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1816
+   },
+   {
+    "text": "Learn more Credit",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1839
+   },
+   {
+    "text": "Learn more Investments",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1816
+   },
+   {
+    "text": "Learn more Pensions",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1816
+   },
+   {
+    "text": "Learn more Homeownership",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "12.8px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1816
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2199
+   },
+   {
+    "text": "Explore Salary Sorter",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2614
+   },
+   {
+    "text": "Explore Pots",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2614
+   },
+   {
+    "text": "Explore cashback",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2621
+   },
+   {
+    "text": "Explore investments",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2572
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3131
+   },
+   {
+    "text": "View all",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3867
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4194
+   },
+   {
+    "text": "Explore travel",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4194
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5071
+   },
+   {
+    "text": "Explore savings",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5071
+   },
+   {
+    "text": "Explore Double Payday",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6295
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7087
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#ffffff",
+    "color": "#091723",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7807
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8363
+   },
+   {
+    "text": "How we protect your money",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "128px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9339
+   },
+   {
+    "text": "Current accounts",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12318
+   },
+   {
+    "text": "Business accounts",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12362
+   },
+   {
+    "text": "Savings",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12406
+   },
+   {
+    "text": "Credit cards",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12450
+   },
+   {
+    "text": "Loans",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12494
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Monzo | Open a Free Account",
+  "lang": "en-GB",
+  "pageHeight": 18590,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-stack-title",
+    "\"MonzoSansDisplay\",sans-serif"
+   ],
+   [
+    "--font-stack-body",
+    "\"MonzoSansText\",sans-serif"
+   ],
+   [
+    "--step--2",
+    "clamp(0.64rem,0.718rem + -0.1177vw,0.6944rem)"
+   ],
+   [
+    "--step--1",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--step-0",
+    "clamp(1rem,1rem + 0vw,1rem)"
+   ],
+   [
+    "--step-1",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--step-2",
+    "clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)"
+   ],
+   [
+    "--step-3",
+    "clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)"
+   ],
+   [
+    "--step-4",
+    "clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)"
+   ],
+   [
+    "--step-5",
+    "clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)"
+   ],
+   [
+    "--step-6",
+    "clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)"
+   ],
+   [
+    "--text-billboard",
+    "clamp(2.986rem,2.6276rem + 1.7918vw,3.8147rem)"
+   ],
+   [
+    "--text-heading-1",
+    "clamp(2.4883rem,2.2447rem + 1.2182vw,3.0518rem)"
+   ],
+   [
+    "--text-heading-2",
+    "clamp(2.0736rem,1.9145rem + 0.7953vw,2.4414rem)"
+   ],
+   [
+    "--text-heading-3",
+    "clamp(1.728rem,1.6306rem + 0.4868vw,1.9531rem)"
+   ],
+   [
+    "--text-heading-4",
+    "clamp(1.44rem,1.387rem + 0.2649vw,1.5625rem)"
+   ],
+   [
+    "--text-heading-5",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--text-body-large",
+    "clamp(1.2rem,1.1784rem + 0.1081vw,1.25rem)"
+   ],
+   [
+    "--text-body",
+    "clamp(1rem,1rem + 0vw,1rem)"
+   ],
+   [
+    "--text-body-small",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--text-body-xsmall",
+    "clamp(0.8rem,0.8477rem + -0.0721vw,0.8333rem)"
+   ],
+   [
+    "--default-font-stack",
+    "\"MonzoSansText\",sans-serif"
+   ]
+  ],
+  "text": [
+   [
+    "#091723@0.60",
+    6615
+   ],
+   [
+    "#ffffff",
+    2030
+   ],
+   [
+    "#091723",
+    1247
+   ],
+   [
+    "#ffffff@0.90",
+    293
+   ],
+   [
+    "#ff4f40",
+    46
+   ],
+   [
+    "#000000",
+    41
+   ]
+  ],
+  "bg": [
+   [
+    "#f2f8f3",
+    1299
+   ],
+   [
+    "#ffffff",
+    1037
+   ],
+   [
+    "#112231",
+    262
+   ],
+   [
+    "#ff4f40",
+    30
+   ],
+   [
+    "#091723",
+    25
+   ],
+   [
+    "#ffffff@0.70",
+    3
+   ],
+   [
+    "#ffffff@0.30",
+    3
+   ],
+   [
+    "#efefef",
+    2
+   ],
+   [
+    "#ffffff@0.20",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    42
+   ],
+   [
+    "2px #091723",
+    23
+   ],
+   [
+    "2px null",
+    17
+   ],
+   [
+    "2px #091723@0.10",
+    4
+   ],
+   [
+    "1px #091723",
+    3
+   ],
+   [
+    "2px #ffffff",
+    2
+   ],
+   [
+    "1px #b2b2b2",
+    1
+   ],
+   [
+    "1px #ffffff",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MonzoSansText, sans-serif",
+    9091
+   ],
+   [
+    "MonzoSansDisplay, sans-serif",
+    1181
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    5345
+   ],
+   [
+    "16px/600",
+    1517
+   ],
+   [
+    "13.282px/400",
+    958
+   ],
+   [
+    "19.28px/400",
+    694
+   ],
+   [
+    "19.276px/400",
+    282
+   ],
+   [
+    "23.2251px/700",
+    269
+   ],
+   [
+    "23.23px/700",
+    223
+   ],
+   [
+    "33.7337px/800",
+    222
+   ],
+   [
+    "13.282px/600",
+    143
+   ],
+   [
+    "27.9881px/700",
+    118
+   ],
+   [
+    "19.276px/600",
+    118
+   ],
+   [
+    "32px/800",
+    94
+   ],
+   [
+    "16px/700",
+    79
+   ],
+   [
+    "14px/600",
+    73
+   ],
+   [
+    "33.76px/800",
+    60
+   ],
+   [
+    "40.6662px/800",
+    48
+   ],
+   [
+    "20px/600",
+    25
+   ],
+   [
+    "32px/700",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    49
+   ],
+   [
+    "64px",
+    41
+   ],
+   [
+    "24px",
+    35
+   ],
+   [
+    "32px",
+    12
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "500px",
+    9
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "25%",
+    4
+   ],
+   [
+    "128px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1440px",
+    8
+   ],
+   [
+    "720px",
+    6
+   ],
+   [
+    "1170px",
+    5
+   ],
+   [
+    "640px",
+    1
+   ],
+   [
+    "975px",
+    1
+   ],
+   [
+    "660px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/48px",
+   "0px/0px",
+   "32px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Spend your money on life, not your life on money",
+    "size": "40.6662px",
+    "weight": "800",
+    "lh": "48.7994px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 269
+   },
+   {
+    "tag": "h2",
+    "text": "Get the most out of Monzo",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1086
+   },
+   {
+    "tag": "h3",
+    "text": "Current accounts",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h3",
+    "text": "Savings",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h3",
+    "text": "Credit",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h3",
+    "text": "Investments",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h3",
+    "text": "Pensions",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h3",
+    "text": "Homeownership",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 1677
+   },
+   {
+    "tag": "h2",
+    "text": "Quit the app juggling act",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2163
+   },
+   {
+    "tag": "h3",
+    "text": "Sort your salary",
+    "size": "27.9881px",
+    "weight": "700",
+    "lh": "33.5857px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 2834
+   },
+   {
+    "tag": "h3",
+    "text": "Put bills in their place",
+    "size": "27.9881px",
+    "weight": "700",
+    "lh": "33.5857px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3538
+   },
+   {
+    "tag": "h3",
+    "text": "Round up your spare change",
+    "size": "27.9881px",
+    "weight": "700",
+    "lh": "33.5857px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 4219
+   },
+   {
+    "tag": "h3",
+    "text": "Earn cashback on brands you love",
+    "size": "27.9881px",
+    "weight": "700",
+    "lh": "33.5857px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 4862
+   },
+   {
+    "tag": "h3",
+    "text": "Invest automatically",
+    "size": "27.9881px",
+    "weight": "700",
+    "lh": "33.5857px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 5554
+   },
+   {
+    "tag": "h2",
+    "text": "It all starts with a Hot Coral card",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 5989
+   },
+   {
+    "tag": "h3",
+    "text": "Personal account",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h3",
+    "text": "Joint account",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h3",
+    "text": "Under 16s account",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h3",
+    "text": "Extra",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6281
+   },
+   {
+    "tag": "h3",
+    "text": "Perks",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6281
+   },
+   {
+    "tag": "h3",
+    "text": "Max",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6281
+   },
+   {
+    "tag": "h3",
+    "text": "Aura credit card",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h3",
+    "text": "Flex credit card",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h3",
+    "text": "Business account",
+    "size": "23.2251px",
+    "weight": "700",
+    "lh": "27.8701px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6280
+   },
+   {
+    "tag": "h2",
+    "text": "The bank made for travel",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 6696
+   },
+   {
+    "tag": "h3",
+    "text": "Fee-free spending abroad",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7378
+   },
+   {
+    "tag": "h3",
+    "text": "Live exchange rates",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7378
+   },
+   {
+    "tag": "h3",
+    "text": "No surprises at checkout",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7378
+   },
+   {
+    "tag": "h3",
+    "text": "Card freeze",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7378
+   },
+   {
+    "tag": "h3",
+    "text": "Multi-trip travel cover",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7378
+   },
+   {
+    "tag": "h2",
+    "text": "Save like a superhero",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 7651
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Access Savings",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 8300
+   },
+   {
+    "tag": "h3",
+    "text": "Select Access Savings",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 8300
+   },
+   {
+    "tag": "h3",
+    "text": "Fixed Rate Savings",
+    "size": "23.23px",
+    "weight": "700",
+    "lh": "29.23px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 8300
+   },
+   {
+    "tag": "h2",
+    "text": "Make payday twice as nice",
+    "size": "33.76px",
+    "weight": "800",
+    "lh": "40.512px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 8593
+   },
+   {
+    "tag": "h2",
+    "text": "A regulated bank with 24/7 support",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 9681
+   },
+   {
+    "tag": "h2",
+    "text": "Which? recommended 3 years in a row",
+    "size": "33.76px",
+    "weight": "800",
+    "lh": "40.512px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 10583
+   },
+   {
+    "tag": "h2",
+    "text": "Apply for an account in 10 minutes",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 10934
+   },
+   {
+    "tag": "h2",
+    "text": "Security you can bank on",
+    "size": "33.7337px",
+    "weight": "800",
+    "lh": "40.4804px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 13021
+   },
+   {
+    "tag": "h2",
+    "text": "Independent service quality survey results",
+    "size": "32px",
+    "weight": "800",
+    "lh": "38.4px",
+    "ls": "normal",
+    "family": "MonzoSansDisplay, sans-serif",
+    "color": "#091723",
+    "transform": "none",
+    "y": 14137
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Your salary sorted into Pots. Your spare change turned into savings. Y",
+    "size": "19.276px",
+    "weight": "400",
+    "lh": "26.9864px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 488
+   },
+   {
+    "tag": "p",
+    "text": "Whatever stage of life you're at, we've got your money covered.",
+    "size": "19.28px",
+    "weight": "400",
+    "lh": "26.992px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1183
+   },
+   {
+    "tag": "p",
+    "text": "From joint accounts and accounts for kids, to accounts with worldwide ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "Grow your money in Monzo with up to 3.80% AER interest (variable), pai",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "Get a credit card with Monzo magic. Whether you're new to credit or a ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "Choose from a range of options to suit your interests and the level of",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "Track down and bring your old pensions together under one roof, and to",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   },
+   {
+    "tag": "p",
+    "text": "Connect a mortgage from any lender in 60 seconds. And get insights tha",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22.4px",
+    "ls": "normal",
+    "family": "MonzoSansText, sans-serif",
+    "color": "#091723@0.60",
+    "transform": "none",
+    "y": 1714
+   }
+  ],
+  "btns": [
+   {
+    "text": "Join Monzo",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": "1px #091723",
+    "radius": "500px",
+    "pad": "8px 16px",
+    "h": 37,
+    "size": "13.282px",
+    "weight": "600",
+    "shadow": null,
+    "y": 151
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#ffffff",
+    "color": "#091723",
+    "border": "1px #ffffff",
+    "radius": "500px",
+    "pad": "12px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 620
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1261
+   },
+   {
+    "text": "Learn more Current accounts",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1819
+   },
+   {
+    "text": "Learn more Savings",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1797
+   },
+   {
+    "text": "Learn more Credit",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1819
+   },
+   {
+    "text": "Learn more Investments",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1797
+   },
+   {
+    "text": "Learn more Pensions",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1797
+   },
+   {
+    "text": "Learn more Homeownership",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 16px",
+    "h": 36,
+    "size": "13.282px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1797
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2364
+   },
+   {
+    "text": "Explore Salary Sorter",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3020
+   },
+   {
+    "text": "Explore Pots",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3701
+   },
+   {
+    "text": "Explore cashback",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "2px #ffffff",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5036
+   },
+   {
+    "text": "Explore investments",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5740
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6094
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6898
+   },
+   {
+    "text": "Explore travel",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6962
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7812
+   },
+   {
+    "text": "Explore savings",
+    "bg": null,
+    "color": "#091723",
+    "border": "2px #091723",
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7876
+   },
+   {
+    "text": "Explore Double Payday",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8984
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9786
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#ffffff",
+    "color": "#091723",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10798
+   },
+   {
+    "text": "Open a free Monzo account",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 11136
+   },
+   {
+    "text": "How we protect your money",
+    "bg": "#091723",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "64px",
+    "pad": "0px 24px",
+    "h": 48,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 13223
+   },
+   {
+    "text": "Current accounts",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16160
+   },
+   {
+    "text": "Business accounts",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16204
+   },
+   {
+    "text": "Savings",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16248
+   },
+   {
+    "text": "Credit cards",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16292
+   },
+   {
+    "text": "Loans",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16336
+   },
+   {
+    "text": "Investments",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16380
+   },
+   {
+    "text": "Pensions",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 0px",
+    "h": 44,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16424
+   }
+  ]
+ }
+}

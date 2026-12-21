@@ -1,0 +1,3951 @@
+{
+ "url": "https://www.synthesia.io",
+ "slug": "synthesia",
+ "measuredAt": "2026-12-21T09:13:04.172Z",
+ "desktop": {
+  "title": "Synthesia: #1 AI Video Platform for Business",
+  "lang": "en",
+  "pageHeight": 13318,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_semantic---text-secondary",
+    "#363636"
+   ],
+   [
+    "--_typography---heading-medium-font-size",
+    "2.75rem"
+   ],
+   [
+    "--_typography---heading-medium-line-height",
+    "2.875rem"
+   ],
+   [
+    "--_typography---heading-medium-letter-spacing",
+    "-0.1375rem"
+   ],
+   [
+    "--_typography---heading-small-font-size",
+    "2.125rem"
+   ],
+   [
+    "--_typography---heading-small-line-height",
+    "2.375rem"
+   ],
+   [
+    "--_typography---heading-small-letter-spacing",
+    "-0.095625rem"
+   ],
+   [
+    "--_typography---heading-xsmall-font-size",
+    "1.625rem"
+   ],
+   [
+    "--_typography---heading-xsmall-line-height",
+    "1.875rem"
+   ],
+   [
+    "--_typography---heading-xsmall-letter-spacing",
+    "-0.065rem"
+   ],
+   [
+    "--_typography---heading-tiny-font-size",
+    "1.25rem"
+   ],
+   [
+    "--_typography---heading-tiny-line-height",
+    "1.375rem"
+   ],
+   [
+    "--_typography---heading-tiny-letter-spacing",
+    "-0.04375rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-font-size",
+    "1.25rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-line-height",
+    "1.625rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-letter-spacing",
+    "-0.025rem"
+   ],
+   [
+    "--_typography---paragraph-large-font-size",
+    "1.125rem"
+   ],
+   [
+    "--_typography---paragraph-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--_typography---paragraph-large-letter-spacing",
+    "-0.016875rem"
+   ],
+   [
+    "--_typography---caption-medium-font-size",
+    "0.875rem"
+   ],
+   [
+    "--_typography---caption-medium-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---caption-medium-letter-spacing",
+    "0rem"
+   ],
+   [
+    "--_typography---caption-small-font-size",
+    "0.75rem"
+   ],
+   [
+    "--_typography---caption-small-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---caption-small-letter-spacing",
+    "0rem"
+   ],
+   [
+    "--_typography---paragraph-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---paragraph-medium-line-height",
+    "1.375rem"
+   ],
+   [
+    "--_typography---paragraph-medium-letter-spacing",
+    "-0.01rem"
+   ],
+   [
+    "--indigo-500-main",
+    "#3e57da"
+   ],
+   [
+    "--base-dark",
+    "#090b22"
+   ],
+   [
+    "--base-spacing-0",
+    "0rem"
+   ],
+   [
+    "--base-spacing-xtiny",
+    ".125rem"
+   ],
+   [
+    "--base-spacing-tiny",
+    ".25rem"
+   ],
+   [
+    "--base-spacing-xsmall",
+    "1rem"
+   ],
+   [
+    "--base-spacing-xxsmall",
+    ".75rem"
+   ],
+   [
+    "--base-spacing-xxxsmall",
+    ".5rem"
+   ],
+   [
+    "--fluid-spacing-small",
+    "1.5rem"
+   ],
+   [
+    "--fluid-spacing-medium",
+    "2rem"
+   ],
+   [
+    "--fluid-spacing-large",
+    "2.5rem"
+   ],
+   [
+    "--base-spacing-large",
+    "2.5rem"
+   ],
+   [
+    "--fluid-spacing-xlarge",
+    "3rem"
+   ],
+   [
+    "--fluid-spacing-xxlarge",
+    "3.5rem"
+   ],
+   [
+    "--fluid-spacing-xxxlarge",
+    "4rem"
+   ],
+   [
+    "--fluid-spacing-huge",
+    "5rem"
+   ],
+   [
+    "--fluid-spacing-xhuge",
+    "6rem"
+   ],
+   [
+    "--fluid-spacing-xxhuge",
+    "7.5rem"
+   ],
+   [
+    "--_semantic---bg-default",
+    "white"
+   ],
+   [
+    "--base-spacing-xlarge",
+    "3rem"
+   ],
+   [
+    "--base-spacing-small",
+    "1.5rem"
+   ],
+   [
+    "--base-spacing-medium",
+    "2rem"
+   ],
+   [
+    "--v2-grey<deleted|variable-a1238fcc>",
+    "#474c56"
+   ],
+   [
+    "--base-spacing-xxxlarge",
+    "4rem"
+   ],
+   [
+    "--base-spacing-huge",
+    "5rem"
+   ],
+   [
+    "--base-spacing-xxhuge",
+    "7.5rem"
+   ],
+   [
+    "--_semantic---text-inverted",
+    "white"
+   ],
+   [
+    "--grey-100",
+    "#f7f7f7"
+   ],
+   [
+    "--border-radius-base",
+    ".75rem"
+   ],
+   [
+    "--shadow",
+    "#10182814"
+   ],
+   [
+    "--grey-200",
+    "#e9e9eb"
+   ],
+   [
+    "--base-white-opacity-20",
+    "#fff3"
+   ],
+   [
+    "--blue<deleted|variable-dabb3976>",
+    "#005aeb"
+   ],
+   [
+    "--indigo-200",
+    "#e3ebff"
+   ],
+   [
+    "--indigo-700",
+    "#1f235b"
+   ],
+   [
+    "--_semantic---text-brand",
+    "#3e57da"
+   ],
+   [
+    "--border-radius-full",
+    "999rem"
+   ],
+   [
+    "--border-radius-large",
+    "1rem"
+   ],
+   [
+    "--border-radius-small",
+    ".625rem"
+   ],
+   [
+    "--border-radius-xsmall",
+    ".5rem"
+   ],
+   [
+    "--border-radius-xxsmall",
+    ".375rem"
+   ],
+   [
+    "--indigo-100",
+    "#f5f8ff"
+   ],
+   [
+    "--indigo-300",
+    "#c6d7fe"
+   ],
+   [
+    "--error-600-main",
+    "#d92d20"
+   ],
+   [
+    "--_typography---paragraph-small-font-size",
+    "0.875rem"
+   ],
+   [
+    "--_typography---paragraph-small-line-height",
+    "1.25rem"
+   ],
+   [
+    "--_typography---paragraph-small-letter-spacing",
+    "-0.004375rem"
+   ],
+   [
+    "--_semantic---text-primary",
+    "#090b22"
+   ],
+   [
+    "--_typography---label-font-size",
+    "0.75rem"
+   ],
+   [
+    "--_typography---label-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---heading-large-font-size",
+    "3.5rem"
+   ],
+   [
+    "--_typography---heading-large-line-height",
+    "3.5rem"
+   ],
+   [
+    "--_typography---heading-large-letter-spacing",
+    "-0.1925rem"
+   ],
+   [
+    "--grey-300",
+    "#dadadd"
+   ],
+   [
+    "--indigo-400",
+    "#8098f9"
+   ],
+   [
+    "--grey-600-main",
+    "#68686a"
+   ],
+   [
+    "--teal-200",
+    "#d6fbff"
+   ],
+   [
+    "--teal-700",
+    "#164c63"
+   ],
+   [
+    "--lime-200",
+    "#ebf6df"
+   ],
+   [
+    "--lime-700",
+    "#2b4212"
+   ],
+   [
+    "--yellow-200",
+    "#fffadb"
+   ],
+   [
+    "--yellow-700",
+    "#713b12"
+   ],
+   [
+    "--pink-200",
+    "#ffebfc"
+   ],
+   [
+    "--pink-700",
+    "#751b68"
+   ],
+   [
+    "--orange-200",
+    "#ffe7e0"
+   ],
+   [
+    "--orange-700",
+    "#771a0d"
+   ],
+   [
+    "--grey-500",
+    "#98989c"
+   ],
+   [
+    "--grey-700",
+    "#363636"
+   ],
+   [
+    "--indigo-600",
+    "#2c43b8"
+   ],
+   [
+    "--error-300",
+    "#fee4e2"
+   ],
+   [
+    "--error-800",
+    "#55160c"
+   ],
+   [
+    "--teal-600",
+    "#008eae"
+   ],
+   [
+    "--pink-600",
+    "#a73b98"
+   ],
+   [
+    "--lime-600",
+    "#4f7a21"
+   ],
+   [
+    "--grey-800",
+    "#0d0f2c"
+   ],
+   [
+    "--_semantic---border-default",
+    "#dadadd"
+   ],
+   [
+    "--_semantic---border-brand",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---border-brand-subtle",
+    "#e3ebff"
+   ],
+   [
+    "--error-200",
+    "#feeceb"
+   ],
+   [
+    "--success-600-main",
+    "#15a261"
+   ],
+   [
+    "--_semantic---border-subtle",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---bg-subtle",
+    "#f7f7f7"
+   ],
+   [
+    "--border-radius-xxxsmall",
+    ".25rem"
+   ],
+   [
+    "--_semantic---bg-subtle-hover",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---bg-brand",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---bg-brand-subtle",
+    "#e3ebff"
+   ],
+   [
+    "--error-100",
+    "#fef3f2"
+   ],
+   [
+    "--border-radius-xlarge",
+    "1.5rem"
+   ],
+   [
+    "--error-700",
+    "#912018"
+   ],
+   [
+    "--border-box<deleted|variable-7386bd28-8d4a-96a6-2467-1dac7c0266b7>",
+    "1px"
+   ],
+   [
+    "--base-spacing-xxlarge",
+    "3.5rem"
+   ],
+   [
+    "--pink-300",
+    "#ffd7f9"
+   ],
+   [
+    "--pink-500-main",
+    "#e585d7"
+   ],
+   [
+    "--lime-500-main",
+    "#86cb3c"
+   ],
+   [
+    "--orange-500-main",
+    "#ff6a42"
+   ],
+   [
+    "--orange-600",
+    "#cb3711"
+   ],
+   [
+    "--yellow-500-main",
+    "#ffc814"
+   ],
+   [
+    "--yellow-600",
+    "#ca8504"
+   ],
+   [
+    "--teal-100",
+    "#ebfbff"
+   ],
+   [
+    "--success-100",
+    "#f1fdf6"
+   ],
+   [
+    "--pink-100",
+    "#fef6fb"
+   ],
+   [
+    "--_typography---heading-x-huge-font-size",
+    "7.25rem"
+   ],
+   [
+    "--_typography---heading-xhuge-line-height",
+    "7.25rem"
+   ],
+   [
+    "--_typography---heading-xhuge-letter-spacing",
+    "-.3625rem"
+   ],
+   [
+    "--_typography---heading-huge-font-size",
+    "5.5rem"
+   ],
+   [
+    "--_typography---heading-huge-line-height",
+    "5.5rem"
+   ],
+   [
+    "--_typography---heading-huge-letter-spacing",
+    "-.275rem"
+   ],
+   [
+    "--_typography---heading-xlarge-font-size",
+    "4.5rem"
+   ],
+   [
+    "--_typography---heading-xlarge-line-height",
+    "4.5rem"
+   ],
+   [
+    "--_typography---heading-xlarge-letter-spacing",
+    "-0.2925rem"
+   ],
+   [
+    "--success-700",
+    "#067647"
+   ],
+   [
+    "--warning-400",
+    "#fedf89"
+   ],
+   [
+    "--warning-700",
+    "#b54708"
+   ],
+   [
+    "--indigo-800",
+    "#0d0f2c"
+   ],
+   [
+    "--teal-300",
+    "#c8faff"
+   ],
+   [
+    "--_semantic---border-caption",
+    "#dadadd"
+   ],
+   [
+    "--border-radius-xxlarge",
+    "5rem"
+   ],
+   [
+    "--_semantic---text-tertiary",
+    "#68686a"
+   ],
+   [
+    "--border-radius-huge",
+    "6.25rem"
+   ],
+   [
+    "--_semantic---bg-inverted",
+    "#090b22"
+   ],
+   [
+    "--_semantic---bg-error",
+    "#feeceb"
+   ],
+   [
+    "--success-400",
+    "#a9efc5"
+   ],
+   [
+    "--success-200",
+    "#e9fcef"
+   ],
+   [
+    "--error-500",
+    "#f04438"
+   ],
+   [
+    "--_semantic---border-accent-teal",
+    "#164c63"
+   ],
+   [
+    "--_semantic---border-accent-pink",
+    "#751b68"
+   ],
+   [
+    "--_semantic---border-accent-lime",
+    "#2b4212"
+   ],
+   [
+    "--_semantic---text-disabled",
+    "#98989c"
+   ],
+   [
+    "--_semantic---text-placeholder",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-warning",
+    "#f79009"
+   ],
+   [
+    "--_semantic---text-error",
+    "#d92d20"
+   ],
+   [
+    "--_semantic---text-success",
+    "#15a261"
+   ],
+   [
+    "--_semantic---text-accent-teal",
+    "#164c63"
+   ],
+   [
+    "--_semantic---text-accent-lime",
+    "#2b4212"
+   ],
+   [
+    "--_semantic---text-accent-pink",
+    "#751b68"
+   ],
+   [
+    "--_semantic---text-accent-orange",
+    "#771a0d"
+   ],
+   [
+    "--_semantic---text-accent-yellow",
+    "#713b12"
+   ],
+   [
+    "--_semantic---text-link-primary",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---text-link-primary-hover",
+    "#2c43b8"
+   ],
+   [
+    "--_semantic---text-link-primary-active",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---bg-disabled",
+    "#0d0f2c33"
+   ],
+   [
+    "--_semantic---bg-disabled-subtle",
+    "#f7f7f7"
+   ],
+   [
+    "--_semantic---bg-brand-hover",
+    "#2c43b8"
+   ],
+   [
+    "--_semantic---bg-warning",
+    "#fff5dc"
+   ],
+   [
+    "--_semantic---bg-success",
+    "#e9fcef"
+   ],
+   [
+    "--_semantic---bg-accent-teal",
+    "#d6fbff"
+   ],
+   [
+    "--_semantic---bg-accent-lime",
+    "#ebf6df"
+   ],
+   [
+    "--_semantic---bg-accent-pink",
+    "#ffebfc"
+   ],
+   [
+    "--_semantic---bg-accent-orange",
+    "#ffe7e0"
+   ],
+   [
+    "--_semantic---bg-accent-yellow",
+    "#fffadb"
+   ],
+   [
+    "--_semantic---border-strong",
+    "#090b22"
+   ],
+   [
+    "--_semantic---border-disabled",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---border-warning",
+    "#f79009"
+   ],
+   [
+    "--_semantic---border-error",
+    "#d92d20"
+   ],
+   [
+    "--_semantic---border-success",
+    "#15a261"
+   ],
+   [
+    "--_semantic---border-accent-orange",
+    "#771a0d"
+   ],
+   [
+    "--_semantic---border-accent-yellow",
+    "#713b12"
+   ],
+   [
+    "--_semantic---text-link-secondary",
+    "#363636"
+   ],
+   [
+    "--_semantic---text-link-secondary-hover",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-link-secondary-active",
+    "#363636"
+   ],
+   [
+    "--_semantic---text-link-tertiary",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-link-tertiary-hover",
+    "#98989c"
+   ],
+   [
+    "--_semantic---text-link-tertiary-active",
+    "#68686a"
+   ],
+   [
+    "--base-dark-opacity-40",
+    "#0d0f2c66"
+   ],
+   [
+    "--base-white-opacity-80",
+    "#fffc"
+   ],
+   [
+    "--_semantic---bg-strong",
+    "#e9e9eb"
+   ],
+   [
+    "--_typography---basier",
+    "\"Basiersquare Webfont\", sans-serif"
+   ],
+   [
+    "--base-dark-opacity-80",
+    "#0d0f2ccc"
+   ],
+   [
+    "--base-dark-opacity-60",
+    "#0d0f2c99"
+   ],
+   [
+    "--base-dark-opacity-20",
+    "#0d0f2c33"
+   ],
+   [
+    "--base-dark-opacity-10",
+    "#0d0f2c1a"
+   ],
+   [
+    "--base-white-opacity-60",
+    "#fff9"
+   ],
+   [
+    "--base-white-opacity-40",
+    "#fff6"
+   ],
+   [
+    "--base-white-opacity-10",
+    "#ffffff1a"
+   ],
+   [
+    "--grey-400",
+    "#c3c3c7"
+   ],
+   [
+    "--_semantic---bg-strong-hover",
+    "#dadadd"
+   ],
+   [
+    "--success-300",
+    "#dcfae6"
+   ],
+   [
+    "--success-500",
+    "#47cd89"
+   ],
+   [
+    "--success-800",
+    "#053321"
+   ],
+   [
+    "--error-400",
+    "#fda29b"
+   ],
+   [
+    "--warning-100",
+    "#fffaeb"
+   ],
+   [
+    "--warning-200",
+    "#fff5dc"
+   ],
+   [
+    "--warning-300",
+    "#fef0c7"
+   ],
+   [
+    "--warning-500",
+    "#fec84b"
+   ],
+   [
+    "--warning-600-main",
+    "#f79009"
+   ],
+   [
+    "--warning-800",
+    "#4e1d09"
+   ],
+   [
+    "--_semantic---focus-border-primary",
+    "white"
+   ],
+   [
+    "--yellow-100",
+    "#fefdf0"
+   ],
+   [
+    "--yellow-300",
+    "#fff4b6"
+   ],
+   [
+    "--yellow-400",
+    "#ffdb65"
+   ],
+   [
+    "--yellow-800",
+    "#42230a"
+   ],
+   [
+    "--orange-100",
+    "#fff9f5"
+   ]
+  ],
+  "text": [
+   [
+    "#363636",
+    6220
+   ],
+   [
+    "#ffffff",
+    2212
+   ],
+   [
+    "#090b22",
+    1674
+   ],
+   [
+    "#e9e9eb",
+    1371
+   ],
+   [
+    "#dadadd",
+    75
+   ],
+   [
+    "#3e57da",
+    75
+   ],
+   [
+    "#68686a",
+    44
+   ],
+   [
+    "#ceeab0",
+    38
+   ],
+   [
+    "#ffffff@0.80",
+    16
+   ],
+   [
+    "#ffd7f9",
+    15
+   ],
+   [
+    "#fff4b6",
+    14
+   ],
+   [
+    "#1f235b",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f7",
+    198
+   ],
+   [
+    "#090b22",
+    83
+   ],
+   [
+    "#0d0f2c",
+    65
+   ],
+   [
+    "#ffffff",
+    20
+   ],
+   [
+    "#ffffff@0.10",
+    19
+   ],
+   [
+    "#ffffff@0.20",
+    9
+   ],
+   [
+    "#0d0f2c@0.40",
+    1
+   ],
+   [
+    "#21112e",
+    0
+   ],
+   [
+    "#e3ebff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.20",
+    11
+   ],
+   [
+    "1px #e9e9eb",
+    3
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #dadadd",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Basiersquare Webfont\", sans-serif",
+    11547
+   ],
+   [
+    "ui-monospace, SFMono-Regular, \"SF Mono\"",
+    213
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    6286
+   ],
+   [
+    "14px/400",
+    1325
+   ],
+   [
+    "26px/500",
+    761
+   ],
+   [
+    "16px/500",
+    569
+   ],
+   [
+    "18px/400",
+    433
+   ],
+   [
+    "34px/500",
+    393
+   ],
+   [
+    "18px/500",
+    331
+   ],
+   [
+    "44px/500",
+    327
+   ],
+   [
+    "12px/500",
+    311
+   ],
+   [
+    "14px/500",
+    295
+   ],
+   [
+    "12px/400",
+    262
+   ],
+   [
+    "20px/400",
+    258
+   ],
+   [
+    "20px/500",
+    141
+   ],
+   [
+    "56px/500",
+    53
+   ],
+   [
+    "26px/400",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "15984px",
+    44
+   ],
+   [
+    "16px",
+    34
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    11
+   ],
+   [
+    "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    6
+   ],
+   [
+    "rgb(218, 218, 221) 0px 0px 0px 1px, rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.157) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1216px",
+    24
+   ],
+   [
+    "768px",
+    6
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "64px/64px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "56px/96px",
+   "96px/96px",
+   "0px/0px",
+   "0px/0px",
+   "40px/40px",
+   "96px/96px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #68686a"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI video platform for business",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-3.08px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 236
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for your entire video workflow",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 1470
+   },
+   {
+    "tag": "h3",
+    "text": "Easily generate videos from docs, PowerPoints, or links",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 1914
+   },
+   {
+    "tag": "h3",
+    "text": "Automatically translate your videos into 140+ languages",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 2528
+   },
+   {
+    "tag": "h3",
+    "text": "Keep your videos consistent and control what gets shared",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 3142
+   },
+   {
+    "tag": "h3",
+    "text": "Publish your video as a link, embed, or SCORM",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 3756
+   },
+   {
+    "tag": "h3",
+    "text": "See how your videos perform with built-in analytics",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 4370
+   },
+   {
+    "tag": "h3",
+    "text": "Put your video workflows on autopilot",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 5003
+   },
+   {
+    "tag": "h2",
+    "text": "Interactive Avatars that coach and interview 24/7",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 5602
+   },
+   {
+    "tag": "h3",
+    "text": "Practice hard conversations before they happen",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 6795
+   },
+   {
+    "tag": "h3",
+    "text": "Understand what people really like, want or need",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 7420
+   },
+   {
+    "tag": "h2",
+    "text": "Build your own AI Video experiences with our APIs",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8038
+   },
+   {
+    "tag": "h3",
+    "text": "Interactive Avatars",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8407
+   },
+   {
+    "tag": "h3",
+    "text": "Dubbing",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#dadadd",
+    "transform": "none",
+    "y": 8602
+   },
+   {
+    "tag": "h3",
+    "text": "AI Video",
+    "size": "26px",
+    "weight": "400",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#dadadd",
+    "transform": "none",
+    "y": 8681
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by leading enterprises and developers",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 9004
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by users. Approved by legal. Signed off by CFOs",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 9869
+   },
+   {
+    "tag": "h2",
+    "text": "Get the skills, insights, and support to help you scale",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 10593
+   },
+   {
+    "tag": "h2",
+    "text": "You’ve likely got a few questions",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11221
+   },
+   {
+    "tag": "h3",
+    "text": "Is Synthesia free?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11221
+   },
+   {
+    "tag": "h3",
+    "text": "What can I do with Synthesia?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11382
+   },
+   {
+    "tag": "h3",
+    "text": "Can I create an AI avatar of myself?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11455
+   },
+   {
+    "tag": "h3",
+    "text": "Can I translate and dub my videos into other languages?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11528
+   },
+   {
+    "tag": "h3",
+    "text": "What are Sessions?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11601
+   },
+   {
+    "tag": "h3",
+    "text": "Can I customize AI videos to add brand identity?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11674
+   },
+   {
+    "tag": "h3",
+    "text": "Does Synthesia integrate with my LMS?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11747
+   },
+   {
+    "tag": "h3",
+    "text": "Is it safe for businesses to create AI videos in Synthesia?",
+    "size": "18px",
+    "weight": "500",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11820
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to try Synthesia?",
+    "size": "56px",
+    "weight": "500",
+    "lh": "56px",
+    "ls": "-3.08px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12100
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Try it now and save on Pro and Team plans for a limited time.",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 15
+   },
+   {
+    "tag": "p",
+    "text": "Everything you need to go from idea to finished video, fast. Save up t",
+    "size": "18px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.27px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 1586
+   },
+   {
+    "tag": "p",
+    "text": "Drop in a file or paste a URL, and our AI video generator turns it int",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 2030
+   },
+   {
+    "tag": "p",
+    "text": "Keep names, terms, and pronunciation consistent across every language ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 2644
+   },
+   {
+    "tag": "p",
+    "text": "Lock in your company Brand Kit, assign roles and permissions, and requ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 3258
+   },
+   {
+    "tag": "p",
+    "text": "Need to make a change? Edit your video, and it automatically updates a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 3872
+   },
+   {
+    "tag": "p",
+    "text": "Track views, clicks, and how many people watch to the end. Compare res",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 4486
+   },
+   {
+    "tag": "p",
+    "text": "Turn updates from your tools into finished videos, on demand, on a sch",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 5081
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px, rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 69
+   },
+   {
+    "text": "VIDEO",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1315
+   },
+   {
+    "text": "SESSIONS",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1315
+   },
+   {
+    "text": "API",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1315
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 1658
+   },
+   {
+    "text": "Book demo",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 1658
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1778
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 2114
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2392
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 2728
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3006
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 3342
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3620
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 3956
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4234
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 4570
+   },
+   {
+    "text": "Create in ChatGPT",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5165
+   },
+   {
+    "text": "Create in Claude",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5165
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 5782
+   },
+   {
+    "text": "Book demo",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5782
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6670
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 7017
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7284
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 7620
+   },
+   {
+    "text": "Explore docs",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 8194
+   },
+   {
+    "text": "Book demo",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 9076
+   },
+   {
+    "text": "Book demo",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 9913
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 58,
+    "size": "18px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 12254
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Synthesia: #1 AI Video Platform for Business",
+  "lang": "en",
+  "pageHeight": 14636,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--_semantic---text-secondary",
+    "#363636"
+   ],
+   [
+    "--_typography---heading-medium-font-size",
+    "2.75rem"
+   ],
+   [
+    "--_typography---heading-medium-line-height",
+    "2.875rem"
+   ],
+   [
+    "--_typography---heading-medium-letter-spacing",
+    "-0.1375rem"
+   ],
+   [
+    "--_typography---heading-small-font-size",
+    "2.125rem"
+   ],
+   [
+    "--_typography---heading-small-line-height",
+    "2.375rem"
+   ],
+   [
+    "--_typography---heading-small-letter-spacing",
+    "-0.095625rem"
+   ],
+   [
+    "--_typography---heading-xsmall-font-size",
+    "1.625rem"
+   ],
+   [
+    "--_typography---heading-xsmall-line-height",
+    "1.875rem"
+   ],
+   [
+    "--_typography---heading-xsmall-letter-spacing",
+    "-0.065rem"
+   ],
+   [
+    "--_typography---heading-tiny-font-size",
+    "1.25rem"
+   ],
+   [
+    "--_typography---heading-tiny-line-height",
+    "1.375rem"
+   ],
+   [
+    "--_typography---heading-tiny-letter-spacing",
+    "-0.04375rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-font-size",
+    "1.25rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-line-height",
+    "1.625rem"
+   ],
+   [
+    "--_typography---paragraph-xlarge-letter-spacing",
+    "-0.025rem"
+   ],
+   [
+    "--_typography---paragraph-large-font-size",
+    "1.125rem"
+   ],
+   [
+    "--_typography---paragraph-large-line-height",
+    "1.5rem"
+   ],
+   [
+    "--_typography---paragraph-large-letter-spacing",
+    "-0.016875rem"
+   ],
+   [
+    "--_typography---caption-medium-font-size",
+    "0.875rem"
+   ],
+   [
+    "--_typography---caption-medium-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---caption-medium-letter-spacing",
+    "0rem"
+   ],
+   [
+    "--_typography---caption-small-font-size",
+    "0.75rem"
+   ],
+   [
+    "--_typography---caption-small-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---caption-small-letter-spacing",
+    "0rem"
+   ],
+   [
+    "--_typography---paragraph-medium-font-size",
+    "1rem"
+   ],
+   [
+    "--_typography---paragraph-medium-line-height",
+    "1.375rem"
+   ],
+   [
+    "--_typography---paragraph-medium-letter-spacing",
+    "-0.01rem"
+   ],
+   [
+    "--indigo-500-main",
+    "#3e57da"
+   ],
+   [
+    "--base-dark",
+    "#090b22"
+   ],
+   [
+    "--base-spacing-0",
+    "0rem"
+   ],
+   [
+    "--base-spacing-xtiny",
+    ".125rem"
+   ],
+   [
+    "--base-spacing-tiny",
+    ".25rem"
+   ],
+   [
+    "--base-spacing-xsmall",
+    "0.75rem"
+   ],
+   [
+    "--base-spacing-xxsmall",
+    ".75rem"
+   ],
+   [
+    "--base-spacing-xxxsmall",
+    ".5rem"
+   ],
+   [
+    "--fluid-spacing-small",
+    "1rem"
+   ],
+   [
+    "--fluid-spacing-medium",
+    "1.5rem"
+   ],
+   [
+    "--fluid-spacing-large",
+    "1.5rem"
+   ],
+   [
+    "--base-spacing-large",
+    "2.5rem"
+   ],
+   [
+    "--fluid-spacing-xlarge",
+    "1.5rem"
+   ],
+   [
+    "--fluid-spacing-xxlarge",
+    "2rem"
+   ],
+   [
+    "--fluid-spacing-xxxlarge",
+    "2.5rem"
+   ],
+   [
+    "--fluid-spacing-huge",
+    "3rem"
+   ],
+   [
+    "--fluid-spacing-xhuge",
+    "3.5rem"
+   ],
+   [
+    "--fluid-spacing-xxhuge",
+    "4rem"
+   ],
+   [
+    "--_semantic---bg-default",
+    "white"
+   ],
+   [
+    "--base-spacing-xlarge",
+    "3rem"
+   ],
+   [
+    "--base-spacing-small",
+    "1.5rem"
+   ],
+   [
+    "--base-spacing-medium",
+    "2rem"
+   ],
+   [
+    "--v2-grey<deleted|variable-a1238fcc>",
+    "#474c56"
+   ],
+   [
+    "--base-spacing-xxxlarge",
+    "4rem"
+   ],
+   [
+    "--base-spacing-huge",
+    "5rem"
+   ],
+   [
+    "--base-spacing-xxhuge",
+    "7.5rem"
+   ],
+   [
+    "--_semantic---text-inverted",
+    "white"
+   ],
+   [
+    "--grey-100",
+    "#f7f7f7"
+   ],
+   [
+    "--border-radius-base",
+    ".75rem"
+   ],
+   [
+    "--shadow",
+    "#10182814"
+   ],
+   [
+    "--grey-200",
+    "#e9e9eb"
+   ],
+   [
+    "--base-white-opacity-20",
+    "#fff3"
+   ],
+   [
+    "--blue<deleted|variable-dabb3976>",
+    "#005aeb"
+   ],
+   [
+    "--indigo-200",
+    "#e3ebff"
+   ],
+   [
+    "--indigo-700",
+    "#1f235b"
+   ],
+   [
+    "--_semantic---text-brand",
+    "#3e57da"
+   ],
+   [
+    "--border-radius-full",
+    "999rem"
+   ],
+   [
+    "--border-radius-large",
+    "1rem"
+   ],
+   [
+    "--border-radius-small",
+    ".625rem"
+   ],
+   [
+    "--border-radius-xsmall",
+    ".5rem"
+   ],
+   [
+    "--border-radius-xxsmall",
+    ".375rem"
+   ],
+   [
+    "--indigo-100",
+    "#f5f8ff"
+   ],
+   [
+    "--indigo-300",
+    "#c6d7fe"
+   ],
+   [
+    "--error-600-main",
+    "#d92d20"
+   ],
+   [
+    "--_typography---paragraph-small-font-size",
+    "0.875rem"
+   ],
+   [
+    "--_typography---paragraph-small-line-height",
+    "1.25rem"
+   ],
+   [
+    "--_typography---paragraph-small-letter-spacing",
+    "-0.004375rem"
+   ],
+   [
+    "--_semantic---text-primary",
+    "#090b22"
+   ],
+   [
+    "--_typography---label-font-size",
+    "0.75rem"
+   ],
+   [
+    "--_typography---label-line-height",
+    "1.125rem"
+   ],
+   [
+    "--_typography---heading-large-font-size",
+    "3.5rem"
+   ],
+   [
+    "--_typography---heading-large-line-height",
+    "3.5rem"
+   ],
+   [
+    "--_typography---heading-large-letter-spacing",
+    "-0.1925rem"
+   ],
+   [
+    "--grey-300",
+    "#dadadd"
+   ],
+   [
+    "--indigo-400",
+    "#8098f9"
+   ],
+   [
+    "--grey-600-main",
+    "#68686a"
+   ],
+   [
+    "--teal-200",
+    "#d6fbff"
+   ],
+   [
+    "--teal-700",
+    "#164c63"
+   ],
+   [
+    "--lime-200",
+    "#ebf6df"
+   ],
+   [
+    "--lime-700",
+    "#2b4212"
+   ],
+   [
+    "--yellow-200",
+    "#fffadb"
+   ],
+   [
+    "--yellow-700",
+    "#713b12"
+   ],
+   [
+    "--pink-200",
+    "#ffebfc"
+   ],
+   [
+    "--pink-700",
+    "#751b68"
+   ],
+   [
+    "--orange-200",
+    "#ffe7e0"
+   ],
+   [
+    "--orange-700",
+    "#771a0d"
+   ],
+   [
+    "--grey-500",
+    "#98989c"
+   ],
+   [
+    "--grey-700",
+    "#363636"
+   ],
+   [
+    "--indigo-600",
+    "#2c43b8"
+   ],
+   [
+    "--error-300",
+    "#fee4e2"
+   ],
+   [
+    "--error-800",
+    "#55160c"
+   ],
+   [
+    "--teal-600",
+    "#008eae"
+   ],
+   [
+    "--pink-600",
+    "#a73b98"
+   ],
+   [
+    "--lime-600",
+    "#4f7a21"
+   ],
+   [
+    "--grey-800",
+    "#0d0f2c"
+   ],
+   [
+    "--_semantic---border-default",
+    "#dadadd"
+   ],
+   [
+    "--_semantic---border-brand",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---border-brand-subtle",
+    "#e3ebff"
+   ],
+   [
+    "--error-200",
+    "#feeceb"
+   ],
+   [
+    "--success-600-main",
+    "#15a261"
+   ],
+   [
+    "--_semantic---border-subtle",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---bg-subtle",
+    "#f7f7f7"
+   ],
+   [
+    "--border-radius-xxxsmall",
+    ".25rem"
+   ],
+   [
+    "--_semantic---bg-subtle-hover",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---bg-brand",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---bg-brand-subtle",
+    "#e3ebff"
+   ],
+   [
+    "--error-100",
+    "#fef3f2"
+   ],
+   [
+    "--border-radius-xlarge",
+    "1rem"
+   ],
+   [
+    "--error-700",
+    "#912018"
+   ],
+   [
+    "--border-box<deleted|variable-7386bd28-8d4a-96a6-2467-1dac7c0266b7>",
+    "1px"
+   ],
+   [
+    "--base-spacing-xxlarge",
+    "3.5rem"
+   ],
+   [
+    "--pink-300",
+    "#ffd7f9"
+   ],
+   [
+    "--pink-500-main",
+    "#e585d7"
+   ],
+   [
+    "--lime-500-main",
+    "#86cb3c"
+   ],
+   [
+    "--orange-500-main",
+    "#ff6a42"
+   ],
+   [
+    "--orange-600",
+    "#cb3711"
+   ],
+   [
+    "--yellow-500-main",
+    "#ffc814"
+   ],
+   [
+    "--yellow-600",
+    "#ca8504"
+   ],
+   [
+    "--teal-100",
+    "#ebfbff"
+   ],
+   [
+    "--success-100",
+    "#f1fdf6"
+   ],
+   [
+    "--pink-100",
+    "#fef6fb"
+   ],
+   [
+    "--_typography---heading-x-huge-font-size",
+    "7.25rem"
+   ],
+   [
+    "--_typography---heading-xhuge-line-height",
+    "7.25rem"
+   ],
+   [
+    "--_typography---heading-xhuge-letter-spacing",
+    "-.3625rem"
+   ],
+   [
+    "--_typography---heading-huge-font-size",
+    "5.5rem"
+   ],
+   [
+    "--_typography---heading-huge-line-height",
+    "5.5rem"
+   ],
+   [
+    "--_typography---heading-huge-letter-spacing",
+    "-.275rem"
+   ],
+   [
+    "--_typography---heading-xlarge-font-size",
+    "4.5rem"
+   ],
+   [
+    "--_typography---heading-xlarge-line-height",
+    "4.5rem"
+   ],
+   [
+    "--_typography---heading-xlarge-letter-spacing",
+    "-0.2925rem"
+   ],
+   [
+    "--success-700",
+    "#067647"
+   ],
+   [
+    "--warning-400",
+    "#fedf89"
+   ],
+   [
+    "--warning-700",
+    "#b54708"
+   ],
+   [
+    "--indigo-800",
+    "#0d0f2c"
+   ],
+   [
+    "--teal-300",
+    "#c8faff"
+   ],
+   [
+    "--_semantic---border-caption",
+    "#dadadd"
+   ],
+   [
+    "--border-radius-xxlarge",
+    "2rem"
+   ],
+   [
+    "--_semantic---text-tertiary",
+    "#68686a"
+   ],
+   [
+    "--border-radius-huge",
+    "3rem"
+   ],
+   [
+    "--_semantic---bg-inverted",
+    "#090b22"
+   ],
+   [
+    "--_semantic---bg-error",
+    "#feeceb"
+   ],
+   [
+    "--success-400",
+    "#a9efc5"
+   ],
+   [
+    "--success-200",
+    "#e9fcef"
+   ],
+   [
+    "--error-500",
+    "#f04438"
+   ],
+   [
+    "--_semantic---border-accent-teal",
+    "#164c63"
+   ],
+   [
+    "--_semantic---border-accent-pink",
+    "#751b68"
+   ],
+   [
+    "--_semantic---border-accent-lime",
+    "#2b4212"
+   ],
+   [
+    "--_semantic---text-disabled",
+    "#98989c"
+   ],
+   [
+    "--_semantic---text-placeholder",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-warning",
+    "#f79009"
+   ],
+   [
+    "--_semantic---text-error",
+    "#d92d20"
+   ],
+   [
+    "--_semantic---text-success",
+    "#15a261"
+   ],
+   [
+    "--_semantic---text-accent-teal",
+    "#164c63"
+   ],
+   [
+    "--_semantic---text-accent-lime",
+    "#2b4212"
+   ],
+   [
+    "--_semantic---text-accent-pink",
+    "#751b68"
+   ],
+   [
+    "--_semantic---text-accent-orange",
+    "#771a0d"
+   ],
+   [
+    "--_semantic---text-accent-yellow",
+    "#713b12"
+   ],
+   [
+    "--_semantic---text-link-primary",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---text-link-primary-hover",
+    "#2c43b8"
+   ],
+   [
+    "--_semantic---text-link-primary-active",
+    "#3e57da"
+   ],
+   [
+    "--_semantic---bg-disabled",
+    "#0d0f2c33"
+   ],
+   [
+    "--_semantic---bg-disabled-subtle",
+    "#f7f7f7"
+   ],
+   [
+    "--_semantic---bg-brand-hover",
+    "#2c43b8"
+   ],
+   [
+    "--_semantic---bg-warning",
+    "#fff5dc"
+   ],
+   [
+    "--_semantic---bg-success",
+    "#e9fcef"
+   ],
+   [
+    "--_semantic---bg-accent-teal",
+    "#d6fbff"
+   ],
+   [
+    "--_semantic---bg-accent-lime",
+    "#ebf6df"
+   ],
+   [
+    "--_semantic---bg-accent-pink",
+    "#ffebfc"
+   ],
+   [
+    "--_semantic---bg-accent-orange",
+    "#ffe7e0"
+   ],
+   [
+    "--_semantic---bg-accent-yellow",
+    "#fffadb"
+   ],
+   [
+    "--_semantic---border-strong",
+    "#090b22"
+   ],
+   [
+    "--_semantic---border-disabled",
+    "#e9e9eb"
+   ],
+   [
+    "--_semantic---border-warning",
+    "#f79009"
+   ],
+   [
+    "--_semantic---border-error",
+    "#d92d20"
+   ],
+   [
+    "--_semantic---border-success",
+    "#15a261"
+   ],
+   [
+    "--_semantic---border-accent-orange",
+    "#771a0d"
+   ],
+   [
+    "--_semantic---border-accent-yellow",
+    "#713b12"
+   ],
+   [
+    "--_semantic---text-link-secondary",
+    "#363636"
+   ],
+   [
+    "--_semantic---text-link-secondary-hover",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-link-secondary-active",
+    "#363636"
+   ],
+   [
+    "--_semantic---text-link-tertiary",
+    "#68686a"
+   ],
+   [
+    "--_semantic---text-link-tertiary-hover",
+    "#98989c"
+   ],
+   [
+    "--_semantic---text-link-tertiary-active",
+    "#68686a"
+   ],
+   [
+    "--base-dark-opacity-40",
+    "#0d0f2c66"
+   ],
+   [
+    "--base-white-opacity-80",
+    "#fffc"
+   ],
+   [
+    "--_semantic---bg-strong",
+    "#e9e9eb"
+   ],
+   [
+    "--_typography---basier",
+    "\"Basiersquare Webfont\", sans-serif"
+   ],
+   [
+    "--base-dark-opacity-80",
+    "#0d0f2ccc"
+   ],
+   [
+    "--base-dark-opacity-60",
+    "#0d0f2c99"
+   ],
+   [
+    "--base-dark-opacity-20",
+    "#0d0f2c33"
+   ],
+   [
+    "--base-dark-opacity-10",
+    "#0d0f2c1a"
+   ],
+   [
+    "--base-white-opacity-60",
+    "#fff9"
+   ],
+   [
+    "--base-white-opacity-40",
+    "#fff6"
+   ],
+   [
+    "--base-white-opacity-10",
+    "#ffffff1a"
+   ],
+   [
+    "--grey-400",
+    "#c3c3c7"
+   ],
+   [
+    "--_semantic---bg-strong-hover",
+    "#dadadd"
+   ],
+   [
+    "--success-300",
+    "#dcfae6"
+   ],
+   [
+    "--success-500",
+    "#47cd89"
+   ],
+   [
+    "--success-800",
+    "#053321"
+   ],
+   [
+    "--error-400",
+    "#fda29b"
+   ],
+   [
+    "--warning-100",
+    "#fffaeb"
+   ],
+   [
+    "--warning-200",
+    "#fff5dc"
+   ],
+   [
+    "--warning-300",
+    "#fef0c7"
+   ],
+   [
+    "--warning-500",
+    "#fec84b"
+   ],
+   [
+    "--warning-600-main",
+    "#f79009"
+   ],
+   [
+    "--warning-800",
+    "#4e1d09"
+   ],
+   [
+    "--_semantic---focus-border-primary",
+    "white"
+   ],
+   [
+    "--yellow-100",
+    "#fefdf0"
+   ],
+   [
+    "--yellow-300",
+    "#fff4b6"
+   ],
+   [
+    "--yellow-400",
+    "#ffdb65"
+   ],
+   [
+    "--yellow-800",
+    "#42230a"
+   ],
+   [
+    "--orange-100",
+    "#fff9f5"
+   ]
+  ],
+  "text": [
+   [
+    "#363636",
+    6138
+   ],
+   [
+    "#ffffff",
+    2071
+   ],
+   [
+    "#090b22",
+    1690
+   ],
+   [
+    "#e9e9eb",
+    1375
+   ],
+   [
+    "#68686a",
+    91
+   ],
+   [
+    "#3e57da",
+    75
+   ],
+   [
+    "#ceeab0",
+    38
+   ],
+   [
+    "#ffffff@0.80",
+    16
+   ],
+   [
+    "#ffd7f9",
+    15
+   ],
+   [
+    "#dadadd",
+    15
+   ],
+   [
+    "#fff4b6",
+    14
+   ],
+   [
+    "#1f235b",
+    6
+   ],
+   [
+    "#0d0f2c@0.60",
+    2
+   ]
+  ],
+  "bg": [
+   [
+    "#f7f7f7",
+    181
+   ],
+   [
+    "#ffffff",
+    157
+   ],
+   [
+    "#0d0f2c",
+    139
+   ],
+   [
+    "#090b22",
+    96
+   ],
+   [
+    "#ffffff@0.10",
+    41
+   ],
+   [
+    "#ffffff@0.20",
+    18
+   ],
+   [
+    "#0d0f2c@0.40",
+    2
+   ],
+   [
+    "#e3ebff",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #ffffff@0.20",
+    11
+   ],
+   [
+    "1px #e9e9eb",
+    6
+   ],
+   [
+    "1px null",
+    3
+   ],
+   [
+    "1px #dadadd",
+    2
+   ],
+   [
+    "1px #f7f7f7",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "\"Basiersquare Webfont\", sans-serif",
+    11333
+   ],
+   [
+    "ui-monospace, SFMono-Regular, \"SF Mono\"",
+    213
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    6540
+   ],
+   [
+    "14px/400",
+    1350
+   ],
+   [
+    "16px/500",
+    904
+   ],
+   [
+    "20px/500",
+    902
+   ],
+   [
+    "26px/500",
+    393
+   ],
+   [
+    "12px/500",
+    368
+   ],
+   [
+    "34px/500",
+    327
+   ],
+   [
+    "12px/400",
+    323
+   ],
+   [
+    "20px/400",
+    192
+   ],
+   [
+    "14px/500",
+    82
+   ],
+   [
+    "18px/400",
+    81
+   ],
+   [
+    "44px/500",
+    53
+   ],
+   [
+    "18px/500",
+    31
+   ]
+  ],
+  "radii": [
+   [
+    "15984px",
+    47
+   ],
+   [
+    "16px",
+    34
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    12
+   ],
+   [
+    "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    6
+   ],
+   [
+    "rgb(218, 218, 221) 0px 0px 0px 1px, rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    2
+   ],
+   [
+    "rgba(16, 24, 40, 0.08) 0px 4px 16px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(13, 15, 44, 0.11) 0px -8px 12px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1216px",
+    25
+   ],
+   [
+    "768px",
+    6
+   ],
+   [
+    "640px",
+    1
+   ]
+  ],
+  "sections": [
+   "40px/40px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/56px",
+   "56px/56px",
+   "0px/0px",
+   "0px/0px",
+   "24px/24px",
+   "56px/56px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 72,
+   "pos": "sticky",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #68686a"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "AI video platform for business",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 204
+   },
+   {
+    "tag": "h2",
+    "text": "One platform for your entire video workflow",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 1451
+   },
+   {
+    "tag": "h3",
+    "text": "Easily generate videos from docs, PowerPoints, or links",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 1735
+   },
+   {
+    "tag": "h3",
+    "text": "Automatically translate your videos into 140+ languages",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 2365
+   },
+   {
+    "tag": "h3",
+    "text": "Keep your videos consistent and control what gets shared",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 3017
+   },
+   {
+    "tag": "h3",
+    "text": "Publish your video as a link, embed, or SCORM",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 3648
+   },
+   {
+    "tag": "h3",
+    "text": "See how your videos perform with built-in analytics",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 4278
+   },
+   {
+    "tag": "h3",
+    "text": "Put your video workflows on autopilot",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 4908
+   },
+   {
+    "tag": "h2",
+    "text": "Interactive Avatars that coach and interview 24/7",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 5672
+   },
+   {
+    "tag": "h3",
+    "text": "Practice hard conversations before they happen",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 6283
+   },
+   {
+    "tag": "h3",
+    "text": "Understand what people really like, want or need",
+    "size": "26px",
+    "weight": "500",
+    "lh": "30px",
+    "ls": "-1.04px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 6976
+   },
+   {
+    "tag": "h2",
+    "text": "Build your own AI Video experiences with our APIs",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7706
+   },
+   {
+    "tag": "h3",
+    "text": "Interactive Avatars",
+    "size": "20px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.7px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8018
+   },
+   {
+    "tag": "h3",
+    "text": "Dubbing",
+    "size": "20px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.7px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#dadadd",
+    "transform": "none",
+    "y": 8701
+   },
+   {
+    "tag": "h3",
+    "text": "AI Video",
+    "size": "20px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.7px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#dadadd",
+    "transform": "none",
+    "y": 8756
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by leading enterprises and developers",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 8906
+   },
+   {
+    "tag": "h2",
+    "text": "Loved by users. Approved by legal. Signed off by CFOs",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 9565
+   },
+   {
+    "tag": "h2",
+    "text": "Get the skills, insights, and support to help you scale",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 10237
+   },
+   {
+    "tag": "h2",
+    "text": "You’ve likely got a few questions",
+    "size": "34px",
+    "weight": "500",
+    "lh": "38px",
+    "ls": "-1.53px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11147
+   },
+   {
+    "tag": "h3",
+    "text": "Is Synthesia free?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11271
+   },
+   {
+    "tag": "h3",
+    "text": "What can I do with Synthesia?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11540
+   },
+   {
+    "tag": "h3",
+    "text": "Can I create an AI avatar of myself?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11611
+   },
+   {
+    "tag": "h3",
+    "text": "Can I translate and dub my videos into other languages?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11682
+   },
+   {
+    "tag": "h3",
+    "text": "What are Sessions?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11775
+   },
+   {
+    "tag": "h3",
+    "text": "Can I customize AI videos to add brand identity?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11846
+   },
+   {
+    "tag": "h3",
+    "text": "Does Synthesia integrate with my LMS?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 11939
+   },
+   {
+    "tag": "h3",
+    "text": "Is it safe for businesses to create AI videos in Synthesia?",
+    "size": "16px",
+    "weight": "500",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#090b22",
+    "transform": "none",
+    "y": 12010
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to try Synthesia?",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46px",
+    "ls": "-2.2px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12214
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Try it now and save on Pro and Team plans for a limited time.",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "normal",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8
+   },
+   {
+    "tag": "p",
+    "text": "Everything you need to go from idea to finished video, fast. Save up t",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 1543
+   },
+   {
+    "tag": "p",
+    "text": "Drop in a file or paste a URL, and our AI video generator turns it int",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 2141
+   },
+   {
+    "tag": "p",
+    "text": "Keep names, terms, and pronunciation consistent across every language ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 2771
+   },
+   {
+    "tag": "p",
+    "text": "Lock in your company Brand Kit, assign roles and permissions, and requ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 3424
+   },
+   {
+    "tag": "p",
+    "text": "Need to make a change? Edit your video, and it automatically updates a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 4054
+   },
+   {
+    "tag": "p",
+    "text": "Track views, clicks, and how many people watch to the end. Compare res",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 4684
+   },
+   {
+    "tag": "p",
+    "text": "Turn updates from your tools into finished videos, on demand, on a sch",
+    "size": "16px",
+    "weight": "400",
+    "lh": "22px",
+    "ls": "-0.16px",
+    "family": "\"Basiersquare Webfont\", sans-serif",
+    "color": "#363636",
+    "transform": "none",
+    "y": 5314
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px, rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": -309
+   },
+   {
+    "text": "Book demo",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": -253
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "8px",
+    "pad": "8px 16px",
+    "h": 38,
+    "size": "14px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px, rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 69
+   },
+   {
+    "text": "VIDEO",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1328
+   },
+   {
+    "text": "SESSIONS",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1328
+   },
+   {
+    "text": "API",
+    "bg": null,
+    "color": "#363636",
+    "border": "1px null",
+    "radius": "15984px",
+    "pad": "8px 32px",
+    "h": 36,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1328
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 1625
+   },
+   {
+    "text": "Book demo",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 1625
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 1831
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 2231
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 2461
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 2883
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3113
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 3514
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 3744
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 4144
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 4374
+   },
+   {
+    "text": "Get started",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 4774
+   },
+   {
+    "text": "Create in ChatGPT",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5404
+   },
+   {
+    "text": "Create in Claude",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5460
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 5880
+   },
+   {
+    "text": "Book demo",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 5880
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 6379
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 6802
+   },
+   {
+    "text": "AI",
+    "bg": "#0d0f2c@0.40",
+    "color": "#ffffff@0.80",
+    "border": "1px #ffffff@0.20",
+    "radius": "15984px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "12px",
+    "weight": "500",
+    "shadow": null,
+    "y": 7072
+   },
+   {
+    "text": "Learn more",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgb(218, 218, 221) 0px 0px 0px 1px inset",
+    "y": 7494
+   },
+   {
+    "text": "Explore docs",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 7914
+   },
+   {
+    "text": "Book demo",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 9703
+   },
+   {
+    "text": "Get started for free",
+    "bg": "#ffffff",
+    "color": "#090b22",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 24px",
+    "h": 58,
+    "size": "18px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 12394
+   },
+   {
+    "text": "Create free AI video",
+    "bg": "#090b22",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "10px",
+    "pad": "12px 18px",
+    "h": 48,
+    "size": "16px",
+    "weight": "500",
+    "shadow": "rgba(16, 24, 40, 0.08) 0px 2px 10px 0px",
+    "y": 1596
+   }
+  ]
+ }
+}

@@ -1,0 +1,3617 @@
+{
+ "url": "https://www.brex.com",
+ "slug": "brex",
+ "measuredAt": "2026-12-21T09:30:33.993Z",
+ "desktop": {
+  "title": "Brex: The Modern Finance Software Platform | Spend Smarter",
+  "lang": "en-US",
+  "pageHeight": 9162,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--_1k5xs267",
+    "(max-width:1800px)"
+   ],
+   [
+    "--_1k5xs268",
+    "(max-width:600px)"
+   ],
+   [
+    "--_1k5xs269",
+    "(max-width:960px)"
+   ],
+   [
+    "--_1k5xs26a",
+    "(max-width:1200px)"
+   ],
+   [
+    "--_1k5xs26b",
+    "(max-width:900px)"
+   ],
+   [
+    "--_1k5xs26c",
+    "(min-width:1024px)"
+   ],
+   [
+    "--_1k5xs26d",
+    "(max-width:1023px)"
+   ],
+   [
+    "--_1k5xs26e",
+    "(max-width:766px)"
+   ],
+   [
+    "--_1k5xs26f",
+    "(min-width:1366px)"
+   ],
+   [
+    "--_1k5xs26g",
+    "(min-width:961px) and (max-width:1365px)"
+   ],
+   [
+    "--_1k5xs26h",
+    "(max-width:960px)"
+   ],
+   [
+    "--_1k5xs26i",
+    "0 1px 1px rgba(0,0,0,0.04)"
+   ],
+   [
+    "--_1k5xs26n",
+    "0px"
+   ],
+   [
+    "--_1k5xs26o",
+    "2px"
+   ],
+   [
+    "--_1k5xs26p",
+    "4px"
+   ],
+   [
+    "--_1k5xs26q",
+    "8px"
+   ],
+   [
+    "--_1k5xs26r",
+    "12px"
+   ],
+   [
+    "--_1k5xs26s",
+    "16px"
+   ],
+   [
+    "--_1k5xs26t",
+    "20px"
+   ],
+   [
+    "--_1k5xs26u",
+    "24px"
+   ],
+   [
+    "--_1k5xs26v",
+    "28px"
+   ],
+   [
+    "--_1k5xs26w",
+    "32px"
+   ],
+   [
+    "--_1k5xs26x",
+    "36px"
+   ],
+   [
+    "--_1k5xs26y",
+    "40px"
+   ],
+   [
+    "--_1k5xs26z",
+    "44px"
+   ],
+   [
+    "--_1k5xs2610",
+    "48px"
+   ],
+   [
+    "--_1k5xs2611",
+    "52px"
+   ],
+   [
+    "--_1k5xs2612",
+    "56px"
+   ],
+   [
+    "--_1k5xs2613",
+    "64px"
+   ],
+   [
+    "--_1k5xs2614",
+    "96px"
+   ],
+   [
+    "--_1k5xs2615",
+    "0px"
+   ],
+   [
+    "--_1k5xs2616",
+    "8px"
+   ],
+   [
+    "--_1k5xs2617",
+    "16px"
+   ],
+   [
+    "--_1k5xs2618",
+    "24px"
+   ],
+   [
+    "--_1k5xs2619",
+    "32px"
+   ],
+   [
+    "--_1k5xs261a",
+    "48px"
+   ],
+   [
+    "--_1k5xs261b",
+    "80px"
+   ],
+   [
+    "--_1k5xs261c",
+    "160px"
+   ],
+   [
+    "--_1k5xs261d",
+    "0px"
+   ],
+   [
+    "--_1k5xs261e",
+    "8px"
+   ],
+   [
+    "--_1k5xs261f",
+    "16px"
+   ],
+   [
+    "--_1k5xs261g",
+    "24px"
+   ],
+   [
+    "--_1k5xs261h",
+    "32px"
+   ],
+   [
+    "--_1k5xs261i",
+    "40px"
+   ],
+   [
+    "--_1k5xs261j",
+    "64px"
+   ],
+   [
+    "--_1k5xs261k",
+    "120px"
+   ],
+   [
+    "--_1k5xs261l",
+    "0px"
+   ],
+   [
+    "--_1k5xs261m",
+    "8px"
+   ],
+   [
+    "--_1k5xs261n",
+    "16px"
+   ],
+   [
+    "--_1k5xs261o",
+    "24px"
+   ],
+   [
+    "--_1k5xs261p",
+    "32px"
+   ],
+   [
+    "--_1k5xs261q",
+    "40px"
+   ],
+   [
+    "--_1k5xs261r",
+    "48px"
+   ],
+   [
+    "--_1k5xs261s",
+    "80px"
+   ],
+   [
+    "--_1k5xs261t",
+    "13px"
+   ],
+   [
+    "--_1k5xs261u",
+    "9px"
+   ],
+   [
+    "--_1k5xs261v",
+    "30px"
+   ],
+   [
+    "--_1k5xs261w",
+    "30px"
+   ],
+   [
+    "--_1k5xs261x",
+    "30px"
+   ],
+   [
+    "--_1k5xs261y",
+    "160px"
+   ],
+   [
+    "--_1k5xs261z",
+    "144px"
+   ],
+   [
+    "--_1k5xs2620",
+    "136px"
+   ],
+   [
+    "--_1k5xs2621",
+    "120px"
+   ],
+   [
+    "--_1k5xs2622",
+    "104px"
+   ],
+   [
+    "--_1k5xs2623",
+    "100px"
+   ],
+   [
+    "--_1k5xs2624",
+    "80px"
+   ],
+   [
+    "--_1k5xs2625",
+    "72px"
+   ],
+   [
+    "--_1k5xs2626",
+    "64px"
+   ],
+   [
+    "--_1k5xs2627",
+    "56px"
+   ],
+   [
+    "--_1k5xs2628",
+    "48px"
+   ],
+   [
+    "--_1k5xs2629",
+    "40px"
+   ],
+   [
+    "--_1k5xs262a",
+    "32px"
+   ],
+   [
+    "--_1k5xs262b",
+    "24px"
+   ],
+   [
+    "--_1k5xs262c",
+    "20px"
+   ],
+   [
+    "--_1k5xs262d",
+    "16px"
+   ],
+   [
+    "--_1k5xs262e",
+    "14px"
+   ],
+   [
+    "--_1k5xs262f",
+    "12px"
+   ],
+   [
+    "--_1k5xs262g",
+    "10px"
+   ],
+   [
+    "--_1k5xs262h",
+    "8px"
+   ],
+   [
+    "--_1k5xs262i",
+    "4px"
+   ],
+   [
+    "--_1k5xs262j",
+    "2px"
+   ],
+   [
+    "--_1k5xs262k",
+    "0px"
+   ],
+   [
+    "--_1k5xs262l",
+    "200px"
+   ],
+   [
+    "--_1k5xs262m",
+    "160px"
+   ],
+   [
+    "--_1k5xs262n",
+    "144px"
+   ],
+   [
+    "--_1k5xs262o",
+    "120px"
+   ],
+   [
+    "--_1k5xs262p",
+    "100px"
+   ],
+   [
+    "--_1k5xs262q",
+    "80px"
+   ],
+   [
+    "--_1k5xs262r",
+    "64px"
+   ],
+   [
+    "--_1k5xs262s",
+    "72px"
+   ],
+   [
+    "--_1k5xs262t",
+    "60px"
+   ],
+   [
+    "--_1k5xs262u",
+    "56px"
+   ],
+   [
+    "--_1k5xs262v",
+    "48px"
+   ],
+   [
+    "--_1k5xs262w",
+    "40px"
+   ],
+   [
+    "--_1k5xs262x",
+    "32px"
+   ],
+   [
+    "--_1k5xs262y",
+    "24px"
+   ],
+   [
+    "--_1k5xs262z",
+    "20px"
+   ],
+   [
+    "--_1k5xs2630",
+    "16px"
+   ],
+   [
+    "--_1k5xs2631",
+    "10px"
+   ],
+   [
+    "--_1k5xs2632",
+    "4px"
+   ],
+   [
+    "--_1k5xs2633",
+    "0px"
+   ],
+   [
+    "--_1k5xs2634",
+    "12px"
+   ],
+   [
+    "--_1k5xs2635",
+    "16px"
+   ],
+   [
+    "--_1k5xs2637",
+    "-0.3px"
+   ],
+   [
+    "--_1k5xs2638",
+    "12px"
+   ],
+   [
+    "--_1k5xs2639",
+    "16px"
+   ],
+   [
+    "--_1k5xs263b",
+    "-0.24px"
+   ],
+   [
+    "--_1k5xs263c",
+    "12px"
+   ],
+   [
+    "--_1k5xs263d",
+    "16px"
+   ],
+   [
+    "--_1k5xs263f",
+    "-0.12px"
+   ],
+   [
+    "--_1k5xs263g",
+    "14px"
+   ],
+   [
+    "--_1k5xs263h",
+    "20px"
+   ],
+   [
+    "--_1k5xs263j",
+    "-0.35px"
+   ],
+   [
+    "--_1k5xs263k",
+    "14px"
+   ],
+   [
+    "--_1k5xs263l",
+    "20px"
+   ],
+   [
+    "--_1k5xs263n",
+    "-0.28px"
+   ],
+   [
+    "--_1k5xs263o",
+    "14px"
+   ],
+   [
+    "--_1k5xs263p",
+    "20px"
+   ],
+   [
+    "--_1k5xs263r",
+    "-0.14px"
+   ],
+   [
+    "--_1k5xs263s",
+    "16px"
+   ],
+   [
+    "--_1k5xs263t",
+    "24px"
+   ],
+   [
+    "--_1k5xs263v",
+    "-0.4px"
+   ],
+   [
+    "--_1k5xs263w",
+    "16px"
+   ],
+   [
+    "--_1k5xs263x",
+    "24px"
+   ],
+   [
+    "--_1k5xs263z",
+    "-0.32px"
+   ],
+   [
+    "--_1k5xs2640",
+    "16px"
+   ],
+   [
+    "--_1k5xs2641",
+    "24px"
+   ],
+   [
+    "--_1k5xs2643",
+    "-0.16px"
+   ],
+   [
+    "--_1k5xs2644",
+    "20px"
+   ],
+   [
+    "--_1k5xs2645",
+    "28px"
+   ],
+   [
+    "--_1k5xs2647",
+    "-0.5px"
+   ],
+   [
+    "--_1k5xs2648",
+    "20px"
+   ],
+   [
+    "--_1k5xs2649",
+    "28px"
+   ],
+   [
+    "--_1k5xs264b",
+    "-0.4px"
+   ],
+   [
+    "--_1k5xs264c",
+    "20px"
+   ],
+   [
+    "--_1k5xs264d",
+    "28px"
+   ],
+   [
+    "--_1k5xs264f",
+    "-0.2px"
+   ],
+   [
+    "--_1k5xs264h",
+    "24px"
+   ],
+   [
+    "--_1k5xs264i",
+    "32px"
+   ],
+   [
+    "--_1k5xs264k",
+    "-0.6px"
+   ],
+   [
+    "--_1k5xs264m",
+    "24px"
+   ],
+   [
+    "--_1k5xs264n",
+    "32px"
+   ],
+   [
+    "--_1k5xs264p",
+    "0px"
+   ],
+   [
+    "--_1k5xs264r",
+    "24px"
+   ],
+   [
+    "--_1k5xs264s",
+    "32px"
+   ],
+   [
+    "--_1k5xs264u",
+    "0px"
+   ],
+   [
+    "--_1k5xs264w",
+    "32px"
+   ],
+   [
+    "--_1k5xs264x",
+    "36px"
+   ],
+   [
+    "--_1k5xs264z",
+    "0px"
+   ],
+   [
+    "--_1k5xs2651",
+    "32px"
+   ],
+   [
+    "--_1k5xs2652",
+    "36px"
+   ],
+   [
+    "--_1k5xs2654",
+    "0px"
+   ],
+   [
+    "--_1k5xs2656",
+    "32px"
+   ],
+   [
+    "--_1k5xs2657",
+    "36px"
+   ],
+   [
+    "--_1k5xs2659",
+    "0px"
+   ],
+   [
+    "--_1k5xs265b",
+    "40px"
+   ],
+   [
+    "--_1k5xs265c",
+    "44px"
+   ],
+   [
+    "--_1k5xs265e",
+    "0px"
+   ],
+   [
+    "--_1k5xs265g",
+    "40px"
+   ],
+   [
+    "--_1k5xs265h",
+    "44px"
+   ],
+   [
+    "--_1k5xs265j",
+    "0px"
+   ],
+   [
+    "--_1k5xs265l",
+    "40px"
+   ],
+   [
+    "--_1k5xs265m",
+    "44px"
+   ],
+   [
+    "--_1k5xs265o",
+    "0px"
+   ],
+   [
+    "--_1k5xs265q",
+    "56px"
+   ],
+   [
+    "--_1k5xs265r",
+    "60px"
+   ],
+   [
+    "--_1k5xs265t",
+    "0px"
+   ],
+   [
+    "--_1k5xs265v",
+    "56px"
+   ],
+   [
+    "--_1k5xs265w",
+    "60px"
+   ],
+   [
+    "--_1k5xs265y",
+    "0px"
+   ],
+   [
+    "--_1k5xs2660",
+    "56px"
+   ],
+   [
+    "--_1k5xs2661",
+    "60px"
+   ],
+   [
+    "--_1k5xs2663",
+    "0px"
+   ],
+   [
+    "--_1k5xs266d",
+    "1.5px"
+   ],
+   [
+    "--_1k5xs266g",
+    "1.5px"
+   ],
+   [
+    "--_1k5xs2671",
+    "1px"
+   ],
+   [
+    "--_1k5xs2672",
+    "2px"
+   ],
+   [
+    "--_1k5xs2673",
+    "6px"
+   ],
+   [
+    "--_1k5xs2674",
+    "10px"
+   ],
+   [
+    "--_1k5xs2675",
+    "16px"
+   ],
+   [
+    "--_1k5xs2677",
+    "9999px"
+   ],
+   [
+    "--_1k5xs2678",
+    "6px"
+   ],
+   [
+    "--_1k5xs2679",
+    "7px"
+   ],
+   [
+    "--_1k5xs267a",
+    "8px"
+   ],
+   [
+    "--_1k5xs267b",
+    "9px"
+   ],
+   [
+    "--_1k5xs267c",
+    "1px"
+   ],
+   [
+    "--_1k5xs267e",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267f",
+    "1px"
+   ],
+   [
+    "--_1k5xs267h",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267i",
+    "1px"
+   ],
+   [
+    "--_1k5xs267k",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267l",
+    "1px"
+   ],
+   [
+    "--_1k5xs267n",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267o",
+    "1px"
+   ],
+   [
+    "--_1k5xs267q",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267r",
+    "8px"
+   ],
+   [
+    "--_1k5xs267s",
+    "5px"
+   ],
+   [
+    "--_1k5xs267t",
+    "rgba(21,25,30,0.1)"
+   ],
+   [
+    "--_1k5xs267u",
+    "5px"
+   ],
+   [
+    "--_1k5xs267v",
+    "rgba(21,25,30,0.3)"
+   ],
+   [
+    "--_1k5xs267w",
+    "rgba(21,25,30,0.4)"
+   ],
+   [
+    "--_1k5xs267x",
+    "rgba(21,25,30,0.05)"
+   ],
+   [
+    "--_1k5xs2680",
+    "64px"
+   ],
+   [
+    "--_1k5xs2681",
+    "69px"
+   ],
+   [
+    "--_1k5xs2684",
+    "48px"
+   ],
+   [
+    "--_1k5xs2685",
+    "52px"
+   ],
+   [
+    "--_1k5xs2688",
+    "48px"
+   ],
+   [
+    "--_1k5xs2689",
+    "52px"
+   ],
+   [
+    "--_1k5xs268c",
+    "32px"
+   ],
+   [
+    "--_1k5xs268d",
+    "42px"
+   ],
+   [
+    "--_1k5xs268g",
+    "24px"
+   ],
+   [
+    "--_1k5xs268h",
+    "35px"
+   ],
+   [
+    "--_1k5xs268i",
+    "0.05em"
+   ],
+   [
+    "--_1k5xs268m",
+    "24px"
+   ],
+   [
+    "--_1k5xs268n",
+    "35px"
+   ],
+   [
+    "--_1k5xs268o",
+    "0.05em"
+   ],
+   [
+    "--_1k5xs268s",
+    "12px"
+   ],
+   [
+    "--_1k5xs268t",
+    "17px"
+   ],
+   [
+    "--_1k5xs268u",
+    "0.1em"
+   ],
+   [
+    "--_1k5xs268y",
+    "12px"
+   ]
+  ],
+  "text": [
+   [
+    "#b9bbc6",
+    4618
+   ],
+   [
+    "#15191e",
+    2415
+   ],
+   [
+    "#60646c",
+    2157
+   ],
+   [
+    "#8b8d98",
+    369
+   ],
+   [
+    "#fcfcfd",
+    250
+   ],
+   [
+    "#ff3d00",
+    234
+   ],
+   [
+    "#6f737b",
+    16
+   ],
+   [
+    "#ffffff",
+    9
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    727
+   ],
+   [
+    "#000710",
+    238
+   ],
+   [
+    "#f3f3f7",
+    187
+   ],
+   [
+    "#ff3d00",
+    1
+   ],
+   [
+    "#f9f9fb",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    7
+   ],
+   [
+    "1px #ff3d00",
+    2
+   ],
+   [
+    "1px #42578a@0.15",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", sans-serif",
+    9414
+   ],
+   [
+    "inter, \"Inter Display Fallback\", inter",
+    450
+   ],
+   [
+    "flecha, \"flecha Fallback\"",
+    116
+   ],
+   [
+    "inter, \"inter Fallback\"",
+    88
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/500",
+    4616
+   ],
+   [
+    "16px/400",
+    2061
+   ],
+   [
+    "14px/400",
+    1511
+   ],
+   [
+    "24px/600",
+    715
+   ],
+   [
+    "20px/400",
+    328
+   ],
+   [
+    "48px/600",
+    210
+   ],
+   [
+    "36px/600",
+    151
+   ],
+   [
+    "10px/400",
+    128
+   ],
+   [
+    "36px/500",
+    116
+   ],
+   [
+    "12px/400",
+    77
+   ],
+   [
+    "48px/500",
+    53
+   ],
+   [
+    "72px/600",
+    36
+   ],
+   [
+    "14px/600",
+    33
+   ],
+   [
+    "14px/500",
+    33
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    18
+   ],
+   [
+    "6px",
+    12
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(66, 87, 138, 0.15) 0px 1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2500px",
+    20
+   ],
+   [
+    "1680px",
+    2
+   ],
+   [
+    "705px",
+    2
+   ],
+   [
+    "704px",
+    2
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "768px",
+    1
+   ]
+  ],
+  "sections": [
+   "16px/16px",
+   "0px/0px",
+   "0px/0px",
+   "48px/16px",
+   "32px/80px",
+   "0px/0px",
+   "48px/16px",
+   "48px/80px",
+   "48px/16px",
+   "48px/80px",
+   "48px/0px",
+   "80px/48px",
+   "80px/48px",
+   "24px/48px"
+  ],
+  "nav": {
+   "h": 60,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Finance built for speed and control.",
+    "size": "72px",
+    "weight": "600",
+    "lh": "72px",
+    "ls": "-1.44px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 375
+   },
+   {
+    "tag": "h2",
+    "text": "Modern cards, banking, expenses, accounting, and more — in 120+ countr",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 535
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 35,000+ top companies.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1014
+   },
+   {
+    "tag": "h2",
+    "text": "The card is just the start.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1358
+   },
+   {
+    "tag": "h3",
+    "text": "Everything you need to boost spending power and control — and eliminat",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1422
+   },
+   {
+    "tag": "h3",
+    "text": "Corporate cards",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h4",
+    "text": "Spend smart globally with powerful cards and built-in controls.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1579
+   },
+   {
+    "tag": "h3",
+    "text": "Expense management",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h4",
+    "text": "Use AI to automate approvals and expense reports. Track in real time.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1608
+   },
+   {
+    "tag": "h3",
+    "text": "Travel",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h4",
+    "text": "Simplify global travel with in-app booking and management.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1579
+   },
+   {
+    "tag": "h3",
+    "text": "Bill pay",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h4",
+    "text": "Save time with AI-powered invoice entry and payment automation.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1579
+   },
+   {
+    "tag": "h3",
+    "text": "Banking and treasury",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1542
+   },
+   {
+    "tag": "h4",
+    "text": "Save, spend, and grow your cash with up to 4.19%† — from day one.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1608
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions for every stage of growth.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1978
+   },
+   {
+    "tag": "h3",
+    "text": "Startups",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2374
+   },
+   {
+    "tag": "h3",
+    "text": "Mid-size companies",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2374
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprises",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2374
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge your financial operations.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2651
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize every resource with AI-powered controls, payments, and accoun",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2715
+   },
+   {
+    "tag": "h3",
+    "text": "Control spend before it happens.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2914
+   },
+   {
+    "tag": "h3",
+    "text": "Make doing your expenses easy.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 3400
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize your spending power.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 3817
+   },
+   {
+    "tag": "h3",
+    "text": "Pay vendors faster and easier.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 4301
+   },
+   {
+    "tag": "h3",
+    "text": "Accelerate accounting with AI.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 4742
+   },
+   {
+    "tag": "h2",
+    "text": "Save and earn more, only with Brex.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5111
+   },
+   {
+    "tag": "h3",
+    "text": "AI-powered automation",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5223
+   },
+   {
+    "tag": "h3",
+    "text": "756 hours",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.44px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 5260
+   },
+   {
+    "tag": "h3",
+    "text": "Manual work eliminated",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5223
+   },
+   {
+    "tag": "h3",
+    "text": "71%",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.44px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 5260
+   },
+   {
+    "tag": "h3",
+    "text": "Competitive treasury",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5223
+   },
+   {
+    "tag": "h3",
+    "text": "Up to 4.19%†",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.44px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 5260
+   },
+   {
+    "tag": "h4",
+    "text": "\"We’ve gone from spending 20 hours a month on close to under 2 hours, ",
+    "size": "36px",
+    "weight": "500",
+    "lh": "40px",
+    "ls": "normal",
+    "family": "flecha, \"flecha Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5858
+   },
+   {
+    "tag": "h3",
+    "text": "See what Brex can do for you.",
+    "size": "48px",
+    "weight": "500",
+    "lh": "48px",
+    "ls": "-1.44px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#fcfcfd",
+    "transform": "none",
+    "y": 6394
+   },
+   {
+    "tag": "h4",
+    "text": "Learn how our intelligent finance platform can help your company spend",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.4px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fcfcfd",
+    "transform": "none",
+    "y": 6466
+   },
+   {
+    "tag": "h2",
+    "text": "Trending insights on intelligent finance.",
+    "size": "48px",
+    "weight": "600",
+    "lh": "48px",
+    "ls": "-0.96px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 6834
+   },
+   {
+    "tag": "h4",
+    "text": "What is intelligent finance? 8 reasons to switch to AI-powered financi",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7164
+   },
+   {
+    "tag": "h4",
+    "text": "Reimagining global cards and travel management for the enterprise",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7164
+   },
+   {
+    "tag": "h4",
+    "text": "The future of procurement is automated and integrated",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7164
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Meet the all-new Brex Assistant. Finally, doing expenses feels like no",
+    "size": "12px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.24px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fcfcfd",
+    "transform": "none",
+    "y": 16
+   },
+   {
+    "tag": "p",
+    "text": "Get the only complete financial stack designed to help start and scale",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2411
+   },
+   {
+    "tag": "p",
+    "text": "Spend smarter worldwide with AI-powered budgets, expenses, payments, a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2411
+   },
+   {
+    "tag": "p",
+    "text": "Simplify global travel and expenses with automation that makes complia",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2411
+   },
+   {
+    "tag": "p",
+    "text": "Set budgets and allocate spend limits with auto-enforced controls that",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 3002
+   },
+   {
+    "tag": "p",
+    "text": "Make expenses a breeze for employees and managers with automated recei",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 3488
+   },
+   {
+    "tag": "p",
+    "text": "Unlock up to 4.19%†, fast global payments, up to 30x higher credit lim",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 3905
+   },
+   {
+    "tag": "p",
+    "text": "Save time with AI-powered automation of invoice entry, approval, and p",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 4353
+   }
+  ],
+  "btns": [
+   {
+    "text": "Products",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "4px 8px",
+    "h": 31,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Solutions",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "4px 8px",
+    "h": 31,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#000000",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "4px 8px",
+    "h": 31,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Customers",
+    "bg": null,
+    "color": "#15191e",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#15191e",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Sign in",
+    "bg": null,
+    "color": "#15191e",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "See a demo",
+    "bg": null,
+    "color": "#15191e",
+    "border": "1px null",
+    "radius": "10px",
+    "pad": "4px 8px",
+    "h": 30,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 65
+   },
+   {
+    "text": "Apply now",
+    "bg": "#ff3d00",
+    "color": "#fcfcfd",
+    "border": "1px #ff3d00",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "h": 36,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 62
+   },
+   {
+    "text": "Apply now",
+    "bg": "#ff3d00",
+    "color": "#ffffff",
+    "border": "1px #42578a@0.15",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 640
+   },
+   {
+    "text": "Apply now",
+    "bg": "#ff3d00",
+    "color": "#fcfcfd",
+    "border": "1px #ff3d00",
+    "radius": "10px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6546
+   },
+   {
+    "text": "<-",
+    "bg": "#f9f9fb",
+    "color": "#15191e",
+    "border": null,
+    "radius": "50%",
+    "pad": "1px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7425
+   },
+   {
+    "text": "->",
+    "bg": "#f3f3f7",
+    "color": "#15191e",
+    "border": null,
+    "radius": "50%",
+    "pad": "1px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7425
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Brex: The Modern Finance Software Platform | Spend Smarter",
+  "lang": "en-US",
+  "pageHeight": 13148,
+  "bodyBg": null,
+  "tokenVars": [
+   [
+    "--_1k5xs267",
+    "(max-width:1800px)"
+   ],
+   [
+    "--_1k5xs268",
+    "(max-width:600px)"
+   ],
+   [
+    "--_1k5xs269",
+    "(max-width:960px)"
+   ],
+   [
+    "--_1k5xs26a",
+    "(max-width:1200px)"
+   ],
+   [
+    "--_1k5xs26b",
+    "(max-width:900px)"
+   ],
+   [
+    "--_1k5xs26c",
+    "(min-width:1024px)"
+   ],
+   [
+    "--_1k5xs26d",
+    "(max-width:1023px)"
+   ],
+   [
+    "--_1k5xs26e",
+    "(max-width:766px)"
+   ],
+   [
+    "--_1k5xs26f",
+    "(min-width:1366px)"
+   ],
+   [
+    "--_1k5xs26g",
+    "(min-width:961px) and (max-width:1365px)"
+   ],
+   [
+    "--_1k5xs26h",
+    "(max-width:960px)"
+   ],
+   [
+    "--_1k5xs26i",
+    "0 1px 1px rgba(0,0,0,0.04)"
+   ],
+   [
+    "--_1k5xs26n",
+    "0px"
+   ],
+   [
+    "--_1k5xs26o",
+    "2px"
+   ],
+   [
+    "--_1k5xs26p",
+    "4px"
+   ],
+   [
+    "--_1k5xs26q",
+    "8px"
+   ],
+   [
+    "--_1k5xs26r",
+    "12px"
+   ],
+   [
+    "--_1k5xs26s",
+    "16px"
+   ],
+   [
+    "--_1k5xs26t",
+    "20px"
+   ],
+   [
+    "--_1k5xs26u",
+    "24px"
+   ],
+   [
+    "--_1k5xs26v",
+    "28px"
+   ],
+   [
+    "--_1k5xs26w",
+    "32px"
+   ],
+   [
+    "--_1k5xs26x",
+    "36px"
+   ],
+   [
+    "--_1k5xs26y",
+    "40px"
+   ],
+   [
+    "--_1k5xs26z",
+    "44px"
+   ],
+   [
+    "--_1k5xs2610",
+    "48px"
+   ],
+   [
+    "--_1k5xs2611",
+    "52px"
+   ],
+   [
+    "--_1k5xs2612",
+    "56px"
+   ],
+   [
+    "--_1k5xs2613",
+    "64px"
+   ],
+   [
+    "--_1k5xs2614",
+    "96px"
+   ],
+   [
+    "--_1k5xs2615",
+    "0px"
+   ],
+   [
+    "--_1k5xs2616",
+    "8px"
+   ],
+   [
+    "--_1k5xs2617",
+    "16px"
+   ],
+   [
+    "--_1k5xs2618",
+    "24px"
+   ],
+   [
+    "--_1k5xs2619",
+    "32px"
+   ],
+   [
+    "--_1k5xs261a",
+    "48px"
+   ],
+   [
+    "--_1k5xs261b",
+    "80px"
+   ],
+   [
+    "--_1k5xs261c",
+    "160px"
+   ],
+   [
+    "--_1k5xs261d",
+    "0px"
+   ],
+   [
+    "--_1k5xs261e",
+    "8px"
+   ],
+   [
+    "--_1k5xs261f",
+    "16px"
+   ],
+   [
+    "--_1k5xs261g",
+    "24px"
+   ],
+   [
+    "--_1k5xs261h",
+    "32px"
+   ],
+   [
+    "--_1k5xs261i",
+    "40px"
+   ],
+   [
+    "--_1k5xs261j",
+    "64px"
+   ],
+   [
+    "--_1k5xs261k",
+    "120px"
+   ],
+   [
+    "--_1k5xs261l",
+    "0px"
+   ],
+   [
+    "--_1k5xs261m",
+    "8px"
+   ],
+   [
+    "--_1k5xs261n",
+    "16px"
+   ],
+   [
+    "--_1k5xs261o",
+    "24px"
+   ],
+   [
+    "--_1k5xs261p",
+    "32px"
+   ],
+   [
+    "--_1k5xs261q",
+    "40px"
+   ],
+   [
+    "--_1k5xs261r",
+    "48px"
+   ],
+   [
+    "--_1k5xs261s",
+    "80px"
+   ],
+   [
+    "--_1k5xs261t",
+    "13px"
+   ],
+   [
+    "--_1k5xs261u",
+    "9px"
+   ],
+   [
+    "--_1k5xs261v",
+    "30px"
+   ],
+   [
+    "--_1k5xs261w",
+    "30px"
+   ],
+   [
+    "--_1k5xs261x",
+    "30px"
+   ],
+   [
+    "--_1k5xs261y",
+    "160px"
+   ],
+   [
+    "--_1k5xs261z",
+    "144px"
+   ],
+   [
+    "--_1k5xs2620",
+    "136px"
+   ],
+   [
+    "--_1k5xs2621",
+    "120px"
+   ],
+   [
+    "--_1k5xs2622",
+    "104px"
+   ],
+   [
+    "--_1k5xs2623",
+    "100px"
+   ],
+   [
+    "--_1k5xs2624",
+    "80px"
+   ],
+   [
+    "--_1k5xs2625",
+    "72px"
+   ],
+   [
+    "--_1k5xs2626",
+    "64px"
+   ],
+   [
+    "--_1k5xs2627",
+    "56px"
+   ],
+   [
+    "--_1k5xs2628",
+    "48px"
+   ],
+   [
+    "--_1k5xs2629",
+    "40px"
+   ],
+   [
+    "--_1k5xs262a",
+    "32px"
+   ],
+   [
+    "--_1k5xs262b",
+    "24px"
+   ],
+   [
+    "--_1k5xs262c",
+    "20px"
+   ],
+   [
+    "--_1k5xs262d",
+    "16px"
+   ],
+   [
+    "--_1k5xs262e",
+    "14px"
+   ],
+   [
+    "--_1k5xs262f",
+    "12px"
+   ],
+   [
+    "--_1k5xs262g",
+    "10px"
+   ],
+   [
+    "--_1k5xs262h",
+    "8px"
+   ],
+   [
+    "--_1k5xs262i",
+    "4px"
+   ],
+   [
+    "--_1k5xs262j",
+    "2px"
+   ],
+   [
+    "--_1k5xs262k",
+    "0px"
+   ],
+   [
+    "--_1k5xs262l",
+    "200px"
+   ],
+   [
+    "--_1k5xs262m",
+    "160px"
+   ],
+   [
+    "--_1k5xs262n",
+    "144px"
+   ],
+   [
+    "--_1k5xs262o",
+    "120px"
+   ],
+   [
+    "--_1k5xs262p",
+    "100px"
+   ],
+   [
+    "--_1k5xs262q",
+    "80px"
+   ],
+   [
+    "--_1k5xs262r",
+    "64px"
+   ],
+   [
+    "--_1k5xs262s",
+    "72px"
+   ],
+   [
+    "--_1k5xs262t",
+    "60px"
+   ],
+   [
+    "--_1k5xs262u",
+    "56px"
+   ],
+   [
+    "--_1k5xs262v",
+    "48px"
+   ],
+   [
+    "--_1k5xs262w",
+    "40px"
+   ],
+   [
+    "--_1k5xs262x",
+    "32px"
+   ],
+   [
+    "--_1k5xs262y",
+    "24px"
+   ],
+   [
+    "--_1k5xs262z",
+    "20px"
+   ],
+   [
+    "--_1k5xs2630",
+    "16px"
+   ],
+   [
+    "--_1k5xs2631",
+    "10px"
+   ],
+   [
+    "--_1k5xs2632",
+    "4px"
+   ],
+   [
+    "--_1k5xs2633",
+    "0px"
+   ],
+   [
+    "--_1k5xs2634",
+    "12px"
+   ],
+   [
+    "--_1k5xs2635",
+    "16px"
+   ],
+   [
+    "--_1k5xs2637",
+    "-0.3px"
+   ],
+   [
+    "--_1k5xs2638",
+    "12px"
+   ],
+   [
+    "--_1k5xs2639",
+    "16px"
+   ],
+   [
+    "--_1k5xs263b",
+    "-0.24px"
+   ],
+   [
+    "--_1k5xs263c",
+    "12px"
+   ],
+   [
+    "--_1k5xs263d",
+    "16px"
+   ],
+   [
+    "--_1k5xs263f",
+    "-0.12px"
+   ],
+   [
+    "--_1k5xs263g",
+    "14px"
+   ],
+   [
+    "--_1k5xs263h",
+    "20px"
+   ],
+   [
+    "--_1k5xs263j",
+    "-0.35px"
+   ],
+   [
+    "--_1k5xs263k",
+    "14px"
+   ],
+   [
+    "--_1k5xs263l",
+    "20px"
+   ],
+   [
+    "--_1k5xs263n",
+    "-0.28px"
+   ],
+   [
+    "--_1k5xs263o",
+    "14px"
+   ],
+   [
+    "--_1k5xs263p",
+    "20px"
+   ],
+   [
+    "--_1k5xs263r",
+    "-0.14px"
+   ],
+   [
+    "--_1k5xs263s",
+    "16px"
+   ],
+   [
+    "--_1k5xs263t",
+    "24px"
+   ],
+   [
+    "--_1k5xs263v",
+    "-0.4px"
+   ],
+   [
+    "--_1k5xs263w",
+    "16px"
+   ],
+   [
+    "--_1k5xs263x",
+    "24px"
+   ],
+   [
+    "--_1k5xs263z",
+    "-0.32px"
+   ],
+   [
+    "--_1k5xs2640",
+    "16px"
+   ],
+   [
+    "--_1k5xs2641",
+    "24px"
+   ],
+   [
+    "--_1k5xs2643",
+    "-0.16px"
+   ],
+   [
+    "--_1k5xs2644",
+    "20px"
+   ],
+   [
+    "--_1k5xs2645",
+    "28px"
+   ],
+   [
+    "--_1k5xs2647",
+    "-0.5px"
+   ],
+   [
+    "--_1k5xs2648",
+    "20px"
+   ],
+   [
+    "--_1k5xs2649",
+    "28px"
+   ],
+   [
+    "--_1k5xs264b",
+    "-0.4px"
+   ],
+   [
+    "--_1k5xs264c",
+    "20px"
+   ],
+   [
+    "--_1k5xs264d",
+    "28px"
+   ],
+   [
+    "--_1k5xs264f",
+    "-0.2px"
+   ],
+   [
+    "--_1k5xs264h",
+    "24px"
+   ],
+   [
+    "--_1k5xs264i",
+    "32px"
+   ],
+   [
+    "--_1k5xs264k",
+    "-0.6px"
+   ],
+   [
+    "--_1k5xs264m",
+    "24px"
+   ],
+   [
+    "--_1k5xs264n",
+    "32px"
+   ],
+   [
+    "--_1k5xs264p",
+    "0px"
+   ],
+   [
+    "--_1k5xs264r",
+    "24px"
+   ],
+   [
+    "--_1k5xs264s",
+    "32px"
+   ],
+   [
+    "--_1k5xs264u",
+    "0px"
+   ],
+   [
+    "--_1k5xs264w",
+    "32px"
+   ],
+   [
+    "--_1k5xs264x",
+    "36px"
+   ],
+   [
+    "--_1k5xs264z",
+    "0px"
+   ],
+   [
+    "--_1k5xs2651",
+    "32px"
+   ],
+   [
+    "--_1k5xs2652",
+    "36px"
+   ],
+   [
+    "--_1k5xs2654",
+    "0px"
+   ],
+   [
+    "--_1k5xs2656",
+    "32px"
+   ],
+   [
+    "--_1k5xs2657",
+    "36px"
+   ],
+   [
+    "--_1k5xs2659",
+    "0px"
+   ],
+   [
+    "--_1k5xs265b",
+    "40px"
+   ],
+   [
+    "--_1k5xs265c",
+    "44px"
+   ],
+   [
+    "--_1k5xs265e",
+    "0px"
+   ],
+   [
+    "--_1k5xs265g",
+    "40px"
+   ],
+   [
+    "--_1k5xs265h",
+    "44px"
+   ],
+   [
+    "--_1k5xs265j",
+    "0px"
+   ],
+   [
+    "--_1k5xs265l",
+    "40px"
+   ],
+   [
+    "--_1k5xs265m",
+    "44px"
+   ],
+   [
+    "--_1k5xs265o",
+    "0px"
+   ],
+   [
+    "--_1k5xs265q",
+    "56px"
+   ],
+   [
+    "--_1k5xs265r",
+    "60px"
+   ],
+   [
+    "--_1k5xs265t",
+    "0px"
+   ],
+   [
+    "--_1k5xs265v",
+    "56px"
+   ],
+   [
+    "--_1k5xs265w",
+    "60px"
+   ],
+   [
+    "--_1k5xs265y",
+    "0px"
+   ],
+   [
+    "--_1k5xs2660",
+    "56px"
+   ],
+   [
+    "--_1k5xs2661",
+    "60px"
+   ],
+   [
+    "--_1k5xs2663",
+    "0px"
+   ],
+   [
+    "--_1k5xs266d",
+    "1.5px"
+   ],
+   [
+    "--_1k5xs266g",
+    "1.5px"
+   ],
+   [
+    "--_1k5xs2671",
+    "1px"
+   ],
+   [
+    "--_1k5xs2672",
+    "2px"
+   ],
+   [
+    "--_1k5xs2673",
+    "6px"
+   ],
+   [
+    "--_1k5xs2674",
+    "10px"
+   ],
+   [
+    "--_1k5xs2675",
+    "16px"
+   ],
+   [
+    "--_1k5xs2677",
+    "9999px"
+   ],
+   [
+    "--_1k5xs2678",
+    "6px"
+   ],
+   [
+    "--_1k5xs2679",
+    "7px"
+   ],
+   [
+    "--_1k5xs267a",
+    "8px"
+   ],
+   [
+    "--_1k5xs267b",
+    "9px"
+   ],
+   [
+    "--_1k5xs267c",
+    "1px"
+   ],
+   [
+    "--_1k5xs267e",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267f",
+    "1px"
+   ],
+   [
+    "--_1k5xs267h",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267i",
+    "1px"
+   ],
+   [
+    "--_1k5xs267k",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267l",
+    "1px"
+   ],
+   [
+    "--_1k5xs267n",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267o",
+    "1px"
+   ],
+   [
+    "--_1k5xs267q",
+    "rgba(66,87,138,0.15)"
+   ],
+   [
+    "--_1k5xs267r",
+    "8px"
+   ],
+   [
+    "--_1k5xs267s",
+    "5px"
+   ],
+   [
+    "--_1k5xs267t",
+    "rgba(21,25,30,0.1)"
+   ],
+   [
+    "--_1k5xs267u",
+    "5px"
+   ],
+   [
+    "--_1k5xs267v",
+    "rgba(21,25,30,0.3)"
+   ],
+   [
+    "--_1k5xs267w",
+    "rgba(21,25,30,0.4)"
+   ],
+   [
+    "--_1k5xs267x",
+    "rgba(21,25,30,0.05)"
+   ],
+   [
+    "--_1k5xs2680",
+    "64px"
+   ],
+   [
+    "--_1k5xs2681",
+    "69px"
+   ],
+   [
+    "--_1k5xs2684",
+    "48px"
+   ],
+   [
+    "--_1k5xs2685",
+    "52px"
+   ],
+   [
+    "--_1k5xs2688",
+    "48px"
+   ],
+   [
+    "--_1k5xs2689",
+    "52px"
+   ],
+   [
+    "--_1k5xs268c",
+    "32px"
+   ],
+   [
+    "--_1k5xs268d",
+    "42px"
+   ],
+   [
+    "--_1k5xs268g",
+    "24px"
+   ],
+   [
+    "--_1k5xs268h",
+    "35px"
+   ],
+   [
+    "--_1k5xs268i",
+    "0.05em"
+   ],
+   [
+    "--_1k5xs268m",
+    "24px"
+   ],
+   [
+    "--_1k5xs268n",
+    "35px"
+   ],
+   [
+    "--_1k5xs268o",
+    "0.05em"
+   ],
+   [
+    "--_1k5xs268s",
+    "12px"
+   ],
+   [
+    "--_1k5xs268t",
+    "17px"
+   ],
+   [
+    "--_1k5xs268u",
+    "0.1em"
+   ],
+   [
+    "--_1k5xs268y",
+    "12px"
+   ]
+  ],
+  "text": [
+   [
+    "#b9bbc6",
+    4618
+   ],
+   [
+    "#15191e",
+    2390
+   ],
+   [
+    "#60646c",
+    2157
+   ],
+   [
+    "#8b8d98",
+    369
+   ],
+   [
+    "#ff3d00",
+    216
+   ],
+   [
+    "#fcfcfd",
+    199
+   ],
+   [
+    "#ffffff",
+    22
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    845
+   ],
+   [
+    "#000710",
+    242
+   ],
+   [
+    "#f3f3f7",
+    199
+   ],
+   [
+    "#ff3d00",
+    3
+   ],
+   [
+    "#f9f9fb",
+    0
+   ],
+   [
+    "#ffb258",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #42578a@0.15",
+    2
+   ],
+   [
+    "1px #ff3d00",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter, \"inter Fallback\", sans-serif",
+    9751
+   ],
+   [
+    "flecha, \"flecha Fallback\"",
+    116
+   ],
+   [
+    "inter, \"inter Fallback\"",
+    68
+   ],
+   [
+    "inter, \"Inter Display Fallback\", inter",
+    36
+   ]
+  ],
+  "sizes": [
+   [
+    "12px/500",
+    4616
+   ],
+   [
+    "16px/400",
+    1828
+   ],
+   [
+    "14px/400",
+    1670
+   ],
+   [
+    "24px/600",
+    866
+   ],
+   [
+    "12px/400",
+    402
+   ],
+   [
+    "30px/600",
+    210
+   ],
+   [
+    "10px/400",
+    128
+   ],
+   [
+    "24px/500",
+    116
+   ],
+   [
+    "30px/500",
+    53
+   ],
+   [
+    "36px/600",
+    36
+   ],
+   [
+    "12px/600",
+    24
+   ],
+   [
+    "14px/600",
+    11
+   ],
+   [
+    "14px/500",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    18
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "7px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "2500px",
+    20
+   ],
+   [
+    "760px",
+    1
+   ],
+   [
+    "1680px",
+    1
+   ],
+   [
+    "1600px",
+    1
+   ],
+   [
+    "705px",
+    1
+   ],
+   [
+    "704px",
+    1
+   ]
+  ],
+  "sections": [
+   "16px/16px",
+   "0px/0px",
+   "8px/0px",
+   "0px/0px",
+   "40px/16px",
+   "0px/48px",
+   "40px/16px",
+   "40px/48px",
+   "40px/16px",
+   "40px/48px",
+   "40px/0px",
+   "48px/40px",
+   "48px/40px",
+   "24px/40px"
+  ],
+  "nav": {
+   "h": 0,
+   "pos": "static",
+   "bg": null,
+   "blur": "none",
+   "border": "0px #000000"
+  },
+  "heads": [
+   {
+    "tag": "h2",
+    "text": "Finance built for speed and control.",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"Inter Display Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 142
+   },
+   {
+    "tag": "h2",
+    "text": "Modern cards, banking, expenses, accounting, and more — in 120+ countr",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 230
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by 35,000+ top companies.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 750
+   },
+   {
+    "tag": "h2",
+    "text": "The card is just the start.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1044
+   },
+   {
+    "tag": "h3",
+    "text": "Everything you need to boost spending power and control — and eliminat",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1096
+   },
+   {
+    "tag": "h3",
+    "text": "Corporate cards",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1232
+   },
+   {
+    "tag": "h4",
+    "text": "Spend smart globally with powerful cards and built-in controls.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1269
+   },
+   {
+    "tag": "h3",
+    "text": "Expense management",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1572
+   },
+   {
+    "tag": "h4",
+    "text": "Use AI to automate approvals and expense reports. Track in real time.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1609
+   },
+   {
+    "tag": "h3",
+    "text": "Travel",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 1913
+   },
+   {
+    "tag": "h4",
+    "text": "Simplify global travel with in-app booking and management.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 1950
+   },
+   {
+    "tag": "h3",
+    "text": "Bill pay",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2253
+   },
+   {
+    "tag": "h4",
+    "text": "Save time with AI-powered invoice entry and payment automation.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2290
+   },
+   {
+    "tag": "h3",
+    "text": "Banking and treasury",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2594
+   },
+   {
+    "tag": "h4",
+    "text": "Save, spend, and grow your cash with up to 4.19%† — from day one.",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "-0.28px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 2631
+   },
+   {
+    "tag": "h2",
+    "text": "Solutions for every stage of growth.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 2990
+   },
+   {
+    "tag": "h3",
+    "text": "Startups",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 3356
+   },
+   {
+    "tag": "h3",
+    "text": "Mid-size companies",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 3749
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprises",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 4142
+   },
+   {
+    "tag": "h2",
+    "text": "Supercharge your financial operations.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 4377
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize every resource with AI-powered controls, payments, and accoun",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 4465
+   },
+   {
+    "tag": "h3",
+    "text": "Control spend before it happens.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 4853
+   },
+   {
+    "tag": "h3",
+    "text": "Make doing your expenses easy.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 5456
+   },
+   {
+    "tag": "h3",
+    "text": "Maximize your spending power.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 6060
+   },
+   {
+    "tag": "h3",
+    "text": "Pay vendors faster and easier.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 6659
+   },
+   {
+    "tag": "h3",
+    "text": "Accelerate accounting with AI.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7241
+   },
+   {
+    "tag": "h2",
+    "text": "Save and earn more, only with Brex.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7540
+   },
+   {
+    "tag": "h3",
+    "text": "AI-powered automation",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7668
+   },
+   {
+    "tag": "h3",
+    "text": "756 hours",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 7705
+   },
+   {
+    "tag": "h3",
+    "text": "Manual work eliminated",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 7861
+   },
+   {
+    "tag": "h3",
+    "text": "71%",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 7898
+   },
+   {
+    "tag": "h3",
+    "text": "Competitive treasury",
+    "size": "24px",
+    "weight": "600",
+    "lh": "29px",
+    "ls": "-0.48px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 8054
+   },
+   {
+    "tag": "h3",
+    "text": "Up to 4.19%†",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#ff3d00",
+    "transform": "none",
+    "y": 8091
+   },
+   {
+    "tag": "h3",
+    "text": "DoorDash",
+    "size": "18.72px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8373
+   },
+   {
+    "tag": "h3",
+    "text": "SeatGeek",
+    "size": "18.72px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 8431
+   },
+   {
+    "tag": "h4",
+    "text": "\"We’ve gone from spending 20 hours a month on close to under 2 hours, ",
+    "size": "24px",
+    "weight": "500",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "flecha, \"flecha Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 8870
+   },
+   {
+    "tag": "h3",
+    "text": "Lemonade",
+    "size": "18.72px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9165
+   },
+   {
+    "tag": "h3",
+    "text": "See what Brex can do for you.",
+    "size": "30px",
+    "weight": "500",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fcfcfd",
+    "transform": "none",
+    "y": 9341
+   },
+   {
+    "tag": "h4",
+    "text": "Learn how our intelligent finance platform can help your company spend",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#fcfcfd",
+    "transform": "none",
+    "y": 9437
+   },
+   {
+    "tag": "h2",
+    "text": "Trending insights on intelligent finance.",
+    "size": "30px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.6px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#15191e",
+    "transform": "none",
+    "y": 9717
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Get the only complete financial stack designed to help start and scale",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 3393
+   },
+   {
+    "tag": "p",
+    "text": "Spend smarter worldwide with AI-powered budgets, expenses, payments, a",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 3786
+   },
+   {
+    "tag": "p",
+    "text": "Simplify global travel and expenses with automation that makes complia",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 4179
+   },
+   {
+    "tag": "p",
+    "text": "Set budgets and allocate spend limits with auto-enforced controls that",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 4927
+   },
+   {
+    "tag": "p",
+    "text": "Make expenses a breeze for employees and managers with automated recei",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 5530
+   },
+   {
+    "tag": "p",
+    "text": "Unlock up to 4.19%†, fast global payments, up to 30x higher credit lim",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 6105
+   },
+   {
+    "tag": "p",
+    "text": "Save time with AI-powered automation of invoice entry, approval, and p",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 6704
+   },
+   {
+    "tag": "p",
+    "text": "Save time with AI-generated suggestions and 1,000s of two-way ERP inte",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.32px",
+    "family": "inter, \"inter Fallback\"",
+    "color": "#60646c",
+    "transform": "none",
+    "y": 7286
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get started",
+    "bg": "#ff3d00",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "7px",
+    "pad": "8px 8px",
+    "h": 36,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 62
+   },
+   {
+    "text": "Get started",
+    "bg": "#ff3d00",
+    "color": "#ffffff",
+    "border": "1px #42578a@0.15",
+    "radius": "8px",
+    "pad": "0px 16px",
+    "h": 40,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 311
+   },
+   {
+    "text": "Get started",
+    "bg": "#ff3d00",
+    "color": "#fcfcfd",
+    "border": "1px #ff3d00",
+    "radius": "10px",
+    "pad": "0px 20px",
+    "h": 48,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 9541
+   },
+   {
+    "text": "<-",
+    "bg": "#f9f9fb",
+    "color": "#15191e",
+    "border": null,
+    "radius": "50%",
+    "pad": "1px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10308
+   },
+   {
+    "text": "->",
+    "bg": "#f3f3f7",
+    "color": "#15191e",
+    "border": null,
+    "radius": "50%",
+    "pad": "1px 6px",
+    "h": 50,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 10308
+   }
+  ]
+ }
+}

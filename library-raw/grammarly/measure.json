@@ -1,0 +1,1571 @@
+{
+ "url": "https://www.grammarly.com",
+ "slug": "grammarly",
+ "measuredAt": "2026-12-21T09:14:27.173Z",
+ "desktop": {
+  "title": "Grammarly: Free AI Writing Assistance",
+  "lang": "en-US",
+  "pageHeight": 8638,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#1f243c",
+    2855
+   ],
+   [
+    "#0e101a",
+    657
+   ],
+   [
+    "#ffffff",
+    420
+   ],
+   [
+    "#2e2e2e",
+    373
+   ],
+   [
+    "#000000",
+    271
+   ],
+   [
+    "#027e6f",
+    213
+   ],
+   [
+    "#1c1c1c",
+    74
+   ],
+   [
+    "#0d8065",
+    70
+   ],
+   [
+    "#545454",
+    60
+   ],
+   [
+    "#707070",
+    40
+   ],
+   [
+    "#4d536e",
+    38
+   ],
+   [
+    "#f5f5f5",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    185
+   ],
+   [
+    "#027e6f",
+    147
+   ],
+   [
+    "#00e0ac",
+    1
+   ],
+   [
+    "#1c1c1c",
+    1
+   ],
+   [
+    "#f5f5f5",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    13
+   ],
+   [
+    "1px #ebebeb",
+    5
+   ],
+   [
+    "1px #d9d9d9",
+    4
+   ],
+   [
+    "1px #6d758d",
+    2
+   ],
+   [
+    "1px #027e6f",
+    2
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px #545454",
+    1
+   ],
+   [
+    "1px #c6cbde",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "glyph, sans-serif",
+    2355
+   ],
+   [
+    "Glyph, BlinkMacSystemFont, \"Segoe UI\"",
+    2126
+   ],
+   [
+    "matter, sans-serif",
+    329
+   ],
+   [
+    "Inter, -apple-system, BlinkMacSystemFont",
+    193
+   ],
+   [
+    "Matter, Inter, -apple-system",
+    78
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    2010
+   ],
+   [
+    "20px/400",
+    1092
+   ],
+   [
+    "16px/400",
+    506
+   ],
+   [
+    "18px/400",
+    383
+   ],
+   [
+    "16.002px/400",
+    193
+   ],
+   [
+    "22px/400",
+    192
+   ],
+   [
+    "14px/700",
+    174
+   ],
+   [
+    "36px/670",
+    168
+   ],
+   [
+    "52px/670",
+    87
+   ],
+   [
+    "20.006px/600",
+    78
+   ],
+   [
+    "46px/670",
+    74
+   ],
+   [
+    "16px/700",
+    71
+   ],
+   [
+    "12px/400",
+    26
+   ],
+   [
+    "12px/600",
+    14
+   ],
+   [
+    "14px/600",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    14
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1280px",
+    15
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #d9d9d9"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "You're the writer. Grammarly's here to help.",
+    "size": "46px",
+    "weight": "670",
+    "lh": "50px",
+    "ls": "-0.46px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 121
+   },
+   {
+    "tag": "h3",
+    "text": "Paragraph rewrites",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 829
+   },
+   {
+    "tag": "h3",
+    "text": "Tone suggestions",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 829
+   },
+   {
+    "tag": "h3",
+    "text": "Proofreading",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 829
+   },
+   {
+    "tag": "h3",
+    "text": "Humanizer agent",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 829
+   },
+   {
+    "tag": "h3",
+    "text": "AI Detector agent",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 829
+   },
+   {
+    "tag": "h2",
+    "text": "Better writing,better results",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 1603
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your voice, make it clear",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 2115
+   },
+   {
+    "tag": "h2",
+    "text": "Get a read on your writing",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 2702
+   },
+   {
+    "tag": "h2",
+    "text": "This is responsible AI",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 3249
+   },
+   {
+    "tag": "h2",
+    "text": "Choose the right Grammarly plan",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 3829
+   },
+   {
+    "tag": "h2",
+    "text": "Free",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4169
+   },
+   {
+    "tag": "h3",
+    "text": "$0",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4293
+   },
+   {
+    "tag": "h2",
+    "text": "Pro",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4169
+   },
+   {
+    "tag": "h3",
+    "text": "$12",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4293
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4169
+   },
+   {
+    "tag": "h2",
+    "text": "What’s the ROI on better work?",
+    "size": "46px",
+    "weight": "670",
+    "lh": "50px",
+    "ls": "-0.46px",
+    "family": "matter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5127
+   },
+   {
+    "tag": "h3",
+    "text": "20 days",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "50%",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "$210K",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "3x",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "66%",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "92%",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h3",
+    "text": "4.9/5",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 5595
+   },
+   {
+    "tag": "h2",
+    "text": "Grammarly is now a part of Superhuman",
+    "size": "36px",
+    "weight": "670",
+    "lh": "40px",
+    "ls": "-0.36px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 6385
+   },
+   {
+    "tag": "h2",
+    "text": "Great writing gets work done",
+    "size": "52px",
+    "weight": "670",
+    "lh": "58px",
+    "ls": "-0.52px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 6951
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "You know what you have to say better than anyone else. Know how to say",
+    "size": "18px",
+    "weight": "400",
+    "lh": "26px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 211
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, you agree to the Terms and Conditions and Privacy Polic",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 353
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, you agree to the Terms and Conditions and Privacy Polic",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 7291
+   }
+  ],
+  "btns": [
+   {
+    "text": "Product",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Work",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Education",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Pricing",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Resources",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Request a demo",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Log in",
+    "bg": null,
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "4px",
+    "pad": "0px 12px",
+    "h": 32,
+    "size": "14px",
+    "weight": "700",
+    "shadow": null,
+    "y": 16
+   },
+   {
+    "text": "Sign Up It’s free",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "0px 8px",
+    "h": 34,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 15
+   },
+   {
+    "text": "Sign up It’s free",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 277
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#4d536e",
+    "border": "1px #6d758d",
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 60,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 277
+   },
+   {
+    "text": "Create Account",
+    "bg": null,
+    "color": "#027e6f",
+    "border": "1px #027e6f",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4423
+   },
+   {
+    "text": "Get started",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4423
+   },
+   {
+    "text": "Contact Sales",
+    "bg": null,
+    "color": "#027e6f",
+    "border": "1px #027e6f",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4423
+   },
+   {
+    "text": "Explore Enterprise",
+    "bg": "#ffffff",
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5347
+   },
+   {
+    "text": "Contact Sales",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5347
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1c",
+    "color": "#f5f5f5",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6609
+   },
+   {
+    "text": "Sign up It’s free",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7207
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#4d536e",
+    "border": "1px #6d758d",
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 60,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7207
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "Grammarly: Free AI Writing Assistance",
+  "lang": "en-US",
+  "pageHeight": 10951,
+  "bodyBg": null,
+  "tokenVars": [],
+  "text": [
+   [
+    "#1f243c",
+    2855
+   ],
+   [
+    "#0e101a",
+    657
+   ],
+   [
+    "#ffffff",
+    404
+   ],
+   [
+    "#2e2e2e",
+    373
+   ],
+   [
+    "#000000",
+    271
+   ],
+   [
+    "#027e6f",
+    213
+   ],
+   [
+    "#0d8065",
+    70
+   ],
+   [
+    "#545454",
+    60
+   ],
+   [
+    "#4d536e",
+    56
+   ],
+   [
+    "#707070",
+    40
+   ],
+   [
+    "#1c1c1c",
+    18
+   ],
+   [
+    "#f5f5f5",
+    10
+   ]
+  ],
+  "bg": [
+   [
+    "#ffffff",
+    417
+   ],
+   [
+    "#027e6f",
+    123
+   ],
+   [
+    "#1c1c1c",
+    6
+   ],
+   [
+    "#00e0ac",
+    3
+   ],
+   [
+    "#f5f5f5",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "1px null",
+    5
+   ],
+   [
+    "1px #ebebeb",
+    5
+   ],
+   [
+    "1px #d9d9d9",
+    4
+   ],
+   [
+    "1px #6d758d",
+    3
+   ],
+   [
+    "1px #027e6f",
+    2
+   ],
+   [
+    "1px #ffffff",
+    2
+   ],
+   [
+    "1px #c6cbde",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "glyph, sans-serif",
+    2355
+   ],
+   [
+    "Glyph, BlinkMacSystemFont, \"Segoe UI\"",
+    2072
+   ],
+   [
+    "matter, sans-serif",
+    329
+   ],
+   [
+    "Inter, -apple-system, BlinkMacSystemFont",
+    193
+   ],
+   [
+    "Matter, Inter, -apple-system",
+    78
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    1964
+   ],
+   [
+    "18px/400",
+    1092
+   ],
+   [
+    "16px/400",
+    908
+   ],
+   [
+    "16.002px/400",
+    193
+   ],
+   [
+    "20px/400",
+    192
+   ],
+   [
+    "28px/670",
+    168
+   ],
+   [
+    "14px/700",
+    147
+   ],
+   [
+    "34px/670",
+    87
+   ],
+   [
+    "20.006px/600",
+    78
+   ],
+   [
+    "30px/670",
+    74
+   ],
+   [
+    "16px/700",
+    71
+   ],
+   [
+    "12px/400",
+    26
+   ],
+   [
+    "11px/600",
+    14
+   ],
+   [
+    "14px/600",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    15
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "50%",
+    7
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1280px",
+    15
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 65,
+   "pos": "static",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #d9d9d9"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "You're the writer. Grammarly's here to help.",
+    "size": "30px",
+    "weight": "670",
+    "lh": "34px",
+    "ls": "-0.3px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 137
+   },
+   {
+    "tag": "h3",
+    "text": "Paragraph rewrites",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 991
+   },
+   {
+    "tag": "h3",
+    "text": "Tone suggestions",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 991
+   },
+   {
+    "tag": "h3",
+    "text": "Proofreading",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 991
+   },
+   {
+    "tag": "h3",
+    "text": "Humanizer agent",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 991
+   },
+   {
+    "tag": "h3",
+    "text": "AI Detector agent",
+    "size": "20.006px",
+    "weight": "600",
+    "lh": "24.0016px",
+    "ls": "normal",
+    "family": "Matter, Inter",
+    "color": "#000000",
+    "transform": "none",
+    "y": 991
+   },
+   {
+    "tag": "h2",
+    "text": "Better writing,better results",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 1664
+   },
+   {
+    "tag": "h2",
+    "text": "Keep your voice, make it clear",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 2174
+   },
+   {
+    "tag": "h2",
+    "text": "Get a read on your writing",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 2742
+   },
+   {
+    "tag": "h2",
+    "text": "This is responsible AI",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 3330
+   },
+   {
+    "tag": "h2",
+    "text": "Choose the right Grammarly plan",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 3967
+   },
+   {
+    "tag": "h2",
+    "text": "Pro",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4285
+   },
+   {
+    "tag": "h3",
+    "text": "$12",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4397
+   },
+   {
+    "tag": "h2",
+    "text": "Free",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 4970
+   },
+   {
+    "tag": "h3",
+    "text": "$0",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 5082
+   },
+   {
+    "tag": "h2",
+    "text": "Enterprise",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 5530
+   },
+   {
+    "tag": "h2",
+    "text": "What’s the ROI on better work?",
+    "size": "30px",
+    "weight": "670",
+    "lh": "34px",
+    "ls": "-0.3px",
+    "family": "matter, sans-serif",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 6258
+   },
+   {
+    "tag": "h3",
+    "text": "20 days",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "50%",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "$210K",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "3x",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "66%",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "92%",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h3",
+    "text": "4.9/5",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 6856
+   },
+   {
+    "tag": "h2",
+    "text": "Grammarly is now a part of Superhuman",
+    "size": "28px",
+    "weight": "670",
+    "lh": "32px",
+    "ls": "-0.28px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 7667
+   },
+   {
+    "tag": "h2",
+    "text": "Great writing gets work done",
+    "size": "34px",
+    "weight": "670",
+    "lh": "38px",
+    "ls": "-0.34px",
+    "family": "matter, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 8051
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "You know what you have to say better than anyone else. Know how to say",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#0e101a",
+    "transform": "none",
+    "y": 229
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, you agree to the Terms and Conditions and Privacy Polic",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 570
+   },
+   {
+    "tag": "p",
+    "text": "By signing up, you agree to the Terms and Conditions and Privacy Polic",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "family": "glyph, sans-serif",
+    "color": "#1f243c",
+    "transform": "none",
+    "y": 8403
+   }
+  ],
+  "btns": [
+   {
+    "text": "Sign up It’s free",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 341
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#4d536e",
+    "border": "1px #6d758d",
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 60,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 418
+   },
+   {
+    "text": "Sign up with Apple",
+    "bg": "#ffffff",
+    "color": "#4d536e",
+    "border": "1px #6d758d",
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 494
+   },
+   {
+    "text": "Get started",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4503
+   },
+   {
+    "text": "Create Account",
+    "bg": null,
+    "color": "#027e6f",
+    "border": "1px #027e6f",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5159
+   },
+   {
+    "text": "Contact Sales",
+    "bg": null,
+    "color": "#027e6f",
+    "border": "1px #027e6f",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 5666
+   },
+   {
+    "text": "Explore Enterprise",
+    "bg": "#ffffff",
+    "color": "#1c1c1c",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6572
+   },
+   {
+    "text": "Contact Sales",
+    "bg": null,
+    "color": "#ffffff",
+    "border": "1px #ffffff",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 6648
+   },
+   {
+    "text": "Learn more",
+    "bg": "#1c1c1c",
+    "color": "#f5f5f5",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 7911
+   },
+   {
+    "text": "Sign up It’s free",
+    "bg": "#027e6f",
+    "color": "#ffffff",
+    "border": "1px null",
+    "radius": "6px",
+    "pad": "16px 24px",
+    "h": 60,
+    "size": "14px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8243
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff",
+    "color": "#4d536e",
+    "border": "1px #6d758d",
+    "radius": "6px",
+    "pad": "8px 16px",
+    "h": 60,
+    "size": "13.3333px",
+    "weight": "400",
+    "shadow": null,
+    "y": 8319
+   }
+  ]
+ }
+}

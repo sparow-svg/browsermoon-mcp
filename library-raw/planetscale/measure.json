@@ -1,0 +1,1161 @@
+{
+ "url": "https://planetscale.com",
+ "slug": "planetscale",
+ "measuredAt": "2026-12-21T09:24:12.372Z",
+ "desktop": {
+  "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres",
+  "lang": "en",
+  "pageHeight": 8317,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#414141",
+    6867
+   ],
+   [
+    "#000000",
+    2324
+   ],
+   [
+    "#0b6ec5",
+    1094
+   ],
+   [
+    "#737373",
+    358
+   ],
+   [
+    "#111111",
+    41
+   ],
+   [
+    "#c1c1c1",
+    27
+   ],
+   [
+    "#ffffff",
+    22
+   ],
+   [
+    "#fafafa",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    45
+   ],
+   [
+    "#fbca00",
+    5
+   ],
+   [
+    "#111111",
+    2
+   ],
+   [
+    "#f35815",
+    0
+   ]
+  ],
+  "border": [
+   [
+    "1px #414141",
+    97
+   ],
+   [
+    "2px #f35815",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace, SFMono-Regular, \"SF Mono\"",
+    10739
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    8104
+   ],
+   [
+    "16px/500",
+    2275
+   ],
+   [
+    "16px/700",
+    198
+   ],
+   [
+    "16px/600",
+    162
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1280px",
+    3
+   ],
+   [
+    "800px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 32,
+   "pos": "relative",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #414141"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The world’s fastest and most scalable cloud databases",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#000000",
+    "transform": "none",
+    "y": 152
+   },
+   {
+    "tag": "h2",
+    "text": "Performance",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 3669
+   },
+   {
+    "tag": "h2",
+    "text": "Uptime",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 4541
+   },
+   {
+    "tag": "h2",
+    "text": "Cost",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 5173
+   },
+   {
+    "tag": "h2",
+    "text": "Security",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 5621
+   },
+   {
+    "tag": "h2",
+    "text": "Features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 6165
+   },
+   {
+    "tag": "h3",
+    "text": "Shared PlanetScale features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 6309
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Vitess features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 6781
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Neki features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7021
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Postgres features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7197
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7909
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7909
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7909
+   },
+   {
+    "tag": "h2",
+    "text": "Courses",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7909
+   },
+   {
+    "tag": "h2",
+    "text": "Open source",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7909
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "PlanetScale brings you the fastest databases available in the cloud, b",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 200
+   },
+   {
+    "tag": "p",
+    "text": "Our blazing fast NVMe drives unlock unlimited IOPS, bringing data cent",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 296
+   },
+   {
+    "tag": "p",
+    "text": "Vitess allows MySQL databases to scale horizontally through explicit s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 2740
+   },
+   {
+    "tag": "p",
+    "text": "Vitess was developed at YouTube by the founders of PlanetScale to scal",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 2812
+   },
+   {
+    "tag": "p",
+    "text": "PlanetScale Metal allows you to run your database on the fastest serve",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 3717
+   },
+   {
+    "tag": "p",
+    "text": "Ensuring your database is always running and your data is always safe ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 4589
+   },
+   {
+    "tag": "p",
+    "text": "PlanetScale’s platform far exceeds the reliability of database service",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 4685
+   },
+   {
+    "tag": "p",
+    "text": "At PlanetScale we believe cost is a unit of scale. Our product is less",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 5221
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 4px",
+    "h": 18,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 11
+   },
+   {
+    "text": "View sandbox",
+    "bg": null,
+    "color": "#414141",
+    "border": "2px #f35815",
+    "radius": "0px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 72
+   },
+   {
+    "text": "Get in touch",
+    "bg": "#f35815",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 72
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 440
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1306
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1306
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1414
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1522
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1739
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1739
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1956
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 109,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2172
+   },
+   {
+    "text": "Vitess",
+    "bg": "#111111",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 0px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2659
+   }
+  ]
+ },
+ "darkBodyBg": "rgba(0, 0, 0, 0)",
+ "mobile": {
+  "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres",
+  "lang": "en",
+  "pageHeight": 15709,
+  "bodyBg": "#fafafa",
+  "tokenVars": [],
+  "text": [
+   [
+    "#414141",
+    6865
+   ],
+   [
+    "#0b6ec5",
+    1094
+   ],
+   [
+    "#000000",
+    988
+   ],
+   [
+    "#737373",
+    358
+   ],
+   [
+    "#111111",
+    41
+   ],
+   [
+    "#c1c1c1",
+    27
+   ],
+   [
+    "#ffffff",
+    22
+   ],
+   [
+    "#fafafa",
+    6
+   ]
+  ],
+  "bg": [
+   [
+    "#fafafa",
+    24
+   ],
+   [
+    "#fbca00",
+    4
+   ],
+   [
+    "#111111",
+    3
+   ],
+   [
+    "#f35815",
+    1
+   ]
+  ],
+  "border": [
+   [
+    "1px #414141",
+    98
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace, SFMono-Regular, \"SF Mono\"",
+    9401
+   ]
+  ],
+  "sizes": [
+   [
+    "16px/400",
+    8114
+   ],
+   [
+    "12px/500",
+    898
+   ],
+   [
+    "16px/700",
+    198
+   ],
+   [
+    "16px/600",
+    150
+   ],
+   [
+    "16px/500",
+    41
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "widths": [
+   [
+    "1280px",
+    3
+   ],
+   [
+    "800px",
+    2
+   ]
+  ],
+  "sections": [
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 80,
+   "pos": "relative",
+   "bg": "#fafafa",
+   "blur": "none",
+   "border": "0px #414141"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "The world’s fastest and most scalable cloud databases",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#000000",
+    "transform": "none",
+    "y": 224
+   },
+   {
+    "tag": "h2",
+    "text": "Performance",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7141
+   },
+   {
+    "tag": "h2",
+    "text": "Uptime",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 8069
+   },
+   {
+    "tag": "h2",
+    "text": "Cost",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 9181
+   },
+   {
+    "tag": "h2",
+    "text": "Security",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 10037
+   },
+   {
+    "tag": "h2",
+    "text": "Features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 10965
+   },
+   {
+    "tag": "h3",
+    "text": "Shared PlanetScale features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 11229
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Vitess features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 12205
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Neki features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 12709
+   },
+   {
+    "tag": "h3",
+    "text": "PlanetScale Postgres features",
+    "size": "16px",
+    "weight": "700",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 13077
+   },
+   {
+    "tag": "h2",
+    "text": "Company",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 14437
+   },
+   {
+    "tag": "h2",
+    "text": "Product",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 14677
+   },
+   {
+    "tag": "h2",
+    "text": "Resources",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 14869
+   },
+   {
+    "tag": "h2",
+    "text": "Courses",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 15085
+   },
+   {
+    "tag": "h2",
+    "text": "Open source",
+    "size": "16px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 15253
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "PlanetScale brings you the fastest databases available in the cloud, b",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 296
+   },
+   {
+    "tag": "p",
+    "text": "Our blazing fast NVMe drives unlock unlimited IOPS, bringing data cent",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 560
+   },
+   {
+    "tag": "p",
+    "text": "Vitess allows MySQL databases to scale horizontally through explicit s",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 5860
+   },
+   {
+    "tag": "p",
+    "text": "Vitess was developed at YouTube by the founders of PlanetScale to scal",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 6076
+   },
+   {
+    "tag": "p",
+    "text": "PlanetScale Metal allows you to run your database on the fastest serve",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 7189
+   },
+   {
+    "tag": "p",
+    "text": "Ensuring your database is always running and your data is always safe ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 8117
+   },
+   {
+    "tag": "p",
+    "text": "PlanetScale’s platform far exceeds the reliability of database service",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 8333
+   },
+   {
+    "tag": "p",
+    "text": "At PlanetScale we believe cost is a unit of scale. Our product is less",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "ui-monospace, SFMono-Regular",
+    "color": "#414141",
+    "transform": "none",
+    "y": 9229
+   }
+  ],
+  "btns": [
+   {
+    "text": "Learn more",
+    "bg": "#111111",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 4px",
+    "h": 18,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 35
+   },
+   {
+    "text": "Get in touch",
+    "bg": "#f35815",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "0px",
+    "pad": "0px 8px",
+    "h": 32,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 96
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 848
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 1038
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2748
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 2938
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3128
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3223
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3793
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 3793
+   },
+   {
+    "text": "Read case study",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4268
+   },
+   {
+    "text": "Read blog post",
+    "bg": null,
+    "color": "#0b6ec5",
+    "border": "1px #414141",
+    "radius": "0px",
+    "pad": "0px 0px",
+    "h": 96,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 4648
+   },
+   {
+    "text": "Vitess",
+    "bg": "#111111",
+    "color": "#fafafa",
+    "border": null,
+    "radius": "0px",
+    "pad": "16px 0px",
+    "h": 57,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5665
+   }
+  ]
+ }
+}

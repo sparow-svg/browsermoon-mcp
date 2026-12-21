@@ -1,0 +1,1907 @@
+{
+ "url": "https://rivian.com",
+ "slug": "rivian",
+ "measuredAt": "2026-12-21T09:31:19.981Z",
+ "desktop": {
+  "title": "Rivian: Electric Vehicles Designed For Adventure",
+  "lang": "en-US",
+  "pageHeight": 17667,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-adventure",
+    "\"adventureFont\", \"adventureFont Fallback\""
+   ],
+   [
+    "--font-adventure-mono",
+    "\"adventureMonoFont\", \"adventureMonoFont Fallback\""
+   ],
+   [
+    "--font-adventure-display",
+    "\"Adventure Display\""
+   ],
+   [
+    "--consumer-ui-navbar-root-padding",
+    ".75rem"
+   ],
+   [
+    "--consumer-ui-navbar-toolbar-height",
+    "3.5rem"
+   ],
+   [
+    "--consumer-ui-navbar-top-offset",
+    "calc(3.5rem + .75rem)"
+   ],
+   [
+    "--consumer-ui-navbar-max-width",
+    "120rem"
+   ],
+   [
+    "--consumer-ui-in-page-root-padding",
+    ".75rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-min-width",
+    "56rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-max-width",
+    "120rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-min-height",
+    "3.125rem"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    8156
+   ],
+   [
+    "#000000",
+    1371
+   ],
+   [
+    "#b8b8b8",
+    175
+   ]
+  ],
+  "bg": [
+   [
+    "#f2f2f2",
+    332
+   ],
+   [
+    "#000000@0.10",
+    307
+   ],
+   [
+    "#000000",
+    188
+   ],
+   [
+    "#252826",
+    114
+   ],
+   [
+    "#ffffff@0.10",
+    104
+   ],
+   [
+    "#8ba8bd",
+    74
+   ],
+   [
+    "#9fa1b8",
+    68
+   ],
+   [
+    "#292929",
+    36
+   ],
+   [
+    "#f7f6f3",
+    20
+   ],
+   [
+    "#ffffff",
+    7
+   ],
+   [
+    "#ffac03",
+    4
+   ],
+   [
+    "#629b5c",
+    2
+   ],
+   [
+    "#e84826",
+    2
+   ],
+   [
+    "#77afd8",
+    2
+   ]
+  ],
+  "border": [
+   [
+    "2px #292929",
+    2
+   ],
+   [
+    "1px #d1d1d1@0.50",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "adventureFont, \"adventureFont Fallback\", ui-sans-serif",
+    9702
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    6034
+   ],
+   [
+    "16px/400",
+    1257
+   ],
+   [
+    "20px/600",
+    782
+   ],
+   [
+    "20px/400",
+    341
+   ],
+   [
+    "32px/600",
+    325
+   ],
+   [
+    "14px/600",
+    204
+   ],
+   [
+    "72px/600",
+    172
+   ],
+   [
+    "16px/600",
+    134
+   ],
+   [
+    "56px/600",
+    115
+   ],
+   [
+    "15.8336px/600",
+    109
+   ],
+   [
+    "12px/400",
+    92
+   ],
+   [
+    "20px/700",
+    86
+   ],
+   [
+    "44px/600",
+    30
+   ],
+   [
+    "36px/600",
+    13
+   ],
+   [
+    "360px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    47
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "9999px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    6
+   ],
+   [
+    "1440px",
+    4
+   ],
+   [
+    "672px",
+    4
+   ],
+   [
+    "1400px",
+    2
+   ],
+   [
+    "3840px",
+    2
+   ],
+   [
+    "748px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "40px/40px",
+   "0px/0px",
+   "0px/0px",
+   "80px/80px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 56,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #d1d1d1@0.50"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Introducing R2 Premium RWD",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 245
+   },
+   {
+    "tag": "h2",
+    "text": "Point to Point is here",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 256
+   },
+   {
+    "tag": "h2",
+    "text": "Year-end offers on select R1",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 245
+   },
+   {
+    "tag": "h2",
+    "text": "Nice list, unlocked",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 273
+   },
+   {
+    "tag": "h2",
+    "text": "r1s",
+    "size": "360px",
+    "weight": "400",
+    "lh": "360px",
+    "ls": "-9px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 769
+   },
+   {
+    "tag": "h2",
+    "text": "r2",
+    "size": "360px",
+    "weight": "400",
+    "lh": "360px",
+    "ls": "-9px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 769
+   },
+   {
+    "tag": "h2",
+    "text": "r1t",
+    "size": "360px",
+    "weight": "400",
+    "lh": "360px",
+    "ls": "-9px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 769
+   },
+   {
+    "tag": "h2",
+    "text": "Electric vehicles designed for adventure",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 6696
+   },
+   {
+    "tag": "h2",
+    "text": "Award‑winning safety",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8214
+   },
+   {
+    "tag": "h3",
+    "text": "Seattle, WA",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 9454
+   },
+   {
+    "tag": "h3",
+    "text": "Keep up with Rivian",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9691
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for electric exploration",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 11373
+   },
+   {
+    "tag": "h2",
+    "text": "Designed to get better with time",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 12356
+   },
+   {
+    "tag": "h2",
+    "text": "Keep exploring",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 13838
+   },
+   {
+    "tag": "h2",
+    "text": "More fully electric adventure is on the way. Sign up to follow along.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14346
+   },
+   {
+    "tag": "h2",
+    "text": "Keep the world adventurous forever",
+    "size": "72px",
+    "weight": "600",
+    "lh": "69.12px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 14858
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ready for daily adventures with up to 345 miles of range.¹ Starts at $",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 377
+   },
+   {
+    "tag": "p",
+    "text": "Get as low as 1.99% APR³ on select 2026 R1 or 3.99% APR⁴ on select 202",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 377
+   },
+   {
+    "tag": "p",
+    "text": "Holiday Mode brings a little festive fun to every Rivian this season. ",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 349
+   },
+   {
+    "tag": "p",
+    "text": "From $83,990⁵ · Est. lease $1,209/mo⁵ | EPA est. range 410 mi⁶",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1869
+   },
+   {
+    "tag": "p",
+    "text": "Everything you need to get out there and say yes to new things.",
+    "size": "32px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "-0.64px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1829
+   },
+   {
+    "tag": "p",
+    "text": "From $79,990⁸ · Est. lease $1,129/mo⁸ | EPA est. range 420 mi⁶",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1869
+   },
+   {
+    "tag": "p",
+    "text": "From intuitive software to smart headlights to mobile app, Rivians are",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7460
+   },
+   {
+    "tag": "p",
+    "text": "Powerful, efficient, truly a joy to drive. Built to go anywhere, on-ro",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 7460
+   }
+  ],
+  "btns": [
+   {
+    "text": "Demo drive",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 32,
+    "size": "14px",
+    "weight": "600",
+    "shadow": null,
+    "y": 25
+   },
+   {
+    "text": "Have a question?",
+    "bg": "#f2f2f2",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 25
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 461
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 461
+   },
+   {
+    "text": "Learn More",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 450
+   },
+   {
+    "text": "Watch the event",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 450
+   },
+   {
+    "text": "See all offers",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 461
+   },
+   {
+    "text": "Shop now",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 461
+   },
+   {
+    "text": "Book a drive",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 433
+   },
+   {
+    "text": "Vist a space",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 433
+   },
+   {
+    "text": "previous",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 664
+   },
+   {
+    "text": "next",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 664
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1909
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9768
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9767
+   },
+   {
+    "text": "Book a drive",
+    "bg": "#f2f2f2",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "15.216px 23.216px",
+    "h": 55,
+    "size": "15.8336px",
+    "weight": "600",
+    "shadow": null,
+    "y": 10072
+   },
+   {
+    "text": "Explore charging",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 11469
+   },
+   {
+    "text": "Explore",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12638
+   },
+   {
+    "text": "Shop",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "20px 20px",
+    "h": 160,
+    "size": "32px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13987
+   },
+   {
+    "text": "Get Updates",
+    "bg": "#629b5c",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "20px 20px",
+    "h": 160,
+    "size": "32px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13987
+   },
+   {
+    "text": "Trade in",
+    "bg": "#e84826",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "20px 20px",
+    "h": 160,
+    "size": "32px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13987
+   },
+   {
+    "text": "Service",
+    "bg": "#77afd8",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "20px 20px",
+    "h": 160,
+    "size": "32px",
+    "weight": "600",
+    "shadow": null,
+    "y": 13987
+   },
+   {
+    "text": "Submit",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 14506
+   },
+   {
+    "text": "Watch the video",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 15107
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 16987
+   }
+  ]
+ },
+ "darkBodyBg": "rgb(255, 255, 255)",
+ "mobile": {
+  "title": "Rivian: Electric Vehicles Designed For Adventure",
+  "lang": "en-US",
+  "pageHeight": 13813,
+  "bodyBg": "#ffffff",
+  "tokenVars": [
+   [
+    "--font-adventure",
+    "\"adventureFont\", \"adventureFont Fallback\""
+   ],
+   [
+    "--font-adventure-mono",
+    "\"adventureMonoFont\", \"adventureMonoFont Fallback\""
+   ],
+   [
+    "--font-adventure-display",
+    "\"Adventure Display\""
+   ],
+   [
+    "--consumer-ui-navbar-root-padding",
+    ".75rem"
+   ],
+   [
+    "--consumer-ui-navbar-toolbar-height",
+    "3.125rem"
+   ],
+   [
+    "--consumer-ui-navbar-top-offset",
+    "calc(3.125rem + .75rem)"
+   ],
+   [
+    "--consumer-ui-navbar-max-width",
+    "120rem"
+   ],
+   [
+    "--consumer-ui-in-page-root-padding",
+    ".75rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-min-width",
+    "56rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-max-width",
+    "120rem"
+   ],
+   [
+    "--consumer-ui-in-page-nav-min-height",
+    "3.125rem"
+   ]
+  ],
+  "text": [
+   [
+    "#ffffff",
+    8156
+   ],
+   [
+    "#000000",
+    1309
+   ],
+   [
+    "#b8b8b8",
+    175
+   ]
+  ],
+  "bg": [
+   [
+    "#000000",
+    458
+   ],
+   [
+    "#000000@0.10",
+    304
+   ],
+   [
+    "#9fa1b8",
+    140
+   ],
+   [
+    "#252826",
+    136
+   ],
+   [
+    "#f2f2f2",
+    117
+   ],
+   [
+    "#292929",
+    92
+   ],
+   [
+    "#ffffff@0.10",
+    84
+   ],
+   [
+    "#8ba8bd",
+    41
+   ],
+   [
+    "#f7f6f3",
+    41
+   ],
+   [
+    "#ffffff",
+    20
+   ],
+   [
+    "#ffac03",
+    12
+   ],
+   [
+    "#629b5c",
+    5
+   ],
+   [
+    "#e84826",
+    5
+   ],
+   [
+    "#77afd8",
+    5
+   ]
+  ],
+  "border": [
+   [
+    "2px #292929",
+    2
+   ],
+   [
+    "1px #d1d1d1@0.50",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "adventureFont, \"adventureFont Fallback\", ui-sans-serif",
+    9640
+   ]
+  ],
+  "sizes": [
+   [
+    "14px/400",
+    6328
+   ],
+   [
+    "16px/400",
+    1230
+   ],
+   [
+    "16px/600",
+    530
+   ],
+   [
+    "20px/600",
+    472
+   ],
+   [
+    "24px/600",
+    325
+   ],
+   [
+    "44px/600",
+    287
+   ],
+   [
+    "14px/600",
+    151
+   ],
+   [
+    "14.0066px/600",
+    109
+   ],
+   [
+    "12px/400",
+    92
+   ],
+   [
+    "20px/400",
+    65
+   ],
+   [
+    "36px/600",
+    30
+   ],
+   [
+    "32px/600",
+    13
+   ],
+   [
+    "72px/400",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    41
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "9999px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px ",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1",
+    1
+   ]
+  ],
+  "widths": [
+   [
+    "1920px",
+    6
+   ],
+   [
+    "1440px",
+    3
+   ],
+   [
+    "1400px",
+    2
+   ],
+   [
+    "3840px",
+    2
+   ],
+   [
+    "880px",
+    1
+   ],
+   [
+    "702px",
+    1
+   ]
+  ],
+  "sections": [
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "0px/0px",
+   "32px/32px",
+   "0px/0px",
+   "0px/0px",
+   "24px/24px",
+   "0px/0px"
+  ],
+  "nav": {
+   "h": 50,
+   "pos": "relative",
+   "bg": "#ffffff",
+   "blur": "none",
+   "border": "1px #d1d1d1@0.50"
+  },
+  "heads": [
+   {
+    "tag": "h1",
+    "text": "Introducing R2 Premium RWD",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 102
+   },
+   {
+    "tag": "h2",
+    "text": "Point to Point is here",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 102
+   },
+   {
+    "tag": "h2",
+    "text": "Year-end offers on select R1",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 102
+   },
+   {
+    "tag": "h2",
+    "text": "Nice list, unlocked",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 102
+   },
+   {
+    "tag": "h2",
+    "text": "r1s",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 754
+   },
+   {
+    "tag": "h2",
+    "text": "r2",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 1275
+   },
+   {
+    "tag": "h2",
+    "text": "r1t",
+    "size": "72px",
+    "weight": "400",
+    "lh": "72px",
+    "ls": "-1.8px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "uppercase",
+    "y": 1795
+   },
+   {
+    "tag": "h2",
+    "text": "Electric vehicles designed for adventure",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2354
+   },
+   {
+    "tag": "h2",
+    "text": "Award‑winning safety",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3307
+   },
+   {
+    "tag": "h3",
+    "text": "Seattle, WA",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 4031
+   },
+   {
+    "tag": "h3",
+    "text": "Keep up with Rivian",
+    "size": "36px",
+    "weight": "600",
+    "lh": "36px",
+    "ls": "-0.72px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5445
+   },
+   {
+    "tag": "h2",
+    "text": "Ready for electric exploration",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 5940
+   },
+   {
+    "tag": "h2",
+    "text": "Designed to get better with time",
+    "size": "44px",
+    "weight": "600",
+    "lh": "44px",
+    "ls": "-0.88px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 7611
+   },
+   {
+    "tag": "h2",
+    "text": "Keep exploring",
+    "size": "44px",
+    "weight": "600",
+    "lh": "42.24px",
+    "ls": "-1.1px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8276
+   },
+   {
+    "tag": "h2",
+    "text": "More fully electric adventure is on the way. Sign up to follow along.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 8838
+   },
+   {
+    "tag": "h2",
+    "text": "Keep the world adventurous forever",
+    "size": "44px",
+    "weight": "600",
+    "lh": "42.24px",
+    "ls": "-1.1px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 9337
+   }
+  ],
+  "bodyP": [
+   {
+    "tag": "p",
+    "text": "Ready for daily adventures with up to 345 miles of range.¹ Starts at $",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 487
+   },
+   {
+    "tag": "p",
+    "text": "Get as low as 1.99% APR³ on select 2026 R1 or 3.99% APR⁴ on select 202",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 465
+   },
+   {
+    "tag": "p",
+    "text": "Holiday Mode brings a little festive fun to every Rivian this season. ",
+    "size": "20px",
+    "weight": "600",
+    "lh": "22px",
+    "ls": "-0.2px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 465
+   },
+   {
+    "tag": "p",
+    "text": "Everything you need to get out there and say yes to new things.",
+    "size": "24px",
+    "weight": "600",
+    "lh": "24px",
+    "ls": "-0.48px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 1507
+   },
+   {
+    "tag": "p",
+    "text": "From intuitive software to smart headlights to mobile app, Rivians are",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2860
+   },
+   {
+    "tag": "p",
+    "text": "Powerful, efficient, truly a joy to drive. Built to go anywhere, on-ro",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2860
+   },
+   {
+    "tag": "p",
+    "text": "From innovative storage (yes, there’s a tunnel for gear in the truck) ",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#000000",
+    "transform": "none",
+    "y": 2860
+   },
+   {
+    "tag": "p",
+    "text": "The R1S continues to earn awards for safety — most recently, a 2026 TO",
+    "size": "16px",
+    "weight": "600",
+    "lh": "18px",
+    "ls": "-0.16px",
+    "family": "adventureFont, \"adventureFont Fallback\"",
+    "color": "#ffffff",
+    "transform": "none",
+    "y": 3419
+   }
+  ],
+  "btns": [
+   {
+    "text": "Have a question?",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 22
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Learn More",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Watch the event",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "See all offers",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Shop now",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Book a drive",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "Vist a space",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 555
+   },
+   {
+    "text": "previous",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 623
+   },
+   {
+    "text": "next",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "0px 0px",
+    "h": 32,
+    "size": "16px",
+    "weight": "400",
+    "shadow": null,
+    "y": 623
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1099
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1099
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1619
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 1619
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2139
+   },
+   {
+    "text": "Design yours",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 2139
+   },
+   {
+    "text": "Explore",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4269
+   },
+   {
+    "text": "Sign up",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 5513
+   },
+   {
+    "text": "Book a drive",
+    "bg": "#f2f2f2",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "8px 16px",
+    "h": 40,
+    "size": "14.0066px",
+    "weight": "600",
+    "shadow": null,
+    "y": 4899
+   },
+   {
+    "text": "Explore charging",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 6132
+   },
+   {
+    "text": "Explore",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 7867
+   },
+   {
+    "text": "Shop",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 16px",
+    "h": 160,
+    "size": "24px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8367
+   },
+   {
+    "text": "Get Updates",
+    "bg": "#629b5c",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 16px",
+    "h": 160,
+    "size": "24px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8367
+   },
+   {
+    "text": "Trade in",
+    "bg": "#e84826",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 16px",
+    "h": 160,
+    "size": "24px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8535
+   },
+   {
+    "text": "Service",
+    "bg": "#77afd8",
+    "color": "#000000",
+    "border": null,
+    "radius": "12px",
+    "pad": "16px 16px",
+    "h": 160,
+    "size": "24px",
+    "weight": "600",
+    "shadow": null,
+    "y": 8535
+   },
+   {
+    "text": "Submit",
+    "bg": "#ffac03",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9102
+   },
+   {
+    "text": "Watch the video",
+    "bg": "#000000",
+    "color": "#ffffff",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 9568
+   },
+   {
+    "text": "Subscribe",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": null,
+    "radius": "3.35544e+07px",
+    "pad": "16px 24px",
+    "h": 56,
+    "size": "16px",
+    "weight": "600",
+    "shadow": null,
+    "y": 12633
+   }
+  ]
+ }
+}
