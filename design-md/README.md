@@ -27,6 +27,14 @@ Every color, font size, corner radius and shadow is **measured from the live web
 <td width="33%" valign="top"><a href="./github/DESIGN.md"><img src="./github/desktop.jpg" alt="GitHub DESIGN.md"></a><br><b><a href="./github/DESIGN.md">GitHub</a></b><br><sub>White pages, a soft green-grey accent world, Mona Sans headlines and a bright green sign-up button.</sub></td>
 <td width="33%" valign="top"><a href="./cursor/DESIGN.md"><img src="./cursor/desktop.jpg" alt="Cursor (Grok Build) DESIGN.md"></a><br><b><a href="./cursor/DESIGN.md">Cursor (Grok Build)</a></b><br><sub>Warm paper-white pages, dark brown-black text, a hot orange accent and a mix of gothic, serif and mono type.</sub></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="./anthropic/DESIGN.md"><img src="./anthropic/desktop.jpg" alt="Anthropic DESIGN.md"></a><br><b><a href="./anthropic/DESIGN.md">Anthropic</a></b><br><sub>A warm cream page, near-black ink, a light serif for big headlines and soft pill buttons.</sub></td>
+<td width="33%" valign="top"><a href="./supabase/DESIGN.md"><img src="./supabase/desktop.jpg" alt="Supabase DESIGN.md"></a><br><b><a href="./supabase/DESIGN.md">Supabase</a></b><br><sub>A clean white developer page with one green action color, Manrope headlines and grey Inter text.</sub></td>
+<td width="33%" valign="top"><a href="./shopify/DESIGN.md"><img src="./shopify/desktop.jpg" alt="Shopify DESIGN.md"></a><br><b><a href="./shopify/DESIGN.md">Shopify</a></b><br><sub>A deep black page, huge light-weight white headlines, white pill buttons and full-bleed photos.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="./spotify/DESIGN.md"><img src="./spotify/desktop.jpg" alt="Spotify DESIGN.md"></a><br><b><a href="./spotify/DESIGN.md">Spotify</a></b><br><sub>A near-black app page, bold white titles, grey text, round artist photos and one bright green action color..</sub></td>
+</tr>
 </table>
 
 ## Want one for a site that is not here?

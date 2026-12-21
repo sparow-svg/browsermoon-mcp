@@ -154,8 +154,7 @@ Type scale as measured (line height as a ratio of the size):
 
 | Radius | How often it appears | Used for |
 |---|---|---|
-| `4px` | 52% | Buttons, inputs, small cards |
-| `5px` | 3% |  |
+| `4px` | 53% | Buttons, inputs, small cards |
 | `6px` | 35% | Cards and panels |
 | `8px` | 2% | Larger cards |
 | `16px` | 1% | Big feature tiles |

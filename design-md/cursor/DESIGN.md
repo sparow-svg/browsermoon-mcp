@@ -174,7 +174,7 @@ Large demo windows float with a deep soft shadow (`0 28px 70px rgba(0,0,0,0.14)`
 | View announcement | `#e6e5e0` | `#26251e` | none | 9999px (pill) | 12.48px 21.6px | 43px | 16px / 400 |
 | See projects | `#26251e0f` | `#26251e8c` | none | 0px | 6px 12px | 35px | 17.28px / 400 |
 | View PR | `#34785c` | `#ffffff` | 1px #34785c | 4px | 6px 10px | 29px | 12px / 600 |
-| New agent5:07 PM | `#0a0a0a0f` | `#141414` | none | 10px | 8px 8px | 53px | 16px / 400 |
+| New agent5:21 PM | `#0a0a0a0f` | `#141414` | none | 10px | 8px 8px | 53px | 16px / 400 |
 
 - Main button: `#26251e` pill, `#f7f7f4` text, 43px tall with 16px text in the hero, 27px tall with 14px text in the header.
 - Text buttons in the header: no fill, ink text.

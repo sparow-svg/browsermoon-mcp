@@ -120,6 +120,7 @@ Type scale as measured (line height as a ratio of the size):
 | 44px | 500 | 1.1 | -1.76px | 28px | The website builder for shipping standout sites |
 | 18px | 400 | 1.35 | -0.2px | 18px | Design with an agent |
 | 15px | 400 | 1.35 | -0.1px | 15px | Start with the agent |
+| 12px | 500 | 1.4 | 0 | same | Add a 3D image ticker to the hero section and wr |
 
 **Rules:**
 
@@ -139,19 +140,21 @@ Type scale as measured (line height as a ratio of the size):
 
 | Radius | How often it appears | Used for |
 |---|---|---|
-| `3px` | 6% | Tags |
-| `6px` | 19% | Small controls |
-| `8px` | 60% | Buttons and cards (most common) |
+| `3px` | 3% | Tags |
+| `6px` | 7% | Small controls |
+| `8px` | 51% | Buttons and cards (most common) |
+| `15px` | 17% |  |
 | `18px` | 4% | Large demo frames |
-| `25px` | 3% | Big feature cards |
+| `20px` | 7% |  |
+| `25px` | 2% | Big feature cards |
 
 ## Depth and shadows
 
 Depth comes from a 1px white-8% ring and a soft blue glow, not from drop shadows.
 
-- `box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px`
-- `box-shadow: rgba(255, 255, 255, 0.08) 0px 0px 0px 1px`
-- `box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px 0px`
+- `box-shadow: rgba(0, 0, 0, 0.15) 0px 0.3px 0.78px -1.33px, rgba(0, 0, 0, 0.13) 0px 1.14px 2.98px -2.67px, rgba(0, 0, 0, 0.04) 0px 5px 13px -4px`
+- `box-shadow: rgb(17, 17, 17) 0px 0px 0px 1.5px`
+- `box-shadow: rgba(255, 255, 255, 0.35) 0px 1px 1px 0px inset, rgba(255, 255, 255, 0.35) 0px -1px 1px 0px inset`
 
 ## Components
 

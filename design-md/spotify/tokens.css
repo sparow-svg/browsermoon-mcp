@@ -1,0 +1,20 @@
+/* Spotify design tokens, measured 2026-12-20 from https://www.spotify.com by BrowserMoon */
+:root {
+  --color-bg: #121212;
+  --color-sidebar: #000000;
+  --color-raised: #1f1f1f;
+  --color-control: #333333;
+  --color-text: #ffffff;
+  --color-muted: #b3b3b3;
+  --color-green: #1ed760;
+  --font-sans: Figtree, "Circular", -apple-system, sans-serif;
+  --text-section: 24px;
+  --text-title: 16px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --radius-sm: 4px;
+  --radius-card: 6px;
+  --radius-panel: 8px;
+  --radius-pill: 9999px;
+  --radius-round: 50%;
+}

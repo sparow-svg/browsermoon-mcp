@@ -1,0 +1,24 @@
+/* Supabase design tokens, measured 2026-12-20 from https://supabase.com by BrowserMoon */
+:root {
+  --color-bg: #fdfdfd;
+  --color-card: #ffffff;
+  --color-line: #00000014;
+  --color-ink: #030303;
+  --color-body: #696969;
+  --color-strong: #464646;
+  --color-brand: #0e7e4e;
+  --color-on-brand: #fafcfb;
+  --color-brand-text: #15593b;
+  --font-sans: Manrope, system-ui (headlines); Inter, system-ui, sans-serif (text);
+  --text-display: 46px;
+  --text-h2: 34px;
+  --text-title: 16px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-card: 10.7px;
+  --radius-lg: 16px;
+  --radius-xl: 21px;
+  --radius-pill: 9999px;
+}

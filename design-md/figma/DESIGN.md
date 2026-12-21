@@ -132,11 +132,11 @@ Type scale as measured (line height as a ratio of the size):
 
 | Radius | How often it appears | Used for |
 |---|---|---|
-| `2px` | 31% | Image tiles in the mosaic |
-| `4px` | 8% | Small controls |
-| `8px` | 6% | Buttons |
-| `24px` | 8% | Large feature panels |
-| `9999px` | 43% | Pills and chips |
+| `2px` | 29% | Image tiles in the mosaic |
+| `4px` | 7% | Small controls |
+| `8px` | 7% | Buttons |
+| `24px` | 16% | Large feature panels |
+| `9999px` | 38% | Pills and chips |
 
 ## Depth and shadows
 

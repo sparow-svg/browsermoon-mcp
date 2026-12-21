@@ -191,14 +191,14 @@ def build(slug):
     widths = ', '.join(f'`{clean_px(w)}`' for w, _ in D['widths'][:3] if px(w) and px(w) < 3000)
     L += ['', '## Layout', '',
           f'- **Content width:** {b.get("container", widths or "full width")}.',
-          f'- **Header:** {nav.get("h", "?")}px tall, {b["nav_note"]}.',
+          (f'- **Header:** {nav.get("h")}px tall, {b["nav_note"]}.' if isinstance(nav.get('h'), (int, float)) and 30 <= nav.get('h') <= 160 else f'- **Header:** {b["nav_note"]}.'),
           f'- **Side margins:** {b["gutters"]}.'] + [f'- {x}' for x in b.get('layout', [])]
 
     # ---------- shapes & depth ----------
     L += ['', '## Corners', '', '| Radius | How often it appears | Used for |', '|---|---|---|']
     uses = dict(b.get('radius_uses', {}))
     total = sum(n for _, n in rad) or 1
-    for r, n in [x for x in rad if x[1] / total >= 0.03 or x[0] in uses][:7]:
+    for r, n in [x for x in rad if x[1] / total >= 0.05 or x[0] in uses][:7]:
         L.append(f'| `{r}` | {round(100 * n / total)}% | {uses.get(r, "")} |')
     L += ['', '## Depth and shadows', '']
     if b.get('shadow_note'):

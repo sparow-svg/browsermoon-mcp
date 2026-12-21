@@ -161,12 +161,12 @@ Type scale as measured (line height as a ratio of the size):
 | Radius | How often it appears | Used for |
 |---|---|---|
 | `6px` | 9% | Small controls |
-| `8px` | 4% |  |
 | `10px` | 9% | Cards |
 | `11px` | 29% | List items |
 | `12px` | 24% | App windows |
 | `16px` | 5% | Panels |
 | `20px` | 7% | Big feature cards |
+| `9999px` | 10% |  |
 
 ## Depth and shadows
 

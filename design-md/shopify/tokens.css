@@ -1,0 +1,23 @@
+/* Shopify design tokens, measured 2026-12-20 from https://www.shopify.com by BrowserMoon */
+:root {
+  --color-bg: #000000;
+  --color-panel: #02090a;
+  --color-panel-green: #041e18;
+  --color-panel-blue: #000a1e;
+  --color-text: #ffffff;
+  --color-body: #9dabad;
+  --color-muted: #a1a1aa;
+  --color-button: #ffffff;
+  --color-mint: #36f4a4;
+  --font-sans: Inter, Helvetica, Arial, sans-serif;
+  --text-display: 56px;
+  --text-h3: 44px;
+  --text-lead: 24px;
+  --text-title: 20px;
+  --text-body: 18px;
+  --text-button: 18px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+}
